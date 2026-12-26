@@ -1,0 +1,167 @@
+import mesh from './mesh.json'
+export const joints=mesh.j
+const v=Float32Array.from(mesh.v,x=>x/1000), n=Float32Array.from(mesh.n,x=>x/1000)
+const num=mesh.a.length
+const X=new Float32Array(num),Y=X.slice(),Z=X.slice(),R=X.slice(),G=X.slice(),B=X.slice()
+const b=Uint16Array.from(mesh.b), ao=mesh.a
+const {min,max,floor,ceil,abs,cos,sin}=Math
+export function init(canvas,overlay,onClick,onHover,onChange){
+ const ctx=canvas.getContext('2d')
+ let W,H,w,h,k,ratio,cx,cy,depth,frame,pixels,cA,sA,cB,sB,dirty=0,settle,anim,zoom=1,angle=0,tilt=0,center=[0,90,0],pan=false
+ // Orthographic camera. Z increases toward the viewer.
+ function basis(){
+  cA=cos(angle);sA=sin(angle);cB=cos(tilt);sB=sin(tilt)
+  k=Math.min(H*.00491,W*.0067)*zoom
+  cx=W/2;cy=H*.492
+ }
+ function project([x,y,z]){
+  x-=center[0];y-=center[1];z-=center[2]
+  return [cx+k*(x*cA-z*sA),cy-k*(y*cB-(x*sA+z*cA)*sB)]
+ }
+ function unproject(x,y,d=0){
+  let u=(x-cx)/k,t=(cy-y)/k,l=cB*d-sB*t
+  return [center[0]+cA*u+sA*l,center[1]+cB*t+sB*d,center[2]-sA*u+cA*l]
+ }
+ function triangle(i,j,l){
+  const x=X[i],y=Y[i],dx=X[j]-x,dy=Y[j]-y,ex=X[l]-x,ey=Y[l]-y,det=dx*ey-dy*ex
+  if(det>=-.001)return
+  const x0=max(0,ceil(min(x,X[j],X[l]))),x1=min(w-1,floor(max(x,X[j],X[l]))),
+        y0=max(0,ceil(min(y,Y[j],Y[l]))),y1=min(h-1,floor(max(y,Y[j],Y[l])))
+  if(x0>x1||y0>y1)return
+  const ax=ey/det,ay=-ex/det,bx=-dy/det,by=dx/det
+  const edge1=1/Math.hypot(ax,ay),edge2=1/Math.hypot(bx,by)
+  for(let py=y0;py<=y1;py++){
+   let a=(x0-x)*ax+(py-y)*ay,bb=(x0-x)*bx+(py-y)*by,p=py*w+x0
+   for(let px=x0;px<=x1;px++,p++,a+=ax,bb+=bx){
+    if(a<-.00001||bb<-.00001||a+bb>1.00001)continue
+    const c=1-a-bb,d=c*Z[i]+a*Z[j]+bb*Z[l]
+    if(d<=depth[p])continue
+    depth[p]=d
+    const wire=max(0,1-min(a*edge1,bb*edge2)/(.72*ratio))*min(1,min(edge1,edge2)/6)
+    let q=p*4
+    pixels[q]=c*R[i]+a*R[j]+bb*R[l]+wire*24
+    pixels[q+1]=c*G[i]+a*G[j]+bb*G[l]+wire*32
+    pixels[q+2]=c*B[i]+a*B[j]+bb*B[l]+wire*33
+    pixels[q+3]=255
+   }
+  }
+ }
+ function draw(fast){
+  basis()
+  ratio=min(fast?1:2.2,Math.sqrt((fast?1250000:4700000)/(W*H)))
+  const nw=Math.round(W*ratio),nh=Math.round(H*ratio)
+  if(w!==nw||h!==nh){
+   canvas.width=w=nw;canvas.height=h=nh
+   depth=new Float32Array(w*h);frame=ctx.createImageData(w,h);pixels=frame.data
+  }
+  pixels.fill(0);depth.fill(-1e4)
+  for(let i=0;i<num;i++){
+   const j=3*i,x=v[j]-center[0],y=v[j+1]-center[1],z=v[j+2]-center[2],l=x*sA+z*cA
+   X[i]=(cx+k*(x*cA-z*sA))*ratio;Y[i]=(cy-k*(y*cB-l*sB))*ratio;Z[i]=l*cB+y*sB
+   const u=n[j]*cA-n[j+2]*sA,m=n[j]*sA+n[j+2]*cA,t=n[j+1]*cB-m*sB,r=max(0,m*cB+n[j+1]*sB)
+   const occ=max(.13,1-ao[i]*.0039),light=max(0,.58*r-.49*u+.65*t),spec=max(0,.87*r-.29*u+.4*t)**16
+   const rim=(1-r)**2,side=max(0,.83*u+.37*t-.4*r)**2
+   R[i]=(12+65*light+59*spec+62*rim+12*side)*occ
+   G[i]=(54+112*light+58*spec+135*rim+55*side)*occ
+   B[i]=(104+110*light+46*spec+139*rim+72*side)*occ
+  }
+  for(let q=0;q<b.length;q+=4){
+   triangle(b[q],b[q+1],b[q+3]);triangle(b[q+2],b[q+3],b[q+1])
+  }
+  // Light the silhouette and the edges between surfaces at different depths.
+  for(let p=w;p<w*h-w;p++){
+   let d=depth[p]
+   if(d< -999)continue
+   let t=d-min(depth[p-1],depth[p+1],depth[p-w],depth[p+w])
+   if(t>2){let i=p*4;pixels[i]+=62;pixels[i+1]+=108;pixels[i+2]+=102}
+  }
+  ctx.putImageData(frame,0,0)
+  overlay({W,H,k,project,zoom,angle,tilt,pan})
+ }
+ function redraw(){
+  if(!dirty)dirty=requestAnimationFrame(()=>{dirty=0;draw(true)})
+  clearTimeout(settle);settle=setTimeout(()=>draw(false),115)
+ }
+ function pick(x,y,forgiving=false){
+  if(!depth)return
+  let dist=1e5,pt,m=forgiving?Math.ceil(6*ratio):0
+  for(let i=-m;i<=m;i++)for(let j=-m;j<=m;j++){
+   let u=Math.round(x*ratio)+i,t=Math.round(y*ratio)+j
+   if(u<0||u>=w||t<0||t>=h||i*i+j*j>=dist)continue
+   let d=depth[t*w+u];if(d< -999)continue
+   dist=i*i+j*j;pt=unproject(u/ratio,t/ratio,d)
+  }
+  return pt
+ }
+ function move(dx,dy){
+  center=unproject(cx-dx,cy-dy)
+ }
+ function scale(f,x=cx,y=cy){
+  // Keep the surface under the pointer at the orbit depth when zooming.
+  let target=pick(x,y,true)
+  if(target&&zoom<=1.01){
+   const [dx,dy,dz]=target.map((v,i)=>v-center[i])
+   center=unproject(cx,cy,(dx*sA+dz*cA)*cB+dy*sB)
+  }
+  let a=unproject(x,y)
+  zoom=min(36,max(1,zoom*f));basis()
+  if(zoom<=1)center=[0,90,0]
+  else{let b=unproject(x,y);center=center.map((v,i)=>v+a[i]-b[i])}
+ }
+ function rotate(dx,dy){
+  angle-=dx*.009;tilt=max(-1.568,min(1.568,tilt+dy*.009))
+ }
+ function view(a=0,z=1,c=[0,90,0],t=0){
+  cancelAnimationFrame(anim)
+  let start=performance.now(),old=angle,d=a-old,da=Math.atan2(sin(d),cos(d)),oz=zoom,oc=center,ot=tilt
+  function step(ms){
+   let f=1-(1-min(1,(ms-start)/390))**3
+   angle=old+da*f;zoom=oz+(z-oz)*f;tilt=ot+(t-ot)*f
+   center=c.map((x,i)=>oc[i]+(x-oc[i])*f)
+   redraw();if(f<1)anim=requestAnimationFrame(step)
+  }
+  anim=requestAnimationFrame(step)
+ }
+ const pointers=new Map()
+ let down,drag=false
+ function local(e){let r=canvas.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]}
+ function pair(){
+  const [[x,y],[u,t]]=[...pointers.values()]
+  return [(x+u)/2,(y+t)/2,Math.hypot(x-u,y-t)]
+ }
+ canvas.onpointerdown=e=>{
+  cancelAnimationFrame(anim);onChange();onHover()
+  canvas.setPointerCapture(e.pointerId);down=local(e);pointers.set(e.pointerId,down);drag=pointers.size>1
+ }
+ canvas.onpointermove=e=>{
+  let [x,y]=local(e)
+  if(!pointers.has(e.pointerId)){
+   if(e.pointerType=='touch')return
+   let p=pick(x,y)
+   canvas.style.cursor=pan?'move':p?'pointer':'grab';onHover(p,x,y);return
+  }
+  if(!drag&&Math.hypot(x-down[0],y-down[1])<4)return
+  drag=true;canvas.style.cursor='grabbing'
+  let before=pointers.size===2?pair():null,[px,py]=pointers.get(e.pointerId)
+  pointers.set(e.pointerId,[x,y])
+  if(before){
+   let [u,t,d]=pair();scale(d/max(.1,before[2]),before[0],before[1]);move(u-before[0],t-before[1])
+  }else if(pan||e.shiftKey||e.buttons===2)move(x-px,y-py)
+  else rotate(x-px,y-py)
+  redraw()
+ }
+ canvas.onpointerup=e=>{
+  pointers.delete(e.pointerId);canvas.style.cursor='grab'
+  if(!drag&&e.button===0){let pt=pick(...local(e),true);if(pt)onClick(pt)}
+ }
+ canvas.onpointercancel=e=>{drag=true;pointers.delete(e.pointerId)}
+ canvas.onpointerleave=()=>onHover()
+ canvas.oncontextmenu=e=>e.preventDefault()
+ canvas.onwheel=e=>{e.preventDefault();cancelAnimationFrame(anim);onHover();scale(Math.exp(-max(-350,min(350,e.deltaY*(e.deltaMode?20:1)))*.002),...local(e));redraw()}
+ canvas.onkeydown=e=>{
+  const cmd={ArrowLeft:[-12,0],ArrowRight:[12,0],ArrowUp:[0,-12],ArrowDown:[0,12]}[e.key]
+  if(cmd){e.preventDefault();if(pan)move(...cmd);else rotate(...cmd);redraw()}
+ }
+ new ResizeObserver(()=>{W=canvas.clientWidth;H=canvas.clientHeight;if(W&&H)draw(false)}).observe(canvas)
+ return {view,adjust:f=>{scale(f);redraw()},toggle:()=>{pan=!pan;redraw()},reset:()=>{pan=false;view()},refresh:()=>draw(false)}
+}

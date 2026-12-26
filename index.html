@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#071322">
+<title>臨床假設索引 · 3D 人體定位</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <div class="brand"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path stroke="#46e8d5" stroke-width="2.4" stroke-linejoin="round" d="M20 2 36 11v18l-16 9L4 29V11Z"/><circle cx="20" cy="11" r="3" fill="#74fff2"/><path d="m9 14 11 6 11-6M14 30l6-10 6 10" stroke="#62f2df" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg><h1>臨床假設索引</h1></div>
+ <nav><button id="catalog"><i data-lucide="list-tree"></i>部位清單</button><span></span><button id="help" aria-label="使用說明"><i data-lucide="circle-help"></i><b>使用說明</b></button></nav>
+</header>
+<main>
+ <div class="controls">
+ <div id="views" class="glass" aria-label="人體視角"><button data-view="0" class="active">正面</button><button data-view="2">背面</button><button data-view="1">左側</button><button data-view="-1">右側</button></div>
+ <button id="toggle" role="switch" aria-checked="true">部位標示<span></span></button>
+ </div>
+ <section id="stage" aria-label="互動式 3D 人體">
+ <div id="floor"><svg width="100%" height="100%" viewBox="-200 -200 400 400" fill="none" stroke="currentColor">
+ <circle r="195" stroke-dasharray="1 6" stroke-width="5"/><circle r="185" stroke-width="2"/><circle r="170" stroke-width="1.5"/><circle r="153" stroke-dasharray="45 5 2 7" stroke-width="4"/><circle r="122" stroke-width="1.5"/></svg></div>
+ <canvas tabindex="0" aria-label="拖曳旋轉，滾輪縮放，點選人體開啟假設。亦可使用部位清單。"></canvas>
+ <div id="labels"></div><span id="tooltip" hidden></span>
+ </section>
+ <aside class="glass">
+ <button id="plus" title="放大" aria-label="放大"><i data-lucide="plus"></i></button>
+ <button id="minus" title="縮小" aria-label="縮小"><i data-lucide="minus"></i></button>
+ <hr><button id="pan" title="切換平移與旋轉" aria-label="平移模式" aria-pressed="false"><i data-lucide="move"></i></button>
+ <button id="reset" title="重設視角" aria-label="重設視角"><i data-lucide="scan"></i></button>
+ </aside>
+ <div id="dock">
+  <div id="notice" role="status" hidden></div>
+  <div id="results" hidden></div>
+  <form id="query" role="search">
+   <button aria-label="搜尋" title="搜尋"><i data-lucide="search"></i></button>
+   <input type="search" placeholder="輸入不舒服的位置，例如「右膝外側」" aria-label="輸入不舒服的位置" autocomplete="off" maxlength="80">
+   <button type="button" id="mic" aria-label="語音輸入" title="語音輸入（繁體中文）"><i data-lucide="mic"></i></button>
+  </form>
+  <div class="hints"><span><i data-lucide="rotate-3d"></i>拖曳旋轉</span><span><i data-lucide="zoom-in"></i><em>滾輪縮放</em></span><span><i data-lucide="mouse-pointer-2"></i>點選部位</span></div>
+ </div>
+</main>
+<dialog><div id="modal"></div></dialog>
+<script src="app.js"></script>
+</body>
+</html>

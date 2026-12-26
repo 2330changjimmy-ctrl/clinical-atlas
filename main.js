@@ -1,0 +1,184 @@
+import {createIcons, ListTree,CircleHelp, Search, Mic, Plus, Minus,Move,Scan,Rotate3d,ZoomIn, MousePointer2,ChevronRight,ChevronLeft,X,ArrowLeft,BookOpen} from 'lucide'
+import {init} from './model'
+import {all,groups,pages,locate,search} from './locations'
+const $=sel=>document.querySelector(sel), $$=sel=>[...document.querySelectorAll(sel)]
+const icon=i=>'<i data-lucide="'+i+'"></i>'
+const paint=()=>createIcons({icons:{ListTree,CircleHelp,Search,Mic,Plus,Minus,Move,Scan,Rotate3d,ZoomIn,MousePointer2,ChevronRight,ChevronLeft,X,ArrowLeft,BookOpen}})
+const labels=$('#labels'),tip=$('#tooltip'),dlg=$('dialog'),modal=$('#modal'),input=$('input'),results=$('#results'),notice=$('#notice'),mic=$('#mic')
+let showLabels=true,timer,recognizer,model
+const landmarks=[
+ ['顳顎關節','顳顎','J',-7,164,7,169],['頸部','頸部','C',4,154,4,157],
+ ['肩關節','肩部','S',-22,144,6,143],['胸椎與胸廓','胸背','T',10,133,9,133],
+ ['手肘與前臂','手肘','E',-31,118,4,117],['腰薦與骨盆','腰薦','L',12,107,6,110],
+ ['手腕與手指','手腕','WPD',-39,88,4,88],['髖臀與大腿','髖臀','H',15,92,6,82],
+ ['膝關節','膝蓋','K',-13,53,8,55],['小腿','小腿','calf',14,34,4,39],
+ ['腳踝與後足','腳踝','A',-15,8,3,15],['足部與腳趾','足部','FZ',15,3,15,8]
+]
+function overlay({W,H,k,project,zoom,angle,tilt,pan}){
+ let mobile=W<681,small=H<235
+ for(let b of $$('#views button')){
+  let active=Math.cos(angle-Number(b.dataset.view)*Math.PI/2)>.98&&Math.abs(tilt)<.24
+  b.classList.toggle('active',active);b.setAttribute('aria-pressed',active)
+ }
+ $('#pan').classList.toggle('active',pan);$('#pan').setAttribute('aria-pressed',pan)
+ const [px,py]=project([0,0,0]),floor=$('#floor')
+ floor.style.cssText='width:'+k*85+'px;height:'+k*85+'px;left:'+px+'px;top:'+py+'px;opacity:'+Math.max(0,1-3*Math.abs(tilt)-2*(zoom-1))
+ $('.hints em').textContent=mobile?'雙指縮放':'滾輪縮放'
+ input.placeholder=mobile?'輸入不適位置，如「右膝外側」':'輸入不舒服的位置，例如「右膝外側」'
+ labels.innerHTML=''
+ if(!showLabels||zoom>1.15||Math.abs(tilt)>.5||small)return
+ let lines='',buttons=''
+ let facing=Math.cos(angle),side=Math.abs(facing)<.42
+ for(let [name,short,id,x,y,z,ty] of landmarks){
+  const dir=Math.sign(x)
+  const sx=side?Math.sign(Math.sin(angle))*Math.abs(x):x*Math.sign(facing)
+  let [ax,ay]=project([sx,y,side?0:Math.sign(facing)*z])
+  const reach=mobile?Math.min(W*.5-45,k*58):Math.min(W*.5-172,Math.max(k*63,Math.min(W*.208,305)))
+  let ex=W/2+dir*reach,ey=H*.492+(90-ty)*k
+  if(id==='J'&&!mobile&&H>=345){
+   const ctrl=$('#views').getBoundingClientRect()
+   if(ex-96<ctrl.right)ey=Math.max(ey,ctrl.bottom+20-$('#stage').getBoundingClientRect().top)
+  }
+  if(H<345&&['C','A','calf','L'].includes(id))continue
+  if(H<345&&id==='J')ey=Math.max(ey,41)
+  if(H<345&&id==='FZ')ey-=6
+  if((ex-ax)*dir<13)ex=ax+dir*13
+  if(ay<0||ay>H||ey<10||ey>H-6)continue
+  let elbow=ax+dir*Math.min(Math.abs(ey-ay)+k*4,Math.abs(ex-ax)*.55)
+  lines+='<path d="M'+ax+' '+ay+' L'+elbow+' '+ey+' H'+ex+'"/><circle cx="'+ex+'" cy="'+ey+'" r="1.8" fill="#75bccb"/>'
+  buttons+='<button class="label '+(dir===-1?'left':'')+'" data-area="'+id+'" style="left:'+(ex+dir*(mobile?6:10))+'px;top:'+ey+'px">'+(mobile?short:name)+'</button><button class="spot" tabindex="-1" aria-label="'+name+'方位" data-area="'+id+'" style="left:'+ax+'px;top:'+ay+'px"></button>'
+ }
+ labels.innerHTML='<svg aria-hidden="true" fill="none" stroke="#60bdcf" stroke-opacity=".72" stroke-width="1" stroke-linejoin="round">'+lines+'</svg>'+buttons
+}
+function hide(){results.hidden=true;notice.hidden=true;tip.hidden=true}
+function message(s,duration=4700){
+ clearTimeout(timer);hide();notice.textContent=s;notice.hidden=false
+ if(duration)timer=setTimeout(()=>notice.hidden=true,duration)
+}
+function hover(p,x,y){
+ if(!p){tip.hidden=true;return}
+ let hit=locate(p)
+ tip.textContent=hit?hit.title:'此處未收錄'
+ tip.hidden=false
+ tip.style.left=Math.max(5,Math.min(x+15,$('#stage').clientWidth-tip.offsetWidth-8))+'px';tip.style.top=Math.max(0,y-46)+'px'
+}
+function clickBody(p){
+ const item=locate(p)
+ if(item)detail(item.id)
+ else message('此處沒有對應的假設頁。請從「部位清單」選擇鄰近位置。')
+}
+model=init($('canvas'),overlay,clickBody,hover,hide)
+labels.addEventListener('wheel',e=>{
+ e.preventDefault()
+ $('canvas').dispatchEvent(new WheelEvent('wheel',{clientX:e.clientX,clientY:e.clientY,deltaY:e.deltaY,deltaMode:e.deltaMode}))
+},{passive:false})
+$('#views').onclick=e=>{if(e.target.dataset.view){hide();model.view(+e.target.dataset.view*Math.PI/2)}}
+$('#toggle').onclick=e=>{showLabels=!showLabels;e.currentTarget.setAttribute('aria-checked',showLabels);model.refresh()}
+$('#plus').onclick=()=>model.adjust(1.38)
+$('#minus').onclick=()=>model.adjust(1/1.38)
+$('#pan').onclick=()=>{model.toggle();message($('#pan').getAttribute('aria-pressed')==='true'?'已切換為拖曳旋轉':'已切換為拖曳平移',1600)}
+$('#reset').onclick=()=>{model.reset();hide()}
+
+const files=['顳顎、頸部、肩關節與胸椎','手肘、前臂、手腕與手指','腰薦、骨盆、髖臀與大腿','膝、小腿、踝足與腳趾']
+const groupName=g=>({WPD:'手腕、手掌與手指',FZ:'足部與腳趾',calf:'小腿',Knee:'膝關節'})[g]||groups.find(t=>t[1]===g)?.[0]||pages[g+'-01']?.group
+const getGroup=g=>all.filter(p=>g==='calf'?p.id[0]==='K'&&+p.id.slice(1)>=24:g==='Knee'?p.id[0]==='K'&&+p.id.slice(1)<24:g.length===2&&/\d/.test(g)?p.id.startsWith(g):g.includes(p.id[0]))
+function itemRow(p){
+ return '<button class="row" data-page="'+p.id+'"><code>'+p.id+'</code><span>'+p.title+'</span>'+icon('chevron-right')+'</button>'
+}
+function panel(title,html,small=true,back=''){
+ hide();stopVoice()
+ dlg.className=small?'small':''
+ modal.innerHTML='<div class="bar"><div>'+back+title+'</div><button class="close" aria-label="關閉" data-close>'+icon('x')+'</button></div><div class="content">'+html+'</div>'
+ paint()
+ if(!dlg.open)dlg.showModal()
+ dlg.scrollTop=0
+ $('.close').focus({preventScroll:true})
+}
+function catalog(){
+ let list=groups.map(([title,g])=>'<button class="row" data-area="'+g+'"><span>'+title+'</span><small>'+getGroup(g).length+'</small>'+icon('chevron-right')+'</button>').join('')
+ panel('部位清單 <small>'+all.length+' 個方位</small>','<div class="groupgrid">'+list+'</div><div class="tags">'+files.map((s,i)=>'<a target="_blank" rel="noopener" href="'+pdfUrl(i)+'">'+icon('book-open')+' '+s+' PDF</a>').join('')+'</div>',false)
+}
+const focusMap={J:[6,164,8,6,.76],C:[0,154,2,5,Math.PI],S:[19,143,0,4,.3],T:[0,133,0,3.4,Math.PI],E:[31,116,2,4.3],W:[38,92,2,10],P:[39,85,2,11],D:[40,80,2,9],WPD:[40,85,2,6],L:[0,105,-4,4,Math.PI],H:[11,87,-3,3.1,2.5],K:[14,42,2,2.7],Knee:[13,53,2,6],calf:[14,31,2,3.7,Math.PI],A:[15,8,2,7,1.3,.18],F:[15,4,12,8,0,1.2],Z:[15,2,18,13,0,1.4],FZ:[15,3,12,6.6,0,1.16]}
+function focus(g){
+ let [x,y,z,f,a=0,t=0]=focusMap[g]||focusMap[g[0]]
+ dlg.close()
+ model.view(a,f,[x,y,z],t)
+}
+function area(g){
+ const list=getGroup(g)
+ let sub=g==='WPD'?['W','P','D']:g==='FZ'?['F','Z']:g==='D'||g==='Z'?[1,2,3,4,5].map(i=>g+i):g==='K'?['Knee','calf']:[]
+ panel(groupName(g)+' <small>'+list.length+' 個方位</small>','<div class="tags"><button data-focus="'+g+'">'+icon('zoom-in')+'放大模型對應區域</button></div>'+(sub.length?'<div class="tags">'+sub.map(a=>'<button data-area="'+a+'">'+groupName(a)+'</button>').join('')+'</div>':'')+list.map(itemRow).join(''),true,'<button data-all aria-label="回到部位清單">'+icon('arrow-left')+'</button>')
+}
+const urlCache={}
+function pdfUrl(i){
+ if(!window.pdfData)return i+'.pdf'
+ if(!urlCache[i])urlCache[i]=URL.createObjectURL(new Blob([Uint8Array.from(atob(window.pdfData[i]),c=>c.charCodeAt(0))],{type:'application/pdf'}))
+ return urlCache[i]
+}
+function detail(id){
+ const p=pages[id],g=id.includes('-')?id.slice(0,2):id[0]
+ let s='<article><div class="meta"><code>'+id+'</code>'+p.group+' · '+p.n+' 項假設<a target="_blank" rel="noopener" href="'+pdfUrl(p.file)+'#page='+p.page+'">PDF 第 '+p.page+' 頁 ↗</a></div><h2>'+p.title+'</h2><p class="sub">'+p.sub+'</p><p class="note">位置僅供建立假設，無法單獨確認或排除病因。順序不代表機率。</p>'
+ for(let [title,nums] of [['可能的局部與轉移來源',[1,2,3,4,5,6]],['重要疾病與損傷｜部分較少見',[10]],['可能影響症狀的因素',[7,8,9]]]){
+  s+='<h3 class="'+(nums[0]===10?'warn':'')+'">'+title+'</h3>'
+  for(let [key,value] of Object.entries(p.rows)){
+   if(nums.includes(+key.slice(0,2)))s+='<div class="line"><strong>'+key+'</strong><span>'+value.split('·').map(v=>v.trim()).join('<i>·</i>')+'</span></div>'
+  }
+ }
+ if(p.rel.length)s+='<div class="tags"><small>相關位置</small>'+p.rel.map(r=>'<button data-page="'+r+'">'+r+' '+pages[r].title+'</button>').join('')+'</div>'
+ const prev=all[all.indexOf(p)-1],next=all[all.indexOf(p)+1]
+ s+='<div class="pages">'+(prev?.file===p.file?'<button data-page="'+prev.id+'">'+icon('chevron-left')+prev.id+'</button>':'')+'<button data-area="'+g+'">其他方位</button>'+(next?.file===p.file?'<button data-page="'+next.id+'">'+next.id+icon('chevron-right')+'</button>':'')+'</div></article>'
+ panel('臨床假設<button class="revise" data-area="'+g+'">更換方位</button>',s,false,'<button data-close>'+icon('arrow-left')+'人體索引</button> ／ ')
+}
+$('#catalog').onclick=catalog
+$('#help').onclick=()=>panel('使用說明','<div class="info"><h3>旋轉與縮放</h3><p>拖曳可上下、左右旋轉。將游標移到想看的位置並滾動滾輪，或用雙指開合。放大後可用平移按鈕、按住 Shift 拖曳或用雙指移動。按四角框重設視角。</p><h3>選擇方位</h3><p>點人體表面可開啟最近的方位，點發光圓點或標示可瀏覽該部位的方位清單，並可直接放大該區域。放大或俯仰角度較大時，標示會暫時隱藏。左右以模型本身為準，兩側共用的方位會開啟同一頁。</p><h3>語音與文字</h3><p>按麥克風並允許存取，說出「我的右膝外側很痛」等描述。語音辨識可能由瀏覽器傳送給服務供應商處理，請避免說出個人資料。也可以輸入位置或編號，例如 K05。</p><h3>資料範圍</h3><p>收錄四份分方位臨床假設清單，僅供臨床人員建立假設。模型以最近位置估算，請核對頁首方位。若症狀急重，請儘速就醫。</p><small>人體網格改製自 MakeHuman（CC0） · 圖示來自 Lucide</small></div>')
+document.addEventListener('click',e=>{
+ let el=e.target.closest('[data-page],[data-area],[data-close],[data-all],[data-focus]')
+ if(!el)return
+ const d=el.dataset
+ if(d.focus)focus(d.focus)
+ if(d.page)detail(d.page)
+ if(d.area)area(d.area==='K'&&el.closest('#labels')?'Knee':d.area)
+ if('close' in d)dlg.close()
+ if('all' in d)catalog()
+})
+dlg.onclick=e=>{if(e.target===dlg)dlg.close()}
+function suggest(submit=false){
+ hide()
+ if(!input.value.trim())return
+ let matches=search(input.value)
+ if(submit&&matches.length&&(matches.length===1&&matches[0][1]>=63||matches[0][1]===100&&matches[1][1]<100)){input.blur();detail(matches[0][0].id);return}
+ results.innerHTML=matches.length?matches.map(([p])=>itemRow(p)).join(''):'<p>找不到這個位置。請試試「膝蓋」、「肩膀前面」或從部位清單選擇。</p><button class="row" data-all>瀏覽全部方位 '+icon('chevron-right')+'</button>'
+ results.hidden=false;results.scrollTop=0;paint()
+}
+$('#query').onsubmit=e=>{e.preventDefault();suggest(true)}
+input.oninput=()=>suggest()
+input.onfocus=()=>suggest()
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){stopVoice();hide();input.blur()}})
+function stopVoice(){
+ if(recognizer){let r=recognizer;recognizer=null;r.abort();mic.classList.remove('live');mic.setAttribute('aria-label','語音輸入')}
+}
+mic.onclick=()=>{
+ if(recognizer){stopVoice();hide();return}
+ const SR=window.SpeechRecognition||window.webkitSpeechRecognition
+ if(!SR){message('此瀏覽器不支援語音辨識，請改用 Chrome 或直接輸入位置。');return}
+ try{
+  const r=recognizer=new SR()
+  r.lang='zh-TW';r.interimResults=true;r.continuous=false
+  r.onresult=e=>{
+   if(recognizer!==r)return
+   let seg=e.results[e.resultIndex]
+   input.value=seg[0].transcript
+   if(seg.isFinal){stopVoice();suggest(true)}
+  }
+  r.onerror=e=>{
+   if(recognizer!==r)return
+   stopVoice()
+   message(({'not-allowed':'請允許麥克風權限，並使用 HTTPS 或 localhost。','audio-capture':'找不到可使用的麥克風。','no-speech':'沒有聽到聲音，請再試一次。','network':'語音服務連線失敗。'})[e.error]||'語音服務無法使用。'+'請改用文字輸入。')
+  }
+  r.onend=()=>{if(recognizer===r){stopVoice();message('未辨識到位置，請再試一次或改用文字輸入。')}}
+  r.start();mic.classList.add('live');mic.setAttribute('aria-label','停止語音輸入')
+  message('正在聆聽，請說出位置，例如「右膝外側」。再按一次即可停止。',0)
+ }catch{stopVoice();message('無法啟動語音辨識，請檢查麥克風權限或改用文字輸入。')}
+}
+paint()
+

@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "lucide": "^1.96.0"
+  },
+  "name": "clinical-atlas",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "python3 -m http.server 3000"
+  }
+}
