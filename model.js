@@ -2,7 +2,7 @@ import mesh from './mesh.json'
 export const joints=mesh.j
 const v=Float32Array.from(mesh.v,x=>x/1000), n=Float32Array.from(mesh.n,x=>x/1000)
 const num=mesh.a.length
-const X=new Float32Array(num),Y=X.slice(),Z=X.slice(),R=X.slice(),G=X.slice(),B=X.slice()
+const X=new Float32Array(Math.max(num,65536)),Y=X.slice(),Z=X.slice(),R=X.slice(),G=X.slice(),B=X.slice()
 const b=Uint16Array.from(mesh.b), ao=mesh.a
 const {min,max,floor,ceil,abs,cos,sin}=Math
 export function init(canvas,overlay,onClick,onHover,onChange){
@@ -22,9 +22,10 @@ export function init(canvas,overlay,onClick,onHover,onChange){
   let u=(x-cx)/k,t=(cy-y)/k,l=cB*d-sB*t
   return [center[0]+cA*u+sA*l,center[1]+cB*t+sB*d,center[2]-sA*u+cA*l]
  }
+ let systems=[],anatomy,internal=false,touched,used=0,layerDepth,layerPixels,hitDepth
  function triangle(i,j,l){
   const x=X[i],y=Y[i],dx=X[j]-x,dy=Y[j]-y,ex=X[l]-x,ey=Y[l]-y,det=dx*ey-dy*ex
-  if(det>=-.001)return
+  if(internal?abs(det)<.00001:det>=-.001)return
   const x0=max(0,ceil(min(x,X[j],X[l]))),x1=min(w-1,floor(max(x,X[j],X[l]))),
         y0=max(0,ceil(min(y,Y[j],Y[l]))),y1=min(h-1,floor(max(y,Y[j],Y[l])))
   if(x0>x1||y0>y1)return
@@ -36,8 +37,9 @@ export function init(canvas,overlay,onClick,onHover,onChange){
     if(a<-.00001||bb<-.00001||a+bb>1.00001)continue
     const c=1-a-bb,d=c*Z[i]+a*Z[j]+bb*Z[l]
     if(d<=depth[p])continue
+    if(internal&&depth[p]<-999)touched[used++]=p
+    const wire=internal?0:max(0,1-min(a*edge1,bb*edge2)/(.72*ratio))*min(1,min(edge1,edge2)/6)
     depth[p]=d
-    const wire=max(0,1-min(a*edge1,bb*edge2)/(.72*ratio))*min(1,min(edge1,edge2)/6)
     let q=p*4
     pixels[q]=c*R[i]+a*R[j]+bb*R[l]+wire*24
     pixels[q+1]=c*G[i]+a*G[j]+bb*G[l]+wire*32
@@ -46,9 +48,55 @@ export function init(canvas,overlay,onClick,onHover,onChange){
    }
   }
  }
+ function drawSystems(){
+  if(!systems.length)return
+  if(!layerDepth||layerDepth.length!==depth.length){
+   layerDepth=new Float32Array(w*h).fill(-1e4)
+   hitDepth=new Float32Array(w*h)
+   touched=new Uint32Array(w*h)
+   layerPixels=new Uint8ClampedArray(w*h*4)
+  }
+  const skinDepth=depth,output=pixels
+  depth=layerDepth;pixels=layerPixels;internal=true
+  hitDepth.fill(-1e4)
+  if(!systems.includes(7))output.fill(0)
+  else for(let i=3;i<output.length;i+=4)output[i]*=.32
+  let first=!systems.includes(7)
+  for(const id of [6,2,0,1,4,3,5]){
+   if(!systems.includes(id))continue
+   used=0
+   for(const {v,n,f,count,rgb} of anatomy[id]){
+    let left=w,right=0,top=h,bottom=0
+    for(let i=0;i<count;i++){
+     const j=i*3,x=v[j]-center[0],y=v[j+1]-center[1],z=v[j+2]-center[2],l=x*sA+z*cA
+     X[i]=(cx+k*(x*cA-z*sA))*ratio;Y[i]=(cy-k*(y*cB-l*sB))*ratio;Z[i]=l*cB+y*sB
+     left=min(left,X[i]);right=max(right,X[i]);top=min(top,Y[i]);bottom=max(bottom,Y[i])
+    }
+    if(left>w||right<0||top>h||bottom<0)continue
+    for(let i=0;i<count;i++){
+     const j=i*3,u=n[j]*cA-n[j+2]*sA,m=n[j]*sA+n[j+2]*cA,t=n[j+1]*cB-m*sB,r=m*cB+n[j+1]*sB
+     const light=.44+.63*max(0,.64*r-.42*u+.64*t)+.12*max(0,u)
+     const spec=21*max(0,.88*r-.26*u+.39*t)**8
+     R[i]=rgb[0]*light+spec;G[i]=rgb[1]*light+spec;B[i]=rgb[2]*light+spec
+    }
+    for(let j=0;j<f.length;j+=3)triangle(f[j],f[j+1],f[j+2])
+   }
+   const alpha=first?1:([.82,.86,.73,.96,.94,1,.8][id])
+   for(let j=0;j<used;j++){
+    const p=touched[j],q=p*4,d=depth[p]
+    hitDepth[p]=max(hitDepth[p],d)
+    const a=output[q+3]?alpha:1
+    for(let m=q;m<q+3;m++)output[m]=output[m]*(1-a)+pixels[m]*a
+    output[q+3]=255
+    depth[p]=-1e4
+   }
+   first=false
+  }
+  depth=skinDepth;pixels=output;internal=false
+ }
  function draw(fast){
   basis()
-  ratio=min(fast?1:2.2,Math.sqrt((fast?1250000:4700000)/(W*H)))
+  ratio=min(fast?1:systems.length?2.65:2.2,Math.sqrt((fast?1250000:4700000)/(W*H)))
   const nw=Math.round(W*ratio),nh=Math.round(H*ratio)
   if(w!==nw||h!==nh){
    canvas.width=w=nw;canvas.height=h=nh
@@ -75,6 +123,7 @@ export function init(canvas,overlay,onClick,onHover,onChange){
    let t=d-min(depth[p-1],depth[p+1],depth[p-w],depth[p+w])
    if(t>2){let i=p*4;pixels[i]+=62;pixels[i+1]+=108;pixels[i+2]+=102}
   }
+  drawSystems()
   ctx.putImageData(frame,0,0)
   overlay({W,H,k,project,zoom,angle,tilt,pan})
  }
@@ -88,7 +137,7 @@ export function init(canvas,overlay,onClick,onHover,onChange){
   for(let i=-m;i<=m;i++)for(let j=-m;j<=m;j++){
    let u=Math.round(x*ratio)+i,t=Math.round(y*ratio)+j
    if(u<0||u>=w||t<0||t>=h||i*i+j*j>=dist)continue
-   let d=depth[t*w+u];if(d< -999)continue
+   let d=depth[t*w+u];if(d< -999&&systems.length)d=hitDepth[t*w+u];if(d< -999)continue
    dist=i*i+j*j;pt=unproject(u/ratio,t/ratio,d)
   }
   return pt
@@ -163,5 +212,5 @@ export function init(canvas,overlay,onClick,onHover,onChange){
   if(cmd){e.preventDefault();if(pan)move(...cmd);else rotate(...cmd);redraw()}
  }
  new ResizeObserver(()=>{W=canvas.clientWidth;H=canvas.clientHeight;if(W&&H)draw(false)}).observe(canvas)
- return {view,adjust:f=>{scale(f);redraw()},toggle:()=>{pan=!pan;redraw()},reset:()=>{pan=false;view()},refresh:()=>draw(false)}
+ return {view,layers:(ids,data)=>{systems=ids;anatomy=data;redraw()},adjust:f=>{scale(f);redraw()},toggle:()=>{pan=!pan;redraw()},reset:()=>{pan=false;view()},refresh:()=>draw(false)}
 }

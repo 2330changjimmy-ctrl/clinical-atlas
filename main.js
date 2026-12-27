@@ -73,7 +73,81 @@ labels.addEventListener('wheel',e=>{
  $('canvas').dispatchEvent(new WheelEvent('wheel',{clientX:e.clientX,clientY:e.clientY,deltaY:e.deltaY,deltaMode:e.deltaMode}))
 },{passive:false})
 $('#views').onclick=e=>{if(e.target.dataset.view){hide();model.view(+e.target.dataset.view*Math.PI/2)}}
-$('#toggle').onclick=e=>{showLabels=!showLabels;e.currentTarget.setAttribute('aria-checked',showLabels);model.refresh()}
+import {loadLayers} from './layers'
+const names=['骨骼系統','關節與韌帶','肌肉與肌腱','神經系統','心血管系統','淋巴系統','內臟與器官','體表區域']
+const swatches=['#e3d2af','#c8b1ef','#f48c76','#ffd15c','#f17c7b','#9cdd94','#e8a0ab','#5fe1df']
+$('main').insertAdjacentHTML('beforeend',`
+<section id="systems" class="glass">
+ <div class="sysHead"><button id="expand" aria-controls="options" aria-expanded="true">選擇系統 <span></span></button>
+ <label><input id="stack" type="checkbox">疊加顯示</label></div>
+ <div id="options">
+ <div class="sysGrid">${[0,1,2,3,4,6,5,7,8].map(i=>'<button style="--dot:'+(swatches[i]||'#8ab8de')+'" data-layer="'+i+'">'+(names[i]||'方位參考')+'</button>').join('')}</div>
+ <div class="sysFoot"><a href="https://github.com/2330changjimmy-ctrl/clinical-atlas/blob/main/CREDITS.md" target="_blank" rel="noopener">模型來源 ↗</a><button id="showAll">顯示全部人體系統</button></div>
+ </div>
+</section>
+<div id="layerStatus" role="status" hidden></div>`)
+const sys=$('#systems'),stack=$('#stack'),statusEl=$('#layerStatus')
+let selected=[7],data,pending,version=0
+const compact=matchMedia('(max-width:1199px), (max-height:620px)')
+function expand(open){
+ $('#expand').setAttribute('aria-expanded',open)
+ $('#options').hidden=!open
+ sys.classList.toggle('closed',!open)
+}
+expand(!compact.matches)
+compact.onchange=()=>expand(!compact.matches)
+$('#expand').onclick=()=>expand($('#options').hidden)
+document.addEventListener('pointerdown',e=>{if(compact.matches&&!sys.contains(e.target))expand(false)})
+function syncMenu(){
+ for(const b of $$('[data-layer]')){
+  const i=+b.dataset.layer
+  b.setAttribute('aria-pressed',i===8?showLabels:selected.includes(i))
+ }
+ $('#toggle').setAttribute('aria-checked',showLabels)
+ $('#showAll').textContent=selected.length===8?'回到體表區域':'顯示全部人體系統'
+ $('#expand span').textContent=selected.length>1?selected.length+' 層':names[selected[0]]
+}
+function reference(){
+ showLabels=!showLabels;syncMenu();model.refresh()
+}
+async function selectLayers(ids){
+ const seq=++version
+ const internal=ids.some(i=>i!==7)
+ if(internal!==selected.some(i=>i!==7))showLabels=!internal
+ selected=ids;syncMenu();hide()
+ statusEl.hidden=true
+ if(internal&&!data){
+  statusEl.textContent='正在載入 3D 解剖模型…';statusEl.hidden=false
+  try{data=await (pending??=loadLayers())}
+  catch{
+   pending=null
+   if(seq!==version)return
+   selected=[7];showLabels=true;syncMenu()
+   statusEl.textContent='解剖層載入失敗，請確認網路並使用新版瀏覽器，再點選系統重試。'
+   model.layers([],null);return
+  }
+ }
+ if(seq!==version)return
+ statusEl.hidden=true
+ model.layers(internal?ids:[],data)
+}
+$('.sysGrid').onclick=e=>{
+ const b=e.target.closest('button');if(!b)return
+ const i=+b.dataset.layer
+ if(i===8)return reference()
+ let ids=stack.checked?(selected.includes(i)?selected.filter(v=>v!==i):[...selected,i]):[i]
+ selectLayers(ids.length?ids:[7])
+ if(compact.matches&&!stack.checked)expand(false)
+}
+stack.onchange=()=>{if(!stack.checked)selectLayers(selected.slice(-1))}
+$('#showAll').onclick=()=>{
+ stack.checked=selected.length!==8
+ selectLayers(stack.checked?[7,6,1,2,4,3,5,0]:[7])
+ if(compact.matches)expand(false)
+}
+syncMenu()
+
+$('#toggle').onclick=reference
 $('#plus').onclick=()=>model.adjust(1.38)
 $('#minus').onclick=()=>model.adjust(1/1.38)
 $('#pan').onclick=()=>{model.toggle();message($('#pan').getAttribute('aria-pressed')==='true'?'已切換為拖曳旋轉':'已切換為拖曳平移',1600)}
@@ -130,7 +204,7 @@ function detail(id){
  panel('臨床假設<button class="revise" data-area="'+g+'">更換方位</button>',s,false,'<button data-close>'+icon('arrow-left')+'人體索引</button> ／ ')
 }
 $('#catalog').onclick=catalog
-$('#help').onclick=()=>panel('使用說明','<div class="info"><h3>旋轉與縮放</h3><p>拖曳可上下、左右旋轉。將游標移到想看的位置並滾動滾輪，或用雙指開合。放大後可用平移按鈕、按住 Shift 拖曳或用雙指移動。按四角框重設視角。</p><h3>選擇方位</h3><p>點人體表面可開啟最近的方位，點發光圓點或標示可瀏覽該部位的方位清單，並可直接放大該區域。放大或俯仰角度較大時，標示會暫時隱藏。左右以模型本身為準，兩側共用的方位會開啟同一頁。</p><h3>語音與文字</h3><p>按麥克風並允許存取，說出「我的右膝外側很痛」等描述。語音辨識可能由瀏覽器傳送給服務供應商處理，請避免說出個人資料。也可以輸入位置或編號，例如 K05。</p><h3>資料範圍</h3><p>收錄四份分方位臨床假設清單，僅供臨床人員建立假設。模型以最近位置估算，請核對頁首方位。若症狀急重，請儘速就醫。</p><small>人體網格改製自 MakeHuman（CC0） · 圖示來自 Lucide</small></div>')
+$('#help').onclick=()=>panel('使用說明','<div class="info"><h3>選擇系統</h3><p>選一個系統可單獨查看，勾選「疊加顯示」後可增減圖層。方位參考控制位置標示。點擊仍依體表位置開啟假設，不會判定是哪條神經或血管引起症狀。</p><p>淋巴層主要顯示淋巴結、脾臟和胸腺。各層均經簡化與概略對齊，不適合精密測量。<a href="https://github.com/2330changjimmy-ctrl/clinical-atlas/blob/main/CREDITS.md" target="_blank" rel="noopener">Z-Anatomy 模型來源與授權</a></p><h3>旋轉與縮放</h3><p>拖曳可上下、左右旋轉。將游標移到想看的位置並滾動滾輪，或用雙指開合。放大後可用平移按鈕、按住 Shift 拖曳或用雙指移動。按四角框重設視角。</p><h3>選擇方位</h3><p>點人體表面可開啟最近的方位，點發光圓點或標示可瀏覽該部位的方位清單，並可直接放大該區域。放大或俯仰角度較大時，標示會暫時隱藏。左右以模型本身為準，兩側共用的方位會開啟同一頁。</p><h3>語音與文字</h3><p>按麥克風並允許存取，說出「我的右膝外側很痛」等描述。語音辨識可能由瀏覽器傳送給服務供應商處理，請避免說出個人資料。也可以輸入位置或編號，例如 K05。</p><h3>資料範圍</h3><p>收錄四份分方位臨床假設清單，僅供臨床人員建立假設。模型以最近位置估算，請核對頁首方位。若症狀急重，請儘速就醫。</p><small>人體網格改製自 MakeHuman（CC0） · 圖示來自 Lucide</small></div>')
 document.addEventListener('click',e=>{
  let el=e.target.closest('[data-page],[data-area],[data-close],[data-all],[data-focus]')
  if(!el)return

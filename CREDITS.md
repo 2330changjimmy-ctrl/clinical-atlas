@@ -1,0 +1,11 @@
+# 3D 解剖模型來源
+
+[Z-Anatomy — The libre 3D atlas of anatomy](https://www.z-anatomy.com/) · [原始模型](https://github.com/Z-Anatomy/Models-of-human-anatomy) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+WebGL exports by [DrMuratAltun/anatomi-simulatoru](https://github.com/DrMuratAltun/anatomi-simulatoru), via [human-almanac-3d](https://github.com/Ahmetreis4666/human-almanac-3d/tree/59384e8077c491745de80f3ece3fe42eec940fa1/assets/models/systems) ([source notices](https://github.com/Ahmetreis4666/human-almanac-3d/blob/59384e8077c491745de80f3ece3fe42eec940fa1/THIRD_PARTY_NOTICES.md)).
+
+[BodyParts3D](https://lifesciencedb.jp/bp3d/), © The Database Center for Life Science (DBCLS), [CC BY-SA 2.1 Japan](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en).
+
+本站將以上模型重新分組、簡化、配色，調整姿勢與比例後量化壓縮為 anatomy.bin。此衍生模型依 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 授權。授權範圍不包含臨床假設清單與 PDF。
+
+體表網格改製自 MakeHuman（CC0）。模型用於概略定位和教學，未呈現所有解剖結構，不能用於精密測量或診斷。
