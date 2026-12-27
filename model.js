@@ -5,6 +5,31 @@ const num=mesh.a.length
 const X=new Float32Array(Math.max(num,65536)),Y=X.slice(),Z=X.slice(),R=X.slice(),G=X.slice(),B=X.slice()
 const b=Uint16Array.from(mesh.b), ao=mesh.a
 const {min,max,floor,ceil,abs,cos,sin}=Math
+// Map interaction points only. All anatomy vertices stay in one atlas frame.
+function interp(y,ys,values){
+ let i=1
+ while(i<ys.length-1&&y>ys[i])i++
+ const t=max(0,min(1,(y-ys[i-1])/(ys[i]-ys[i-1])))
+ return values[i-1]*(1-t)+values[i]*t
+}
+function indexPoint(point){
+ const [x,y,z]=point.map(c=>c*171.05/180),u=abs(x)
+ const edge=interp(y,[0,60,85,113,142,147],[23,20,17,15,13,19])
+ const a=max(0,min(1,(u-edge)/6)),leg=max(0,min(1,(90-y)/22))*(1-a)
+ const torso=interp(y,[0,7,44,84,104,131,141,151,171],[0,7,53,94,111,135,145,158,180])
+ const arm=interp(y,[65,78,86,110,140,171],[67,81,92,119,144,180])
+ const dx=min(u/5,1)*leg*interp(y,[0,45,70],[6.3,4.1,2.3])+a*interp(y,[65,78,86,110,132,144],[12,11,10,6.6,3,0])
+ const dz=interp(y,[0,45,84,110,140,160],[6.4,5.6,2,1,3,6])+a*interp(y,[65,86,110,140],[-2,-.5,2.8,1])
+ return [x*interp(y,[0,55,85,140,155],[1.08,1.08,1.09,1.13,1.09])+Math.sign(x)*dx,torso+(arm-torso)*a,z*1.07+dz]
+}
+function atlasPoint(p){
+ let q=p.slice()
+ for(let i=0;i<20;i++){
+  const r=indexPoint(q)
+  for(let j=0;j<3;j++)q[j]+=(p[j]-r[j])*(j===0?.35:.7)
+ }
+ return q
+}
 export function init(canvas,overlay,onClick,onHover,onChange){
  const ctx=canvas.getContext('2d')
  let W,H,w,h,k,ratio,cx,cy,depth,frame,pixels,cA,sA,cB,sB,dirty=0,settle,anim,zoom=1,angle=0,tilt=0,center=[0,90,0],pan=false
@@ -59,11 +84,10 @@ export function init(canvas,overlay,onClick,onHover,onChange){
   const skinDepth=depth,output=pixels
   depth=layerDepth;pixels=layerPixels;internal=true
   hitDepth.fill(-1e4)
-  if(!systems.includes(7))output.fill(0)
-  else for(let i=3;i<output.length;i+=4)output[i]*=.32
-  let first=!systems.includes(7)
-  for(const id of [6,2,0,1,4,3,5]){
-   if(!systems.includes(id))continue
+  output.fill(0)
+  // Native skin also provides a picking surface in sparse views.
+  for(const id of [7,6,2,0,1,4,3,5]){
+   if(id!==7&&!systems.includes(id))continue
    used=0
    for(const {v,n,f,count,rgb} of anatomy[id]){
     let left=w,right=0,top=h,bottom=0
@@ -81,16 +105,24 @@ export function init(canvas,overlay,onClick,onHover,onChange){
     }
     for(let j=0;j<f.length;j+=3)triangle(f[j],f[j+1],f[j+2])
    }
-   const alpha=first?1:([.82,.86,.73,.96,.94,1,.8][id])
+   const ghost=id===0&&systems.length>1
+   const alpha=ghost?.32:[1,.86,.73,.96,.94,1,.8,.24][id]
    for(let j=0;j<used;j++){
     const p=touched[j],q=p*4,d=depth[p]
     hitDepth[p]=max(hitDepth[p],d)
-    const a=output[q+3]?alpha:1
-    for(let m=q;m<q+3;m++)output[m]=output[m]*(1-a)+pixels[m]*a
-    output[q+3]=255
     depth[p]=-1e4
+    if(id===7){
+     skinDepth[p]=d
+     if(!systems.includes(7))continue
+    }
+    // Straight-alpha source-over, including bones over empty canvas.
+    const bg=output[q+3]/255
+    const src=ghost||id===7||bg?alpha:1
+    const total=src+bg*(1-src),a=src/total
+    for(let m=q;m<q+3;m++)output[m]=output[m]*(1-a)+pixels[m]*a
+    output[q+3]=255*total
    }
-   first=false
+
   }
   depth=skinDepth;pixels=output;internal=false
  }
@@ -103,6 +135,7 @@ export function init(canvas,overlay,onClick,onHover,onChange){
    depth=new Float32Array(w*h);frame=ctx.createImageData(w,h);pixels=frame.data
   }
   pixels.fill(0);depth.fill(-1e4)
+  if(!systems.length){
   for(let i=0;i<num;i++){
    const j=3*i,x=v[j]-center[0],y=v[j+1]-center[1],z=v[j+2]-center[2],l=x*sA+z*cA
    X[i]=(cx+k*(x*cA-z*sA))*ratio;Y[i]=(cy-k*(y*cB-l*sB))*ratio;Z[i]=l*cB+y*sB
@@ -123,9 +156,9 @@ export function init(canvas,overlay,onClick,onHover,onChange){
    let t=d-min(depth[p-1],depth[p+1],depth[p-w],depth[p+w])
    if(t>2){let i=p*4;pixels[i]+=62;pixels[i+1]+=108;pixels[i+2]+=102}
   }
-  drawSystems()
+  }else drawSystems()
   ctx.putImageData(frame,0,0)
-  overlay({W,H,k,project,zoom,angle,tilt,pan})
+  overlay({W,H,k,project:systems.length?p=>project(atlasPoint(p)):project,zoom,angle,tilt,pan})
  }
  function redraw(){
   if(!dirty)dirty=requestAnimationFrame(()=>{dirty=0;draw(true)})
@@ -162,6 +195,7 @@ export function init(canvas,overlay,onClick,onHover,onChange){
  }
  function view(a=0,z=1,c=[0,90,0],t=0){
   cancelAnimationFrame(anim)
+  if(systems.length&&z>1)c=atlasPoint(c)
   let start=performance.now(),old=angle,d=a-old,da=Math.atan2(sin(d),cos(d)),oz=zoom,oc=center,ot=tilt
   function step(ms){
    let f=1-(1-min(1,(ms-start)/390))**3
@@ -187,7 +221,7 @@ export function init(canvas,overlay,onClick,onHover,onChange){
   if(!pointers.has(e.pointerId)){
    if(e.pointerType=='touch')return
    let p=pick(x,y)
-   canvas.style.cursor=pan?'move':p?'pointer':'grab';onHover(p,x,y);return
+   canvas.style.cursor=pan?'move':p?'pointer':'grab';onHover(p&&systems.length?indexPoint(p):p,x,y);return
   }
   if(!drag&&Math.hypot(x-down[0],y-down[1])<4)return
   drag=true;canvas.style.cursor='grabbing'
@@ -201,7 +235,7 @@ export function init(canvas,overlay,onClick,onHover,onChange){
  }
  canvas.onpointerup=e=>{
   pointers.delete(e.pointerId);canvas.style.cursor='grab'
-  if(!drag&&e.button===0){let pt=pick(...local(e),true);if(pt)onClick(pt)}
+  if(!drag&&e.button===0){let pt=pick(...local(e),true);if(pt)onClick(systems.length?indexPoint(pt):pt)}
  }
  canvas.onpointercancel=e=>{drag=true;pointers.delete(e.pointerId)}
  canvas.onpointerleave=()=>onHover()
@@ -212,5 +246,9 @@ export function init(canvas,overlay,onClick,onHover,onChange){
   if(cmd){e.preventDefault();if(pan)move(...cmd);else rotate(...cmd);redraw()}
  }
  new ResizeObserver(()=>{W=canvas.clientWidth;H=canvas.clientHeight;if(W&&H)draw(false)}).observe(canvas)
- return {view,layers:(ids,data)=>{systems=ids;anatomy=data;redraw()},adjust:f=>{scale(f);redraw()},toggle:()=>{pan=!pan;redraw()},reset:()=>{pan=false;view()},refresh:()=>draw(false)}
+ return {view,layers:(ids,data)=>{if(!!systems.length!==!!ids.length&&zoom>1){
+  cancelAnimationFrame(anim)
+  center=ids.length?atlasPoint(center):indexPoint(center)
+ }
+ systems=ids;anatomy=data;redraw()},adjust:f=>{scale(f);redraw()},toggle:()=>{pan=!pan;redraw()},reset:()=>{pan=false;view()},refresh:()=>draw(false)}
 }

@@ -6,6 +6,6 @@ WebGL exports by [DrMuratAltun/anatomi-simulatoru](https://github.com/DrMuratAlt
 
 [BodyParts3D](https://lifesciencedb.jp/bp3d/), © The Database Center for Life Science (DBCLS), [CC BY-SA 2.1 Japan](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en).
 
-本站將以上模型重新分組、簡化、配色，調整姿勢與比例後量化壓縮為 anatomy.bin。此衍生模型依 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 授權。授權範圍不包含臨床假設清單與 PDF。
+本站將以上模型重新分組、簡化、配色，所有解剖層與疊加體表共用原始姿勢和等比例縮放，再量化壓縮為 anatomy.bin。此衍生模型依 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 授權。授權範圍不包含臨床假設清單與 PDF。
 
-體表網格改製自 MakeHuman（CC0）。模型用於概略定位和教學，未呈現所有解剖結構，不能用於精密測量或診斷。
+單獨顯示的首頁體表網格改製自 MakeHuman（CC0）。模型用於概略定位和教學，未呈現所有解剖結構，不能用於精密測量或診斷。

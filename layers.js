@@ -1,7 +1,7 @@
 // Anatomical meshes adapted from Z-Anatomy (CC BY-SA 4.0). See CREDITS.md.
-const palette=[[255,243,213],[208,173,254],[232,113,91],[255,207,70],[255,89,79],[144,241,143],[205,102,93],[234,155,157],[194,127,104],[78,161,249],[255,218,186],[255,219,170]]
+const palette=[[255,243,213],[208,173,254],[232,113,91],[255,207,70],[255,89,79],[144,241,143],[205,102,93],[234,155,157],[194,127,104],[78,161,249],[255,218,186],[255,219,170],[69,164,226]]
 function decode(data){
- const src=new DataView(data),layers=Array.from({length:7},()=>[])
+ const src=new DataView(data),layers=Array.from({length:8},()=>[])
  let offset=0
  function uint(){const x=src.getUint32(offset,true);offset+=4;return x}
  function delta(){
@@ -30,7 +30,7 @@ function decode(data){
  return layers
 }
 export async function loadLayers(){
- const response=await fetch('./anatomy.bin')
+ const response=await fetch('./anatomy.bin?v=3')
  if(!response.ok)throw Error(response.status)
  const stream=response.body.pipeThrough(new DecompressionStream('gzip'))
  return decode(await new Response(stream).arrayBuffer())
