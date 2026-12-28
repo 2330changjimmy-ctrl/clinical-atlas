@@ -202,3 +202,44 @@ main.atlas:before,.atlas #floor{display:none}
 #skinNote{font-size:12px;color:#ffdc94;line-height:1.6;margin:6px 0}
 #neural:not([hidden]){grid-template-columns:1.15fr 1fr}
 #neural label:last-child{grid-column:1/-1}
+#chains{margin:10px 0;font-size:14px}
+.chainTitle{font-weight:650;margin:7px 0}
+.chainTabs,.pickGrid{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+:is(#chainPane,#chains) button,#routeOpen{border:1px solid #354e66;border-radius:7px;font-size:13px;min-height:32px;padding:4px 6px;color:#d5e5f5;background:#122439}
+:is(#chainPane,#chains) button[aria-pressed=true],#routeOpen{color:#76f8e5;background:#143f48;border-color:#287f82}
+#chainPane{position:absolute;top:75px;right:calc(var(--pad) + 62px);width:302px;z-index:6;max-height:calc(100% - 100px);overflow:auto;scrollbar-width:thin;scrollbar-color:#48627a transparent;padding:0 14px 14px;background:#102035fa;border-radius:15px;font-size:14px;overscroll-behavior:contain;box-shadow:0 16px 48px #04091355}
+.chainHead,.fade,.picked,.lineOpts,.partRow{display:flex;align-items:center;gap:5px;margin:7px 0}
+.chainHead{position:sticky;top:0;z-index:2;justify-content:space-between;padding:10px 0;border-bottom:1px solid #34495f;background:#102035;margin-top:0;font-size:16px}
+#chainPane p{font-size:12px;color:#adbed0;line-height:1.6;margin:6px 0}
+#chainPane summary{padding:5px 0;color:#c4d6e8;cursor:pointer;font-size:13px}
+#chainPane [data-pick]{justify-content:flex-start;gap:4px;font-size:13px;white-space:nowrap}
+#chainPane [data-pick] b{color:var(--tag);font-size:11px}
+#chainPane [data-pick][aria-pressed=true]{border-color:var(--tag);background:#263950;color:white}
+#chainPane button:hover,#chains button:hover{border-color:#65e2d3}
+.picked{flex-wrap:wrap;border-top:1px solid #314860;padding-top:8px}
+.lineOpts button{flex:1}
+#chainPane input{accent-color:#40dbc8;cursor:pointer}
+.fade input{flex:1;width:85px}
+.routeInfo{border-left:2px solid #3d596e;padding-left:9px;margin-top:10px}
+#chainPane #routeCount{color:#70f0dd}
+.partRow input{width:15px;height:15px}
+.partRow button:nth-child(2){flex:1;justify-content:flex-start}
+.partRow button:last-child{min-width:46px}
+#chainPane button:disabled{opacity:.56;cursor:default}
+#routeOpen{position:absolute;right:var(--pad);top:86px;z-index:4;max-width:36vw;overflow:hidden;padding:7px 10px}
+#routePaths{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;filter:drop-shadow(0 1px 2px #0008)}
+.flow{fill:none;stroke:#fff;stroke-width:2;stroke-dasharray:5 19;animation:flowAlong 1s linear infinite}
+@keyframes flowAlong{to{stroke-dashoffset:-24}}
+@media(min-width:1101px){
+ .routesOpen #stage{left:220px;right:295px}
+ .routesOpen #dock{margin-left:-36px}
+}
+@media(max-width:1100px){
+ #chainPane{top:8px;right:10px;width:min(310px,calc(100% - 20px));max-height:calc(100% - 20px)}
+ #routeOpen{top:59px;right:var(--pad)}
+}
+#routePaths text{font-size:12px;fill:#ebf8ff;paint-order:stroke;stroke:#152038;stroke-width:3px}
+#chainPane details{scroll-margin-top:58px}
+#chainPane button{scroll-margin-top:56px}
+#chainPane .chainHead{box-shadow:0 -5px 0 #102035}
+@media(max-width:1100px){#systems:not(.closed)~#routeOpen{display:none}}

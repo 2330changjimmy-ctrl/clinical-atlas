@@ -1,3 +1,4 @@
+import {active as usingChains,setupChains,setChains,routeLinks} from './chains'
 import {createIcons, ListTree,CircleHelp, Search, Mic, Plus, Minus,Move,Scan,Rotate3d,ZoomIn, MousePointer2,ChevronRight,ChevronLeft,X,ArrowLeft,BookOpen} from 'lucide'
 import {init} from './model'
 import {all,groups,pages,locate,search} from './locations'
@@ -137,10 +138,18 @@ const levels={},partNames={8:'脊髓硬膜',9:'神經根與神經節',10:'脊髓
 const isAtlas=()=>selected.some(id=>id!==7)
 function level(id){
  if(id===0&&selected.length===1)return 100
+ if(id===2&&usingChains())return levels[2]??100
  return levels[id]??(id===8?24:selected.length===1?100:[32,70,45,100,94,100,60,18][id])
 }
+setupChains({model,apply,all,closeMenu:()=>expand(false),
+ related:(key,items)=>panel(key+' · 相關方位','<p class="note">依原始清單文字比對，不能據此推定病因。</p>'+items.map(itemRow).join(''),false),
+ muscle:async()=>{stack.checked=true;expand(!compact.matches);await selectLayers([0,2])}
+})
 function apply(){
+ setChains(selected.includes(2),data)
  if(!isAtlas()||!data)return
+ const slider=$('[data-alpha="2"]')
+ if(slider){slider.value=level(2);slider.nextElementSibling.value=level(2)+'%'}
  let options=selected.filter(i=>i!==3).map(i=>[i,level(i)/100])
  if(selected.includes(3)){
   for(const c of $$('[data-part]:checked')){
@@ -152,6 +161,7 @@ function apply(){
  model.layers(selected,data,options)
 }
 function tune(){
+ setChains(selected.includes(2),data)
  const atlas=isAtlas()
  $('main').classList.toggle('atlas',atlas)
  $('#clinical').setAttribute('aria-pressed',!atlas)
@@ -282,13 +292,14 @@ function detail(id){
    if(nums.includes(+key.slice(0,2)))s+='<div class="line"><strong>'+key+'</strong><span>'+value.split('·').map(v=>v.trim()).join('<i>·</i>')+'</span></div>'
   }
  }
+ s+=routeLinks(p)
  if(p.rel.length)s+='<div class="tags"><small>相關位置</small>'+p.rel.map(r=>'<button data-page="'+r+'">'+r+' '+pages[r].title+'</button>').join('')+'</div>'
  const prev=all[all.indexOf(p)-1],next=all[all.indexOf(p)+1]
  s+='<div class="pages">'+(prev?.file===p.file?'<button data-page="'+prev.id+'">'+icon('chevron-left')+prev.id+'</button>':'')+'<button data-area="'+g+'">其他方位</button>'+(next?.file===p.file?'<button data-page="'+next.id+'">'+next.id+icon('chevron-right')+'</button>':'')+'</div></article>'
  panel('臨床假設<button class="revise" data-area="'+g+'">更換方位</button>',s,false,'<button data-close>'+icon('arrow-left')+'人體索引</button> ／ ')
 }
 $('#catalog').onclick=catalog
-$('#help').onclick=()=>panel('使用說明','<div class="info"><h3>選擇系統</h3><p>選一個系統可單獨查看，勾選「疊加顯示」後可增減圖層。骨骼與其他圖層並用時會自動變成半透明。解剖模式使用同一套圖譜的姿勢，與首頁體表的四肢角度略有不同。「解剖觀察」預設疊加骨骼與神經，預設隱藏硬膜和體表。調整滑桿可改變各層不透明度，硬膜滑桿以神經層為基準。放大後自動載入高細節。皮神經依原始結構名稱分類，部分混合神經仍含皮支。勾選「辨識結構」後點選模型，可查看沿視線穿過的結構與對應位置。方位參考控制位置標示。點擊仍依體表位置開啟假設，不會判定是哪條神經或血管引起症狀。</p><p>淋巴層主要顯示淋巴結、脾臟和胸腺。各層均經簡化與概略對齊，不適合精密測量。<a href="https://github.com/2330changjimmy-ctrl/clinical-atlas/blob/main/CREDITS.md" target="_blank" rel="noopener">Z-Anatomy 模型來源與授權</a></p><h3>旋轉與縮放</h3><p>拖曳可上下、左右旋轉。將游標移到想看的位置並滾動滾輪，或用雙指開合。放大後可用平移按鈕、按住 Shift 拖曳或用雙指移動。按四角框重設視角。</p><h3>選擇方位</h3><p>點人體表面可開啟最近的方位，點發光圓點或標示可瀏覽該部位的方位清單，並可直接放大該區域。放大或俯仰角度較大時，標示會暫時隱藏。左右以模型本身為準，兩側共用的方位會開啟同一頁。</p><h3>語音與文字</h3><p>按麥克風並允許存取，說出「我的右膝外側很痛」等描述。語音辨識可能由瀏覽器傳送給服務供應商處理，請避免說出個人資料。也可以輸入位置或編號，例如 K05。</p><h3>資料範圍</h3><p>收錄四份分方位臨床假設清單，僅供臨床人員建立假設。模型以最近位置估算，請核對頁首方位。若症狀急重，請儘速就醫。</p><small>人體網格改製自 MakeHuman（CC0） · 圖示來自 Lucide</small></div>')
+$('#help').onclick=()=>panel('使用說明','<div class="info"><h3>選擇系統</h3><p>選擇「肌肉與肌腱」後可開啟解剖分區、功能吊帶與筋膜經線。可跨分類複選、比對交集，或從組織名稱旁的數字查詢方位。路徑及箭頭為理論示意。選一個系統可單獨查看，勾選「疊加顯示」後可增減圖層。骨骼與其他圖層並用時會自動變成半透明。解剖模式使用同一套圖譜的姿勢，與首頁體表的四肢角度略有不同。「解剖觀察」預設疊加骨骼與神經，預設隱藏硬膜和體表。調整滑桿可改變各層不透明度，硬膜滑桿以神經層為基準。放大後自動載入高細節。皮神經依原始結構名稱分類，部分混合神經仍含皮支。勾選「辨識結構」後點選模型，可查看沿視線穿過的結構與對應位置。方位參考控制位置標示。點擊仍依體表位置開啟假設，不會判定是哪條神經或血管引起症狀。</p><p>淋巴層主要顯示淋巴結、脾臟和胸腺。各層均經簡化與概略對齊，不適合精密測量。<a href="https://github.com/2330changjimmy-ctrl/clinical-atlas/blob/main/CREDITS.md" target="_blank" rel="noopener">Z-Anatomy 模型來源與授權</a></p><h3>旋轉與縮放</h3><p>拖曳可上下、左右旋轉。將游標移到想看的位置並滾動滾輪，或用雙指開合。放大後可用平移按鈕、按住 Shift 拖曳或用雙指移動。按四角框重設視角。</p><h3>選擇方位</h3><p>點人體表面可開啟最近的方位，點發光圓點或標示可瀏覽該部位的方位清單，並可直接放大該區域。放大或俯仰角度較大時，標示會暫時隱藏。左右以模型本身為準，兩側共用的方位會開啟同一頁。</p><h3>語音與文字</h3><p>按麥克風並允許存取，說出「我的右膝外側很痛」等描述。語音辨識可能由瀏覽器傳送給服務供應商處理，請避免說出個人資料。也可以輸入位置或編號，例如 K05。</p><h3>資料範圍</h3><p>收錄四份分方位臨床假設清單，僅供臨床人員建立假設。模型以最近位置估算，請核對頁首方位。若症狀急重，請儘速就醫。</p><small>人體網格改製自 MakeHuman（CC0） · 圖示來自 Lucide</small></div>')
 document.addEventListener('click',e=>{
  let el=e.target.closest('[data-page],[data-area],[data-close],[data-all],[data-focus]')
  if(!el)return

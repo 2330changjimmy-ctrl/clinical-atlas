@@ -13,3 +13,5 @@ WebGL exports by [DrMuratAltun/anatomi-simulatoru](https://github.com/DrMuratAlt
 detail.bin 保留上述各系統匯出檔中所選物件的完整三角面，使用相同座標量化及 CC BY-SA 4.0 授權。標準版與高細節版均以 structures.json 記錄圖譜名稱。體表及雙腎來自 BodyParts3D。不同來源的體表與內部結構並非完全吻合，尤以手指末端及骨盆周圍為例。
 
 [Three.js](https://threejs.org/) 使用 MIT 授權，完整授權文字收錄於 app.js。
+
+fascia.json 收錄同一份 Z-Anatomy 肌肉匯出檔中的 38 個筋膜物件，已等比例縮放與量化，依 CC BY-SA 4.0 授權。筋膜經線依專案提供的清單整理，路徑節點為教學示意，非圖譜原有的獨立解剖結構。

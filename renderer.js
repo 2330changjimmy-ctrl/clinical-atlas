@@ -31,10 +31,10 @@ const resolve={
  uniform sampler2D colors,depths;
  uniform int count;
  uniform vec2 grid;
- uniform float opacity[12];
+ uniform float opacity[13];
  void main(){
-   float z[12];vec4 rgba[12];int size=0;
-   for(int i=0;i<12;i++){
+   float z[13];vec4 rgba[13];int size=0;
+   for(int i=0;i<13;i++){
      if(i>=count)break;
      vec2 tile=vec2(mod(float(i),grid.x),floor(float(i)/grid.x));
      vec2 pos=(U+tile)/grid;
@@ -42,7 +42,7 @@ const resolve={
      if(d>=1.)continue;
      vec4 c=vec4(texture2D(colors,pos).rgb,opacity[i]);
      int j=size;
-     for(int k=0;k<12;k++){
+     for(int k=0;k<13;k++){
        if(j==0)break;
        if(z[j-1]<=d)break;
        z[j]=z[j-1];rgba[j]=rgba[j-1];j--;
@@ -50,7 +50,7 @@ const resolve={
      z[j]=d;rgba[j]=c;size++;
    }
    vec4 outColor=vec4(0.);
-   for(int j=0;j<12;j++){
+   for(int j=0;j<13;j++){
      if(j>=size)break;
      vec4 c=rgba[j];
      outColor+=(1.-outColor.a)*vec4(c.rgb*c.a,c.a);
@@ -87,8 +87,9 @@ export function createGPU(host,redraw){
  el.addEventListener('webglcontextrestored',redraw)
  const camera=new OrthographicCamera(-1,1,1,-1,1,700)
  const light=new ShaderMaterial(surface),cache=new WeakMap()
+ const dynamic=new Map()
  const target=new WebGLRenderTarget(1,1,{minFilter:NearestFilter,magFilter:NearestFilter,depthTexture:new DepthTexture(1,1)})
- const uniforms={colors:{value:target.texture},depths:{value:target.depthTexture},count:{value:0},grid:{value:[1,1]},opacity:{value:new Float32Array(12)}}
+ const uniforms={colors:{value:target.texture},depths:{value:target.depthTexture},count:{value:0},grid:{value:[1,1]},opacity:{value:new Float32Array(13)}}
  const quad=new Mesh(new PlaneGeometry(2,2),new ShaderMaterial({...resolve,uniforms}))
  quad.frustumCulled=false
  const limit=Math.min(gl.getParameter(gl.MAX_TEXTURE_SIZE),gl.getParameter(gl.MAX_RENDERBUFFER_SIZE))
@@ -107,6 +108,11 @@ export function createGPU(host,redraw){
   target.scissorTest=true
   active.forEach(([id,a],i)=>{
    const list=data[id]
+   if((id===1||id===2||id===12)&&!cache.has(list)){
+    const old=dynamic.get(id)
+    if(old){cache.get(old)?.geometry.dispose();cache.delete(old)}
+    dynamic.set(id,list)
+   }
    if(!cache.has(list))cache.set(list,batch(list,light))
    target.viewport.set(i%cols*w,Math.floor(i/cols)*h,w,h)
    target.scissor.copy(target.viewport)

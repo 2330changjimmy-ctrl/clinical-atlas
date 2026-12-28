@@ -1,3 +1,4 @@
+import {filterLayers,paths} from './chains'
 import {createGPU,trace} from './renderer'
 import {loadLayers} from './layers'
 import mesh from './mesh.json'
@@ -61,6 +62,8 @@ export function init(canvas,overlay,onClick,onHover,onChange){
   active=settings.filter(([,a])=>a>0)
   const output=document.querySelector('#quality')
   if(!output.textContent.includes('失敗'))output.textContent=anatomy===fine?'高細節':detailed?'細節載入中…':'標準細節'
+  ;[anatomy,active]=filterLayers(anatomy,active)
+  active=active.filter(([,a])=>a>0)
   if(gpu===undefined){
    try{gpu=createGPU(canvas,redraw)}catch{gpu=null}
   }
@@ -205,6 +208,7 @@ export function init(canvas,overlay,onClick,onHover,onChange){
   }else drawSystems()
   ctx.putImageData(frame,0,0)
   }
+  paths(project)
   overlay({W,H,k,project:systems.length?p=>project(atlasPoint(p)):project,zoom,angle,tilt,pan})
  }
  function redraw(){
@@ -241,9 +245,9 @@ export function init(canvas,overlay,onClick,onHover,onChange){
  function rotate(dx,dy){
   angle-=dx*.009;tilt=max(-1.568,min(1.568,tilt+dy*.009))
  }
- function view(a=0,z=1,c=[0,90,0],t=0){
+ function view(a=0,z=1,c=[0,90,0],t=0,native=false){
   cancelAnimationFrame(anim)
-  if(systems.length&&z>1)c=atlasPoint(c)
+  if(!native&&systems.length&&z>1)c=atlasPoint(c)
   let start=performance.now(),old=angle,d=a-old,da=Math.atan2(sin(d),cos(d)),oz=zoom,oc=center,ot=tilt
   function step(ms){
    let f=1-(1-min(1,(ms-start)/390))**3

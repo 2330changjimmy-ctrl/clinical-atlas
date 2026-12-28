@@ -1,0 +1,631 @@
+{
+ "mapping": {
+  "足底筋膜": [
+   "Plantar aponeurosis"
+  ],
+  "趾短屈肌": [
+   "Flexor digitorum brevis"
+  ],
+  "腓腸肌": [
+   "Lateral head of gastrocnemius",
+   "Medial head of gastrocnemius"
+  ],
+  "股二頭肌": [
+   "Long head of biceps femoris",
+   "Short head of biceps femoris"
+  ],
+  "半腱肌": [
+   "Semitendinosus muscle"
+  ],
+  "半膜肌": [
+   "Semimembranosus muscle"
+  ],
+  "薦結節韌帶": [
+   "Sacrotuberous ligament"
+  ],
+  "豎脊肌": [
+   "Iliocostalis colli muscle",
+   "Iliocostalis lumborum muscle",
+   "Iliocostalis thoracis muscle",
+   "Longissimus capitis muscle",
+   "Longissimus colli muscle",
+   "Longissimus thoracis muscle",
+   "Spinalis capitis muscle",
+   "Spinalis colli muscle",
+   "Spinalis thoracis muscle"
+  ],
+  "帽狀腱膜": [
+   "Epicranial aponeurosis"
+  ],
+  "枕額肌": [
+   "Frontalis muscle",
+   "Occipitalis muscle"
+  ],
+  "趾短伸肌": [
+   "Extensor digitorum brevis"
+  ],
+  "趾長伸肌": [
+   "Extensor digitorum longus",
+   "Tendon of extensor digitorum longus"
+  ],
+  "脛前肌": [
+   "Tibialis anterior muscle"
+  ],
+  "股直肌": [
+   "Rectus femoris muscle"
+  ],
+  "股外側肌": [
+   "Vastus lateralis muscle"
+  ],
+  "股內側肌": [
+   "Vastus medialis muscle"
+  ],
+  "股中間肌": [
+   "Vastus intermedius muscle"
+  ],
+  "腹直肌": [
+   "Rectus abdominis muscle"
+  ],
+  "胸骨肌與胸骨筋膜": [],
+  "胸鎖乳突肌": [
+   "Sternocleidomastoid muscle"
+  ],
+  "腓骨長肌": [
+   "Fibularis longus muscle"
+  ],
+  "腓骨短肌": [
+   "Fibularis brevis muscle"
+  ],
+  "髂脛束": [
+   "Iliotibial tract"
+  ],
+  "闊筋膜張肌": [
+   "Tensor fasciae latae"
+  ],
+  "臀大肌": [
+   "Gluteus maximus muscle"
+  ],
+  "臀中肌": [
+   "Gluteus medius muscle"
+  ],
+  "臀小肌": [
+   "Gluteus minimus muscle"
+  ],
+  "腹外斜肌": [
+   "External abdominal oblique muscle"
+  ],
+  "腹內斜肌": [
+   "Internal abdominal oblique muscle"
+  ],
+  "肋間肌": [
+   "External intercostal muscles",
+   "Internal intercostal muscles"
+  ],
+  "頭夾肌": [
+   "Splenius capitis muscle"
+  ],
+  "頸夾肌": [
+   "Splenius colli muscle"
+  ],
+  "菱形肌": [
+   "Rhomboid major muscle",
+   "Rhomboid minor muscle"
+  ],
+  "前鋸肌": [
+   "Serratus anterior muscle"
+  ],
+  "腹白線": [
+   "Linea alba"
+  ],
+  "胸大肌": [
+   "(Abdominal part of pectoralis major muscle)",
+   "Clavicular head of pectoralis major muscle",
+   "Sternocostal head of pectoralis major muscle"
+  ],
+  "闊背肌": [
+   "Latissimus dorsi muscle"
+  ],
+  "內側肌間隔": [
+   "Medial intermuscular septum of arm"
+  ],
+  "橈側腕屈肌": [
+   "Flexor carpi radialis"
+  ],
+  "尺側腕屈肌": [
+   "Humeral head of flexor carpi ulnaris",
+   "Ulnar head of flexor carpi ulnaris"
+  ],
+  "屈指肌群": [
+   "Flexor digitorum profundus",
+   "Humero-ulnar head of flexor digitorum superficialis",
+   "Radial head of flexor digitorum superficialis"
+  ],
+  "胸小肌": [
+   "Pectoralis minor muscle"
+  ],
+  "鎖胸筋膜": [
+   "Clavipectoral fascia"
+  ],
+  "肱二頭肌": [
+   "Long head of biceps brachii",
+   "Short head of biceps brachii"
+  ],
+  "肱肌": [
+   "Brachialis muscle"
+  ],
+  "旋前圓肌": [
+   "Deep head of pronator teres",
+   "Superficial head of pronator teres"
+  ],
+  "大魚際肌群": [
+   "Abductor pollicis brevis",
+   "Deep head of flexor pollicis brevis",
+   "Opponens pollicis muscle",
+   "Superficial head of flexor pollicis brevis"
+  ],
+  "斜方肌": [
+   "Ascending part of trapezius muscle",
+   "Descending part of trapezius muscle",
+   "Transverse part of trapezius muscle"
+  ],
+  "三角肌": [
+   "Acromial part of deltoid muscle",
+   "Clavicular part of deltoid muscle",
+   "Scapular spinal part of deltoid muscle"
+  ],
+  "外側肌間隔": [
+   "Lateral intermuscular septum of arm"
+  ],
+  "腕伸肌群": [
+   "Extensor carpi radialis brevis",
+   "Extensor carpi radialis longus",
+   "Humeral head of extensor carpi ulnaris",
+   "Ulnar head of extensor carpi ulnaris"
+  ],
+  "伸指肌群": [
+   "Extensor indicis",
+   "Extensor digiti minimi",
+   "Extensor digitorum"
+  ],
+  "提肩胛肌": [
+   "Levator scapulae"
+  ],
+  "棘上肌": [
+   "Supraspinatus muscle"
+  ],
+  "棘下肌": [
+   "Infraspinatus muscle"
+  ],
+  "小圓肌": [
+   "Teres minor muscle"
+  ],
+  "肩胛下肌": [
+   "Subscapularis muscle"
+  ],
+  "肱三頭肌": [
+   "Lateral head of triceps brachii",
+   "Long head of triceps brachii",
+   "Medial head of triceps brachii"
+  ],
+  "小魚際肌群": [
+   "Abductor digiti minimi of hand",
+   "Flexor digiti minimi of hand",
+   "Opponens digiti minimi muscle of hand"
+  ],
+  "胸腰筋膜": [
+   "Anterior layer of thoracolumbar fascia",
+   "Middle layer of thoracolumbar fascia",
+   "Posterior layer of thoracolumbar fascia"
+  ],
+  "腹直肌鞘外側": [],
+  "內收長肌": [
+   "Adductor longus"
+  ],
+  "縫匠肌": [
+   "Sartorius muscle"
+  ],
+  "脛後肌": [
+   "Tibialis posterior muscle"
+  ],
+  "屈趾長肌": [
+   "Flexor digitorum longus"
+  ],
+  "膕肌": [
+   "Popliteus muscle"
+  ],
+  "內收短肌": [
+   "Adductor brevis"
+  ],
+  "大內收肌": [
+   "Adductor magnus"
+  ],
+  "提肛肌": [
+   "Iliococcygeus muscle",
+   "Pubo-analis muscle",
+   "Pubococcygeus muscle"
+  ],
+  "閉孔內肌": [
+   "Obturator internus"
+  ],
+  "腰大肌": [
+   "Psoas major"
+  ],
+  "髂肌": [
+   "Iliacus muscle"
+  ],
+  "腰方肌": [
+   "Quadratus lumborum muscle"
+  ],
+  "橫膈膜": [
+   "Diaphragm"
+  ],
+  "縱膈與心包膜": [],
+  "胸橫肌": [
+   "Transversus thoracis muscle"
+  ],
+  "前斜角肌": [
+   "Scalenus anterior muscle"
+  ],
+  "中斜角肌": [
+   "Scalenus medius muscle"
+  ],
+  "頸長肌": [
+   "Longus colli muscle"
+  ],
+  "頭長肌": [
+   "Longus capitis muscle"
+  ],
+  "舌骨上下肌群": [
+   "Omohyoid muscle",
+   "Sternohyoid muscle",
+   "Sternothyroid muscle",
+   "Thyrohyoid muscle",
+   "Anterior belly of digastric muscle",
+   "Posterior belly of digastric muscle",
+   "Geniohyoid muscle",
+   "Mylohyoid muscle",
+   "Stylohyoid muscle"
+  ],
+  "咬肌": [
+   "Deep part of masseter",
+   "Superficial part of masseter"
+  ],
+  "顳肌": [
+   "Temporalis muscle"
+  ],
+  "翼肌": [
+   "Inferior head of lateral pterygoid muscle",
+   "Medial pterygoid muscle",
+   "Superior head of lateral pterygoid muscle"
+  ],
+  "多裂肌": [
+   "Multifidus colli muscle",
+   "Multifidus lumborum muscle",
+   "Multifidus thoracis muscle"
+  ],
+  "腹橫肌": [
+   "Transversus abdominis muscle"
+  ],
+  "梨狀肌": [
+   "Piriformis muscle"
+  ],
+  "比目魚肌": [
+   "Soleus muscle"
+  ],
+  "跟腱": [
+   "Calcaneal tendon"
+  ],
+  "軀幹與骨盆其他結構": [
+   "Inguinal ligament",
+   "Pyramidalis muscle",
+   "Interspinales colli muscles",
+   "Interspinales lumborum muscles",
+   "Interspinales thoracis muscles",
+   "Obliquus inferior capitis muscle",
+   "Obliquus superior capitis muscle",
+   "Rectus posterior major capitis muscle",
+   "Rectus posterior minor capitis muscle",
+   "Rotatores",
+   "Semispinalis colli muscle",
+   "Semispinalis thoracis muscle",
+   "Dorsal parts of lateral intertransversarii lumborum muscles",
+   "Serratus posterior inferior muscle",
+   "Serratus posterior superior muscle",
+   "Ventral parts of lateral intertransversarii lumborum muscles",
+   "Coccygeus muscle",
+   "Tendinous arch of levator ani",
+   "External anal sphincter",
+   "Innermost intercostal muscles",
+   "Levatores breves costarum",
+   "Levatores longi costarum",
+   "Subclavius muscle",
+   "Diaphragmatic fascia",
+   "Iliopsoas fascia",
+   "Transversalis fascia",
+   "Investing abdominal fascia",
+   "Pectoral fascia"
+  ],
+  "頭頸其他結構": [
+   "Ary-epiglottic part of oblique arytenoid muscle",
+   "Lateral crico-arytenoid muscle",
+   "Posterior crico-arytenoid muscle",
+   "External part of thyro-arytenoid muscle",
+   "Oblique part of cricothyroid muscle",
+   "Straight part of cricothyroid muscle",
+   "Thyro-epiglottic part of thyro-arytenoid muscle",
+   "Transverse arytenoid muscle",
+   "Inferior pharyngeal constrictor",
+   "Middle pharyngeal constrictor",
+   "Stylopharyngeus muscle",
+   "Superior pharyngeal constrictor",
+   "Scalenus posterior muscle",
+   "Platysma",
+   "Rectus anterior capitis muscle",
+   "Rectus lateralis capitis muscle",
+   "Intermediate tendon of digastric muscle",
+   "Common tendinous ring",
+   "Inferior oblique muscle",
+   "Inferior rectus muscle",
+   "Inferior tarsus",
+   "Lateral rectus muscle",
+   "Levator palpebrae superioris",
+   "Medial rectus muscle",
+   "Superior oblique muscle",
+   "Superior rectus muscle",
+   "Superior tarsus",
+   "Trochlea of superior oblique muscle",
+   "Palatopharyngeus muscle",
+   "Genioglossus muscle",
+   "Hyoglossus muscle",
+   "Temporoparietalis muscle",
+   "Bucinator",
+   "Corrugator supercilii",
+   "Depressor anguli oris",
+   "Depressor labii inferioris",
+   "Depressor septi nasi",
+   "Levator anguli oris",
+   "Levator labii superioris",
+   "Levator nasolabialis",
+   "Mentalis muscle",
+   "Nasalis muscle",
+   "Orbicularis oris muscle",
+   "Procerus muscle",
+   "Risorius muscle",
+   "Orbital part of orbicularis oculi",
+   "Palpebral part of orbicularis oculi",
+   "Zygomaticus major muscle",
+   "Zygomaticus minor muscle",
+   "Superficial investing cervical fascia",
+   "Masseteric fascia",
+   "Superficial layer of temporal fascia"
+  ],
+  "下肢其他結構": [
+   "(Iliopectineal bursa)",
+   "Anserine bursa",
+   "Bursa of piriformis muscle",
+   "Deep infrapatellar bursa",
+   "Inferior subtendinous bursa of biceps femoris muscle",
+   "Intermuscular gluteal bursae",
+   "Lateral subtendinous bursa of gastrocnemius muscle",
+   "Medial subtendinous bursa of gastrocnemius muscle",
+   "Sciatic bursa of gluteus maximus muscle",
+   "Sciatic bursa of obturator internus",
+   "Semimembranosus bursa",
+   "Subcutaneous bursa of lateral malleolus",
+   "Subcutaneous bursa of medial malleolus",
+   "Subcutaneous bursa of tuberosity of tibia",
+   "Subcutaneous calcaneal bursa",
+   "Subcutaneous infrapatellar bursa",
+   "Subcutaneous prepatellar bursa",
+   "Subcutaneous trochanteric bursa",
+   "Subfacial prepatellar bursa",
+   "Subtendinous bursa of iliacus muscle",
+   "Subtendinous bursa of obturator internus",
+   "Subtendinous bursa of sartorius muscle",
+   "Subtendinous bursa of tibialis anterior",
+   "Subtendinous calcaneal bursa",
+   "Subtendinous prepatellar bursa",
+   "Superior bursa of biceps femoris muscle",
+   "Suprapatellar bursa",
+   "Trochanteric bursa of gluteus maximus muscle",
+   "Trochanteric bursa of gluteus medius muscle",
+   "Trochanteric bursa of gluteus minimus muscle",
+   "Extensor hallucis longus",
+   "Fibularis tertius muscle",
+   "Lateral patellar retinaculum",
+   "Medial patellar retinaculum",
+   "Inferior gemellus muscle",
+   "Quadratus femoris muscle",
+   "Superior gemellus muscle",
+   "(Adductor minimus)",
+   "Gracilis muscle",
+   "Obturator externus",
+   "Pectineus muscle",
+   "(Opponens digiti minimi muscle of foot)",
+   "Abductor digiti minimi of foot",
+   "Abductor hallucis",
+   "Oblique head of adductor hallucis",
+   "Transverse head of adductor hallucis",
+   "Dorsal interossei muscles of foot",
+   "Extensor hallucis brevis",
+   "Flexor digiti minimi of foot",
+   "Lateral head of flexor hallucis brevis",
+   "Medial head of flexor hallucis brevis",
+   "Lumbrical muscles of foot",
+   "Plantar interossei muscles",
+   "Quadratus plantae muscle",
+   "Flexor hallucis longus",
+   "Plantaris muscle",
+   "Tendon sheath of extensor digitorum longus",
+   "Tendon sheath of extensor hallucis longus",
+   "Tendon sheath of tibialis anterior",
+   "Common tendon sheath of fibularis muscles",
+   "Plantar tendon sheath of fibularis longus muscle",
+   "Tendon sheath of flexor digitorum longus",
+   "Tendon sheath of flexor hallucis longus",
+   "Tendon sheath of tibialis posterior muscle",
+   "Anterior intermuscular septum of leg",
+   "Crural fascia",
+   "Fascia lata",
+   "Flexor retinaculum of ankle",
+   "Iliopectineal arch",
+   "Inferior extensor retinaculum of ankle",
+   "Inferior fibular retinaculum",
+   "Lateral femoral intermuscular septum",
+   "Medial femoral intermuscular septum",
+   "Piriformis fascia",
+   "Popliteal fascia",
+   "Posterior intermuscular septum of leg",
+   "Superficial transverse metatarsal ligament",
+   "Superior extensor retinaculum of ankle",
+   "Superior fibular retinaculum",
+   "Transverse intermuscular septum of leg"
+  ],
+  "上肢其他結構": [
+   "Bicipitoradial bursa",
+   "Coracobrachial bursa",
+   "Subacromial bursa",
+   "Subcutaneous acromial bursa",
+   "Subdeltoid bursa",
+   "Subtendinous bursa of infraspinatus muscle",
+   "Subtendinous bursa of teres major muscle",
+   "Subtendinous bursa of trapezius muscle",
+   "Subtendinous bursa of triceps brachii muscle",
+   "Coracobrachialis muscle",
+   "Flexor pollicis longus",
+   "Pronator quadratus",
+   "Palmaris longus muscle",
+   "Dorsal interossei muscles of hand",
+   "Lumbrical muscles of hand",
+   "Oblique head of adductor pollicis",
+   "Palmar interossei muscles",
+   "Transverse head of adductor pollicis",
+   "Abductor pollicis longus",
+   "Extensor pollicis brevis",
+   "Extensor pollicis longus",
+   "Supinator",
+   "Anconeus muscle",
+   "Brachioradialis muscle",
+   "Teres major muscle",
+   "Tendon sheath - abd. pollicis longus - ext. pollicis brevis",
+   "Tendon sheath of extensor carpi ulnaris",
+   "Tendon sheath of extensor digiti minimi manus",
+   "Tendon sheath of extensor digitorum and extensor indicis",
+   "Tendon sheath of extensor pollicis longus",
+   "Tendon sheath of extensors carpi radialis",
+   "Common flexor tendon sheath",
+   "Tendon sheath of flexor carpi radialis",
+   "Tendon sheath of flexor pollicis longus",
+   "Intertubercular tendon sheath",
+   "Cruciform part of fibrous sheath of digit of hand",
+   "Synovial sheaths of digits of hand",
+   "Antebrachial fascia",
+   "Extensor retinaculum of wrist",
+   "Brachial fascia",
+   "Deltoid fascia",
+   "Dorsal fascia of hand",
+   "Flexor retinaculum of wrist",
+   "Palmar aponeurosis",
+   "Superficial transverse metacarpal ligament"
+  ]
+ },
+ "regions": {
+  "軀幹與骨盆": [
+   "豎脊肌",
+   "腹直肌",
+   "腹外斜肌",
+   "腹內斜肌",
+   "肋間肌",
+   "頭夾肌",
+   "頸夾肌",
+   "菱形肌",
+   "前鋸肌",
+   "腹白線",
+   "胸大肌",
+   "闊背肌",
+   "胸小肌",
+   "斜方肌",
+   "提肩胛肌",
+   "胸腰筋膜",
+   "提肛肌",
+   "腰方肌",
+   "橫膈膜",
+   "胸橫肌",
+   "多裂肌",
+   "腹橫肌",
+   "軀幹與骨盆其他結構"
+  ],
+  "頭頸": [
+   "帽狀腱膜",
+   "枕額肌",
+   "胸鎖乳突肌",
+   "前斜角肌",
+   "中斜角肌",
+   "頸長肌",
+   "頭長肌",
+   "舌骨上下肌群",
+   "咬肌",
+   "顳肌",
+   "翼肌",
+   "頭頸其他結構"
+  ],
+  "下肢": [
+   "足底筋膜",
+   "趾短屈肌",
+   "腓腸肌",
+   "股二頭肌",
+   "半腱肌",
+   "半膜肌",
+   "趾短伸肌",
+   "趾長伸肌",
+   "脛前肌",
+   "股直肌",
+   "股外側肌",
+   "股內側肌",
+   "股中間肌",
+   "腓骨長肌",
+   "腓骨短肌",
+   "髂脛束",
+   "闊筋膜張肌",
+   "臀大肌",
+   "臀中肌",
+   "臀小肌",
+   "內收長肌",
+   "縫匠肌",
+   "脛後肌",
+   "屈趾長肌",
+   "膕肌",
+   "內收短肌",
+   "大內收肌",
+   "閉孔內肌",
+   "腰大肌",
+   "髂肌",
+   "梨狀肌",
+   "比目魚肌",
+   "跟腱",
+   "下肢其他結構"
+  ],
+  "上肢": [
+   "內側肌間隔",
+   "橈側腕屈肌",
+   "尺側腕屈肌",
+   "屈指肌群",
+   "鎖胸筋膜",
+   "肱二頭肌",
+   "肱肌",
+   "旋前圓肌",
+   "大魚際肌群",
+   "三角肌",
+   "外側肌間隔",
+   "腕伸肌群",
+   "伸指肌群",
+   "棘上肌",
+   "棘下肌",
+   "小圓肌",
+   "肩胛下肌",
+   "肱三頭肌",
+   "小魚際肌群",
+   "上肢其他結構"
+  ]
+ }
+}
