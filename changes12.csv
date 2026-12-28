@@ -1,0 +1,39 @@
+﻿ID1,ID2,結構一,結構二,V11,V12,分類
+1399,1389,Posterior division of inferior trunk of brachial plexus.l,Anterior division of superior trunk of brachial plexus.l,1,0,待查
+1410,1391,Axillary nerve.r,Anterior division of middle trunk of brachial plexus.r,1,0,待查
+1411,1410,Posterior cord of brachial plexus.r,Axillary nerve.r,0,1,接縫
+1412,1389,Axillary nerve.l,Anterior division of superior trunk of brachial plexus.l,1,0,待查
+1412,1394,Axillary nerve.l,Anterior division of middle trunk of brachial plexus.l,1,0,待查
+1412,1399,Axillary nerve.l,Posterior division of inferior trunk of brachial plexus.l,1,0,待查
+1413,1399,Posterior cord of brachial plexus.l,Posterior division of inferior trunk of brachial plexus.l,0,1,接縫
+1413,1412,Posterior cord of brachial plexus.l,Axillary nerve.l,0,1,接縫
+1414,1410,Lateral pectoral nerve.r,Axillary nerve.r,1,0,待查
+1415,1399,Lateral pectoral nerve.l,Posterior division of inferior trunk of brachial plexus.l,1,0,待查
+1415,1412,Lateral pectoral nerve.l,Axillary nerve.l,1,0,待查
+1531,1530,Tibial nerve.r,Sciatic nerve.r,1,1,接縫
+1536,1491,Common fibular nerve.r,Medial sural cutaneous nerve.r,1,0,待查
+1536,1530,Common fibular nerve.r,Sciatic nerve.r,0,1,接縫
+1536,1531,Common fibular nerve.r,Tibial nerve.r,1,0,待查
+1538,1537,Tibial nerve.l,Sciatic nerve.l,1,1,接縫
+1543,1497,Common fibular nerve.l,Medial sural cutaneous nerve.l,1,0,待查
+1543,1537,Common fibular nerve.l,Sciatic nerve.l,0,1,接縫
+1543,1538,Common fibular nerve.l,Tibial nerve.l,1,0,待查
+1555,1410,Anterior division of superior trunk of brachial plexus.r,Axillary nerve.r,1,0,待查
+1557,1410,Posterior division of inferior trunk of brachial plexus.r,Axillary nerve.r,1,0,待查
+1557,1411,Posterior division of inferior trunk of brachial plexus.r,Posterior cord of brachial plexus.r,0,1,接縫
+1557,1414,Posterior division of inferior trunk of brachial plexus.r,Lateral pectoral nerve.r,1,0,待查
+1557,1555,Posterior division of inferior trunk of brachial plexus.r,Anterior division of superior trunk of brachial plexus.r,1,0,待查
+2073,1964,External carotid artery.r,Right common carotid artery,0,1,接縫
+2074,1967,External carotid artery.l,Left common carotid artery,0,1,接縫
+2139,1373,Internal carotid artery.r,Glossopharyngeal nerve (IX).r,1,0,待查
+2139,1964,Internal carotid artery.r,Right common carotid artery,1,1,接縫
+2139,2073,Internal carotid artery.r,External carotid artery.r,1,0,待查
+2140,1374,Internal carotid artery.l,Glossopharyngeal nerve (IX).l,1,0,待查
+2140,1967,Internal carotid artery.l,Left common carotid artery,1,1,接縫
+2140,2074,Internal carotid artery.l,External carotid artery.l,1,0,待查
+2229,2228,Superficial palmar arch.r,Ulnar artery.r,0,1,接縫
+2232,2231,Superficial palmar arch.l,Ulnar artery.l,0,1,接縫
+2265,2259,Anterior tibial artery.r,Dorsalis pedis artery.r,0,1,接縫
+2266,2262,Anterior tibial artery.l,Dorsalis pedis artery.l,0,1,接縫
+2358,2073,Internal jugular vein.r,External carotid artery.r,1,0,待查
+2359,2074,Internal jugular vein.l,External carotid artery.l,1,0,待查

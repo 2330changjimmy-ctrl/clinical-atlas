@@ -1,0 +1,17 @@
+﻿區域,側別,ID1,ID2,結構一,結構二,V11間距mm,V12共邊數,X,Y,Z
+後束與腋神經,左,1413,1412,Posterior cord of brachial plexus.l,Axillary nerve.l,7.27241,28,12.53732,145.42771,-2.62398
+後束與腋神經,左,1413,1399,Posterior cord of brachial plexus.l,Posterior division of inferior trunk of brachial plexus.l,10.29893,30,10.67173,147.19764,-2.67362
+後束與腋神經,右,1411,1410,Posterior cord of brachial plexus.r,Axillary nerve.r,7.27241,28,-12.53732,145.42771,-2.62398
+後束與腋神經,右,1411,1557,Posterior cord of brachial plexus.r,Posterior division of inferior trunk of brachial plexus.r,10.29893,30,-10.67173,147.19764,-2.67362
+坐骨神經分叉,左,1537,1543,Sciatic nerve.l,Common fibular nerve.l,1.23277,27,8.09387,56.785,-4.40738
+坐骨神經分叉,左,1537,1538,Sciatic nerve.l,Tibial nerve.l,0.0,30,8.09087,56.785,-4.1694
+坐骨神經分叉,右,1530,1536,Sciatic nerve.r,Common fibular nerve.r,1.23277,27,-8.09387,56.785,-4.40738
+坐骨神經分叉,右,1530,1531,Sciatic nerve.r,Tibial nerve.r,0.0,30,-8.09087,56.785,-4.1694
+頸動脈分叉,左,1967,2074,Left common carotid artery,External carotid artery.l,0.034,38,3.48589,157.02499,0.2886
+頸動脈分叉,左,1967,2140,Left common carotid artery,Internal carotid artery.l,0.0,39,3.49186,157.02499,-0.18961
+頸動脈分叉,右,1964,2073,Right common carotid artery,External carotid artery.r,0.0148,37,-3.48385,157.02499,0.29074
+頸動脈分叉,右,1964,2139,Right common carotid artery,Internal carotid artery.r,0.0,39,-3.49831,157.02499,-0.18189
+尺動脈與掌淺弓,左,2231,2232,Ulnar artery.l,Superficial palmar arch.l,0.00277,13,26.6039,90.49552,2.82168
+尺動脈與掌淺弓,右,2228,2229,Ulnar artery.r,Superficial palmar arch.r,0.00277,13,-26.6039,90.49552,2.82168
+脛前動脈與足背動脈,左,2266,2262,Anterior tibial artery.l,Dorsalis pedis artery.l,0.00364,15,7.53838,8.92868,-1.54817
+脛前動脈與足背動脈,右,2265,2259,Anterior tibial artery.r,Dorsalis pedis artery.r,0.00364,15,-7.53838,8.92868,-1.54817
