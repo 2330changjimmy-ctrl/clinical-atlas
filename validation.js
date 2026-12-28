@@ -1,0 +1,175 @@
+import * as T from 'three'
+import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js'
+import {loadLayers} from './layers'
+import hits from './detailHits.json'
+import names from './structures.json'
+import fascia from './fascia.json'
+import {mapping} from './muscles.json'
+const areas=[
+ ['斜角肌間隙',4,152,-1,12,/^Scalenus|^First rib|^(Roots|Superior trunk|Middle trunk|Inferior trunk) of brachial plexus|subclavian (artery|vein)/i],
+ ['顳顎與頭部',6,164,2,17,/^Mandible|^Temporal bone|pterygoid muscle|^Masseter|^Facial nerve/i],
+ ['頸椎',2,154,-3,15,/^Vertebra C|^Scalenus|^Roots of brachial|vertebral artery/i],
+ ['肋鎖間隙',8,148,0,18,/^First rib|^Clavicle|^Subclavius|brachial plexus|subclavian (artery|vein)/i],
+ ['胸小肌下方',12,143,1,20,/^Pectoralis minor|^Scapula|brachial plexus|^Axillary (artery|vein)/i],
+ ['肩胛與肩關節',16,144,-4,23,/^Humerus|^Scapula|^Supraspinatus|^Axillary nerve|^Suprascapular nerve/i],
+ ['上臂',21,131,-3,26,/^Humerus|^Radial nerve|^Median nerve|^Brachial artery|triceps brachii/i],
+ ['手肘與前臂',24,114,-2,17,/^Humerus|^Ulna\.|^Radius|^Ulnar nerve|^Median nerve|^Pronator teres|^Radial nerve/i],
+ ['腕與手',28,90,3,15,/carpal bone|scaphoid|pisiform|hamate|flexor retinaculum|^Median nerve|^Ulnar nerve|^Radius|^Ulna\./i],
+ ['胸廓',6,134,-6,28,/^(Sixth|Seventh|Eighth) rib|intercostal nerves|^Vertebra T[567]$|intercostal arteries/i],
+ ['腹部與橫膈',0,121,0,35,/^Diaphragm|^Liver|^Stomach|abdominal aorta|inferior vena cava|esophagus/i],
+ ['腰椎與腰叢',4,109,0,24,/^Vertebra L|^Psoas major|^Femoral nerve|^Obturator nerve|^Iliacus/i],
+ ['骨盆底',4,90,-2,24,/^Hip bone|^Sacrum|pudendal nerve|levator ani|obturator internus/i],
+ ['髖與臀',8,92,-4,24,/^Hip bone|^Sacrum|^Piriformis|^Sciatic nerve|^Femur/i],
+ ['大腿與膝',9,46,-4,22,/^Femur|^Tibia\.|^Fibula\.|^Patella\.|^Popliteal (artery|vein)|^Tibial nerve|^Common fibular nerve/i],
+ ['小腿',9,37,-4,20,/^Tibia\.|^Fibula\.|^Common fibular nerve|^Tibial nerve|^Soleus|^Deep fibular nerve/i],
+ ['踝與足',8,7,-3,16,/^Talus|^Calcaneus|^Tibia\.|^Fibula\.|^Tibial nerve|^Posterior tibial artery|^Tibialis posterior/i]
+]
+const cn={'Scalenus anterior muscle':'前斜角肌','Scalenus medius muscle':'中斜角肌','Scalenus posterior muscle':'後斜角肌','First rib':'第一肋骨','Roots of brachial plexus':'臂神經叢根','Superior trunk of brachial plexus':'上幹','Middle trunk of brachial plexus':'中幹','Inferior trunk of brachial plexus':'下幹','subclavian artery':'鎖骨下動脈','subclavian vein':'鎖骨下靜脈'}
+const groups='骨骼 關節韌帶 肌肉肌腱 神經 心血管 淋巴 內臟 體表'.split(' ')
+const opts=a=>a.map((n,i)=>'<option value="'+i+'">'+n+'</option>').join('')
+let box
+export async function review(){
+ if(box){box.showModal();return}
+ box=document.createElement('dialog');box.id='inspect6';document.body.append(box)
+ box.innerHTML='<p>正在讀取高細節模型…</p><button onclick="this.parentNode.close()">返回</button>';box.showModal()
+ let data
+ try{data=await loadLayers(true)}catch{box.innerHTML='<p>模型載入失敗，請重新整理後再試。</p><button onclick="this.parentNode.close()">返回</button>';return}
+ box.innerHTML=`<div class="ihead"><b>結構驗證</b><span>高細節 · 幾何初篩</span><button id="quit6">返回索引 ×</button></div>
+ <div class="ibody"><aside><strong>觀察區域</strong><div class="ir"><select id="area6">${opts(areas.map(a=>a[0]))}</select><select id="side6"><option value="1">左側</option><option value="-1">右側</option></select></div>
+ <p id="note6"></p><div class="ir"><strong>組織疊加</strong><button id="empty6">清空</button><button id="reset6">還原</button></div>
+ <div id="chosen6"></div><div class="ir"><select id="group6"><option value="-1">全系統</option>${opts(groups)}</select><input id="search6" placeholder="名稱或 ID" aria-label="搜尋組織"></div><select id="found6" aria-label="組織"></select>
+ <button id="add6">＋ 加入組織</button><p>共 2,902 個物件。可輸入英文名稱、編號或部分中文肌名。左右以人體為準。</p></aside>
+ <section><div class="ir" id="tabs6"><button>3D</button><button>橫切</button><button>矢狀</button><button>冠狀</button></div>
+ <div id="plot6"><canvas id="slice6"></canvas><span id="dir6"></span></div>
+ <div class="ir"><label id="read6" for="pos6"></label><input type="range" id="pos6" step=".001"><button id="center6">置中</button></div>
+ <div class="ir"><label><input type="checkbox" id="dots6" checked>相交點</label><label><input type="checkbox" id="fade6" checked>半透明</label><span id="count6"></span></div>
+ <select id="pair6" aria-label="定位相交點"></select><small>每對網格取一個接觸樣點。點選清單定位，切面僅標出同平面附近樣點。接觸可能來自正常附著，未相交也無法保證走向正確。</small></section></div>`
+ const $=s=>box.querySelector('#'+s+'6'),items=[],sel=new Set(),off=new Set()
+ for(const layer of data)for(const m of layer)items[m.serial]=m
+ for(const [name,[v,f]] of Object.entries(fascia))items.push({name,id:2,v:Float32Array.from(v,x=>x/1000),f:Uint32Array.from(f)})
+ for(const [j,m] of items.entries()){
+  const s=m.name.replace(/\.[lr]$/,'').replace(/^(Left|Right) /,'')
+  m.sys=m.id>=8?3:m.id
+  m.side=/\.l$|^Left /.test(m.name)?1:/\.r$|^Right /.test(m.name)?-1:0
+  m.label=(m.side===1?'左 ':m.side?'右 ':'')+(cn[s]||s)
+  m.key=[j,m.name,m.label,...Object.keys(mapping).filter(k=>mapping[k].includes(s))].join(' ').toLowerCase()
+  m.color=({740:0xff8b77,741:0xff8b77,742:0x49eddb,743:0x49eddb,744:0xc2a1ff,745:0xc2a1ff,2413:0x6caafa,2414:0x6caafa})[j]??[0xe3dbc9,0xbfa7ff,0xff8b77,0xffdf52,0xff4357,0x86df91,0xe89caa,0x81bbe4][m.sys]
+ }
+ let ruler=[],center,size,mode=0,point=null,shown=[],pairs=[],renderer,control
+ const plot=$('plot'),canvas=$('slice'),ctx=canvas.getContext('2d'),scene=new T.Scene(),camera=new T.OrthographicCamera(-1,1,1,-1,.01,800),objects=new T.Group()
+ scene.add(new T.HemisphereLight(0xffffff,0x869aae,1.8),objects)
+ const light=new T.DirectionalLight(0xffffff,2);light.position.set(4,7,6);scene.add(light)
+ try{
+  renderer=new T.WebGLRenderer({alpha:true,antialias:true});plot.prepend(renderer.domElement)
+  control=new OrbitControls(camera,renderer.domElement);control.addEventListener('change',()=>{if(mode===0&&box.open)renderer.render(scene,camera)})
+ }catch{mode=2;$('tabs').firstElementChild.disabled=true}
+ const axis=()=>[0,1,0,2][mode]
+ function focus(){
+  if(!control)return
+  camera.zoom=1;control.target.fromArray(center);camera.position.fromArray(center).add(new T.Vector3(85*+$('side').value,18,90));control.update()
+ }
+ function rebuild(){
+  for(const o of objects.children){o.geometry.dispose();o.material.dispose()}objects.clear()
+  if(!renderer||mode)return
+  for(const j of shown){
+   const m=items[j],g=new T.BufferGeometry()
+   g.setAttribute('position',new T.BufferAttribute(m.v,3));g.setIndex(new T.BufferAttribute(m.f,1));g.computeVertexNormals()
+   const fade=$('fade').checked&&![3,4].includes(m.sys)
+   objects.add(new T.Mesh(g,new T.MeshStandardMaterial({color:m.color,side:T.DoubleSide,transparent:fade,opacity:fade?.29:1,depthWrite:!fade})))
+  }
+  if($('dots').checked)for(const p of point?[point]:pairs){
+   const dot=new T.Mesh(new T.SphereGeometry(size*.008,12,10),new T.MeshBasicMaterial({color:0xff49b4,depthTest:false,transparent:true}))
+   dot.position.fromArray(p,2);dot.renderOrder=9;objects.add(dot)
+  }
+ }
+ function draw(){
+  const w=plot.clientWidth,h=plot.clientHeight
+  if(!w||!h)return
+  canvas.hidden=!mode
+  if(renderer)renderer.domElement.hidden=!!mode
+  $('pos').disabled=!mode;$('fade').disabled=!!mode
+  const k=Math.min(w,h)/size
+  if(!mode){
+   $('dir').textContent='拖曳旋轉 · 滾輪縮放 · 右鍵平移'
+   $('read').textContent='3D'
+   renderer.setSize(w,h,false);camera.right=w/(2*k);camera.top=h/(2*k);camera.left=-camera.right;camera.bottom=-camera.top;camera.updateProjectionMatrix();renderer.render(scene,camera);return
+  }
+  const a=axis(),b=mode===2?2:0,c=mode===1?2:1,t=+$('pos').value
+  $('dir').textContent=['','上方為前 · 圖右為人體左側','上方為頭 · 圖右為前','上方為頭 · 圖右為人體左側'][mode]
+  $('read').textContent='XYZ'[a]+' '+t.toFixed(2)
+  canvas.width=w*2;canvas.height=h*2;ctx.scale(2,2)
+  const X=x=>w/2+k*(x-center[b]),Y=y=>h/2-k*(y-center[c])
+  $('dir').textContent+= ' · 點兩處估距'
+  for(const j of shown){
+   const {v,f,color}=items[j];ctx.strokeStyle='#'+color.toString(16).padStart(6,'0');ctx.lineWidth=1.8;ctx.beginPath()
+   for(let i=0;i<f.length;i+=3){
+    let first=true
+    for(let q=0;q<3;q++){
+     const u=3*f[i+q],l=3*f[i+(q+1)%3]
+     if((v[u+a]<t)===(v[l+a]<t))continue
+     const r=(t-v[u+a])/(v[l+a]-v[u+a]),x=X(v[u+b]+r*(v[l+b]-v[u+b])),y=Y(v[u+c]+r*(v[l+c]-v[u+c]))
+     if(first)ctx.moveTo(x,y);else ctx.lineTo(x,y);first=false
+    }
+   }ctx.stroke()
+  }
+  if($('dots').checked)for(const p of point?[point]:pairs)if(Math.abs(p[a+2]-t)<.025){
+   ctx.strokeStyle='#ff49b4';ctx.beginPath();ctx.arc(X(p[b+2]),Y(p[c+2]),6,0,7);ctx.stroke()
+  }
+  if(ruler.length){
+   ctx.strokeStyle='#fff';ctx.lineWidth=1.5;ctx.beginPath()
+   ruler.forEach(([x,y],i)=>{ctx.strokeRect(x-3,y-3,6,6);if(i)ctx.lineTo(x,y);else ctx.moveTo(x,y)});ctx.stroke()
+   if(ruler.length===2){
+    const [[x,y],[u,v]]=ruler
+    $('dir').textContent='平面距離約 '+(Math.hypot(x-u,y-v)/k*1710.5/180).toFixed(1)+' mm · 模型估算，點一下重測'
+   }
+  }
+ }
+ function tab(i){ruler=[];
+  mode=i;Array.from($('tabs').children).forEach((e,j)=>e.classList.toggle('sel',i===j))
+  const a=axis(),s=$('pos');s.min=center[a]-size/2;s.max=center[a]+size/2;s.value=center[a]
+  rebuild();draw()
+ }
+ function refresh(){
+  point=null;shown=[...sel].filter(i=>!off.has(i));pairs=hits.filter(([i,j])=>shown.includes(i)&&shown.includes(j))
+  $('count').textContent=pairs.length+' 對相交'
+  $('pair').innerHTML=opts(['定位相交樣點…',...pairs.map(([i,j])=>items[i].label+' × '+items[j].label)])
+  $('chosen').replaceChildren()
+  for(const j of sel){
+   const line=document.createElement('label'),m=items[j];line.title=j+' '+m.name
+   line.innerHTML='<input type="checkbox" '+(off.has(j)?'':'checked')+'><i style="background:#'+m.color.toString(16).padStart(6,'0')+'"></i>'
+   line.append(m.label);line.firstChild.onchange=e=>{e.target.checked?off.delete(j):off.add(j);refresh()}
+   $('chosen').append(line)
+  }
+  rebuild();draw()
+ }
+ function preset(){
+  const i=+$('area').value,[name,x,y,z,d,re]=areas[i],s=+$('side').value
+  center=[s*x,y,z];size=d;sel.clear();off.clear()
+  items.forEach((m,j)=>{if((!m.side||m.side===s)&&re.test(m.name))sel.add(j)})
+  $('note').textContent=i?'區域預設供定位，尚待逐項解剖複核。':'典型臂神經叢根與幹經前、中斜角肌之間。此模型雙側根部與中、後斜角肌及第一肋骨相交，走向待校正。未找到獨立膈神經。'
+  focus();refresh();tab(mode)
+ }
+ function find(){
+  const q=$('search').value.trim().toLowerCase(),g=+$('group').value
+  $('found').replaceChildren()
+  items.forEach((m,j)=>{if((g<0||g===m.sys)&&m.key.includes(q))$('found').add(new Option(j+' '+m.label,j))})
+ }
+ $('search').oninput=$('group').onchange=find
+ $('add').onclick=()=>{if(!$('found').value)return;let j=+$('found').value;sel.add(j);off.delete(j);refresh()
+ if(sel.size===1){const b=new T.Box3().setFromArray(items[j].v);center=b.getCenter(new T.Vector3()).toArray();size=Math.max(2,...b.getSize(new T.Vector3()).toArray())*1.2;focus();tab(mode)}}
+ $('pair').onchange=()=>{point=pairs[+$('pair').value-1];if(!point){preset();return}center=point.slice(2);size=8;focus();tab(mode)}
+ $('area').onchange=$('side').onchange=$('reset').onclick=preset
+ $('empty').onclick=()=>{sel.clear();off.clear();refresh()}
+ $('quit').onclick=()=>box.close()
+ $('center').onclick=()=>{const [,x,y,z,d]=areas[+$('area').value];center=[x*+$('side').value,y,z];size=d;point=null;$('pair').value=0;focus();tab(mode)}
+ $('dots').onchange=$('fade').onchange=()=>{rebuild();draw()}
+ $('pos').oninput=()=>{ruler=[];draw()}
+ Array.from($('tabs').children).forEach((b,i)=>b.onclick=()=>tab(i))
+ canvas.onclick=e=>{
+  if(ruler.length===2)ruler=[]
+  ruler.push([e.offsetX,e.offsetY]);draw()
+ }
+ canvas.onwheel=e=>{ruler=[];e.preventDefault();size=T.MathUtils.clamp(size*Math.exp(e.deltaY*.001),.8,225);draw()}
+ new ResizeObserver(draw).observe(plot)
+ find();preset()
+}

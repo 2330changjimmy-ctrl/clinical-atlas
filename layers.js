@@ -33,7 +33,7 @@ function decode(data){
    else if(/root|spinal ganglion/i.test(name)){id=9;rgb=[255,194,87]}
    else if(/spinal cord|spinal reticular|spinal tract/i.test(name)){id=10;rgb=[255,235,177]}
   }
-  layers[id].push({name,id,v,n,f,rgb,count})
+  layers[id].push({serial:serial-1,name,id,v,n,f,rgb,count})
  }
  if(serial!==structures.length)throw Error("Atlas version mismatch")
  return layers

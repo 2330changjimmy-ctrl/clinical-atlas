@@ -1,3 +1,4 @@
+import {review} from "./validation"
 import {active as usingChains,setupChains,setChains,routeLinks} from './chains'
 import {createIcons, ListTree,CircleHelp, Search, Mic, Plus, Minus,Move,Scan,Rotate3d,ZoomIn, MousePointer2,ChevronRight,ChevronLeft,X,ArrowLeft,BookOpen} from 'lucide'
 import {init} from './model'
@@ -103,7 +104,7 @@ $('main').insertAdjacentHTML('beforeend',`
  <div class="sysHead"><button id="expand" aria-controls="options" aria-expanded="true">選擇系統 <span></span></button>
  <label><input id="stack" type="checkbox">疊加顯示</label></div>
  <div id="options">
- <div id="modes"><button id="clinical">臨床定位</button><button id="anatomical">解剖觀察</button></div>
+ <div id="modes"><button id="clinical">臨床定位</button><button id="anatomical">解剖觀察</button><button id="validation">結構驗證</button></div>
  <div class="sysGrid">${[0,1,2,3,4,6,5,7,8].map(i=>'<button style="--dot:'+(swatches[i]||'#8ab8de')+'" data-layer="'+i+'">'+(names[i]||'方位參考')+'</button>').join('')}</div>
  <section id="tuning" hidden>
  <div class="tuneTitle"><strong>不透明度</strong><button id="resetLayers">還原預設</button></div>
@@ -122,6 +123,7 @@ $('main').insertAdjacentHTML('beforeend',`
  </div>
 </section>
 <div id="layerStatus" role="status" hidden></div>`)
+$("#validation").onclick=review
 const sys=$('#systems'),stack=$('#stack'),statusEl=$('#layerStatus')
 let selected=[7],data,pending,version=0
 const compact=matchMedia('(max-width:1199px), (max-height:620px)')
