@@ -1,0 +1,82 @@
+﻿ID1,ID2,結構一,結構二,相交變化
+1386,1385,Posterior division of superior trunk of brachial plexus.r,Superior trunk of brachial plexus.r,新增
+1388,1387,Posterior division of superior trunk of brachial plexus.l,Superior trunk of brachial plexus.l,新增
+1390,745,Middle trunk of brachial plexus.r,Scalenus posterior muscle.r,消除
+1390,747,Middle trunk of brachial plexus.r,Platysma.r,新增
+1391,131,Anterior division of middle trunk of brachial plexus.r,Clavicle.r,消除
+1393,744,Middle trunk of brachial plexus.l,Scalenus posterior muscle.l,消除
+1393,746,Middle trunk of brachial plexus.l,Platysma.l,新增
+1394,130,Anterior division of middle trunk of brachial plexus.l,Clavicle.l,消除
+1396,747,Inferior trunk of brachial plexus.r,Platysma.r,新增
+1397,746,Inferior trunk of brachial plexus.l,Platysma.l,新增
+1399,130,Posterior division of inferior trunk of brachial plexus.l,Clavicle.l,消除
+1400,217,Roots of brachial plexus.r,First rib.r,消除
+1400,745,Roots of brachial plexus.r,Scalenus posterior muscle.r,消除
+1400,1373,Roots of brachial plexus.r,Glossopharyngeal nerve (IX).r,消除
+1401,216,Roots of brachial plexus.l,First rib.l,消除
+1401,744,Roots of brachial plexus.l,Scalenus posterior muscle.l,消除
+1401,1374,Roots of brachial plexus.l,Glossopharyngeal nerve (IX).l,消除
+1403,667,Long thoracic nerve.r,Intertransverse ligaments.r,消除
+1403,743,Long thoracic nerve.r,Scalenus medius muscle.r,新增
+1404,1390,Suprascapular nerve.r,Middle trunk of brachial plexus.r,消除
+1405,706,Subclavian nerve.r,Omohyoid muscle.r,新增
+1407,666,Long thoracic nerve.l,Intertransverse ligaments.l,消除
+1407,742,Long thoracic nerve.l,Scalenus medius muscle.l,新增
+1408,1393,Suprascapular nerve.l,Middle trunk of brachial plexus.l,消除
+1409,705,Subclavian nerve.l,Omohyoid muscle.l,新增
+1557,131,Posterior division of inferior trunk of brachial plexus.r,Clavicle.r,消除
+1558,1390,Medial pectoral nerve.r,Middle trunk of brachial plexus.r,新增
+1559,1393,Medial pectoral nerve.l,Middle trunk of brachial plexus.l,新增
+1965,217,Right subclavian artery,First rib.r,消除
+1965,706,Right subclavian artery,Omohyoid muscle.r,新增
+1965,743,Right subclavian artery,Scalenus medius muscle.r,消除
+1968,216,Left subclavian artery,First rib.l,消除
+1968,740,Left subclavian artery,Scalenus anterior muscle.l,消除
+1968,746,Left subclavian artery,Platysma.l,新增
+2172,1400,Inferior thyroid artery.r,Roots of brachial plexus.r,新增
+2173,1401,Inferior thyroid artery.l,Roots of brachial plexus.l,新增
+2175,1968,Suprascapular artery.l,Left subclavian artery,新增
+2176,1385,(Deep branch of transverse cervical artery).r,Superior trunk of brachial plexus.r,消除
+2176,1390,(Deep branch of transverse cervical artery).r,Middle trunk of brachial plexus.r,新增
+2176,1396,(Deep branch of transverse cervical artery).r,Inferior trunk of brachial plexus.r,新增
+2176,1404,(Deep branch of transverse cervical artery).r,Suprascapular nerve.r,新增
+2177,1385,Transverse cervical artery.r,Superior trunk of brachial plexus.r,新增
+2177,1396,Transverse cervical artery.r,Inferior trunk of brachial plexus.r,新增
+2177,1404,Transverse cervical artery.r,Suprascapular nerve.r,新增
+2177,1405,Transverse cervical artery.r,Subclavian nerve.r,新增
+2178,1387,(Deep branch of transverse cervical artery).l,Superior trunk of brachial plexus.l,消除
+2178,1393,(Deep branch of transverse cervical artery).l,Middle trunk of brachial plexus.l,新增
+2178,1397,(Deep branch of transverse cervical artery).l,Inferior trunk of brachial plexus.l,新增
+2178,1408,(Deep branch of transverse cervical artery).l,Suprascapular nerve.l,新增
+2179,1387,Transverse cervical artery.l,Superior trunk of brachial plexus.l,新增
+2179,1397,Transverse cervical artery.l,Inferior trunk of brachial plexus.l,新增
+2179,1408,Transverse cervical artery.l,Suprascapular nerve.l,新增
+2179,1409,Transverse cervical artery.l,Subclavian nerve.l,新增
+2189,1400,Deep cervical artery.r,Roots of brachial plexus.r,消除
+2190,1401,Deep cervical artery.l,Roots of brachial plexus.l,消除
+2240,130,Axillary artery.l,Clavicle.l,消除
+2243,131,Axillary artery.r,Clavicle.r,消除
+2373,1400,External jugular vein.r,Roots of brachial plexus.r,新增
+2375,1401,External jugular vein.l,Roots of brachial plexus.l,新增
+2408,1286,Axillary vein.r,Clavicular head of pectoralis major muscle.r,新增
+2408,2243,Axillary vein.r,Axillary artery.r,消除
+2412,1285,Axillary vein.l,Clavicular head of pectoralis major muscle.l,新增
+2412,2240,Axillary vein.l,Axillary artery.l,消除
+2413,130,Left subclavian vein,Clavicle.l,消除
+2413,216,Left subclavian vein,First rib.l,消除
+2413,1285,Left subclavian vein,Clavicular head of pectoralis major muscle.l,新增
+2413,1409,Left subclavian vein,Subclavian nerve.l,消除
+2414,131,Right subclavian vein,Clavicle.r,消除
+2414,217,Right subclavian vein,First rib.r,消除
+2414,1286,Right subclavian vein,Clavicular head of pectoralis major muscle.r,新增
+2414,1405,Right subclavian vein,Subclavian nerve.r,消除
+2414,1480,Right subclavian vein,Intercostal nerves.r,消除
+2696,2412,Infraclavicular nodes.l,Axillary vein.l,消除
+2697,2408,Infraclavicular nodes.r,Axillary vein.r,消除
+2697,2414,Infraclavicular nodes.r,Right subclavian vein,新增
+2801,1968,Apicoposterior segmental bronchus of left lung (BI+BII),Left subclavian artery,新增
+2864,1393,Superficial investing cervical fascia.l,Middle trunk of brachial plexus.l,新增
+2864,1397,Superficial investing cervical fascia.l,Inferior trunk of brachial plexus.l,新增
+2864,1968,Superficial investing cervical fascia.l,Left subclavian artery,新增
+2865,1390,Superficial investing cervical fascia.r,Middle trunk of brachial plexus.r,新增
+2865,1396,Superficial investing cervical fascia.r,Inferior trunk of brachial plexus.r,新增

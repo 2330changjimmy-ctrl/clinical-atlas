@@ -1,0 +1,163 @@
+﻿區域,側別,ID1,ID2,結構一,結構二,原版距離 mm,試版距離 mm,原版相交,試版相交
+斜角肌間隙,左,1401,740,Roots of brachial plexus.l,Scalenus anterior muscle.l,2.671,0.529,0,0
+斜角肌間隙,右,1400,741,Roots of brachial plexus.r,Scalenus anterior muscle.r,2.671,0.529,0,0
+斜角肌間隙,左,1401,742,Roots of brachial plexus.l,Scalenus medius muscle.l,0.0,0.0,1,1
+斜角肌間隙,右,1400,743,Roots of brachial plexus.r,Scalenus medius muscle.r,0.0,0.0,1,1
+斜角肌間隙,左,1401,744,Roots of brachial plexus.l,Scalenus posterior muscle.l,0.0,2.67,1,0
+斜角肌間隙,右,1400,745,Roots of brachial plexus.r,Scalenus posterior muscle.r,0.0,2.67,1,0
+斜角肌間隙,左,1401,216,Roots of brachial plexus.l,First rib.l,0.0,2.023,1,0
+斜角肌間隙,右,1400,217,Roots of brachial plexus.r,First rib.r,0.0,2.041,1,0
+斜角肌間隙,左,1968,740,Left subclavian artery,Scalenus anterior muscle.l,0.0,0.025,1,0
+斜角肌間隙,右,1965,741,Right subclavian artery,Scalenus anterior muscle.r,1.792,0.57,0,0
+斜角肌間隙,左,1968,742,Left subclavian artery,Scalenus medius muscle.l,0.74,0.451,0,0
+斜角肌間隙,右,1965,743,Right subclavian artery,Scalenus medius muscle.r,0.0,0.569,1,0
+斜角肌間隙,左,2413,740,Left subclavian vein,Scalenus anterior muscle.l,0.068,2.809,0,0
+斜角肌間隙,右,2414,741,Right subclavian vein,Scalenus anterior muscle.r,0.68,3.551,0,0
+斜角肌間隙,左,1401,2164,Roots of brachial plexus.l,Vertebral artery.l,0.0,0.0,1,1
+斜角肌間隙,右,1400,2162,Roots of brachial plexus.r,Vertebral artery.r,0.0,0.0,1,1
+顳顎與頭部,左,164,158,Mandible,Temporal bone.l,0.0,0.0,1,1
+顳顎與頭部,右,164,159,Mandible,Temporal bone.r,0.0,0.0,1,1
+顳顎與頭部,左,790,164,Inferior head of lateral pterygoid muscle.l,Mandible,0.0,0.0,1,1
+顳顎與頭部,右,791,164,Inferior head of lateral pterygoid muscle.r,Mandible,0.0,0.0,1,1
+顳顎與頭部,左,792,164,Medial pterygoid muscle.l,Mandible,0.0,0.0,1,1
+顳顎與頭部,右,793,164,Medial pterygoid muscle.r,Mandible,0.0,0.0,1,1
+顳顎與頭部,左,796,164,Superior head of lateral pterygoid muscle.l,Mandible,0.0,0.0,1,1
+顳顎與頭部,右,797,164,Superior head of lateral pterygoid muscle.r,Mandible,0.0,0.0,1,1
+顳顎與頭部,左,1353,1360,Trigeminal nerve (V).l,Maxillary nerve.l,0.0,0.0,1,1
+顳顎與頭部,右,1342,1350,Trigeminal nerve (V).r,Maxillary nerve.r,0.0,0.0,1,1
+頸椎,左,740,255,Scalenus anterior muscle.l,Vertebra C5,0.0,0.0,1,1
+頸椎,右,741,255,Scalenus anterior muscle.r,Vertebra C5,0.0,0.0,1,1
+頸椎,左,742,256,Scalenus medius muscle.l,Vertebra C6,0.0,0.0,1,1
+頸椎,右,743,256,Scalenus medius muscle.r,Vertebra C6,0.0,0.0,1,1
+頸椎,左,2164,255,Vertebral artery.l,Vertebra C5,0.52,0.52,0,0
+頸椎,右,2162,255,Vertebral artery.r,Vertebra C5,0.52,0.52,0,0
+頸椎,左,2164,256,Vertebral artery.l,Vertebra C6,0.316,0.316,0,0
+頸椎,右,2162,256,Vertebral artery.r,Vertebra C6,0.316,0.316,0,0
+頸椎,左,1401,254,Roots of brachial plexus.l,Vertebra C4,0.0,0.0,1,1
+頸椎,右,1400,254,Roots of brachial plexus.r,Vertebra C4,0.0,0.0,1,1
+肋鎖間隙,左,1968,216,Left subclavian artery,First rib.l,0.0,2.013,1,0
+肋鎖間隙,右,1965,217,Right subclavian artery,First rib.r,0.0,0.842,1,0
+肋鎖間隙,左,1968,130,Left subclavian artery,Clavicle.l,2.48,2.572,0,0
+肋鎖間隙,右,1965,131,Right subclavian artery,Clavicle.r,2.398,2.486,0,0
+肋鎖間隙,左,2413,216,Left subclavian vein,First rib.l,0.0,0.78,1,0
+肋鎖間隙,右,2414,217,Right subclavian vein,First rib.r,0.0,0.585,1,0
+肋鎖間隙,左,2413,130,Left subclavian vein,Clavicle.l,0.0,1.045,1,0
+肋鎖間隙,右,2414,131,Right subclavian vein,Clavicle.r,0.0,1.139,1,0
+肋鎖間隙,左,2413,1293,Left subclavian vein,Subclavius muscle.l,0.0,0.0,1,1
+肋鎖間隙,右,2414,1294,Right subclavian vein,Subclavius muscle.r,0.0,0.0,1,1
+肋鎖間隙,左,2240,1293,Axillary artery.l,Subclavius muscle.l,0.0,0.0,1,1
+肋鎖間隙,右,2243,1294,Axillary artery.r,Subclavius muscle.r,0.0,0.0,1,1
+肋鎖間隙,左,1394,130,Anterior division of middle trunk of brachial plexus.l,Clavicle.l,0.0,2.171,1,0
+肋鎖間隙,右,1391,131,Anterior division of middle trunk of brachial plexus.r,Clavicle.r,0.0,2.171,1,0
+肋鎖間隙,左,1399,130,Posterior division of inferior trunk of brachial plexus.l,Clavicle.l,0.0,2.06,1,0
+肋鎖間隙,右,1557,131,Posterior division of inferior trunk of brachial plexus.r,Clavicle.r,0.0,2.06,1,0
+胸小肌下方,左,1289,2240,Pectoralis minor muscle.l,Axillary artery.l,0.0,0.0,1,1
+胸小肌下方,右,1290,2243,Pectoralis minor muscle.r,Axillary artery.r,0.0,0.0,1,1
+胸小肌下方,左,1289,2412,Pectoralis minor muscle.l,Axillary vein.l,0.0,0.0,1,1
+胸小肌下方,右,1290,2408,Pectoralis minor muscle.r,Axillary vein.r,0.0,0.0,1,1
+胸小肌下方,左,1289,1413,Pectoralis minor muscle.l,Posterior cord of brachial plexus.l,15.726,15.726,0,0
+胸小肌下方,右,1290,1411,Pectoralis minor muscle.r,Posterior cord of brachial plexus.r,15.726,15.726,0,0
+胸小肌下方,左,2240,2412,Axillary artery.l,Axillary vein.l,0.0,0.122,1,0
+胸小肌下方,右,2243,2408,Axillary artery.r,Axillary vein.r,0.0,0.122,1,0
+胸小肌下方,左,2240,2237,Axillary artery.l,Brachial artery.l,0.0,0.0,1,1
+胸小肌下方,右,2243,2234,Axillary artery.r,Brachial artery.r,0.0,0.0,1,1
+肩胛與肩關節,左,1408,132,Suprascapular nerve.l,Scapula.l,0.0,0.0,1,1
+肩胛與肩關節,右,1404,133,Suprascapular nerve.r,Scapula.r,0.0,0.0,1,1
+肩胛與肩關節,左,1412,90,Axillary nerve.l,Humerus.l,5.162,5.162,0,0
+肩胛與肩關節,右,1410,91,Axillary nerve.r,Humerus.r,5.162,5.162,0,0
+肩胛與肩關節,左,1226,90,Infraspinatus muscle.l,Humerus.l,0.0,0.0,1,1
+肩胛與肩關節,右,1227,91,Infraspinatus muscle.r,Humerus.r,0.0,0.0,1,1
+肩胛與肩關節,左,1228,90,Subscapularis muscle.l,Humerus.l,0.0,0.0,1,1
+肩胛與肩關節,右,1229,91,Subscapularis muscle.r,Humerus.r,0.0,0.0,1,1
+肩胛與肩關節,左,1230,90,Supraspinatus muscle.l,Humerus.l,0.0,0.0,1,1
+肩胛與肩關節,右,1231,91,Supraspinatus muscle.r,Humerus.r,0.0,0.0,1,1
+上臂,左,1433,90,Radial nerve.l,Humerus.l,0.0,0.0,1,1
+上臂,右,1429,91,Radial nerve.r,Humerus.r,0.0,0.0,1,1
+上臂,左,1476,2237,Median nerve.l,Brachial artery.l,0.0,0.0,1,1
+上臂,右,1470,2234,Median nerve.r,Brachial artery.r,0.0,0.0,1,1
+上臂,左,1463,90,Ulnar nerve.l,Humerus.l,2.385,2.385,0,0
+上臂,右,1459,91,Ulnar nerve.r,Humerus.r,2.385,2.385,0,0
+上臂,左,1134,132,Long head of biceps brachii.l,Scapula.l,0.0,0.0,1,1
+上臂,右,1135,133,Long head of biceps brachii.r,Scapula.r,0.0,0.0,1,1
+手肘與前臂,左,1463,128,Ulnar nerve.l,Ulna.l,6.324,6.324,0,0
+手肘與前臂,右,1459,129,Ulnar nerve.r,Ulna.r,6.324,6.324,0,0
+手肘與前臂,左,1476,1148,Median nerve.l,Deep head of pronator teres.l,0.0,0.0,1,1
+手肘與前臂,右,1470,1149,Median nerve.r,Deep head of pronator teres.r,0.0,0.0,1,1
+手肘與前臂,左,1476,1160,Median nerve.l,Superficial head of pronator teres.l,0.0,0.0,1,1
+手肘與前臂,右,1470,1161,Median nerve.r,Superficial head of pronator teres.r,0.0,0.0,1,1
+手肘與前臂,左,1433,115,Radial nerve.l,Radius.l,4.551,4.551,0,0
+手肘與前臂,右,1429,116,Radial nerve.r,Radius.r,4.551,4.551,0,0
+腕與手,左,1476,1325,Median nerve.l,Flexor retinaculum of wrist.l,6.01,6.01,0,0
+腕與手,右,1470,1326,Median nerve.r,Flexor retinaculum of wrist.r,6.01,6.01,0,0
+腕與手,左,1463,102,Ulnar nerve.l,Pisiform bone.l,33.935,33.935,0,0
+腕與手,右,1459,103,Ulnar nerve.r,Pisiform bone.r,33.935,33.935,0,0
+腕與手,左,1463,88,Ulnar nerve.l,Hamate bone.l,36.575,36.575,0,0
+腕與手,右,1459,89,Ulnar nerve.r,Hamate bone.r,36.575,36.575,0,0
+腕與手,左,1476,117,Median nerve.l,Scaphoid bone.l,8.1,8.1,0,0
+腕與手,右,1470,104,Median nerve.r,Scaphoid bone.r,8.1,8.1,0,0
+胸廓,左,1481,222,Intercostal nerves.l,Seventh rib.l,0.0,0.0,1,1
+胸廓,右,1480,223,Intercostal nerves.r,Seventh rib.r,0.0,0.0,1,1
+胸廓,左,1481,224,Intercostal nerves.l,Sixth rib.l,0.0,0.0,1,1
+胸廓,右,1480,225,Intercostal nerves.r,Sixth rib.r,0.0,0.0,1,1
+胸廓,左,222,271,Seventh rib.l,Vertebra T4,49.185,49.185,0,0
+胸廓,右,223,271,Seventh rib.r,Vertebra T4,49.128,49.128,0,0
+胸廓,左,224,270,Sixth rib.l,Vertebra T3,45.393,45.393,0,0
+胸廓,右,225,270,Sixth rib.r,Vertebra T3,45.393,45.393,0,0
+腹部與橫膈,共用,1272,2008,Diaphragm,Abdominal aorta,0.0,0.0,1,1
+腹部與橫膈,共用,1272,2751,Diaphragm,Oesophagus,0.0,0.0,1,1
+腹部與橫膈,共用,1974,2008,Thoracic aorta,Abdominal aorta,0.0,0.0,1,1
+腹部與橫膈,共用,1272,2771,Diaphragm,Liver,0.0,0.0,1,1
+腰椎與腰叢,左,1014,1502,Psoas major.l,Femoral nerve.l,0.0,0.0,1,1
+腰椎與腰叢,右,1015,1500,Psoas major.r,Femoral nerve.r,0.0,0.0,1,1
+腰椎與腰叢,左,1014,1507,Psoas major.l,Obturator nerve.l,0.0,0.0,1,1
+腰椎與腰叢,右,1015,1504,Psoas major.r,Obturator nerve.r,0.0,0.0,1,1
+腰椎與腰叢,左,1014,261,Psoas major.l,Vertebra L3,0.0,0.0,1,1
+腰椎與腰叢,右,1015,261,Psoas major.r,Vertebra L3,0.0,0.0,1,1
+腰椎與腰叢,左,1014,262,Psoas major.l,Vertebra L4,0.0,0.0,1,1
+腰椎與腰叢,右,1015,262,Psoas major.r,Vertebra L4,0.0,0.0,1,1
+骨盆底,左,1574,68,Pudendal nerve.l,Hip bone.l,0.0,0.0,1,1
+骨盆底,右,1575,69,Pudendal nerve.r,Hip bone.r,0.0,0.0,1,1
+骨盆底,左,1574,264,Pudendal nerve.l,Sacrum,0.0,0.0,1,1
+骨盆底,右,1575,264,Pudendal nerve.r,Sacrum,0.0,0.0,1,1
+骨盆底,左,1507,68,Obturator nerve.l,Hip bone.l,1.892,1.892,0,0
+骨盆底,右,1504,69,Obturator nerve.r,Hip bone.r,1.892,1.892,0,0
+髖與臀,左,1537,1006,Sciatic nerve.l,Piriformis muscle.l,0.0,0.0,1,1
+髖與臀,右,1530,1007,Sciatic nerve.r,Piriformis muscle.r,0.0,0.0,1,1
+髖與臀,左,1537,60,Sciatic nerve.l,Femur.l,15.731,15.731,0,0
+髖與臀,右,1530,61,Sciatic nerve.r,Femur.r,15.731,15.731,0,0
+髖與臀,左,1537,68,Sciatic nerve.l,Hip bone.l,0.533,0.533,0,0
+髖與臀,右,1530,69,Sciatic nerve.r,Hip bone.r,0.533,0.533,0,0
+髖與臀,左,1006,264,Piriformis muscle.l,Sacrum,0.0,0.0,1,1
+髖與臀,右,1007,264,Piriformis muscle.r,Sacrum,0.0,0.0,1,1
+大腿與膝,左,1537,1538,Sciatic nerve.l,Tibial nerve.l,0.0,0.0,1,1
+大腿與膝,右,1530,1531,Sciatic nerve.r,Tibial nerve.r,0.0,0.0,1,1
+大腿與膝,左,1537,1543,Sciatic nerve.l,Common fibular nerve.l,1.233,1.233,0,0
+大腿與膝,右,1530,1536,Sciatic nerve.r,Common fibular nerve.r,1.233,1.233,0,0
+大腿與膝,左,1538,2298,Tibial nerve.l,Popliteal artery.l,0.617,0.617,0,0
+大腿與膝,右,1531,2291,Tibial nerve.r,Popliteal artery.r,0.617,0.617,0,0
+大腿與膝,左,2298,2476,Popliteal artery.l,Popliteal vein.l,0.0,0.0,1,1
+大腿與膝,右,2291,2474,Popliteal artery.r,Popliteal vein.r,0.0,0.0,1,1
+大腿與膝,左,2298,2289,Popliteal artery.l,Posterior tibial artery.l,0.0,0.0,1,1
+大腿與膝,右,2291,2287,Popliteal artery.r,Posterior tibial artery.r,0.0,0.0,1,1
+小腿,左,1543,62,Common fibular nerve.l,Fibula.l,1.774,1.774,0,0
+小腿,右,1536,63,Common fibular nerve.r,Fibula.r,1.774,1.774,0,0
+小腿,左,1543,1521,Common fibular nerve.l,Superficial fibular nerve.l,0.0,0.0,1,1
+小腿,右,1536,1517,Common fibular nerve.r,Superficial fibular nerve.r,0.0,0.0,1,1
+小腿,左,1543,1529,Common fibular nerve.l,Deep fibular nerve.l,0.0,0.0,1,1
+小腿,右,1536,1526,Common fibular nerve.r,Deep fibular nerve.r,0.0,0.0,1,1
+小腿,左,1538,1080,Tibial nerve.l,Soleus muscle.l,0.0,0.0,1,1
+小腿,右,1531,1081,Tibial nerve.r,Soleus muscle.r,0.0,0.0,1,1
+小腿,左,1529,2266,Deep fibular nerve.l,Anterior tibial artery.l,4.049,4.049,0,0
+小腿,右,1526,2265,Deep fibular nerve.r,Anterior tibial artery.r,4.049,4.049,0,0
+踝與足,左,1538,58,Tibial nerve.l,Talus.l,0.0,0.0,1,1
+踝與足,右,1531,59,Tibial nerve.r,Talus.r,0.0,0.0,1,1
+踝與足,左,1538,1299,Tibial nerve.l,Flexor retinaculum of ankle.l,6.775,6.775,0,0
+踝與足,右,1531,1300,Tibial nerve.r,Flexor retinaculum of ankle.r,6.775,6.775,0,0
+踝與足,左,1538,2289,Tibial nerve.l,Posterior tibial artery.l,0.0,0.0,1,1
+踝與足,右,1531,2287,Tibial nerve.r,Posterior tibial artery.r,0.0,0.0,1,1
+踝與足,左,1538,1541,Tibial nerve.l,Lateral plantar nerve.l,0.0,0.0,1,1
+踝與足,右,1531,1534,Tibial nerve.r,Lateral plantar nerve.r,0.0,0.0,1,1
+踝與足,左,1538,1542,Tibial nerve.l,Medial plantar nerve.l,0.0,0.0,1,1
+踝與足,右,1531,1535,Tibial nerve.r,Medial plantar nerve.r,0.0,0.0,1,1
+踝與足,左,1070,1299,Tibialis posterior muscle.l,Flexor retinaculum of ankle.l,0.247,0.247,0,0
+踝與足,右,1071,1300,Tibialis posterior muscle.r,Flexor retinaculum of ankle.r,0.247,0.247,0,0

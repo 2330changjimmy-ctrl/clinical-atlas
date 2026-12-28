@@ -1,0 +1,365 @@
+﻿側別,類別,結構一,結構二,原版最短距離 mm,試版最短距離 mm,試版表面相交
+左,根幹接續,根片段 1,Superior trunk of brachial plexus.l,0.0,0.0,1
+左,主段通道,根片段 1,Scalenus anterior muscle.l,4.1872,0.5978,0
+左,主段通道,根片段 1,Scalenus medius muscle.l,0.0,0.1847,0
+左,主段通道,根片段 1,Scalenus posterior muscle.l,1.3276,2.7572,0
+左,主段通道,根片段 1,First rib.l,18.2515,23.9108,0
+左,主段通道,根片段 1,Clavicle.l,47.9659,46.3413,0
+左,主段通道,根片段 1,Left subclavian artery,27.9603,23.9223,0
+左,主段通道,根片段 1,Left subclavian vein,40.5995,34.6164,0
+左,主段通道,根片段 1,Vertebral artery.l,0.0,0.0,1
+左,根幹接續,根片段 2,Superior trunk of brachial plexus.l,0.0,0.0,1
+左,主段通道,根片段 2,Scalenus anterior muscle.l,5.7771,0.7729,0
+左,主段通道,根片段 2,Scalenus medius muscle.l,0.0,0.825,0
+左,主段通道,根片段 2,Scalenus posterior muscle.l,0.0,4.843,0
+左,主段通道,根片段 2,First rib.l,17.9985,23.2206,0
+左,主段通道,根片段 2,Clavicle.l,47.8463,46.0718,0
+左,主段通道,根片段 2,Left subclavian artery,27.7256,23.6498,0
+左,主段通道,根片段 2,Left subclavian vein,40.4495,34.3719,0
+左,主段通道,根片段 2,Vertebral artery.l,0.0,0.0,1
+左,根幹接續,根片段 3,Middle trunk of brachial plexus.l,0.0,0.0,1
+左,主段通道,根片段 3,Scalenus anterior muscle.l,10.9938,0.5286,0
+左,主段通道,根片段 3,Scalenus medius muscle.l,0.0,1.3155,0
+左,主段通道,根片段 3,Scalenus posterior muscle.l,0.0,6.2341,0
+左,主段通道,根片段 3,First rib.l,2.5886,11.9473,0
+左,主段通道,根片段 3,Clavicle.l,46.1111,38.9327,0
+左,主段通道,根片段 3,Left subclavian artery,27.5087,12.2091,0
+左,主段通道,根片段 3,Left subclavian vein,40.1592,24.3309,0
+左,主段通道,根片段 3,Vertebral artery.l,2.9849,1.8321,0
+左,根幹接續,根片段 4,Inferior trunk of brachial plexus.l,0.0,0.0,1
+左,主段通道,根片段 4,Scalenus anterior muscle.l,18.0253,1.1586,0
+左,主段通道,根片段 4,Scalenus medius muscle.l,1.6234,1.9656,0
+左,主段通道,根片段 4,Scalenus posterior muscle.l,7.6426,10.4341,0
+左,主段通道,根片段 4,First rib.l,0.0,3.0004,0
+左,主段通道,根片段 4,Clavicle.l,36.4353,32.7872,0
+左,主段通道,根片段 4,Left subclavian artery,13.8288,6.4846,0
+左,主段通道,根片段 4,Left subclavian vein,26.8077,18.9534,0
+左,主段通道,根片段 4,Vertebral artery.l,10.2971,1.7639,0
+左,根幹接續,根片段 5,Inferior trunk of brachial plexus.l,0.0,0.0,1
+左,主段通道,根片段 5,Scalenus anterior muscle.l,18.5181,1.6483,0
+左,主段通道,根片段 5,Scalenus medius muscle.l,3.2308,1.0749,0
+左,主段通道,根片段 5,Scalenus posterior muscle.l,5.4835,15.8162,0
+左,主段通道,根片段 5,First rib.l,0.0,2.0229,0
+左,主段通道,根片段 5,Clavicle.l,35.8738,32.2545,0
+左,主段通道,根片段 5,Left subclavian artery,13.7182,5.4761,0
+左,主段通道,根片段 5,Left subclavian vein,26.7306,17.4866,0
+左,主段通道,根片段 5,Vertebral artery.l,15.8113,1.9386,0
+左,未辨明片段,根片段 6,Scalenus anterior muscle.l,4.7588,4.7588,0
+左,未辨明片段,根片段 6,Scalenus medius muscle.l,0.0,0.0,1
+左,未辨明片段,根片段 6,Scalenus posterior muscle.l,17.2161,17.2161,0
+左,未辨明片段,根片段 6,First rib.l,50.7927,50.7927,0
+左,未辨明片段,根片段 6,Clavicle.l,85.6527,85.6527,0
+左,未辨明片段,根片段 6,Left subclavian artery,65.5692,63.8131,0
+左,未辨明片段,根片段 6,Left subclavian vein,76.6613,74.9385,0
+左,未辨明片段,根片段 6,Vertebral artery.l,0.1251,0.1251,0
+左,未辨明片段,根片段 7,Scalenus anterior muscle.l,2.671,2.671,0
+左,未辨明片段,根片段 7,Scalenus medius muscle.l,0.0,0.0,1
+左,未辨明片段,根片段 7,Scalenus posterior muscle.l,2.67,2.6699,0
+左,未辨明片段,根片段 7,First rib.l,36.2001,36.2001,0
+左,未辨明片段,根片段 7,Clavicle.l,76.028,76.028,0
+左,未辨明片段,根片段 7,Left subclavian artery,53.9457,52.1823,0
+左,未辨明片段,根片段 7,Left subclavian vein,65.468,64.5762,0
+左,未辨明片段,根片段 7,Vertebral artery.l,6.7335,6.7335,0
+左,幹分支接續,Superior trunk of brachial plexus.l,Anterior division of superior trunk of brachial plexus.l,0.0,0.0,1
+左,幹分支接續,Superior trunk of brachial plexus.l,Posterior division of superior trunk of brachial plexus.l,0.432,0.0,1
+左,幹分支接續,Middle trunk of brachial plexus.l,Anterior division of middle trunk of brachial plexus.l,0.0,0.0,1
+左,幹分支接續,Middle trunk of brachial plexus.l,Posterior division of middle trunk of brachial plexus.l,0.0,0.0,1
+左,幹分支接續,Inferior trunk of brachial plexus.l,Anterior division of inferior trunk of brachial plexus.l,0.0,0.0,1
+左,幹分支接續,Inferior trunk of brachial plexus.l,Posterior division of inferior trunk of brachial plexus.l,0.0,0.0,1
+左,血管接續,Left subclavian artery,Axillary artery.l,0.0,0.0,1
+左,血管接續,Left subclavian vein,Axillary vein.l,0.0,0.0,1
+左,周圍組織,Superior trunk of brachial plexus.l,Scalenus anterior muscle.l,19.1321,13.8215,0
+左,周圍組織,Superior trunk of brachial plexus.l,Scalenus medius muscle.l,7.6495,9.6773,0
+左,周圍組織,Superior trunk of brachial plexus.l,Scalenus posterior muscle.l,5.585,12.5547,0
+左,周圍組織,Superior trunk of brachial plexus.l,First rib.l,11.1279,11.8333,0
+左,周圍組織,Superior trunk of brachial plexus.l,Clavicle.l,8.7097,8.7097,0
+左,周圍組織,Superior trunk of brachial plexus.l,Subclavius muscle.l,17.9893,17.9893,0
+左,周圍組織,Superior trunk of brachial plexus.l,Second rib.l,4.6463,4.6463,0
+左,周圍組織,Middle trunk of brachial plexus.l,Scalenus anterior muscle.l,28.5282,10.1408,0
+左,周圍組織,Middle trunk of brachial plexus.l,Scalenus medius muscle.l,13.3986,5.0926,0
+左,周圍組織,Middle trunk of brachial plexus.l,Scalenus posterior muscle.l,0.0,13.7399,0
+左,周圍組織,Middle trunk of brachial plexus.l,First rib.l,3.6889,6.584,0
+左,周圍組織,Middle trunk of brachial plexus.l,Clavicle.l,10.5886,10.5886,0
+左,周圍組織,Middle trunk of brachial plexus.l,Subclavius muscle.l,17.7676,17.7676,0
+左,周圍組織,Middle trunk of brachial plexus.l,Second rib.l,3.2784,3.3045,0
+左,周圍組織,Inferior trunk of brachial plexus.l,Scalenus anterior muscle.l,18.6037,10.6047,0
+左,周圍組織,Inferior trunk of brachial plexus.l,Scalenus medius muscle.l,4.3766,6.5404,0
+左,周圍組織,Inferior trunk of brachial plexus.l,Scalenus posterior muscle.l,9.9347,19.4031,0
+左,周圍組織,Inferior trunk of brachial plexus.l,First rib.l,3.2824,5.5118,0
+左,周圍組織,Inferior trunk of brachial plexus.l,Clavicle.l,6.9136,6.9136,0
+左,周圍組織,Inferior trunk of brachial plexus.l,Subclavius muscle.l,12.3357,12.3357,0
+左,周圍組織,Inferior trunk of brachial plexus.l,Second rib.l,4.5627,4.5627,0
+左,周圍組織,Anterior division of superior trunk of brachial plexus.l,Scalenus anterior muscle.l,43.7537,43.7537,0
+左,周圍組織,Anterior division of superior trunk of brachial plexus.l,Scalenus medius muscle.l,38.6455,38.6455,0
+左,周圍組織,Anterior division of superior trunk of brachial plexus.l,Scalenus posterior muscle.l,18.8211,18.8211,0
+左,周圍組織,Anterior division of superior trunk of brachial plexus.l,First rib.l,26.9391,26.9391,0
+左,周圍組織,Anterior division of superior trunk of brachial plexus.l,Clavicle.l,1.6471,1.6471,0
+左,周圍組織,Anterior division of superior trunk of brachial plexus.l,Subclavius muscle.l,10.9063,10.9063,0
+左,周圍組織,Anterior division of superior trunk of brachial plexus.l,Second rib.l,4.6799,4.6799,0
+左,周圍組織,Posterior division of superior trunk of brachial plexus.l,Scalenus anterior muscle.l,44.2132,43.8725,0
+左,周圍組織,Posterior division of superior trunk of brachial plexus.l,Scalenus medius muscle.l,38.9434,38.738,0
+左,周圍組織,Posterior division of superior trunk of brachial plexus.l,Scalenus posterior muscle.l,19.104,19.3864,0
+左,周圍組織,Posterior division of superior trunk of brachial plexus.l,First rib.l,27.34,26.9683,0
+左,周圍組織,Posterior division of superior trunk of brachial plexus.l,Clavicle.l,4.1999,4.1998,0
+左,周圍組織,Posterior division of superior trunk of brachial plexus.l,Subclavius muscle.l,14.0554,14.0554,0
+左,周圍組織,Posterior division of superior trunk of brachial plexus.l,Second rib.l,4.9467,4.9507,0
+左,周圍組織,Anterior division of middle trunk of brachial plexus.l,Scalenus anterior muscle.l,38.5444,38.5445,0
+左,周圍組織,Anterior division of middle trunk of brachial plexus.l,Scalenus medius muscle.l,33.73,33.73,0
+左,周圍組織,Anterior division of middle trunk of brachial plexus.l,Scalenus posterior muscle.l,17.4112,17.4112,0
+左,周圍組織,Anterior division of middle trunk of brachial plexus.l,First rib.l,21.507,21.5071,0
+左,周圍組織,Anterior division of middle trunk of brachial plexus.l,Clavicle.l,0.0,2.1714,0
+左,周圍組織,Anterior division of middle trunk of brachial plexus.l,Subclavius muscle.l,4.2937,6.2017,0
+左,周圍組織,Anterior division of middle trunk of brachial plexus.l,Second rib.l,3.2956,3.2955,0
+左,周圍組織,Posterior division of middle trunk of brachial plexus.l,Scalenus anterior muscle.l,38.5422,38.5422,0
+左,周圍組織,Posterior division of middle trunk of brachial plexus.l,Scalenus medius muscle.l,33.7485,33.7485,0
+左,周圍組織,Posterior division of middle trunk of brachial plexus.l,Scalenus posterior muscle.l,17.4313,17.4313,0
+左,周圍組織,Posterior division of middle trunk of brachial plexus.l,First rib.l,21.5431,21.5431,0
+左,周圍組織,Posterior division of middle trunk of brachial plexus.l,Clavicle.l,3.5253,3.5253,0
+左,周圍組織,Posterior division of middle trunk of brachial plexus.l,Subclavius muscle.l,11.3061,11.3061,0
+左,周圍組織,Posterior division of middle trunk of brachial plexus.l,Second rib.l,3.2297,3.2297,0
+左,周圍組織,Anterior division of inferior trunk of brachial plexus.l,Scalenus anterior muscle.l,33.4818,33.4818,0
+左,周圍組織,Anterior division of inferior trunk of brachial plexus.l,Scalenus medius muscle.l,31.2487,31.2487,0
+左,周圍組織,Anterior division of inferior trunk of brachial plexus.l,Scalenus posterior muscle.l,21.8676,21.8676,0
+左,周圍組織,Anterior division of inferior trunk of brachial plexus.l,First rib.l,17.1674,17.1674,0
+左,周圍組織,Anterior division of inferior trunk of brachial plexus.l,Clavicle.l,2.712,2.712,0
+左,周圍組織,Anterior division of inferior trunk of brachial plexus.l,Subclavius muscle.l,3.8234,3.8234,0
+左,周圍組織,Anterior division of inferior trunk of brachial plexus.l,Second rib.l,1.3098,1.3098,0
+左,周圍組織,Posterior division of inferior trunk of brachial plexus.l,Scalenus anterior muscle.l,33.7875,33.7874,0
+左,周圍組織,Posterior division of inferior trunk of brachial plexus.l,Scalenus medius muscle.l,31.6825,31.6825,0
+左,周圍組織,Posterior division of inferior trunk of brachial plexus.l,Scalenus posterior muscle.l,21.6541,21.6541,0
+左,周圍組織,Posterior division of inferior trunk of brachial plexus.l,First rib.l,17.4854,17.4854,0
+左,周圍組織,Posterior division of inferior trunk of brachial plexus.l,Clavicle.l,0.0,2.06,0
+左,周圍組織,Posterior division of inferior trunk of brachial plexus.l,Subclavius muscle.l,2.5939,3.6833,0
+左,周圍組織,Posterior division of inferior trunk of brachial plexus.l,Second rib.l,4.0377,2.1436,0
+左,周圍組織,Left subclavian artery,Scalenus anterior muscle.l,0.0,0.0252,0
+左,周圍組織,Left subclavian artery,Scalenus medius muscle.l,0.7404,0.4511,0
+左,周圍組織,Left subclavian artery,Scalenus posterior muscle.l,25.881,25.4733,0
+左,周圍組織,Left subclavian artery,First rib.l,0.0,2.0128,0
+左,周圍組織,Left subclavian artery,Clavicle.l,2.4799,2.5718,0
+左,周圍組織,Left subclavian artery,Subclavius muscle.l,7.5657,7.4186,0
+左,周圍組織,Left subclavian artery,Second rib.l,6.948,6.8531,0
+左,周圍組織,Left subclavian vein,Scalenus anterior muscle.l,0.0682,2.809,0
+左,周圍組織,Left subclavian vein,Scalenus medius muscle.l,9.5161,11.8519,0
+左,周圍組織,Left subclavian vein,Scalenus posterior muscle.l,37.3882,38.3408,0
+左,周圍組織,Left subclavian vein,First rib.l,0.0,0.7803,0
+左,周圍組織,Left subclavian vein,Clavicle.l,0.0,1.045,0
+左,周圍組織,Left subclavian vein,Subclavius muscle.l,0.0,0.0,1
+左,周圍組織,Left subclavian vein,Second rib.l,0.6621,0.5329,0
+左,周圍組織,Axillary artery.l,Scalenus anterior muscle.l,24.9935,25.0296,0
+左,周圍組織,Axillary artery.l,Scalenus medius muscle.l,26.448,26.5028,0
+左,周圍組織,Axillary artery.l,Scalenus posterior muscle.l,31.1146,31.128,0
+左,周圍組織,Axillary artery.l,First rib.l,8.9118,8.9584,0
+左,周圍組織,Axillary artery.l,Clavicle.l,0.0,0.4231,0
+左,周圍組織,Axillary artery.l,Subclavius muscle.l,0.0,0.0,1
+左,周圍組織,Axillary artery.l,Second rib.l,0.3814,0.3966,0
+左,周圍組織,Axillary vein.l,Scalenus anterior muscle.l,40.1386,40.1664,0
+左,周圍組織,Axillary vein.l,Scalenus medius muscle.l,43.2673,43.7248,0
+左,周圍組織,Axillary vein.l,Scalenus posterior muscle.l,45.3436,47.4416,0
+左,周圍組織,Axillary vein.l,First rib.l,23.3773,23.2476,0
+左,周圍組織,Axillary vein.l,Clavicle.l,4.1391,4.1153,0
+左,周圍組織,Axillary vein.l,Subclavius muscle.l,3.6639,4.5333,0
+左,周圍組織,Axillary vein.l,Second rib.l,0.8579,1.8838,0
+左,動靜脈,Left subclavian artery,Left subclavian vein,3.4952,4.5381,0
+左,動靜脈,Left subclavian artery,Axillary vein.l,16.5964,17.0083,0
+左,動靜脈,Axillary artery.l,Left subclavian vein,2.4775,3.9447,0
+左,動靜脈,Axillary artery.l,Axillary vein.l,0.0,0.1221,0
+左,肌肉骨面,Scalenus anterior muscle.l,First rib.l,0.0,0.0,1
+左,肌肉骨面,Scalenus anterior muscle.l,Vertebra C3,10.6918,10.6918,0
+左,肌肉骨面,Scalenus anterior muscle.l,Vertebra C4,0.0,0.0,1
+左,肌肉骨面,Scalenus anterior muscle.l,Vertebra C5,0.0,0.0,1
+左,肌肉骨面,Scalenus anterior muscle.l,Vertebra C6,0.2258,0.2258,0
+左,肌肉骨面,Scalenus anterior muscle.l,Vertebra C7,12.3381,12.3381,0
+左,肌肉骨面,Scalenus medius muscle.l,First rib.l,0.0,0.0,1
+左,肌肉骨面,Scalenus medius muscle.l,Vertebra C3,0.0,0.0,1
+左,肌肉骨面,Scalenus medius muscle.l,Vertebra C4,0.0,0.0,1
+左,肌肉骨面,Scalenus medius muscle.l,Vertebra C5,0.0,0.0,1
+左,肌肉骨面,Scalenus medius muscle.l,Vertebra C6,0.0,0.0,1
+左,肌肉骨面,Scalenus medius muscle.l,Vertebra C7,0.0,0.0,1
+左,肌肉骨面,Scalenus posterior muscle.l,First rib.l,1.0946,1.0946,0
+左,肌肉骨面,Scalenus posterior muscle.l,Vertebra C3,25.8688,25.8688,0
+左,肌肉骨面,Scalenus posterior muscle.l,Vertebra C4,12.1631,12.1631,0
+左,肌肉骨面,Scalenus posterior muscle.l,Vertebra C5,0.0,0.0,1
+左,肌肉骨面,Scalenus posterior muscle.l,Vertebra C6,0.0,0.0,1
+左,肌肉骨面,Scalenus posterior muscle.l,Vertebra C7,0.0,0.0,1
+右,根幹接續,根片段 1,Superior trunk of brachial plexus.r,0.0,0.0,1
+右,主段通道,根片段 1,Scalenus anterior muscle.r,4.1872,0.5978,0
+右,主段通道,根片段 1,Scalenus medius muscle.r,0.0,0.1847,0
+右,主段通道,根片段 1,Scalenus posterior muscle.r,1.3276,2.7572,0
+右,主段通道,根片段 1,First rib.r,18.2653,23.9287,0
+右,主段通道,根片段 1,Clavicle.r,47.9659,46.3413,0
+右,主段通道,根片段 1,Right subclavian artery,31.2904,27.4565,0
+右,主段通道,根片段 1,Right subclavian vein,41.1777,35.3571,0
+右,主段通道,根片段 1,Vertebral artery.r,0.0,0.0,1
+右,根幹接續,根片段 2,Superior trunk of brachial plexus.r,0.0,0.0,1
+右,主段通道,根片段 2,Scalenus anterior muscle.r,5.7771,0.7729,0
+右,主段通道,根片段 2,Scalenus medius muscle.r,0.0,0.825,0
+右,主段通道,根片段 2,Scalenus posterior muscle.r,0.0,4.843,0
+右,主段通道,根片段 2,First rib.r,17.9985,23.2206,0
+右,主段通道,根片段 2,Clavicle.r,47.8463,46.0718,0
+右,主段通道,根片段 2,Right subclavian artery,31.0538,27.2007,0
+右,主段通道,根片段 2,Right subclavian vein,41.0134,35.0963,0
+右,主段通道,根片段 2,Vertebral artery.r,0.0,0.0,1
+右,根幹接續,根片段 3,Middle trunk of brachial plexus.r,0.0,0.0,1
+右,主段通道,根片段 3,Scalenus anterior muscle.r,10.9938,0.5286,0
+右,主段通道,根片段 3,Scalenus medius muscle.r,0.0,1.3155,0
+右,主段通道,根片段 3,Scalenus posterior muscle.r,0.0,6.2341,0
+右,主段通道,根片段 3,First rib.r,2.5886,11.9473,0
+右,主段通道,根片段 3,Clavicle.r,46.1111,38.9327,0
+右,主段通道,根片段 3,Right subclavian artery,28.835,15.7733,0
+右,主段通道,根片段 3,Right subclavian vein,40.65,25.2205,0
+右,主段通道,根片段 3,Vertebral artery.r,2.9849,1.8321,0
+右,根幹接續,根片段 4,Inferior trunk of brachial plexus.r,0.0,0.0,1
+右,主段通道,根片段 4,Scalenus anterior muscle.r,18.0253,1.1586,0
+右,主段通道,根片段 4,Scalenus medius muscle.r,1.6249,1.9656,0
+右,主段通道,根片段 4,Scalenus posterior muscle.r,7.6426,10.4341,0
+右,主段通道,根片段 4,First rib.r,0.0,3.0004,0
+右,主段通道,根片段 4,Clavicle.r,36.4353,32.7872,0
+右,主段通道,根片段 4,Right subclavian artery,16.0168,10.0858,0
+右,主段通道,根片段 4,Right subclavian vein,27.0949,19.4572,0
+右,主段通道,根片段 4,Vertebral artery.r,10.2971,1.7639,0
+右,根幹接續,根片段 5,Inferior trunk of brachial plexus.r,0.0,0.0,1
+右,主段通道,根片段 5,Scalenus anterior muscle.r,18.5181,1.6483,0
+右,主段通道,根片段 5,Scalenus medius muscle.r,3.2308,1.0749,0
+右,主段通道,根片段 5,Scalenus posterior muscle.r,5.4835,15.8162,0
+右,主段通道,根片段 5,First rib.r,0.0,2.0408,0
+右,主段通道,根片段 5,Clavicle.r,35.8738,32.2545,0
+右,主段通道,根片段 5,Right subclavian artery,15.9307,8.9972,0
+右,主段通道,根片段 5,Right subclavian vein,26.9816,18.7803,0
+右,主段通道,根片段 5,Vertebral artery.r,15.8113,1.9386,0
+右,未辨明片段,根片段 6,Scalenus anterior muscle.r,4.7588,4.7588,0
+右,未辨明片段,根片段 6,Scalenus medius muscle.r,0.0,0.0,1
+右,未辨明片段,根片段 6,Scalenus posterior muscle.r,17.2161,17.2161,0
+右,未辨明片段,根片段 6,First rib.r,50.7927,50.7927,0
+右,未辨明片段,根片段 6,Clavicle.r,85.6527,85.6527,0
+右,未辨明片段,根片段 6,Right subclavian artery,68.6711,67.0472,0
+右,未辨明片段,根片段 6,Right subclavian vein,78.7602,76.2321,0
+右,未辨明片段,根片段 6,Vertebral artery.r,0.1251,0.1251,0
+右,未辨明片段,根片段 7,Scalenus anterior muscle.r,2.671,2.671,0
+右,未辨明片段,根片段 7,Scalenus medius muscle.r,0.0,0.0,1
+右,未辨明片段,根片段 7,Scalenus posterior muscle.r,2.67,2.6699,0
+右,未辨明片段,根片段 7,First rib.r,36.2001,36.2001,0
+右,未辨明片段,根片段 7,Clavicle.r,76.028,76.028,0
+右,未辨明片段,根片段 7,Right subclavian artery,56.3001,55.0978,0
+右,未辨明片段,根片段 7,Right subclavian vein,67.8536,66.0241,0
+右,未辨明片段,根片段 7,Vertebral artery.r,6.7335,6.7335,0
+右,幹分支接續,Superior trunk of brachial plexus.r,Anterior division of superior trunk of brachial plexus.r,0.0,0.0,1
+右,幹分支接續,Superior trunk of brachial plexus.r,Posterior division of superior trunk of brachial plexus.r,0.432,0.0,1
+右,幹分支接續,Middle trunk of brachial plexus.r,Anterior division of middle trunk of brachial plexus.r,0.0,0.0,1
+右,幹分支接續,Middle trunk of brachial plexus.r,Posterior division of middle trunk of brachial plexus.r,0.0,0.0,1
+右,幹分支接續,Inferior trunk of brachial plexus.r,Anterior division of inferior trunk of brachial plexus.r,0.0,0.0,1
+右,幹分支接續,Inferior trunk of brachial plexus.r,Posterior division of inferior trunk of brachial plexus.r,0.0,0.0,1
+右,血管接續,Right subclavian artery,Axillary artery.r,0.0,0.0,1
+右,血管接續,Right subclavian vein,Axillary vein.r,0.0,0.0,1
+右,周圍組織,Superior trunk of brachial plexus.r,Scalenus anterior muscle.r,19.1321,13.8215,0
+右,周圍組織,Superior trunk of brachial plexus.r,Scalenus medius muscle.r,7.6495,9.6773,0
+右,周圍組織,Superior trunk of brachial plexus.r,Scalenus posterior muscle.r,5.585,12.5547,0
+右,周圍組織,Superior trunk of brachial plexus.r,First rib.r,11.1279,11.8333,0
+右,周圍組織,Superior trunk of brachial plexus.r,Clavicle.r,8.7097,8.7097,0
+右,周圍組織,Superior trunk of brachial plexus.r,Subclavius muscle.r,17.9893,17.9893,0
+右,周圍組織,Superior trunk of brachial plexus.r,Second rib.r,4.6463,4.6463,0
+右,周圍組織,Middle trunk of brachial plexus.r,Scalenus anterior muscle.r,28.5282,10.1408,0
+右,周圍組織,Middle trunk of brachial plexus.r,Scalenus medius muscle.r,13.401,5.0926,0
+右,周圍組織,Middle trunk of brachial plexus.r,Scalenus posterior muscle.r,0.0,13.7399,0
+右,周圍組織,Middle trunk of brachial plexus.r,First rib.r,3.6889,6.584,0
+右,周圍組織,Middle trunk of brachial plexus.r,Clavicle.r,10.5886,10.5886,0
+右,周圍組織,Middle trunk of brachial plexus.r,Subclavius muscle.r,17.7676,17.7676,0
+右,周圍組織,Middle trunk of brachial plexus.r,Second rib.r,3.2784,3.3045,0
+右,周圍組織,Inferior trunk of brachial plexus.r,Scalenus anterior muscle.r,18.6037,10.6047,0
+右,周圍組織,Inferior trunk of brachial plexus.r,Scalenus medius muscle.r,4.3766,6.5404,0
+右,周圍組織,Inferior trunk of brachial plexus.r,Scalenus posterior muscle.r,9.9347,19.4031,0
+右,周圍組織,Inferior trunk of brachial plexus.r,First rib.r,3.2824,5.5118,0
+右,周圍組織,Inferior trunk of brachial plexus.r,Clavicle.r,6.9136,6.9136,0
+右,周圍組織,Inferior trunk of brachial plexus.r,Subclavius muscle.r,12.3357,12.3357,0
+右,周圍組織,Inferior trunk of brachial plexus.r,Second rib.r,4.5627,4.5627,0
+右,周圍組織,Anterior division of superior trunk of brachial plexus.r,Scalenus anterior muscle.r,43.7537,43.7537,0
+右,周圍組織,Anterior division of superior trunk of brachial plexus.r,Scalenus medius muscle.r,38.6455,38.6455,0
+右,周圍組織,Anterior division of superior trunk of brachial plexus.r,Scalenus posterior muscle.r,18.8211,18.8211,0
+右,周圍組織,Anterior division of superior trunk of brachial plexus.r,First rib.r,26.9391,26.9391,0
+右,周圍組織,Anterior division of superior trunk of brachial plexus.r,Clavicle.r,1.6471,1.6471,0
+右,周圍組織,Anterior division of superior trunk of brachial plexus.r,Subclavius muscle.r,10.9063,10.9063,0
+右,周圍組織,Anterior division of superior trunk of brachial plexus.r,Second rib.r,4.6799,4.6799,0
+右,周圍組織,Posterior division of superior trunk of brachial plexus.r,Scalenus anterior muscle.r,44.2132,43.8725,0
+右,周圍組織,Posterior division of superior trunk of brachial plexus.r,Scalenus medius muscle.r,38.9434,38.738,0
+右,周圍組織,Posterior division of superior trunk of brachial plexus.r,Scalenus posterior muscle.r,19.104,19.3864,0
+右,周圍組織,Posterior division of superior trunk of brachial plexus.r,First rib.r,27.34,26.9683,0
+右,周圍組織,Posterior division of superior trunk of brachial plexus.r,Clavicle.r,4.1999,4.1998,0
+右,周圍組織,Posterior division of superior trunk of brachial plexus.r,Subclavius muscle.r,14.0554,14.0554,0
+右,周圍組織,Posterior division of superior trunk of brachial plexus.r,Second rib.r,4.9467,4.9507,0
+右,周圍組織,Anterior division of middle trunk of brachial plexus.r,Scalenus anterior muscle.r,38.5444,38.5445,0
+右,周圍組織,Anterior division of middle trunk of brachial plexus.r,Scalenus medius muscle.r,33.73,33.73,0
+右,周圍組織,Anterior division of middle trunk of brachial plexus.r,Scalenus posterior muscle.r,17.4112,17.4112,0
+右,周圍組織,Anterior division of middle trunk of brachial plexus.r,First rib.r,21.507,21.5071,0
+右,周圍組織,Anterior division of middle trunk of brachial plexus.r,Clavicle.r,0.0,2.1714,0
+右,周圍組織,Anterior division of middle trunk of brachial plexus.r,Subclavius muscle.r,4.2937,6.2017,0
+右,周圍組織,Anterior division of middle trunk of brachial plexus.r,Second rib.r,3.2956,3.2955,0
+右,周圍組織,Posterior division of middle trunk of brachial plexus.r,Scalenus anterior muscle.r,38.5422,38.5422,0
+右,周圍組織,Posterior division of middle trunk of brachial plexus.r,Scalenus medius muscle.r,33.7485,33.7485,0
+右,周圍組織,Posterior division of middle trunk of brachial plexus.r,Scalenus posterior muscle.r,17.4313,17.4313,0
+右,周圍組織,Posterior division of middle trunk of brachial plexus.r,First rib.r,21.5431,21.5431,0
+右,周圍組織,Posterior division of middle trunk of brachial plexus.r,Clavicle.r,3.5253,3.5253,0
+右,周圍組織,Posterior division of middle trunk of brachial plexus.r,Subclavius muscle.r,11.3061,11.3061,0
+右,周圍組織,Posterior division of middle trunk of brachial plexus.r,Second rib.r,3.2297,3.2297,0
+右,周圍組織,Anterior division of inferior trunk of brachial plexus.r,Scalenus anterior muscle.r,33.4818,33.4818,0
+右,周圍組織,Anterior division of inferior trunk of brachial plexus.r,Scalenus medius muscle.r,31.2487,31.2487,0
+右,周圍組織,Anterior division of inferior trunk of brachial plexus.r,Scalenus posterior muscle.r,21.8676,21.8676,0
+右,周圍組織,Anterior division of inferior trunk of brachial plexus.r,First rib.r,17.1674,17.1674,0
+右,周圍組織,Anterior division of inferior trunk of brachial plexus.r,Clavicle.r,2.712,2.712,0
+右,周圍組織,Anterior division of inferior trunk of brachial plexus.r,Subclavius muscle.r,3.8234,3.8234,0
+右,周圍組織,Anterior division of inferior trunk of brachial plexus.r,Second rib.r,1.3098,1.3098,0
+右,周圍組織,Posterior division of inferior trunk of brachial plexus.r,Scalenus anterior muscle.r,33.7875,33.7874,0
+右,周圍組織,Posterior division of inferior trunk of brachial plexus.r,Scalenus medius muscle.r,31.6825,31.6825,0
+右,周圍組織,Posterior division of inferior trunk of brachial plexus.r,Scalenus posterior muscle.r,21.6541,21.6541,0
+右,周圍組織,Posterior division of inferior trunk of brachial plexus.r,First rib.r,17.4854,17.4854,0
+右,周圍組織,Posterior division of inferior trunk of brachial plexus.r,Clavicle.r,0.0,2.06,0
+右,周圍組織,Posterior division of inferior trunk of brachial plexus.r,Subclavius muscle.r,2.5939,3.6833,0
+右,周圍組織,Posterior division of inferior trunk of brachial plexus.r,Second rib.r,4.0377,2.1436,0
+右,周圍組織,Right subclavian artery,Scalenus anterior muscle.r,1.7916,0.57,0
+右,周圍組織,Right subclavian artery,Scalenus medius muscle.r,0.0,0.5689,0
+右,周圍組織,Right subclavian artery,Scalenus posterior muscle.r,27.2885,26.5127,0
+右,周圍組織,Right subclavian artery,First rib.r,0.0,0.8416,0
+右,周圍組織,Right subclavian artery,Clavicle.r,2.3977,2.4864,0
+右,周圍組織,Right subclavian artery,Subclavius muscle.r,7.4779,7.3484,0
+右,周圍組織,Right subclavian artery,Second rib.r,6.9595,6.8696,0
+右,周圍組織,Right subclavian vein,Scalenus anterior muscle.r,0.6803,3.5511,0
+右,周圍組織,Right subclavian vein,Scalenus medius muscle.r,10.1794,11.9114,0
+右,周圍組織,Right subclavian vein,Scalenus posterior muscle.r,36.24,36.9849,0
+右,周圍組織,Right subclavian vein,First rib.r,0.0,0.5848,0
+右,周圍組織,Right subclavian vein,Clavicle.r,0.0,1.1385,0
+右,周圍組織,Right subclavian vein,Subclavius muscle.r,0.0,0.0,1
+右,周圍組織,Right subclavian vein,Second rib.r,0.8524,1.1151,0
+右,周圍組織,Axillary artery.r,Scalenus anterior muscle.r,24.9935,25.0296,0
+右,周圍組織,Axillary artery.r,Scalenus medius muscle.r,26.448,26.5028,0
+右,周圍組織,Axillary artery.r,Scalenus posterior muscle.r,31.1146,31.128,0
+右,周圍組織,Axillary artery.r,First rib.r,8.9118,8.9584,0
+右,周圍組織,Axillary artery.r,Clavicle.r,0.0,0.4231,0
+右,周圍組織,Axillary artery.r,Subclavius muscle.r,0.0,0.0,1
+右,周圍組織,Axillary artery.r,Second rib.r,0.3814,0.3966,0
+右,周圍組織,Axillary vein.r,Scalenus anterior muscle.r,40.1386,40.1664,0
+右,周圍組織,Axillary vein.r,Scalenus medius muscle.r,43.2673,43.7248,0
+右,周圍組織,Axillary vein.r,Scalenus posterior muscle.r,45.3436,47.4416,0
+右,周圍組織,Axillary vein.r,First rib.r,23.3773,23.2476,0
+右,周圍組織,Axillary vein.r,Clavicle.r,4.1391,4.1153,0
+右,周圍組織,Axillary vein.r,Subclavius muscle.r,3.6639,4.5333,0
+右,周圍組織,Axillary vein.r,Second rib.r,0.8579,1.8838,0
+右,動靜脈,Right subclavian artery,Right subclavian vein,1.8745,3.1713,0
+右,動靜脈,Right subclavian artery,Axillary vein.r,16.565,16.9802,0
+右,動靜脈,Axillary artery.r,Right subclavian vein,1.6227,3.2772,0
+右,動靜脈,Axillary artery.r,Axillary vein.r,0.0,0.1222,0
+右,肌肉骨面,Scalenus anterior muscle.r,First rib.r,0.0,0.0,1
+右,肌肉骨面,Scalenus anterior muscle.r,Vertebra C3,10.6918,10.6918,0
+右,肌肉骨面,Scalenus anterior muscle.r,Vertebra C4,0.0,0.0,1
+右,肌肉骨面,Scalenus anterior muscle.r,Vertebra C5,0.0,0.0,1
+右,肌肉骨面,Scalenus anterior muscle.r,Vertebra C6,0.2258,0.2258,0
+右,肌肉骨面,Scalenus anterior muscle.r,Vertebra C7,12.3381,12.3381,0
+右,肌肉骨面,Scalenus medius muscle.r,First rib.r,0.0,0.0,1
+右,肌肉骨面,Scalenus medius muscle.r,Vertebra C3,0.0,0.0,1
+右,肌肉骨面,Scalenus medius muscle.r,Vertebra C4,0.0,0.0,1
+右,肌肉骨面,Scalenus medius muscle.r,Vertebra C5,0.0,0.0,1
+右,肌肉骨面,Scalenus medius muscle.r,Vertebra C6,0.0,0.0,1
+右,肌肉骨面,Scalenus medius muscle.r,Vertebra C7,0.0,0.0,1
+右,肌肉骨面,Scalenus posterior muscle.r,First rib.r,1.0946,1.0946,0
+右,肌肉骨面,Scalenus posterior muscle.r,Vertebra C3,25.8688,25.8688,0
+右,肌肉骨面,Scalenus posterior muscle.r,Vertebra C4,12.1673,12.1673,0
+右,肌肉骨面,Scalenus posterior muscle.r,Vertebra C5,0.0,0.0,1
+右,肌肉骨面,Scalenus posterior muscle.r,Vertebra C6,0.0,0.0,1
+右,肌肉骨面,Scalenus posterior muscle.r,Vertebra C7,0.0,0.0,1

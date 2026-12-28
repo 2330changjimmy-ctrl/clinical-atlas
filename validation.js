@@ -1,7 +1,9 @@
 import * as T from 'three'
 import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js'
 import {loadLayers} from './layers'
-import hits from './detailHits.json'
+import patch from './candidate.json'
+import regional from './regional.json'
+import originalHits from './detailHits.json'
 import names from './structures.json'
 import fascia from './fascia.json'
 import {mapping} from './muscles.json'
@@ -9,7 +11,7 @@ const areas=[
  ['斜角肌間隙',4,152,-1,12,/^Scalenus|^First rib|^(Roots|Superior trunk|Middle trunk|Inferior trunk) of brachial plexus|subclavian (artery|vein)/i],
  ['顳顎與頭部',6,164,2,17,/^Mandible|^Temporal bone|pterygoid muscle|^Masseter|^Facial nerve/i],
  ['頸椎',2,154,-3,15,/^Vertebra C|^Scalenus|^Roots of brachial|vertebral artery/i],
- ['肋鎖間隙',8,148,0,18,/^First rib|^Clavicle|^Subclavius|brachial plexus|subclavian (artery|vein)/i],
+ ['肋鎖間隙',8,148,0,18,/^First rib|^Clavicle|^Subclavius|brachial plexus|subclavian (artery|vein)|^Axillary (artery|vein)/i],
  ['胸小肌下方',12,143,1,20,/^Pectoralis minor|^Scapula|brachial plexus|^Axillary (artery|vein)/i],
  ['肩胛與肩關節',16,144,-4,23,/^Humerus|^Scapula|^Supraspinatus|^Axillary nerve|^Suprascapular nerve/i],
  ['上臂',21,131,-3,26,/^Humerus|^Radial nerve|^Median nerve|^Brachial artery|triceps brachii/i],
@@ -24,7 +26,8 @@ const areas=[
  ['小腿',9,37,-4,20,/^Tibia\.|^Fibula\.|^Common fibular nerve|^Tibial nerve|^Soleus|^Deep fibular nerve/i],
  ['踝與足',8,7,-3,16,/^Talus|^Calcaneus|^Tibia\.|^Fibula\.|^Tibial nerve|^Posterior tibial artery|^Tibialis posterior/i]
 ]
-const cn={'Scalenus anterior muscle':'前斜角肌','Scalenus medius muscle':'中斜角肌','Scalenus posterior muscle':'後斜角肌','First rib':'第一肋骨','Roots of brachial plexus':'臂神經叢根','Superior trunk of brachial plexus':'上幹','Middle trunk of brachial plexus':'中幹','Inferior trunk of brachial plexus':'下幹','subclavian artery':'鎖骨下動脈','subclavian vein':'鎖骨下靜脈'}
+const cn={'Scalenus anterior muscle':'前斜角肌','Scalenus medius muscle':'中斜角肌','Scalenus posterior muscle':'後斜角肌','First rib':'第一肋骨','Roots of brachial plexus':'臂神經叢根','Superior trunk of brachial plexus':'上幹','Middle trunk of brachial plexus':'中幹','Inferior trunk of brachial plexus':'下幹','subclavian artery':'鎖骨下動脈','subclavian vein':'鎖骨下靜脈','Axillary vein':'腋靜脈','Axillary artery':'腋動脈','Clavicle':'鎖骨','Subclavius muscle':'鎖骨下肌','Vertebral artery':'椎動脈','Pectoralis minor muscle':'胸小肌'}
+const newHits=originalHits.filter(([a,b])=>!patch.meshes[a]&&!patch.meshes[b]).concat(patch.hits)
 const groups='骨骼 關節韌帶 肌肉肌腱 神經 心血管 淋巴 內臟 體表'.split(' ')
 const opts=a=>a.map((n,i)=>'<option value="'+i+'">'+n+'</option>').join('')
 let box
@@ -34,9 +37,11 @@ export async function review(){
  box.innerHTML='<p>正在讀取高細節模型…</p><button onclick="this.parentNode.close()">返回</button>';box.showModal()
  let data
  try{data=await loadLayers(true)}catch{box.innerHTML='<p>模型載入失敗，請重新整理後再試。</p><button onclick="this.parentNode.close()">返回</button>';return}
- box.innerHTML=`<div class="ihead"><b>結構驗證</b><span>高細節 · 幾何初篩</span><button id="quit6">返回索引 ×</button></div>
+ box.innerHTML=`<div class="ihead"><b>結構驗證</b><span><span id="version6">原始圖譜</span></span><button id="quit6">返回索引 ×</button></div>
  <div class="ibody"><aside><strong>觀察區域</strong><div class="ir"><select id="area6">${opts(areas.map(a=>a[0]))}</select><select id="side6"><option value="1">左側</option><option value="-1">右側</option></select></div>
+ <div class="ir" id="compare6"><button id="source6" class="sel">原始圖譜</button><button id="draft6">頸胸試版</button></div>
  <p id="note6"></p><div class="ir"><strong>組織疊加</strong><button id="empty6">清空</button><button id="reset6">還原</button></div>
+ <select id="rel6" aria-label="分區比較"></select><p id="metric6"></p>
  <div id="chosen6"></div><div class="ir"><select id="group6"><option value="-1">全系統</option>${opts(groups)}</select><input id="search6" placeholder="名稱或 ID" aria-label="搜尋組織"></div><select id="found6" aria-label="組織"></select>
  <button id="add6">＋ 加入組織</button><p>共 2,902 個物件。可輸入英文名稱、編號或部分中文肌名。左右以人體為準。</p></aside>
  <section><div class="ir" id="tabs6"><button>3D</button><button>橫切</button><button>矢狀</button><button>冠狀</button></div>
@@ -53,9 +58,12 @@ export async function review(){
   m.side=/\.l$|^Left /.test(m.name)?1:/\.r$|^Right /.test(m.name)?-1:0
   m.label=(m.side===1?'左 ':m.side?'右 ':'')+(cn[s]||s)
   m.key=[j,m.name,m.label,...Object.keys(mapping).filter(k=>mapping[k].includes(s))].join(' ').toLowerCase()
-  m.color=({740:0xff8b77,741:0xff8b77,742:0x49eddb,743:0x49eddb,744:0xc2a1ff,745:0xc2a1ff,2413:0x6caafa,2414:0x6caafa})[j]??[0xe3dbc9,0xbfa7ff,0xff8b77,0xffdf52,0xff4357,0x86df91,0xe89caa,0x81bbe4][m.sys]
+  m.color=({2408:0x6caafa,2412:0x6caafa,740:0xff8b77,741:0xff8b77,742:0x49eddb,743:0x49eddb,744:0xc2a1ff,745:0xc2a1ff,2413:0x6caafa,2414:0x6caafa})[j]??[0xe3dbc9,0xbfa7ff,0xff8b77,0xffdf52,0xff4357,0x86df91,0xe89caa,0x81bbe4][m.sys]
  }
  let ruler=[],center,size,mode=0,point=null,shown=[],pairs=[],renderer,control
+ const originals=items.slice(),drafts={}
+ let hits=originalHits,trial=false,relations=[]
+ for(const [j,[v,f]] of Object.entries(patch.meshes))drafts[j]={...items[j],v:new Float32Array(v),f:new Uint32Array(f)}
  const plot=$('plot'),canvas=$('slice'),ctx=canvas.getContext('2d'),scene=new T.Scene(),camera=new T.OrthographicCamera(-1,1,1,-1,.01,800),objects=new T.Group()
  scene.add(new T.HemisphereLight(0xffffff,0x869aae,1.8),objects)
  const light=new T.DirectionalLight(0xffffff,2);light.position.set(4,7,6);scene.add(light)
@@ -130,8 +138,9 @@ export async function review(){
   rebuild();draw()
  }
  function refresh(){
-  point=null;shown=[...sel].filter(i=>!off.has(i));pairs=hits.filter(([i,j])=>shown.includes(i)&&shown.includes(j))
+  point=null;ruler=[];shown=[...sel].filter(i=>!off.has(i));pairs=hits.filter(([i,j])=>shown.includes(i)&&shown.includes(j))
   $('count').textContent=pairs.length+' 對相交'
+  $('metric').hidden=!$('rel').value||$('rel').value==='0'||shown.length!==2||!relations[+$('rel').value-1]?.slice(1,3).every(j=>shown.includes(j))
   $('pair').innerHTML=opts(['定位相交樣點…',...pairs.map(([i,j])=>items[i].label+' × '+items[j].label)])
   $('chosen').replaceChildren()
   for(const j of sel){
@@ -142,11 +151,40 @@ export async function review(){
   }
   rebuild();draw()
  }
+ function message(){
+  const i=+$('area').value
+  $('note').textContent=trial?'教學試版，僅調整頸部及胸廓出口。主段避開斜角肌與第一肋骨。全圖新增 44 對相交，含預期接續，未通過解剖審核。':i?'分區初篩，選取下方配對可比較兩版的表面最短距離。':'原版部分根段在中斜角肌後方。切換矢狀面及頸胸試版比較。兩個未辨明片段仍與中斜角肌相交。'
+  $('version').textContent=trial?'頸胸試版 · 待複核':'原始圖譜'
+  for(const name of ['source','draft']){
+   const on=trial===(name==='draft')
+   $(name).classList.toggle('sel',on);$(name).setAttribute('aria-pressed',on)
+  }
+ }
+ function compare(on){
+  trial=on;hits=on?newHits:originalHits
+  for(const j of Object.keys(drafts))items[j]=on?drafts[j]:originals[j]
+  message();refresh()
+ }
+ $('source').onclick=()=>compare(false)
+ $('draft').onclick=()=>compare(true)
+ $('rel').onchange=()=>{
+  const row=relations[+$('rel').value-1]
+  if(!row){preset();return}
+  const [,a,b,x,y,h,k]=row
+  const desc=(d,c)=>c?'相交':d<.01?'小於 0.01 mm':d.toFixed(2)+' mm'
+  $('metric').textContent='全物件最短距離 · 原版 '+desc(x,h)+' ／ 試版 '+desc(y,k)+'。接觸不代表連續或正確。'
+  sel.clear();off.clear();sel.add(a);sel.add(b)
+  const [,u,v,w,d]=areas[+$('area').value];size=d;center=[u*+$('side').value,v,w]
+  focus();refresh();tab(mode)
+ }
  function preset(){
   const i=+$('area').value,[name,x,y,z,d,re]=areas[i],s=+$('side').value
   center=[s*x,y,z];size=d;sel.clear();off.clear()
   items.forEach((m,j)=>{if((!m.side||m.side===s)&&re.test(m.name))sel.add(j)})
-  $('note').textContent=i?'區域預設供定位，尚待逐項解剖複核。':'典型臂神經叢根與幹經前、中斜角肌之間。此模型雙側根部與中、後斜角肌及第一肋骨相交，走向待校正。未找到獨立膈神經。'
+  message()
+  relations=regional[i].filter(([side])=>!side||side===s)
+  $('rel').innerHTML=opts(['配對比較 · '+relations.length+' 組',...relations.map(([,a,b])=>items[a].label+' × '+items[b].label)])
+  $('metric').textContent=''
   focus();refresh();tab(mode)
  }
  function find(){

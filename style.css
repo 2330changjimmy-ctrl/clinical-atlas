@@ -275,3 +275,11 @@ main.atlas:before,.atlas #floor{display:none}
 #inspect6 .ir #group6{max-width:44%}
 #inspect6 #slice6{cursor:crosshair}
 @media(max-width:760px){#inspect6 .ibody section{min-height:0;height:max(65dvh,490px);flex:none}#inspect6 .ibody aside{flex:none}}
+#compare6 button{flex:1;justify-content:center}
+#inspect6 #draft6.sel{color:#ffda95;background:#493824;border-color:#ae823c}
+#inspect6 #note6,#inspect6 #metric6{line-height:1.45;font-size:12px}
+#inspect6 #metric6{color:#77e5d9}
+#inspect6 #metric6:empty{display:none}
+#inspect6 .ibody aside{gap:9px}
+#inspect6 .ibody aside>*:not(#chosen6){flex-shrink:0}
+@media(max-width:760px){#inspect6 #version6{display:inline}#inspect6 .ihead>span{display:block;font-size:12px}#inspect6 .ibody section{height:max(54dvh,425px)}}
