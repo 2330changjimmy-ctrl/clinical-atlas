@@ -57,6 +57,7 @@ export async function review(){
  box.innerHTML=`<div class="ihead"><b>結構驗證</b><span><span id="version6">原始圖譜</span></span><button id="quit6">返回索引 ×</button></div>
  <div class="ibody"><aside><strong>觀察區域</strong><div class="ir"><select id="area6">${opts(areas.map(a=>a[0]))}</select><select id="side6"><option value="1">左側</option><option value="-1">右側</option></select></div>
  <div class="ir" id="compare6"><button id="source6" class="sel">原版</button><button id="draft6">V7</button><button id="fine6">V8</button><button id="latest6">V11</button><button id="join6">V12</button></div>
+ <a href="./branches.html" target="_blank" rel="noopener" style="display:block;color:#65e9df;padding:6px 0">V12.2 神經分支試版 ↗</a>
  <select id="site6" aria-label="V12 接續部位">${opts(['V12 神經與血管接續',...joined.review.filter(r=>r.side===1).map(r=>r.label)])}</select>
  <div class="ir" hidden id="weld6"><select id="seam6" aria-label="定位接縫"></select><label><input id="rings6" type="checkbox" checked>接縫</label></div>
  <div class="ir"><select id="stage6" aria-label="分期檢查">${opts(['分期檢查 · V8.1 至 V11',...systems.map((n,i)=>'V'+stages[i]+' '+n)])}</select><button id="only6" aria-pressed="false">只看調整</button></div>
