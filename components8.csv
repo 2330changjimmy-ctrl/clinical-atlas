@@ -1,0 +1,2903 @@
+﻿ID,結構,原版連通片數,試版連通片數
+0,Incus.l,1,1
+1,Incus.r,1,1
+2,Malleus.l,1,1
+3,Malleus.r,1,1
+4,Stapes.l,1,1
+5,Stapes.r,1,1
+6,Fifth metatarsal bone.l,1,1
+7,Fifth metatarsal bone.r,1,1
+8,First metatarsal bone.l,1,1
+9,First metatarsal bone.r,1,1
+10,Fourth metatarsal bone.l,1,1
+11,Fourth metatarsal bone.r,1,1
+12,Second metatarsal bone.r,1,1
+13,Second metatarsal bone.l,1,1
+14,Third metatarsal bone.l,1,1
+15,Third metatarsal bone.r,1,1
+16,Sesamoid bones of foot.r,2,2
+17,Distal phalanx of fifth finger of foot.l,1,1
+18,Distal phalanx of fifth finger of foot.r,1,1
+19,Distal phalanx of first finger of foot.l,1,1
+20,Distal phalanx of first finger of foot.r,1,1
+21,Distal phalanx of fourth finger of foot.l,1,1
+22,Distal phalanx of fourth finger of foot.r,1,1
+23,Distal phalanx of second finger of foot.l,1,1
+24,Distal phalanx of second finger of foot.r,1,1
+25,Distal phalanx of third finger of foot.l,1,1
+26,Distal phalanx of third finger of foot.r,1,1
+27,Middle phalanx of fifth finger of foot.l,1,1
+28,Middle phalanx of fifth finger of foot.r,1,1
+29,Middle phalanx of fourth finger of foot.l,1,1
+30,Middle phalanx of fourth finger of foot.r,1,1
+31,Middle phalanx of second finger of foot.l,1,1
+32,Middle phalanx of second finger of foot.r,1,1
+33,Middle phalanx of third finger of foot.l,1,1
+34,Middle phalanx of third finger of foot.r,1,1
+35,Proximal phalanx of fifth finger of foot.l,1,1
+36,Proximal phalanx of fifth finger of foot.r,1,1
+37,Proximal phalanx of first finger of foot.l,1,1
+38,Proximal phalanx of first finger of foot.r,1,1
+39,Proximal phalanx of fourth finger of foot.l,1,1
+40,Proximal phalanx of fourth finger of foot.r,1,1
+41,Proximal phalanx of second finger of foot.l,1,1
+42,Proximal phalanx of second finger of foot.r,1,1
+43,Proximal phalanx of third finger of foot.l,1,1
+44,Proximal phalanx of third finger of foot.r,1,1
+45,Sesamoid bones of foot.l,2,2
+46,Calcaneus.l,1,1
+47,Calcaneus.r,1,1
+48,Cuboid bone.l,1,1
+49,Cuboid bone.r,1,1
+50,Intermediate cuneiform bone.l,1,1
+51,Intermediate cuneiform bone.r,1,1
+52,Lateral cuneiform bone.l,1,1
+53,Lateral cuneiform bone.r,1,1
+54,Medial cuneiform bone.l,1,1
+55,Medial cuneiform bone.r,1,1
+56,Navicular bone.l,1,1
+57,Navicular bone.r,1,1
+58,Talus.l,1,1
+59,Talus.r,1,1
+60,Femur.l,1,1
+61,Femur.r,1,1
+62,Fibula.l,1,1
+63,Fibula.r,1,1
+64,Patella.l,1,1
+65,Patella.r,1,1
+66,Tibia.l,1,1
+67,Tibia.r,1,1
+68,Hip bone.l,1,1
+69,Hip bone.r,1,1
+70,Capitate bone.l,1,1
+71,Capitate bone.r,1,1
+72,Distal phalanx of fifth finger of hand.l,1,1
+73,Distal phalanx of fifth finger of hand.r,1,1
+74,Distal phalanx of first finger of hand.l,1,1
+75,Distal phalanx of first finger of hand.r,1,1
+76,Distal phalanx of fourth finger of hand.l,1,1
+77,Distal phalanx of fourth finger of hand.r,1,1
+78,Distal phalanx of second finger of hand.l,1,1
+79,Distal phalanx of second finger of hand.r,1,1
+80,Distal phalanx of third finger of hand.l,1,1
+81,Distal phalanx of third finger of hand.r,1,1
+82,Fifth metacarpal bone.l,1,1
+83,Fifth metacarpal bone.r,1,1
+84,First metacarpal bone.l,1,1
+85,First metacarpal bone.r,1,1
+86,Fourth metacarpal bone.l,1,1
+87,Fourth metacarpal bone.r,1,1
+88,Hamate bone.l,1,1
+89,Hamate bone.r,1,1
+90,Humerus.l,1,1
+91,Humerus.r,1,1
+92,Lunate bone.l,1,1
+93,Lunate bone.r,1,1
+94,Middle phalanx of fifth finger of hand.l,1,1
+95,Middle phalanx of fifth finger of hand.r,1,1
+96,Middle phalanx of fourth finger of hand.l,1,1
+97,Middle phalanx of fourth finger of hand.r,1,1
+98,Middle phalanx of second finger of hand.l,1,1
+99,Middle phalanx of second finger of hand.r,1,1
+100,Middle phalanx of third finger of hand.l,1,1
+101,Middle phalanx of third finger of hand.r,1,1
+102,Pisiform bone.l,1,1
+103,Pisiform bone.r,1,1
+104,Scaphoid bone.r,1,1
+105,Proximal phalanx of fifth finger of hand.l,1,1
+106,Proximal phalanx of fifth finger of hand.r,1,1
+107,Proximal phalanx of first finger of hand.l,1,1
+108,Proximal phalanx of first finger of hand.r,1,1
+109,Proximal phalanx of fourth finger of hand.l,1,1
+110,Proximal phalanx of fourth finger of hand.r,1,1
+111,Proximal phalanx of second finger of hand.l,1,1
+112,Proximal phalanx of second finger of hand.r,1,1
+113,Proximal phalanx of third finger of hand.l,1,1
+114,Proximal phalanx of third finger of hand.r,1,1
+115,Radius.l,1,1
+116,Radius.r,1,1
+117,Scaphoid bone.l,1,1
+118,Second metacarpal bone.l,1,1
+119,Second metacarpal bone.r,1,1
+120,Third metacarpal bone.l,1,1
+121,Third metacarpal bone.r,1,1
+122,Trapezium bone.l,1,1
+123,Trapezium bone.r,1,1
+124,Trapezoid bone.l,1,1
+125,Trapezoid bone.r,1,1
+126,Triquetrum bone.l,1,1
+127,Triquetrum bone.r,1,1
+128,Ulna.l,1,1
+129,Ulna.r,1,1
+130,Clavicle.l,1,1
+131,Clavicle.r,1,1
+132,Scapula.l,1,1
+133,Scapula.r,1,1
+134,Ethmoid bone,13,13
+135,Anterior cells of ethmoid bone.l,2,2
+136,Anterior cells of ethmoid bone.r,2,2
+137,Middle cells of ethmoid bone.l,2,2
+138,Middle cells of ethmoid bone.r,2,2
+139,Posterior cells of ethmoid bone.l,3,3
+140,Posterior cells of ethmoid bone.r,3,3
+141,Frontal bone,1,1
+142,Sinus of frontal bone,2,2
+143,Inferior nasal concha bone.l,1,1
+144,Inferior nasal concha bone.r,1,1
+145,Lacrimal bone.l,1,1
+146,Lacrimal bone.r,1,1
+147,Maxilla.l,1,1
+148,Maxilla.r,1,1
+149,Nasal bone.l,1,1
+150,Nasal bone.r,1,1
+151,Occipital bone,1,1
+152,Palatine bone.l,1,1
+153,Palatine bone.r,1,1
+154,Parietal bone.l,1,1
+155,Parietal bone.r,1,1
+156,Sphenoid bone,1,1
+157,Sinus of sphenoid bone,2,2
+158,Temporal bone.l,3,3
+159,Temporal bone.r,3,3
+160,Vomer,1,1
+161,Zygomatic bone.l,1,1
+162,Zygomatic bone.r,1,1
+163,Hyoid bone,1,1
+164,Mandible,7,7
+165,Arytenoid cartilage.r,1,1
+166,Arytenoid cartilage.l,1,1
+167,Corniculate cartilage.r,1,1
+168,Corniculate cartilage.l,1,1
+169,Cricoid cartilage,2,2
+170,Thyroid cartilage,1,1
+171,Lateral process of nasal septal cartilage.l,1,1
+172,Lateral process of nasal septal cartilage.r,1,1
+173,Major alar cartilage.l,1,1
+174,Major alar cartilage.r,1,1
+175,Nasal septal cartilage,1,1
+176,Lower canine.l,1,1
+177,Lower canine.r,1,1
+178,Lower lateral incisor.l,1,1
+179,Lower lateral incisor.r,1,1
+180,Lower medial incisor.r,1,1
+181,Lower medial incisor.l,1,1
+182,Upper canine.l,1,1
+183,Upper canine.r,1,1
+184,Upper lateral incisor.l,1,1
+185,Upper lateral incisor.r,1,1
+186,Upper medial incisor.l,1,1
+187,Upper medial incisor.r,1,1
+188,Lower first molar tooth.l,3,3
+189,Lower first molar tooth.r,3,3
+190,Lower first premolar.l,1,1
+191,Lower first premolar.r,1,1
+192,Lower second molar tooth.l,1,1
+193,Lower second molar tooth.r,1,1
+194,Lower second premolar.l,1,1
+195,Lower second premolar.r,1,1
+196,Upper first molar tooth.l,1,1
+197,Upper first molar tooth.r,1,1
+198,Upper first premolar.l,1,1
+199,Upper first premolar.r,1,1
+200,Upper second molar tooth.l,1,1
+201,Upper second molar tooth.r,1,1
+202,Upper second premolar.l,1,1
+203,Upper second premolar.r,1,1
+204,Eighth rib.l,1,1
+205,Eighth rib.r,1,1
+206,Eleventh rib.l,1,1
+207,Eleventh rib.r,1,1
+208,Twelfth rib.l,1,1
+209,Twelfth rib.r,1,1
+210,Ninth rib.l,1,1
+211,Ninth rib.r,1,1
+212,Tenth rib.l,1,1
+213,Tenth rib.r,1,1
+214,Fifth rib.l,1,1
+215,Fifth rib.r,1,1
+216,First rib.l,1,1
+217,First rib.r,1,1
+218,Fourth rib.l,1,1
+219,Fourth rib.r,1,1
+220,Second rib.r,1,1
+221,Second rib.l,1,1
+222,Seventh rib.l,1,1
+223,Seventh rib.r,1,1
+224,Sixth rib.l,1,1
+225,Sixth rib.r,1,1
+226,Third rib.l,1,1
+227,Third rib.r,1,1
+228,Body of sternum,1,1
+229,Manubrium of sternum,1,1
+230,Xiphoid process,1,1
+231,Costal cartilage of eighth rib.l,3,3
+232,Costal cartilage of eighth rib.r,3,3
+233,Costal cartilage of fifth rib.l,1,1
+234,Costal cartilage of fifth rib.r,1,1
+235,Costal cartilage of first rib.l,1,1
+236,Costal cartilage of first rib.r,1,1
+237,Costal cartilage of fourth rib.l,7,7
+238,Costal cartilage of fourth rib.r,7,7
+239,Costal cartilage of ninth rib.l,1,1
+240,Costal cartilage of ninth rib.r,1,1
+241,Costal cartilage of second rib.l,1,1
+242,Costal cartilage of second rib.r,1,1
+243,Costal cartilage of seventh rib.l,1,1
+244,Costal cartilage of seventh rib.r,1,1
+245,Costal cartilage of sixth rib.l,1,1
+246,Costal cartilage of sixth rib.r,1,1
+247,Costal cartilage of tenth rib.l,2,2
+248,Costal cartilage of tenth rib.r,2,2
+249,Costal cartilage of third rib.l,1,1
+250,Costal cartilage of third rib.r,1,1
+251,Atlas (C1),1,1
+252,Axis (C2),1,1
+253,Vertebra C3,1,1
+254,Vertebra C4,1,1
+255,Vertebra C5,1,1
+256,Vertebra C6,1,1
+257,Vertebra C7,1,1
+258,Coccyx,1,1
+259,Vertebra L1,1,1
+260,Vertebra L2,1,1
+261,Vertebra L3,1,1
+262,Vertebra L4,1,1
+263,Vertebra L5,1,1
+264,Sacrum,5,5
+265,Vertebra T1,1,1
+266,Vertebra T10,1,1
+267,Vertebra T11,1,1
+268,Vertebra T12,1,1
+269,Vertebra T2,1,1
+270,Vertebra T3,1,1
+271,Vertebra T4,1,1
+272,Vertebra T5,1,1
+273,Vertebra T6,1,1
+274,Vertebra T7,1,1
+275,Vertebra T8,1,1
+276,Vertebra T9,1,1
+277,Interosseous membrane of leg.l,1,1
+278,Interosseous membrane of leg.r,1,1
+279,Anterior tibiofibular ligament.l,1,1
+280,Anterior tibiofibular ligament.r,1,1
+281,Posterior tibiofibular ligament.l,1,1
+282,Posterior tibiofibular ligament.r,1,1
+283,Transverse tibiofibular ligament.l,1,1
+284,Transverse tibiofibular ligament.r,1,1
+285,Anterior talofibular ligament.l,1,1
+286,Anterior talofibular ligament.r,1,1
+287,Calcaneofibular ligament.l,1,1
+288,Calcaneofibular ligament.r,1,1
+289,Posterior talofibular ligament.l,1,1
+290,Posterior talofibular ligament.r,1,1
+291,Posterior tibiotalar ligament.l,1,1
+292,Posterior tibiotalar ligament.r,1,1
+293,Tibiocalcaneal ligament.l,1,1
+294,Tibiocalcaneal ligament.r,1,1
+295,Tibionavicular ligament.l,2,2
+296,Tibionavicular ligament.r,2,2
+297,Acetabular labrum.l,1,1
+298,Acetabular labrum.r,1,1
+299,Articular capsule of hip joint.l,1,1
+300,Articular capsule of hip joint.r,1,1
+301,Descending part of iliofemoral ligament.l,1,1
+302,Descending part of iliofemoral ligament.r,1,1
+303,Frenula capsulae.l,1,1
+304,Frenula capsulae.r,1,1
+305,Ischiofemoral ligament.l,1,1
+306,Ischiofemoral ligament.r,1,1
+307,Ligament of head of femur.l,1,1
+308,Ligament of head of femur.r,1,1
+309,Pubofemoral ligament.l,1,1
+310,Pubofemoral ligament.r,1,1
+311,Transverse acetabular ligament.l,1,1
+312,Transverse acetabular ligament.r,1,1
+313,Transverse part of iliofemoral ligament.l,1,1
+314,Transverse part of iliofemoral ligament.r,1,1
+315,Zona orbicularis.l,1211,1211
+316,Zona orbicularis.r,1211,1211
+317,Dorsal metatarsal ligaments.l,4,4
+318,Dorsal metatarsal ligaments.r,4,4
+319,Intersesamoid ligament.l,1,1
+320,Intersesamoid ligament.r,1,1
+321,Metatarsal interosseous ligaments.l,14,14
+322,Metatarsal interosseous ligaments.r,14,14
+323,Plantar metatarsal ligaments.l,4,4
+324,Plantar metatarsal ligaments.r,4,4
+325,Articular capsule of interphalangeal joint of great toe.l,1,1
+326,Articular capsule of interphalangeal joint of great toe.r,1,1
+327,Articular capsules of distal interphalangeal joints of foot.l,4,4
+328,Articular capsules of distal interphalangeal joints of foot.r,4,4
+329,Articular capsules of proximal interphalangeal joints of foot.l,4,4
+330,Articular capsules of proximal interphalangeal joints of foot.r,4,4
+331,Collateral interphalangeal ligaments of foot.l,18,18
+332,Collateral interphalangeal ligaments of foot.r,18,18
+333,Plantar interphalangeal ligaments.l,9,9
+334,Plantar interphalangeal ligaments.r,9,9
+335,Anterior talocalcaneal ligament.l,1,1
+336,Anterior talocalcaneal ligament.r,1,1
+337,Calcaneocuboid ligament.l,1,1
+338,Calcaneocuboid ligament.r,1,1
+339,Calcaneonavicular ligament.l,1,1
+340,Calcaneonavicular ligament.r,1,1
+341,Cuneocuboid interosseous ligament.l,1,1
+342,Cuneocuboid interosseous ligament.r,1,1
+343,Dorsal calcaneocuboid ligament.l,1,1
+344,Dorsal calcaneocuboid ligament.r,1,1
+345,Dorsal cuboideonavicular ligament.l,1,1
+346,Dorsal cuboideonavicular ligament.r,1,1
+347,Dorsal cuneocuboid ligament.l,1,1
+348,Dorsal cuneocuboid ligament.r,1,1
+349,Dorsal cuneonavicular ligaments.l,3,3
+350,Dorsal cuneonavicular ligaments.r,3,3
+351,Dorsal intercuneiform ligaments.l,2,2
+352,Dorsal intercuneiform ligaments.r,2,2
+353,Intercuneiform interosseous ligaments.l,2,2
+354,Intercuneiform interosseous ligaments.r,2,2
+355,Lateral talocalcaneal ligament.l,1,1
+356,Lateral talocalcaneal ligament.r,1,1
+357,Long plantar ligament.l,1,1
+358,Long plantar ligament.r,1,1
+359,Medial talocalcaneal ligament.l,1,1
+360,Medial talocalcaneal ligament.r,1,1
+361,Plantar calcaneocuboid ligament.l,1,1
+362,Plantar calcaneocuboid ligament.r,1,1
+363,Plantar cuneocuboid ligament.l,1,1
+364,Plantar cuneocuboid ligament.r,1,1
+365,Plantar cuneonavicular ligaments.l,17,17
+366,Plantar cuneonavicular ligaments.r,17,17
+367,Plantar intercuneiform ligaments.l,2,2
+368,Plantar intercuneiform ligaments.r,2,2
+369,Posterior talocalcaneal ligament.l,1,1
+370,Posterior talocalcaneal ligament.r,1,1
+371,Plantar calcaneonavicular ligament.l,1,1
+372,Plantar calcaneonavicular ligament.r,1,1
+373,Plantar cuboideonavicular ligament.l,1,1
+374,Plantar cuboideonavicular ligament.r,1,1
+375,Talocalcaneal interosseous ligament.l,2,2
+376,Talocalcaneal interosseous ligament.r,2,2
+377,Talonavicular ligament.l,1,1
+378,Talonavicular ligament.r,1,1
+379,Articular capsules of metatarsophalangeal joints.l,5,5
+380,Articular capsules of metatarsophalangeal joints.r,5,5
+381,Collateral metatarsophalangeal ligaments.l,10,10
+382,Collateral metatarsophalangeal ligaments.r,10,10
+383,Deep transverse metatarsal ligament.l,4,4
+384,Deep transverse metatarsal ligament.r,4,4
+385,Plantar metatarsophalangeal ligaments.l,5,5
+386,Plantar metatarsophalangeal ligaments.r,5,5
+387,Cuneometatarsal interosseous ligaments.l,18,18
+388,Cuneometatarsal interosseous ligaments.r,18,18
+389,Dorsal tarsometatarsal ligaments.l,4,4
+390,Dorsal tarsometatarsal ligaments.r,4,4
+391,Plantar tarsometatarsal ligaments.l,5,5
+392,Plantar tarsometatarsal ligaments.r,5,5
+393,Anterior cruciate ligament.l,6,6
+394,Anterior cruciate ligament.r,6,6
+395,Anterior meniscotibial ligament (Lateral meniscus).l,1,1
+396,Anterior meniscotibial ligament (Lateral meniscus).r,1,1
+397,Anterior meniscotibial ligament (Medial meniscus).l,1,1
+398,Anterior meniscotibial ligament (Medial meniscus).r,1,1
+399,Arcuate popliteal ligament.l,1,1
+400,Arcuate popliteal ligament.r,1,1
+401,Articular capsule of knee joint.l,1,1
+402,Articular capsule of knee joint.r,1,1
+403,Deep part of tibial collateral ligament.l,2,2
+404,Deep part of tibial collateral ligament.r,2,2
+405,Fibular collateral ligament.l,1,1
+406,Fibular collateral ligament.r,1,1
+407,Infrapatellar fat pad.l,1,1
+408,Infrapatellar fat pad.r,1,1
+409,Lateral meniscus.l,1,1
+410,Lateral meniscus.r,1,1
+411,Medial meniscus.l,1,1
+412,Medial meniscus.r,1,1
+413,Meniscopatellar ligament.l,2,2
+414,Meniscopatellar ligament.r,2,2
+415,Oblique popliteal ligament.l,1,1
+416,Oblique popliteal ligament.r,1,1
+417,Popliteofibular ligament.l,1,1
+418,Popliteofibular ligament.r,1,1
+419,Posterior cruciate ligament.l,1,1
+420,Posterior cruciate ligament.r,1,1
+421,Posterior meniscotibial ligament (Lateral meniscus).l,1,1
+422,Posterior meniscotibial ligament (Lateral meniscus).r,1,1
+423,Posterior meniscotibial ligament (Medial meniscus).l,1,1
+424,Posterior meniscotibial ligament (Medial meniscus).r,1,1
+425,Superficial part of tibial collateral ligament.l,1,1
+426,Superficial part of tibial collateral ligament.r,1,1
+427,Transverse ligament of knee.l,1,1
+428,Transverse ligament of knee.r,1,1
+429,Anterior ligament of fibular head.l,1,1
+430,Anterior ligament of fibular head.r,1,1
+431,Articular capsule of superior tibiofibular joint.l,1,1
+432,Articular capsule of superior tibiofibular joint.r,1,1
+433,Posterior ligament of fibular head.l,1,1
+434,Posterior ligament of fibular head.r,1,1
+435,Pubic symphysis,1,1
+436,Inferior pubic ligament,1,1
+437,Interpubic disc,1,1
+438,Superior pubic ligament,1,1
+439,Triradiate cartilage.l,1,1
+440,Triradiate cartilage.r,1,1
+441,Iliolumbar ligament.l,2,2
+442,Iliolumbar ligament.r,2,2
+443,Obturator membrane.l,1,1
+444,Obturator membrane.r,1,1
+445,Sacrospinous ligament.l,1,1
+446,Sacrospinous ligament.r,1,1
+447,Sacrotuberous ligament.l,1,1
+448,Sacrotuberous ligament.r,1,1
+449,Anterior sacro-iliac ligament.l,1,1
+450,Anterior sacro-iliac ligament.r,1,1
+451,Interosseous sacro-iliac ligament.l,1,1
+452,Interosseous sacro-iliac ligament.r,1,1
+453,Posterior sacro-iliac ligament.l,1,1
+454,Posterior sacro-iliac ligament.r,1,1
+455,Pterygospinous ligament.l,1,1
+456,Pterygospinous ligament.r,1,1
+457,Sphenomandibular ligament.l,1,1
+458,Sphenomandibular ligament.r,1,1
+459,Stylohyoid ligament.l,1,1
+460,Stylohyoid ligament.r,1,1
+461,Stylomandibular ligament.l,1,1
+462,Stylomandibular ligament.r,1,1
+463,Articular capsule of temporomandibular joint.l,1,1
+464,Articular capsule of temporomandibular joint.r,1,1
+465,Articular disc of temporomandibular joint.l,1,1
+466,Articular disc of temporomandibular joint.r,1,1
+467,Lateral temporomandibular ligament.l,3,3
+468,Lateral temporomandibular ligament.r,3,3
+469,Interosseous membrane of forearm.l,1,1
+470,Interosseous membrane of forearm.r,1,1
+471,Oblique cord.l,6,6
+472,Oblique cord.r,6,6
+473,Articular disc of distal radio-ulnar joint.l,1,1
+474,Articular disc of distal radio-ulnar joint.r,1,1
+475,Dorsal radio-ulnar ligament.l,1,1
+476,Dorsal radio-ulnar ligament.r,1,1
+477,Palmar radio-ulnar ligament.l,1,1
+478,Palmar radio-ulnar ligament.r,1,1
+479,Annular ligament of radius.l,1,1
+480,Annular ligament of radius.r,1,1
+481,Articular capsule of elbow joint.l,1,1
+482,Articular capsule of elbow joint.r,1,1
+483,Quadrate ligament.l,1,1
+484,Quadrate ligament.r,1,1
+485,Radial collateral ligament.l,1,1
+486,Radial collateral ligament.r,1,1
+487,Ulnar collateral ligament.l,1,1
+488,Ulnar collateral ligament.r,1,1
+489,Articular capsule of glenohumeral joint.l,1,1
+490,Articular capsule of glenohumeral joint.r,1,1
+491,Coracohumeral ligament.l,1,1
+492,Coracohumeral ligament.r,1,1
+493,Glenoid labrum.l,1,1
+494,Glenoid labrum.r,1,1
+495,Inferior glenohumeral ligament.l,1,1
+496,Inferior glenohumeral ligament.r,1,1
+497,Middle glenohumeral ligament.l,1,1
+498,Middle glenohumeral ligament.r,1,1
+499,Superior glenohumeral ligament.l,1,1
+500,Superior glenohumeral ligament.r,1,1
+501,Transverse humeral ligament.l,1,1
+502,Transverse humeral ligament.r,1,1
+503,Dorsal carpometacarpal ligaments.l,6,6
+504,Dorsal carpometacarpal ligaments.r,6,6
+505,Palmar carpometacarpal ligaments.l,6,6
+506,Palmar carpometacarpal ligaments.r,6,6
+507,Capitohamate interosseous ligament.l,6,6
+508,Capitohamate interosseous ligament.r,6,6
+509,Dorsal intercarpal ligaments.l,1,1
+510,Dorsal scaphotriquetral ligament.l,1,1
+511,Dorsal intercarpal ligaments.r,1,1
+512,Dorsal scaphotriquetral ligament.r,1,1
+513,Dorsal ulnocarpal ligament.l,45,45
+514,Dorsal ulnocarpal ligament.r,45,45
+515,Lunotriquetral interosseous ligament.l,6,6
+516,Lunotriquetral interosseous ligament.r,6,6
+517,Palmar capitohamate ligament.l,1,1
+518,Palmar capitohamate ligament.r,1,1
+519,Palmar lunotriquetral ligament.l,1,1
+520,Palmar lunotriquetral ligament.r,1,1
+521,Palmar scaphotriquetral ligament.l,1,1
+522,Palmar scaphotriquetral ligament.r,1,1
+523,Palmar trapezoideocapitate ligament.l,1,1
+524,Palmar trapezoideocapitate ligament.r,1,1
+525,Pisohamate ligament.l,1,1
+526,Pisohamate ligament.r,1,1
+527,Pisometacarpal ligament.l,1,1
+528,Pisometacarpal ligament.r,1,1
+529,Pisotriquetral ligament.l,31,31
+530,Pisotriquetral ligament.r,31,31
+531,Radial collateral ligament of wrist joint.r,1,1
+532,Radiate carpal ligament.l,1,1
+533,Radiate carpal ligament.r,1,1
+534,Scaphocapitate ligament.l,1,1
+535,Scaphocapitate ligament.r,1,1
+536,Scaphotrapeziotrapezoidal ligament.l,1,1
+537,Scaphotrapeziotrapezoidal ligament.r,1,1
+538,Scapholunate interosseous ligament.l,6,6
+539,Scapholunate interosseous ligament.r,6,6
+540,Trapeziotrapezoidal interosseous ligament.l,6,6
+541,Trapeziotrapezoidal interosseous ligament.r,6,6
+542,Trapezoideocapitate interosseous ligament.l,6,6
+543,Trapezoideocapitate interosseous ligament.r,6,6
+544,Triquetrocapitate ligament.l,1,1
+545,Triquetrocapitate ligament.r,1,1
+546,Triquetrohamate ligament.l,1,1
+547,Triquetrohamate ligament.r,1,1
+548,Ulnar collateral ligament of wrist joint.r,1,1
+549,Dorsal metacarpal ligaments.l,4,4
+550,Dorsal metacarpal ligaments.r,4,4
+551,Interosseous metacarpal ligaments.l,4,4
+552,Interosseous metacarpal ligaments.r,4,4
+553,Palmar metacarpal ligaments.l,4,4
+554,Palmar metacarpal ligaments.r,4,4
+555,Articular capsules of distal interphalangeal joints.l,5,5
+556,Articular capsules of distal interphalangeal joints.r,5,5
+557,Articular capsules of proximal interphalangeal joints.l,4,4
+558,Articular capsules of proximal interphalangeal joints.r,4,4
+559,Collateral interphalangeal ligaments of hand.l,18,18
+560,Collateral interphalangeal ligaments of hand.r,18,18
+561,Palmar interphalangeal ligaments.l,9,9
+562,Palmar interphalangeal ligaments.r,9,9
+563,Articular capsules of metacarpophalangeal joints.l,5,5
+564,Articular capsules of metacarpophalangeal joints.r,5,5
+565,Collateral metacarpophalangeal ligaments.l,10,10
+566,Collateral metacarpophalangeal ligaments.r,10,10
+567,Deep transverse metacarpal ligament.l,3,3
+568,Deep transverse metacarpal ligament.r,3,3
+569,Articular capsule of radiocarpal joint.l,1,1
+570,Articular capsule of radiocarpal joint.r,1,1
+571,Dorsal radiocarpal ligament.l,49,49
+572,Dorsal radiocarpal ligament.r,49,49
+573,Radial collateral ligament of wrist joint.l,1,1
+574,Radioscaphocapitate ligament.l,1,1
+575,Radioscaphocapitate ligament.r,1,1
+576,Radiocapitate ligament.l,1,1
+577,Radiocapitate ligament.r,1,1
+578,Ulnar collateral ligament of wrist joint.l,1,1
+579,Ulnocapitate ligament.l,1,1
+580,Ulnocapitate ligament.r,1,1
+581,Ulnolunate ligament.l,1,1
+582,Ulnolunate ligament.r,1,1
+583,Ulnopisiform ligament,1,1
+584,Ulnopisiform ligament.l,1,1
+585,Ulnotriquetral ligament.l,1,1
+586,Ulnotriquetral ligament.r,1,1
+587,Coraco-acromial ligament.l,6,6
+588,Coraco-acromial ligament.r,6,6
+589,Inferior transverse scapular ligament.l,6,6
+590,Inferior transverse scapular ligament.r,6,6
+591,Superior transverse scapular ligament.l,1,1
+592,Superior transverse scapular ligament.r,1,1
+593,Acromioclavicular ligament.l,1,1
+594,Acromioclavicular ligament.r,1,1
+595,Articular capsule of acromioclavicular joint.l,1,1
+596,Articular capsule of acromioclavicular joint.r,1,1
+597,Articular disc of acromioclavicular joint.l,1,1
+598,Articular disc of acromioclavicular joint.r,1,1
+599,Conoid ligament.l,1,1
+600,Conoid ligament.r,1,1
+601,Trapezoid ligament.l,1,1
+602,Trapezoid ligament.r,1,1
+603,Anterior sternoclavicular ligament.l,1,1
+604,Anterior sternoclavicular ligament.r,1,1
+605,Articular capsule of sternoclavicular joint.l,1,1
+606,Articular capsule of sternoclavicular joint.r,1,1
+607,Articular disc of sternoclavicular joint.l,1,1
+608,Articular disc of sternoclavicular joint.r,1,1
+609,Costoclavicular ligament.l,1,1
+610,Costoclavicular ligament.r,1,1
+611,Interclavicular ligament.l,1,1
+612,Interclavicular ligament.r,1,1
+613,Posterior sternoclavicular ligament.l,1,1
+614,Posterior sternoclavicular ligament.r,1,1
+615,Intervertebral disc C2-C3,1,1
+616,Intervertebral disc C3-C4,1,1
+617,Intervertebral disc C4-C5,1,1
+618,Intervertebral disc C5-C6,1,1
+619,Intervertebral disc C6-C7,1,1
+620,Intervertebral disc C7-T1,1,1
+621,Intervertebral disc L1-L2,1,1
+622,Intervertebral disc L2-L3,1,1
+623,Intervertebral disc L3-L4,1,1
+624,Intervertebral disc L4-L5,1,1
+625,Intervertebral disc L5-S1,1,1
+626,Intervertebral disc T1-T2,1,1
+627,Intervertebral disc T10-T11,1,1
+628,Intervertebral disc T11-T12,1,1
+629,Intervertebral disc T12-L1,1,1
+630,Intervertebral disc T2-T3,1,1
+631,Intervertebral disc T3-T4,1,1
+632,Intervertebral disc T4-T5,1,1
+633,Intervertebral disc T5-T6,1,1
+634,Intervertebral disc T6-T7,1,1
+635,Intervertebral disc T7-T8,1,1
+636,Intervertebral disc T8-T9,1,1
+637,Intervertebral disc T9-T10,1,1
+638,Nucleus pulposus C2-C3,1,1
+639,Nucleus pulposus C3-C4,1,1
+640,Nucleus pulposus C4-C5,1,1
+641,Nucleus pulposus C5-C6,1,1
+642,Nucleus pulposus C6-C7,1,1
+643,Nucleus pulposus C7-T1,1,1
+644,Nucleus pulposus L1-L2,1,1
+645,Nucleus pulposus L2-L3,1,1
+646,Nucleus pulposus L3-L4,1,1
+647,Nucleus pulposus L4-L5,1,1
+648,Nucleus pulposus L5-S1,1,1
+649,Nucleus pulposus T1-T2,1,1
+650,Nucleus pulposus T10-T11,1,1
+651,Nucleus pulposus T11-T12,1,1
+652,Nucleus pulposus T12-L1,1,1
+653,Nucleus pulposus T2-T3,1,1
+654,Nucleus pulposus T3-T4,1,1
+655,Nucleus pulposus T4-T5,1,1
+656,Nucleus pulposus T5-T6,1,1
+657,Nucleus pulposus T6-T7,1,1
+658,Nucleus pulposus T7-T8,1,1
+659,Nucleus pulposus T8-T9,1,1
+660,Nucleus pulposus T9-T10,1,1
+661,Sacrococcygeal symphysis,1,1
+662,Anterior longitudinal ligament,1,1
+663,Intercornual ligament.l,1,1
+664,Intercornual ligament.r,1,1
+665,Interspinous ligaments,102,102
+666,Intertransverse ligaments.l,2551,2551
+667,Intertransverse ligaments.r,2551,2551
+668,Ligamenta flava,1,1
+669,Nuchal ligament,1,1
+670,Posterior longitudinal ligament,1,1
+671,Supraspinous ligament,1,1
+672,Quadrangular membrane.l,1,1
+673,Quadrangular membrane.r,1,1
+674,Median cricothyroid ligament,10,10
+675,Lateral thyrohyoid ligament.l,1,1
+676,Lateral thyrohyoid ligament.r,1,1
+677,Median thyrohyoid ligament,2,2
+678,Cricopharyngeal ligament.l,42,42
+679,Cricopharyngeal ligament.r,42,42
+680,External intercostal membrane.l,8,8
+681,External intercostal membrane.r,8,8
+682,Internal intercostal membrane.l,93,93
+683,Internal intercostal membrane.r,93,93
+684,Costotransverse ligament.l,11,11
+685,Costotransverse ligament.r,11,11
+686,Intra-articular ligament of head of rib,54,54
+687,Intra-articular ligament of head of rib.r,54,54
+688,Radiate ligament of head of rib.l,12,12
+689,Radiate ligament of head of rib.r,12,12
+690,External abdominal oblique muscle.l,5353,5353
+691,Inguinal ligament.l,1,1
+692,External abdominal oblique muscle.r,5353,5353
+693,Inguinal ligament.r,1,1
+694,Internal abdominal oblique muscle.l,1,1
+695,Internal abdominal oblique muscle.r,1,1
+696,Linea alba,1,1
+697,Pyramidalis muscle.l,1,1
+698,Pyramidalis muscle.r,1,1
+699,Quadratus lumborum muscle.l,1,1
+700,Quadratus lumborum muscle.r,1,1
+701,Rectus abdominis muscle.l,1,1
+702,Rectus abdominis muscle.r,1,1
+703,Transversus abdominis muscle.l,1,1
+704,Transversus abdominis muscle.r,1,1
+705,Omohyoid muscle.l,1,1
+706,Omohyoid muscle.r,1,1
+707,Sternohyoid muscle.l,1,1
+708,Sternohyoid muscle.r,1,1
+709,Sternothyroid muscle.l,1,1
+710,Sternothyroid muscle.r,1,1
+711,Thyrohyoid muscle.l,1,1
+712,Thyrohyoid muscle.r,1,1
+713,Ary-epiglottic part of oblique arytenoid muscle.l,1,1
+714,Ary-epiglottic part of oblique arytenoid muscle.r,1,1
+715,Lateral crico-arytenoid muscle.l,4,4
+716,Lateral crico-arytenoid muscle.r,4,4
+717,Posterior crico-arytenoid muscle.l,1,1
+718,Posterior crico-arytenoid muscle.r,1,1
+719,External part of thyro-arytenoid muscle.l,1,1
+720,External part of thyro-arytenoid muscle.r,1,1
+721,Oblique part of cricothyroid muscle.l,1,1
+722,Oblique part of cricothyroid muscle.r,1,1
+723,Straight part of cricothyroid muscle.l,1,1
+724,Straight part of cricothyroid muscle.r,1,1
+725,Thyro-epiglottic part of thyro-arytenoid muscle.l,1,1
+726,Thyro-epiglottic part of thyro-arytenoid muscle.r,1,1
+727,Transverse arytenoid muscle,1,1
+728,Longus capitis muscle.l,1,1
+729,Longus capitis muscle.r,1,1
+730,Longus colli muscle.l,5,5
+731,Longus colli muscle.r,5,5
+732,Inferior pharyngeal constrictor.l,1,1
+733,Inferior pharyngeal constrictor.r,1,1
+734,Middle pharyngeal constrictor.l,1,1
+735,Middle pharyngeal constrictor.r,1,1
+736,Stylopharyngeus muscle.l,1,1
+737,Stylopharyngeus muscle.r,1,1
+738,Superior pharyngeal constrictor.l,1,1
+739,Superior pharyngeal constrictor.r,1,1
+740,Scalenus anterior muscle.l,1,1
+741,Scalenus anterior muscle.r,1,1
+742,Scalenus medius muscle.l,1,1
+743,Scalenus medius muscle.r,1,1
+744,Scalenus posterior muscle.l,1,1
+745,Scalenus posterior muscle.r,1,1
+746,Platysma.l,1,1
+747,Platysma.r,1,1
+748,Rectus anterior capitis muscle.l,1,1
+749,Rectus anterior capitis muscle.r,1,1
+750,Rectus lateralis capitis muscle.l,1,1
+751,Rectus lateralis capitis muscle.r,1,1
+752,Sternocleidomastoid muscle.l,1,1
+753,Sternocleidomastoid muscle.r,1,1
+754,Anterior belly of digastric muscle.l,1,1
+755,Anterior belly of digastric muscle.r,1,1
+756,Intermediate tendon of digastric muscle.l,1,1
+757,Intermediate tendon of digastric muscle.r,1,1
+758,Posterior belly of digastric muscle.l,1,1
+759,Posterior belly of digastric muscle.r,1,1
+760,Geniohyoid muscle.l,1,1
+761,Geniohyoid muscle.r,1,1
+762,Mylohyoid muscle.l,1,1
+763,Mylohyoid muscle.r,1,1
+764,Stylohyoid muscle.l,1,1
+765,Stylohyoid muscle.r,1,1
+766,Common tendinous ring.l,1,1
+767,Common tendinous ring.r,1,1
+768,Inferior oblique muscle.l,1,1
+769,Inferior oblique muscle.r,1,1
+770,Inferior rectus muscle.l,1,1
+771,Inferior rectus muscle.r,1,1
+772,Inferior tarsus.l,1,1
+773,Inferior tarsus.r,1,1
+774,Lateral rectus muscle.l,1,1
+775,Lateral rectus muscle.r,1,1
+776,Levator palpebrae superioris.l,1,1
+777,Levator palpebrae superioris.r,1,1
+778,Medial rectus muscle.l,1,1
+779,Medial rectus muscle.r,1,1
+780,Superior oblique muscle.l,1,1
+781,Superior oblique muscle.r,1,1
+782,Superior rectus muscle.l,1,1
+783,Superior rectus muscle.r,1,1
+784,Superior tarsus.l,1,1
+785,Superior tarsus.r,1,1
+786,Trochlea of superior oblique muscle.l,1,1
+787,Trochlea of superior oblique muscle.r,1,1
+788,Deep part of masseter.l,1,1
+789,Deep part of masseter.r,1,1
+790,Inferior head of lateral pterygoid muscle.l,1,1
+791,Inferior head of lateral pterygoid muscle.r,1,1
+792,Medial pterygoid muscle.l,1,1
+793,Medial pterygoid muscle.r,1,1
+794,Superficial part of masseter.l,1,1
+795,Superficial part of masseter.r,1,1
+796,Superior head of lateral pterygoid muscle.l,1,1
+797,Superior head of lateral pterygoid muscle.r,1,1
+798,Temporalis muscle.l,1,1
+799,Temporalis muscle.r,1,1
+800,Palatopharyngeus muscle.l,1,1
+801,Palatopharyngeus muscle.r,1,1
+802,Genioglossus muscle.l,1,1
+803,Genioglossus muscle.r,1,1
+804,Hyoglossus muscle.l,1,1
+805,Hyoglossus muscle.r,1,1
+806,Epicranial aponeurosis.l,1,1
+807,Epicranial aponeurosis.r,1,1
+808,Frontalis muscle.l,1,1
+809,Frontalis muscle.r,1,1
+810,Occipitalis muscle.l,1,1
+811,Occipitalis muscle.r,1,1
+812,Temporoparietalis muscle.l,1,1
+813,Temporoparietalis muscle.r,1,1
+814,Bucinator.l,1,1
+815,Bucinator.r,1,1
+816,Corrugator supercilii.l,1,1
+817,Corrugator supercilii.r,1,1
+818,Depressor anguli oris.l,2,2
+819,Depressor anguli oris.r,2,2
+820,Depressor labii inferioris.l,1,1
+821,Depressor labii inferioris.r,1,1
+822,Depressor septi nasi.l,1,1
+823,Depressor septi nasi.r,1,1
+824,Levator anguli oris.l,1,1
+825,Levator anguli oris.r,1,1
+826,Levator labii superioris.l,1,1
+827,Levator labii superioris.r,1,1
+828,Levator nasolabialis.l,1,1
+829,Levator nasolabialis.r,1,1
+830,Mentalis muscle.l,1,1
+831,Mentalis muscle.r,1,1
+832,Nasalis muscle.l,1,1
+833,Nasalis muscle.r,1,1
+834,Orbicularis oris muscle.l,1,1
+835,Orbicularis oris muscle.r,1,1
+836,Procerus muscle.l,1,1
+837,Procerus muscle.r,1,1
+838,Risorius muscle.l,1,1
+839,Risorius muscle.r,1,1
+840,Orbital part of orbicularis oculi.l,1,1
+841,Orbital part of orbicularis oculi.r,1,1
+842,Palpebral part of orbicularis oculi.l,1,1
+843,Palpebral part of orbicularis oculi.r,1,1
+844,Zygomaticus major muscle.l,3,3
+845,Zygomaticus major muscle.r,3,3
+846,Zygomaticus minor muscle.l,1,1
+847,Zygomaticus minor muscle.r,1,1
+848,Iliocostalis colli muscle,1,1
+849,Iliocostalis colli muscle.r,1,1
+850,Iliocostalis lumborum muscle.l,1,1
+851,Iliocostalis lumborum muscle.r,1,1
+852,Iliocostalis thoracis muscle.l,2,2
+853,Iliocostalis thoracis muscle.r,2,2
+854,Longissimus capitis muscle.l,1,1
+855,Longissimus capitis muscle.r,1,1
+856,Longissimus colli muscle.l,1,1
+857,Longissimus colli muscle.r,1,1
+858,Longissimus thoracis muscle.l,1,1
+859,Longissimus thoracis muscle.r,1,1
+860,Spinalis capitis muscle.l,1,1
+861,Spinalis capitis muscle.r,1,1
+862,Spinalis colli muscle.l,1,1
+863,Spinalis colli muscle.r,1,1
+864,Spinalis thoracis muscle.l,2,2
+865,Spinalis thoracis muscle.r,2,2
+866,Interspinales colli muscles.l,6,6
+867,Interspinales colli muscles.r,6,6
+868,Interspinales lumborum muscles.l,6,6
+869,Interspinales lumborum muscles.r,6,6
+870,Interspinales thoracis muscles.l,2,2
+871,Interspinales thoracis muscles.r,2,2
+872,Splenius capitis muscle.l,1,1
+873,Splenius capitis muscle.r,1,1
+874,Splenius colli muscle.l,1,1
+875,Splenius colli muscle.r,1,1
+876,Obliquus inferior capitis muscle.l,1,1
+877,Obliquus inferior capitis muscle.r,1,1
+878,Obliquus superior capitis muscle.l,1,1
+879,Obliquus superior capitis muscle.r,1,1
+880,Rectus posterior major capitis muscle.l,1,1
+881,Rectus posterior major capitis muscle.r,1,1
+882,Rectus posterior minor capitis muscle.l,1,1
+883,Rectus posterior minor capitis muscle.r,1,1
+884,Multifidus colli muscle.l,1,1
+885,Multifidus colli muscle.r,1,1
+886,Multifidus lumborum muscle.l,3,3
+887,Multifidus lumborum muscle.r,3,3
+888,Multifidus thoracis muscle.l,704,704
+889,Multifidus thoracis muscle.r,704,704
+890,Rotatores.l,1,1
+891,Rotatores.r,1,1
+892,Semispinalis colli muscle.l,2,2
+893,Semispinalis colli muscle.r,2,2
+894,Semispinalis thoracis muscle.r,2,2
+895,Semispinalis thoracis muscle.l,2,2
+896,Dorsal parts of lateral intertransversarii lumborum muscles.l,5,5
+897,Dorsal parts of lateral intertransversarii lumborum muscles.r,5,5
+898,Latissimus dorsi muscle.l,4,4
+899,Latissimus dorsi muscle.r,4,4
+900,Levator scapulae.l,1,1
+901,Levator scapulae.r,1,1
+902,Rhomboid major muscle.l,1,1
+903,Rhomboid major muscle.r,1,1
+904,Rhomboid minor muscle.l,1,1
+905,Rhomboid minor muscle.r,1,1
+906,Serratus posterior inferior muscle.l,1,1
+907,Serratus posterior inferior muscle.r,1,1
+908,Serratus posterior superior muscle.l,1,1
+909,Serratus posterior superior muscle.r,1,1
+910,Ascending part of trapezius muscle.l,1,1
+911,Ascending part of trapezius muscle.r,1,1
+912,Descending part of trapezius muscle.l,1,1
+913,Descending part of trapezius muscle.r,1,1
+914,Transverse part of trapezius muscle.l,1,1
+915,Transverse part of trapezius muscle.r,1,1
+916,Ventral parts of lateral intertransversarii lumborum muscles.l,4,4
+917,Ventral parts of lateral intertransversarii lumborum muscles.r,4,4
+918,(Iliopectineal bursa).l,1,1
+919,(Iliopectineal bursa).r,1,1
+920,Anserine bursa.l,1,1
+921,Anserine bursa.r,1,1
+922,Bursa of piriformis muscle.l,1,1
+923,Bursa of piriformis muscle.r,1,1
+924,Deep infrapatellar bursa.l,1,1
+925,Deep infrapatellar bursa.r,1,1
+926,Inferior subtendinous bursa of biceps femoris muscle.l,1,1
+927,Inferior subtendinous bursa of biceps femoris muscle.r,1,1
+928,Intermuscular gluteal bursae.l,2,2
+929,Intermuscular gluteal bursae.r,2,2
+930,Lateral subtendinous bursa of gastrocnemius muscle.l,1,1
+931,Lateral subtendinous bursa of gastrocnemius muscle.r,1,1
+932,Medial subtendinous bursa of gastrocnemius muscle.l,1,1
+933,Medial subtendinous bursa of gastrocnemius muscle.r,1,1
+934,Sciatic bursa of gluteus maximus muscle.l,1,1
+935,Sciatic bursa of gluteus maximus muscle.r,1,1
+936,Sciatic bursa of obturator internus.l,1,1
+937,Sciatic bursa of obturator internus.r,1,1
+938,Semimembranosus bursa.l,1,1
+939,Semimembranosus bursa.r,1,1
+940,Subcutaneous bursa of lateral malleolus.l,1,1
+941,Subcutaneous bursa of lateral malleolus.r,1,1
+942,Subcutaneous bursa of medial malleolus.l,1,1
+943,Subcutaneous bursa of medial malleolus.r,1,1
+944,Subcutaneous bursa of tuberosity of tibia.l,1,1
+945,Subcutaneous bursa of tuberosity of tibia.r,1,1
+946,Subcutaneous calcaneal bursa.l,1,1
+947,Subcutaneous calcaneal bursa.r,1,1
+948,Subcutaneous infrapatellar bursa.l,1,1
+949,Subcutaneous infrapatellar bursa.r,1,1
+950,Subcutaneous prepatellar bursa.l,1,1
+951,Subcutaneous prepatellar bursa.r,1,1
+952,Subcutaneous trochanteric bursa.l,1,1
+953,Subcutaneous trochanteric bursa.r,1,1
+954,Subfacial prepatellar bursa.l,1,1
+955,Subfacial prepatellar bursa.r,1,1
+956,Subtendinous bursa of iliacus muscle.l,1,1
+957,Subtendinous bursa of iliacus muscle.r,1,1
+958,Subtendinous bursa of obturator internus.l,1,1
+959,Subtendinous bursa of obturator internus.r,1,1
+960,Subtendinous bursa of sartorius muscle.l,1,1
+961,Subtendinous bursa of sartorius muscle.r,1,1
+962,Subtendinous bursa of tibialis anterior.l,1,1
+963,Subtendinous bursa of tibialis anterior.r,1,1
+964,Subtendinous calcaneal bursa.l,1,1
+965,Subtendinous calcaneal bursa.r,1,1
+966,Subtendinous prepatellar bursa.l,1,1
+967,Subtendinous prepatellar bursa.r,1,1
+968,Superior bursa of biceps femoris muscle.l,1,1
+969,Superior bursa of biceps femoris muscle.r,1,1
+970,Suprapatellar bursa.l,1,1
+971,Suprapatellar bursa.r,1,1
+972,Trochanteric bursa of gluteus maximus muscle.l,1,1
+973,Trochanteric bursa of gluteus maximus muscle.r,1,1
+974,Trochanteric bursa of gluteus medius muscle.l,1,1
+975,Trochanteric bursa of gluteus medius muscle.r,1,1
+976,Trochanteric bursa of gluteus minimus muscle.l,1,1
+977,Trochanteric bursa of gluteus minimus muscle.r,1,1
+978,Extensor digitorum longus.l,1,1
+979,Tendon of extensor digitorum longus.l,4,4
+980,Extensor digitorum longus.r,1,1
+981,Tendon of extensor digitorum longus.r,4,4
+982,Extensor hallucis longus.l,1,1
+983,Extensor hallucis longus.r,1,1
+984,Fibularis tertius muscle.l,1,1
+985,Fibularis tertius muscle.r,1,1
+986,Tibialis anterior muscle.l,1,1
+987,Tibialis anterior muscle.r,1,1
+988,Lateral patellar retinaculum.l,1,1
+989,Lateral patellar retinaculum.r,1,1
+990,Medial patellar retinaculum.l,1,1
+991,Medial patellar retinaculum.r,1,1
+992,Rectus femoris muscle.l,1,1
+993,Rectus femoris muscle.r,1,1
+994,Sartorius muscle.l,1,1
+995,Sartorius muscle.r,1,1
+996,Vastus intermedius muscle.l,1,1
+997,Vastus intermedius muscle.r,1,1
+998,Vastus lateralis muscle.l,1,1
+999,Vastus lateralis muscle.r,1,1
+1000,Vastus medialis muscle.l,1,1
+1001,Vastus medialis muscle.r,1,1
+1002,Inferior gemellus muscle.l,1,1
+1003,Inferior gemellus muscle.r,1,1
+1004,Obturator internus.l,1,1
+1005,Obturator internus.r,1,1
+1006,Piriformis muscle.l,1,1
+1007,Piriformis muscle.r,1,1
+1008,Quadratus femoris muscle.l,1,1
+1009,Quadratus femoris muscle.r,1,1
+1010,Superior gemellus muscle.l,1,1
+1011,Superior gemellus muscle.r,1,1
+1012,Iliacus muscle.l,1,1
+1013,Iliacus muscle.r,1,1
+1014,Psoas major.l,1,1
+1015,Psoas major.r,1,1
+1016,Fibularis brevis muscle.l,1,1
+1017,Fibularis brevis muscle.r,1,1
+1018,Fibularis longus muscle.l,1,1
+1019,Fibularis longus muscle.r,1,1
+1020,Adductor brevis.l,1,1
+1021,Adductor brevis.r,1,1
+1022,Adductor longus.l,1,1
+1023,Adductor longus.r,1,1
+1024,Adductor magnus.l,1,1
+1025,(Adductor minimus).l,1,1
+1026,Adductor magnus.r,1,1
+1027,(Adductor minimus).r,1,1
+1028,Gracilis muscle.l,1,1
+1029,Gracilis muscle.r,1,1
+1030,Obturator externus.l,2,2
+1031,Obturator externus.r,2,2
+1032,Pectineus muscle.l,1,1
+1033,Pectineus muscle.r,1,1
+1034,(Opponens digiti minimi muscle of foot).l,1,1
+1035,(Opponens digiti minimi muscle of foot).r,1,1
+1036,Abductor digiti minimi of foot.l,1,1
+1037,Abductor digiti minimi of foot.r,1,1
+1038,Abductor hallucis.l,1,1
+1039,Abductor hallucis.r,1,1
+1040,Oblique head of adductor hallucis.l,1,1
+1041,Oblique head of adductor hallucis.r,1,1
+1042,Transverse head of adductor hallucis.l,1,1
+1043,Transverse head of adductor hallucis.r,1,1
+1044,Dorsal interossei muscles of foot.l,4,4
+1045,Dorsal interossei muscles of foot.r,4,4
+1046,Extensor digitorum brevis.l,3,3
+1047,Extensor digitorum brevis.r,3,3
+1048,Extensor hallucis brevis.l,1,1
+1049,Extensor hallucis brevis.r,1,1
+1050,Flexor digiti minimi of foot.l,1,1
+1051,Flexor digiti minimi of foot.r,1,1
+1052,Flexor digitorum brevis.l,1,1
+1053,Flexor digitorum brevis.r,1,1
+1054,Lateral head of flexor hallucis brevis.l,1,1
+1055,Lateral head of flexor hallucis brevis.r,1,1
+1056,Medial head of flexor hallucis brevis.l,1,1
+1057,Medial head of flexor hallucis brevis.r,1,1
+1058,Lumbrical muscles of foot.l,1,1
+1059,Lumbrical muscles of foot.r,1,1
+1060,Plantar interossei muscles.l,3,3
+1061,Plantar interossei muscles.r,3,3
+1062,Quadratus plantae muscle.l,1,1
+1063,Quadratus plantae muscle.r,1,1
+1064,Flexor digitorum longus.l,1,1
+1065,Flexor digitorum longus.r,1,1
+1066,Flexor hallucis longus.l,1,1
+1067,Flexor hallucis longus.r,1,1
+1068,Popliteus muscle.l,1,1
+1069,Popliteus muscle.r,1,1
+1070,Tibialis posterior muscle.l,1,1
+1071,Tibialis posterior muscle.r,1,1
+1072,Calcaneal tendon.l,1,1
+1073,Calcaneal tendon.r,1,1
+1074,Lateral head of gastrocnemius.l,1,1
+1075,Lateral head of gastrocnemius.r,1,1
+1076,Medial head of gastrocnemius.l,1,1
+1077,Medial head of gastrocnemius.r,1,1
+1078,Plantaris muscle.l,1,1
+1079,Plantaris muscle.r,1,1
+1080,Soleus muscle.l,1,1
+1081,Soleus muscle.r,1,1
+1082,Long head of biceps femoris.l,1,1
+1083,Long head of biceps femoris.r,1,1
+1084,Semimembranosus muscle.l,2,2
+1085,Semimembranosus muscle.r,2,2
+1086,Semitendinosus muscle.l,1,1
+1087,Semitendinosus muscle.r,1,1
+1088,Short head of biceps femoris.l,1,1
+1089,Short head of biceps femoris.r,1,1
+1090,Gluteus maximus muscle.l,1,1
+1091,Gluteus maximus muscle.r,1,1
+1092,Gluteus medius muscle.l,1,1
+1093,Gluteus medius muscle.r,1,1
+1094,Gluteus minimus muscle.l,2,2
+1095,Gluteus minimus muscle.r,2,2
+1096,Tensor fasciae latae.l,1,1
+1097,Iliotibial tract.l,1,1
+1098,Tensor fasciae latae.r,1,1
+1099,Iliotibial tract.r,1,1
+1100,Tendon sheath of extensor digitorum longus.l,1,1
+1101,Tendon sheath of extensor digitorum longus.r,1,1
+1102,Tendon sheath of extensor hallucis longus.l,1,1
+1103,Tendon sheath of extensor hallucis longus.r,1,1
+1104,Tendon sheath of tibialis anterior.l,1,1
+1105,Tendon sheath of tibialis anterior.r,1,1
+1106,Common tendon sheath of fibularis muscles.l,1,1
+1107,Common tendon sheath of fibularis muscles.r,1,1
+1108,Plantar tendon sheath of fibularis longus muscle.l,1,1
+1109,Plantar tendon sheath of fibularis longus muscle.r,1,1
+1110,Tendon sheath of flexor digitorum longus.l,1,1
+1111,Tendon sheath of flexor digitorum longus.r,1,1
+1112,Tendon sheath of flexor hallucis longus.l,1,1
+1113,Tendon sheath of flexor hallucis longus.r,1,1
+1114,Tendon sheath of tibialis posterior muscle.l,1,1
+1115,Tendon sheath of tibialis posterior muscle.r,1,1
+1116,Bicipitoradial bursa.l,1,1
+1117,Bicipitoradial bursa.r,1,1
+1118,Coracobrachial bursa.l,1,1
+1119,Coracobrachial bursa.r,1,1
+1120,Subacromial bursa.l,1,1
+1121,Subacromial bursa.r,1,1
+1122,Subcutaneous acromial bursa.l,1,1
+1123,Subcutaneous acromial bursa.r,1,1
+1124,Subdeltoid bursa.l,1,1
+1125,Subdeltoid bursa.r,1,1
+1126,Subtendinous bursa of infraspinatus muscle.l,1,1
+1127,Subtendinous bursa of infraspinatus muscle.r,1,1
+1128,Subtendinous bursa of teres major muscle.l,1,1
+1129,Subtendinous bursa of teres major muscle.r,1,1
+1130,Subtendinous bursa of trapezius muscle.l,1,1
+1131,Subtendinous bursa of trapezius muscle.r,1,1
+1132,Subtendinous bursa of triceps brachii muscle.l,1,1
+1133,Subtendinous bursa of triceps brachii muscle.r,1,1
+1134,Long head of biceps brachii.l,1,1
+1135,Long head of biceps brachii.r,1,1
+1136,Short head of biceps brachii.l,1,1
+1137,Short head of biceps brachii.r,1,1
+1138,Brachialis muscle.l,1,1
+1139,Brachialis muscle.r,1,1
+1140,Coracobrachialis muscle.l,1,1
+1141,Coracobrachialis muscle.r,1,1
+1142,Flexor digitorum profundus.l,4,4
+1143,Flexor digitorum profundus.r,4,4
+1144,Flexor pollicis longus.l,1,1
+1145,Flexor pollicis longus.r,1,1
+1146,Pronator quadratus.l,1,1
+1147,Pronator quadratus.r,1,1
+1148,Deep head of pronator teres.l,1,1
+1149,Deep head of pronator teres.r,1,1
+1150,Flexor carpi radialis.l,1,1
+1151,Flexor carpi radialis.r,1,1
+1152,Humeral head of flexor carpi ulnaris.l,1,1
+1153,Humeral head of flexor carpi ulnaris.r,1,1
+1154,Humero-ulnar head of flexor digitorum superficialis.l,1,1
+1155,Humero-ulnar head of flexor digitorum superficialis.r,1,1
+1156,Palmaris longus muscle.l,1,1
+1157,Palmaris longus muscle.r,1,1
+1158,Radial head of flexor digitorum superficialis.l,1,1
+1159,Radial head of flexor digitorum superficialis.r,1,1
+1160,Superficial head of pronator teres.l,1,1
+1161,Superficial head of pronator teres.r,1,1
+1162,Ulnar head of flexor carpi ulnaris.l,1,1
+1163,Ulnar head of flexor carpi ulnaris.r,1,1
+1164,Abductor digiti minimi of hand.l,1,1
+1165,Abductor digiti minimi of hand.r,1,1
+1166,Abductor pollicis brevis.l,1,1
+1167,Abductor pollicis brevis.r,1,1
+1168,Deep head of flexor pollicis brevis.l,1,1
+1169,Deep head of flexor pollicis brevis.r,1,1
+1170,Dorsal interossei muscles of hand.l,4,4
+1171,Dorsal interossei muscles of hand.r,4,4
+1172,Flexor digiti minimi of hand.l,1,1
+1173,Flexor digiti minimi of hand.r,1,1
+1174,Lumbrical muscles of hand.l,4,4
+1175,Lumbrical muscles of hand.r,4,4
+1176,Oblique head of adductor pollicis.l,2,2
+1177,Oblique head of adductor pollicis.r,2,2
+1178,Opponens digiti minimi muscle of hand.l,1,1
+1179,Opponens digiti minimi muscle of hand.r,1,1
+1180,Opponens pollicis muscle.l,1,1
+1181,Opponens pollicis muscle.r,1,1
+1182,Palmar interossei muscles.l,1,1
+1183,Palmar interossei muscles.r,1,1
+1184,Superficial head of flexor pollicis brevis.l,1,1
+1185,Superficial head of flexor pollicis brevis.r,1,1
+1186,Transverse head of adductor pollicis.l,1,1
+1187,Transverse head of adductor pollicis.r,1,1
+1188,Lateral head of triceps brachii.l,1,1
+1189,Lateral head of triceps brachii.r,1,1
+1190,Long head of triceps brachii.l,1,1
+1191,Long head of triceps brachii.r,1,1
+1192,Medial head of triceps brachii.l,1,1
+1193,Medial head of triceps brachii.r,1,1
+1194,Abductor pollicis longus.l,1,1
+1195,Abductor pollicis longus.r,1,1
+1196,Extensor indicis.l,1,1
+1197,Extensor indicis.r,1,1
+1198,Extensor pollicis brevis.l,1,1
+1199,Extensor pollicis brevis.r,1,1
+1200,Extensor pollicis longus.l,1,1
+1201,Extensor pollicis longus.r,1,1
+1202,Supinator.l,1,1
+1203,Supinator.r,1,1
+1204,Anconeus muscle.l,1,1
+1205,Anconeus muscle.r,1,1
+1206,Brachioradialis muscle.l,1,1
+1207,Brachioradialis muscle.r,1,1
+1208,Extensor carpi radialis brevis.l,1,1
+1209,Extensor carpi radialis brevis.r,1,1
+1210,Extensor carpi radialis longus.l,1,1
+1211,Extensor carpi radialis longus.r,1,1
+1212,Extensor digiti minimi.l,1,1
+1213,Extensor digiti minimi.r,1,1
+1214,Extensor digitorum.l,1,1
+1215,Extensor digitorum.r,1,1
+1216,Humeral head of extensor carpi ulnaris.l,1,1
+1217,Humeral head of extensor carpi ulnaris.r,1,1
+1218,Ulnar head of extensor carpi ulnaris.l,1,1
+1219,Ulnar head of extensor carpi ulnaris.r,1,1
+1220,Acromial part of deltoid muscle.l,1,1
+1221,Acromial part of deltoid muscle.r,1,1
+1222,Clavicular part of deltoid muscle.l,1,1
+1223,Clavicular part of deltoid muscle.r,1,1
+1224,Scapular spinal part of deltoid muscle.l,1,1
+1225,Scapular spinal part of deltoid muscle.r,1,1
+1226,Infraspinatus muscle.l,1,1
+1227,Infraspinatus muscle.r,1,1
+1228,Subscapularis muscle.l,1,1
+1229,Subscapularis muscle.r,1,1
+1230,Supraspinatus muscle.l,1,1
+1231,Supraspinatus muscle.r,1,1
+1232,Teres minor muscle.l,1,1
+1233,Teres minor muscle.r,1,1
+1234,Teres major muscle.l,1,1
+1235,Teres major muscle.r,1,1
+1236,Tendon sheath - abd. pollicis longus - ext. pollicis brevis.l,1,1
+1237,Tendon sheath - abd. pollicis longus - ext. pollicis brevis.r,1,1
+1238,Tendon sheath of extensor carpi ulnaris.l,1,1
+1239,Tendon sheath of extensor carpi ulnaris.r,1,1
+1240,Tendon sheath of extensor digiti minimi manus.l,1,1
+1241,Tendon sheath of extensor digiti minimi manus.r,1,1
+1242,Tendon sheath of extensor digitorum and extensor indicis.l,1,1
+1243,Tendon sheath of extensor digitorum and extensor indicis.r,1,1
+1244,Tendon sheath of extensor pollicis longus.l,1,1
+1245,Tendon sheath of extensor pollicis longus.r,1,1
+1246,Tendon sheath of extensors carpi radialis.l,1,1
+1247,Tendon sheath of extensors carpi radialis.r,1,1
+1248,Common flexor tendon sheath.l,1,1
+1249,Common flexor tendon sheath.r,1,1
+1250,Tendon sheath of flexor carpi radialis.l,1,1
+1251,Tendon sheath of flexor carpi radialis.r,1,1
+1252,Tendon sheath of flexor pollicis longus.l,1,1
+1253,Tendon sheath of flexor pollicis longus.r,1,1
+1254,Intertubercular tendon sheath.l,1,1
+1255,Intertubercular tendon sheath.r,1,1
+1256,Cruciform part of fibrous sheath of digit of hand.l,9,9
+1257,Cruciform part of fibrous sheath of digit of hand.r,9,9
+1258,Synovial sheaths of digits of hand.l,3,3
+1259,Synovial sheaths of digits of hand.r,3,3
+1260,Coccygeus muscle.l,2,2
+1261,Coccygeus muscle.r,2,2
+1262,Iliococcygeus muscle.l,1,1
+1263,Iliococcygeus muscle.r,1,1
+1264,Pubo-analis muscle.l,1,1
+1265,Pubo-analis muscle.r,1,1
+1266,Pubococcygeus muscle.l,1,1
+1267,Pubococcygeus muscle.r,1,1
+1268,Tendinous arch of levator ani.l,1,1
+1269,Tendinous arch of levator ani.r,1,1
+1270,External anal sphincter.l,1,1
+1271,External anal sphincter.r,1,1
+1272,Diaphragm,1,1
+1273,External intercostal muscles.l,21,21
+1274,External intercostal muscles.r,21,21
+1275,Innermost intercostal muscles.l,9,9
+1276,Innermost intercostal muscles.r,9,9
+1277,Internal intercostal muscles.l,30,30
+1278,Internal intercostal muscles.r,30,30
+1279,Levatores breves costarum.l,12,12
+1280,Levatores breves costarum.r,12,12
+1281,Levatores longi costarum.l,13,13
+1282,Levatores longi costarum.r,13,13
+1283,(Abdominal part of pectoralis major muscle).l,1,1
+1284,(Abdominal part of pectoralis major muscle).r,1,1
+1285,Clavicular head of pectoralis major muscle.l,1,1
+1286,Clavicular head of pectoralis major muscle.r,1,1
+1287,Sternocostal head of pectoralis major muscle.l,1,1
+1288,Sternocostal head of pectoralis major muscle.r,1,1
+1289,Pectoralis minor muscle.l,1,1
+1290,Pectoralis minor muscle.r,1,1
+1291,Serratus anterior muscle.l,1,1
+1292,Serratus anterior muscle.r,1,1
+1293,Subclavius muscle.l,3,3
+1294,Subclavius muscle.r,3,3
+1295,Transversus thoracis muscle.l,1,1
+1296,Transversus thoracis muscle.r,1,1
+1297,Anterior intermuscular septum of leg.l,208,208
+1298,Anterior intermuscular septum of leg.r,208,208
+1299,Flexor retinaculum of ankle.l,1,1
+1300,Flexor retinaculum of ankle.r,1,1
+1301,Iliopectineal arch.l,1,1
+1302,Iliopectineal arch.r,1,1
+1303,Inferior extensor retinaculum of ankle.l,3,3
+1304,Inferior extensor retinaculum of ankle.r,3,3
+1305,Inferior fibular retinaculum.l,1,1
+1306,Inferior fibular retinaculum.r,1,1
+1307,Lateral femoral intermuscular septum.l,1,1
+1308,Lateral femoral intermuscular septum.r,1,1
+1309,Medial femoral intermuscular septum.l,1,1
+1310,Medial femoral intermuscular septum.r,1,1
+1311,Plantar aponeurosis.l,1,1
+1312,Plantar aponeurosis.r,1,1
+1313,Posterior intermuscular septum of leg.l,1,1
+1314,Posterior intermuscular septum of leg.r,1,1
+1315,Superficial transverse metatarsal ligament.l,1,1
+1316,Superficial transverse metatarsal ligament.r,1,1
+1317,Superior extensor retinaculum of ankle.l,3,3
+1318,Superior extensor retinaculum of ankle.r,3,3
+1319,Superior fibular retinaculum.l,1,1
+1320,Superior fibular retinaculum.r,1,1
+1321,Transverse intermuscular septum of leg.l,1,1
+1322,Transverse intermuscular septum of leg.r,1,1
+1323,Extensor retinaculum of wrist.l,3,3
+1324,Extensor retinaculum of wrist.r,3,3
+1325,Flexor retinaculum of wrist.l,3,3
+1326,Flexor retinaculum of wrist.r,3,3
+1327,Lateral intermuscular septum of arm.l,1,1
+1328,Lateral intermuscular septum of arm.r,1,1
+1329,Medial intermuscular septum of arm.l,1,1
+1330,Medial intermuscular septum of arm.r,1,1
+1331,Palmar aponeurosis.l,1,1
+1332,Palmar aponeurosis.r,1,1
+1333,Superficial transverse metacarpal ligament.l,3,3
+1334,Superficial transverse metacarpal ligament.r,3,3
+1335,Central canal',1,1
+1336,Olfactory nerve (I).r,69,69
+1337,Olfactory nerve (I).l,69,69
+1338,Optic nerve (II).r,3,3
+1339,Optic nerve (II).l,3,3
+1340,Oculomotor nerve (III).r,21,21
+1341,Oculomotor nerve (III).l,21,21
+1342,Trigeminal nerve (V).r,6,6
+1343,Inferior alveolar nerve.r,36,36
+1344,Mental nerve.r,9,9
+1345,Nerve to mylohyoid muscle.r,6,6
+1346,Buccal nerve.r,6,6
+1347,Posterior division of mandibular nerve.r,3,3
+1348,Anterior division of mandibular nerve.r,3,3
+1349,Lingual nerve.r,3,3
+1350,Maxillary nerve.r,15,15
+1351,Ophthalmic nerve.r,15,15
+1352,Meningeal branch of maxillary nerve.r,9,9
+1353,Trigeminal nerve (V).l,6,6
+1354,Mental nerve.l,9,9
+1355,Nerve to mylohyoid muscle.l,6,6
+1356,Buccal nerve.l,6,6
+1357,Posterior division of mandibular nerve.l,3,3
+1358,Anterior division of mandibular nerve.l,3,3
+1359,Lingual nerve.l,3,3
+1360,Maxillary nerve.l,15,15
+1361,Ophthalmic nerve.l,15,15
+1362,Meningeal branch of maxillary nerve.l,9,9
+1363,Inferior alveolar nerve.l,36,36
+1364,Chorda tympani.r,3,3
+1365,Chorda tympani.l,3,3
+1366,Facial nerve (VII).r,36,36
+1367,Facial nerve (VII).l,36,36
+1368,Vestibular nerve.l,12,12
+1369,Vestibular nerve.r,12,12
+1370,Cochlear nerve.l,3,3
+1371,Vestibulocochlear nerve (VIII).l,6,6
+1372,Vestibulocochlear nerve (VIII).r,6,6
+1373,Glossopharyngeal nerve (IX).r,21,21
+1374,Glossopharyngeal nerve (IX).l,21,21
+1375,Vagus nerve (X).r,63,63
+1376,Vagus nerve (X).l,21,21
+1377,Accessory nerve (XI).r,18,18
+1378,Accessory nerve (XI).l,18,18
+1379,Hypoglossal nerve (XII).r,24,24
+1380,Hypoglossal nerve (XII).l,24,24
+1381,Abducens nerve (VI).r,6,6
+1382,Trochlear nerve (IV).r,3,3
+1383,Abducens nerve (VI).l,6,6
+1384,Trochlear nerve (IV).l,3,3
+1385,Superior trunk of brachial plexus.r,1,1
+1386,Posterior division of superior trunk of brachial plexus.r,1,1
+1387,Superior trunk of brachial plexus.l,1,1
+1388,Posterior division of superior trunk of brachial plexus.l,1,1
+1389,Anterior division of superior trunk of brachial plexus.l,1,1
+1390,Middle trunk of brachial plexus.r,1,1
+1391,Anterior division of middle trunk of brachial plexus.r,1,1
+1392,Posterior division of middle trunk of brachial plexus.r,1,1
+1393,Middle trunk of brachial plexus.l,1,1
+1394,Anterior division of middle trunk of brachial plexus.l,1,1
+1395,Posterior division of middle trunk of brachial plexus.l,1,1
+1396,Inferior trunk of brachial plexus.r,1,1
+1397,Inferior trunk of brachial plexus.l,1,1
+1398,Anterior division of inferior trunk of brachial plexus.l,1,1
+1399,Posterior division of inferior trunk of brachial plexus.l,1,1
+1400,Roots of brachial plexus.r,7,7
+1401,Roots of brachial plexus.l,7,7
+1402,Dorsal scapular nerve.r,1,1
+1403,Long thoracic nerve.r,2,2
+1404,Suprascapular nerve.r,5,5
+1405,Subclavian nerve.r,1,1
+1406,Dorsal scapular nerve.l,1,1
+1407,Long thoracic nerve.l,2,2
+1408,Suprascapular nerve.l,5,5
+1409,Subclavian nerve.l,1,1
+1410,Axillary nerve.r,1,1
+1411,Posterior cord of brachial plexus.r,1,1
+1412,Axillary nerve.l,1,1
+1413,Posterior cord of brachial plexus.l,1,1
+1414,Lateral pectoral nerve.r,5,5
+1415,Lateral pectoral nerve.l,5,5
+1416,Musculocutaneous nerve.r,1,1
+1417,Lateral antebrachial cutaneous nerve.r,1,1
+1418,Musculocutaneous nerve.l,1,1
+1419,Lateral antebrachial cutaneous nerve.l,1,1
+1420,Deep branch of radial nerve.r,1,1
+1421,Posterior interosseous nerve of forearm.r,1,1
+1422,Deep branch of radial nerve.l,1,1
+1423,Posterior interosseous nerve of forearm.l,1,1
+1424,Superficial branch of radial nerve.r,4,4
+1425,Dorsal digital branches of radial nerve.r,7,7
+1426,Superficial branch of radial nerve.l,4,4
+1427,Dorsal digital branches of radial nerve.l,7,7
+1428,Posterior antebrachial cutaneous nerve.r,1,1
+1429,Radial nerve.r,1,1
+1430,Inferior lateral brachial cutaneous nerve.r,1,1
+1431,Muscular branches of radial nerve.r,5,5
+1432,Posterior antebrachial cutaneous nerve.l,1,1
+1433,Radial nerve.l,1,1
+1434,Inferior lateral brachial cutaneous nerve.l,1,1
+1435,Muscular branches of radial nerve.l,5,5
+1436,Superior lateral brachial cutaneous nerve.r,1,1
+1437,Muscular branches of axillary nerve.r,1,1
+1438,Superior lateral brachial cutaneous nerve.l,1,1
+1439,Muscular branches of axillary nerve.l,1,1
+1440,Anterior branch of medial antebrachial cutaneous nerve.r,1,1
+1441,Posterior branch of medial antebrachial cutaneous nerve.r,1,1
+1442,Medial antebrachial cutaneous nerve.r,1,1
+1443,Anterior branch of medial antebrachial cutaneous nerve.l,1,1
+1444,Posterior branch of medial antebrachial cutaneous nerve.l,1,1
+1445,Medial antebrachial cutaneous nerve.l,1,1
+1446,Dorsal digital branches of ulnar nerve.r,3,3
+1447,Dorsal branch of ulnar nerve.r,2,2
+1448,Dorsal digital branches of ulnar nerve.l,3,3
+1449,Dorsal branch of ulnar nerve.l,2,2
+1450,Proper palmar digital branches of ulnar nerve.r,3,3
+1451,Proper palmar digital branches of ulnar nerve.l,3,3
+1452,Common palmar digital branches of ulnar nerve.r,3,3
+1453,Superficial branch of ulnar nerve.r,1,1
+1454,Common palmar digital branches of ulnar nerve.l,3,3
+1455,Superficial branch of ulnar nerve.l,1,1
+1456,Palmar branch of ulnar nerve.r,1,1
+1457,Deep branch of ulnar nerve.r,1,1
+1458,Muscular branches of ulnar nerve.r,2,2
+1459,Ulnar nerve.r,1,1
+1460,Palmar branch of ulnar nerve.l,1,1
+1461,Deep branch of ulnar nerve.l,1,1
+1462,Muscular branches of ulnar nerve.l,2,2
+1463,Ulnar nerve.l,1,1
+1464,Medial brachial cutaneous nerve.r,1,1
+1465,Medial brachial cutaneous nerve.l,1,1
+1466,Proper palmar digital branches of median nerve.r,7,7
+1467,Proper palmar digital branches of median nerve.l,7,7
+1468,Common palmar digital branches of median nerve.r,3,3
+1469,(Communicating branch of median nerve with ulnar nerve).r,1,1
+1470,Median nerve.r,1,1
+1471,Anterior interosseous nerve of forearm.r,1,1
+1472,Palmar branch of median nerve.r,1,1
+1473,Muscular branches of median nerve.r,4,4
+1474,Common palmar digital branches of median nerve.l,3,3
+1475,(Communicating branch of median nerve with ulnar nerve).l,1,1
+1476,Median nerve.l,1,1
+1477,Anterior interosseous nerve of forearm.l,1,1
+1478,Palmar branch of median nerve.l,1,1
+1479,Muscular branches of median nerve.l,4,4
+1480,Intercostal nerves.r,11,11
+1481,Intercostal nerves.l,11,11
+1482,Iliohypogastric nerve.r,2,2
+1483,Iliohypogastric nerve.l,2,2
+1484,Ilio-inguinal nerve.r,1,1
+1485,Ilio-inguinal nerve.l,1,1
+1486,Infrapatellar branch of saphenous nerve.r,1,1
+1487,Saphenous nerve.r,4,4
+1488,Medial crural cutaneous branches of saphenous nerve.r,1,1
+1489,Sural nerve.r,3,3
+1490,Sural communicating branch of common fibular nerve.r,1,1
+1491,Medial sural cutaneous nerve.r,1,1
+1492,Infrapatellar branch of saphenous nerve.l,1,1
+1493,Saphenous nerve.l,4,4
+1494,Medial crural cutaneous branches of saphenous nerve.l,1,1
+1495,Sural nerve.l,3,3
+1496,Sural communicating branch of common fibular nerve.l,1,1
+1497,Medial sural cutaneous nerve.l,1,1
+1498,Anterior cutaneous branches of femoral nerve.r,1,1
+1499,Anterior cutaneous branches of femoral nerve.l,1,1
+1500,Femoral nerve.r,3,3
+1501,Lateral femoral cutaneous nerve.r,3,3
+1502,Femoral nerve.l,3,3
+1503,Lateral femoral cutaneous nerve.l,3,3
+1504,Obturator nerve.r,3,3
+1505,Posterior branch of obturator nerve.r,1,1
+1506,Anterior branch of obturator nerve.r,1,1
+1507,Obturator nerve.l,3,3
+1508,Posterior branch of obturator nerve.l,1,1
+1509,Anterior branch of obturator nerve.l,1,1
+1510,Genitofemoral nerve.r,2,2
+1511,Femoral branch of genitofemoral nerve.r,2,2
+1512,Genital branch of genitofemoral nerve.r,1,1
+1513,Genitofemoral nerve.l,2,2
+1514,Femoral branch of genitofemoral nerve.l,2,2
+1515,Genital branch of genitofemoral nerve.l,1,1
+1516,Dorsal digital branches of superficial fibular nerve.r,7,7
+1517,Superficial fibular nerve.r,1,1
+1518,Medial dorsal cutaneous nerve of foot.r,4,4
+1519,Intermediate dorsal cutaneous nerve of foot.r,2,2
+1520,Dorsal digital branches of superficial fibular nerve.l,7,7
+1521,Superficial fibular nerve.l,1,1
+1522,Medial dorsal cutaneous nerve of foot.l,4,4
+1523,Intermediate dorsal cutaneous nerve of foot.l,2,2
+1524,Dorsal digital branches of deep fibular nerve.r,2,2
+1525,Muscular branches of deep fibular nerve.r,1,1
+1526,Deep fibular nerve.r,1,1
+1527,Dorsal digital branches of deep fibular nerve.l,2,2
+1528,Muscular branches of deep fibular nerve.l,1,1
+1529,Deep fibular nerve.l,1,1
+1530,Sciatic nerve.r,3,3
+1531,Tibial nerve.r,1,1
+1532,Proper plantar digital branches of medial plantar nerve.r,5,5
+1533,Common plantar digital branches of lateral plantar nerve.r,3,3
+1534,Lateral plantar nerve.r,1,1
+1535,Medial plantar nerve.r,2,2
+1536,Common fibular nerve.r,1,1
+1537,Sciatic nerve.l,3,3
+1538,Tibial nerve.l,1,1
+1539,Proper plantar digital branches of medial plantar nerve.l,5,5
+1540,Common plantar digital branches of lateral plantar nerve.l,3,3
+1541,Lateral plantar nerve.l,1,1
+1542,Medial plantar nerve.l,2,2
+1543,Common fibular nerve.l,1,1
+1544,Proper plantar digital branches of lateral plantar nerve.r,5,5
+1545,Proper plantar digital branches of lateral plantar nerve.l,5,5
+1546,Common plantar digital branches of medial plantar nerve,3,3
+1547,Common plantar digital branches of medial plantar nerve.l,3,3
+1548,Sympathetic nerves.r,19,19
+1549,Sympathetic trunk.r,1,1
+1550,Sympathetic nerves.l,19,19
+1551,Sympathetic trunk.l,1,1
+1552,Cauda equina,18,18
+1553,Posterior root of spinal nerve.r,21,21
+1554,Anterior root of spinal nerve.r,21,21
+1555,Anterior division of superior trunk of brachial plexus.r,1,1
+1556,Anterior division of inferior trunk of brachial plexus.r,1,1
+1557,Posterior division of inferior trunk of brachial plexus.r,1,1
+1558,Medial pectoral nerve.r,2,2
+1559,Medial pectoral nerve.l,2,2
+1560,Superior subscapular nerve.r,1,1
+1561,Inferior subscapular nerve.r,2,2
+1562,Thoracodorsal nerve.r,3,3
+1563,Thoracodorsal nerve.l,3,3
+1564,Superior gluteal nerve.l,3,3
+1565,Superior gluteal nerve.r,3,3
+1566,Nerve to piriformis muscle.r,2,2
+1567,Nerve to piriformis muscle.l,2,2
+1568,Nerve to quadratus femoris muscle.r,4,4
+1569,Nerve to quadratus femoris muscle.l,4,4
+1570,Posterior femoral cutaneous nerve.r,3,3
+1571,Anterior root of posterior femoral cutaneous nerve.r,3,3
+1572,Posterior root of posterior femoral cutaneous nerve.r,3,3
+1573,Posterior root of posterior femoral cutaneous nerve.l,3,3
+1574,Pudendal nerve.l,3,3
+1575,Pudendal nerve.r,3,3
+1576,Posterior root of spinal nerve.l,21,21
+1577,Anterior root of spinal nerve.l,21,21
+1578,Posterior femoral cutaneous nerve.l,3,3
+1579,Anterior root of posterior femoral cutaneous nerve.l,3,3
+1580,Superior subscapular nerve.l,1,1
+1581,Inferior subscapular nerve.l,2,2
+1582,Fourth ventricle,3,3
+1583,Medulla oblongata.l,1,1
+1584,Olive.l,1,1
+1585,Pyramid of medulla oblongata.l,1,1
+1586,Medulla oblongata.r,1,1
+1587,Olive.r,1,1
+1588,Pyramid of medulla oblongata.r,1,1
+1589,Anterior cochlear nucleus.l,1,1
+1590,Anterior cochlear nucleus.r,1,1
+1591,Inferior salivatory nucleus.l,1,1
+1592,Inferior salivatory nucleus.r,1,1
+1593,Nucleus ambiguus.l,1,1
+1594,Nucleus ambiguus.r,1,1
+1595,Nucleus of hypoglossal nerve.l,1,1
+1596,Nucleus of hypoglossal nerve.r,1,1
+1597,Nucleus of solitary tract.l,1,1
+1598,Nucleus of solitary tract.r,1,1
+1599,Posterior cochlear nucleus.l,1,1
+1600,Posterior cochlear nucleus.r,1,1
+1601,Posterior nucleus of vagus nerve.l,1,1
+1602,Posterior nucleus of vagus nerve.r,1,1
+1603,Aqueduct of midbrain,4,4
+1604,Base of peduncle.l,3,3
+1605,Base of peduncle.r,3,3
+1606,Nucleus of trochlear nerve.l,1,1
+1607,Nucleus of trochlear nerve.r,1,1
+1608,Accessory nucleus of oculomotor nerve.l,1,1
+1609,Accessory nucleus of oculomotor nerve.r,1,1
+1610,Nucleus of oculomotor nerve.l,1,1
+1611,Nucleus of oculomotor nerve.r,1,1
+1612,Red nucleus.l,1,1
+1613,Red nucleus.r,1,1
+1614,Interpeduncular fossa.l,1,1
+1615,Interpeduncular fossa.r,1,1
+1616,Midbrain.l,3,3
+1617,Midbrain.r,3,3
+1618,Inferior colliculus.l,2,2
+1619,Inferior colliculus.r,2,2
+1620,Superior colliculus.l,2,2
+1621,Superior colliculus.r,2,2
+1622,Pons.l,5,5
+1623,Pons.r,5,5
+1624,Motor nucleus of facial nerve.l,1,1
+1625,Motor nucleus of facial nerve.r,1,1
+1626,Nucleus of abducens nerve.l,1,1
+1627,Nucleus of abducens nerve.r,1,1
+1628,Superior salivatory nucleus.l,1,1
+1629,Superior salivatory nucleus.r,1,1
+1630,Vestibular nuclei.l,1,1
+1631,Vestibular nuclei.r,1,1
+1632,Anterior quadrangular lobule.l,1,1
+1633,Anterior quadrangular lobule.r,1,1
+1634,Biventral lobule.l,1,1
+1635,Biventral lobule.r,1,1
+1636,Central lobule,1,1
+1637,Culmen,1,1
+1638,Declive,1,1
+1639,Flocculus.l,2,2
+1640,Flocculus.r,2,2
+1641,Folium of vermis,1,1
+1642,Gracile lobule.l,3,3
+1643,Gracile lobule.r,3,3
+1644,Inferior semilunar lobule.l,1,1
+1645,Inferior semilunar lobule.r,1,1
+1646,Lingula of cerebellum,1,1
+1647,Nodule of vermis,1,1
+1648,Peduncle of flocculus.l,2,2
+1649,Peduncle of flocculus.r,2,2
+1650,Posterior quadrangular lobule.l,1,1
+1651,Posterior quadrangular lobule.r,1,1
+1652,Pyramis of vermis,1,1
+1653,Superior cerebellar peduncle.l,5,5
+1654,Superior cerebellar peduncle.r,5,5
+1655,Superior semilunar lobule.l,1,1
+1656,Superior semilunar lobule.r,1,1
+1657,Tonsil of cerebellum.l,1,1
+1658,Tonsil of cerebellum.r,1,1
+1659,Tuber of vermis,1,1
+1660,Uvula of vermis,1,1
+1661,Wing of central lobule.l,1,1
+1662,Wing of central lobule.r,1,1
+1663,Habenula,5,5
+1664,Hypothalamus,3,3
+1665,Lateral geniculate body.l,1,1
+1666,Lateral geniculate body.r,1,1
+1667,Mamillary body.l,1,1
+1668,Mamillary body.r,1,1
+1669,Medial geniculate body.l,1,1
+1670,Medial geniculate body.r,1,1
+1671,Optic chiasm.l,1,1
+1672,Optic chiasm.r,1,1
+1673,Optic tract.l,1,1
+1674,Optic tract.r,1,1
+1675,Thalamus.l,1,1
+1676,Thalamus.r,1,1
+1677,Third ventricle,6,6
+1678,Posterior commissure,3,3
+1679,Stria medullaris thalami.l,1,1
+1680,Stria medullaris thalami.r,1,1
+1681,Amygdaloid body.l,1,1
+1682,Amygdaloid body.r,1,1
+1683,Septal nuclei,2,2
+1684,Caudate nucleus.l,1,1
+1685,Caudate nucleus.r,1,1
+1686,Putamen.l,1,1
+1687,Putamen.r,1,1
+1688,Globus pallidus.l,1,1
+1689,Globus pallidus.r,1,1
+1690,Lentiform nucleus.l,1,1
+1691,Lentiform nucleus.r,1,1
+1692,Lat_Fis-ant-Horizont.l,1,1
+1693,Lat_Fis-ant-Horizont.r,1,1
+1694,Lat_Fis-ant-Vertical.l,2,2
+1695,Lat_Fis-ant-Vertical.r,2,2
+1696,Middle frontal gyrus.l,1,1
+1697,Middle frontal gyrus.r,1,1
+1698,Orbital gyri (Frontomarginal gyrus and sulcus*).l,1,1
+1699,Orbital gyri (Frontomarginal gyrus and sulcus*).r,1,1
+1700,Orbital gyri.l,1,1
+1701,Orbital gyri.r,1,1
+1702,Orbital part of  inferior frontal gyrus.l,1,1
+1703,Orbital sulci (H-shaped orbital sulci*).l,1,1
+1704,Orbital sulci (H-shaped orbital sulci*).r,1,1
+1705,Orbital sulci (Lateral Orbital sulcus*).l,1,1
+1706,Orbital sulci (Lateral Orbital sulcus*).r,1,1
+1707,Paracentral gyrus and sulcus*.l,1,1
+1708,Paracentral gyrus and sulcus*.r,1,1
+1709,Precentral gyrus.l,1,1
+1710,Precentral gyrus.r,1,1
+1711,Inferior frontal sulcus.l,2,2
+1712,Inferior frontal sulcus.r,2,2
+1713,Orbital part of  inferior frontal gyrus.r,1,1
+1714,Olfactory sulcus.l,1,1
+1715,Olfactory sulcus.r,1,1
+1716,Opercular part of inferior frontal gyrus.l,2,2
+1717,Opercular part of inferior frontal gyrus.r,2,2
+1718,Paracentral sulcus.l,2,2
+1719,Paracentral sulcus.r,2,2
+1720,Precentral sulcus (inferior part)*.l,1,1
+1721,Precentral sulcus (inferior part)*.r,1,1
+1722,Precentral sulcus (Superior part)*.l,1,1
+1723,Precentral sulcus (Superior part)*.r,1,1
+1724,Straight gyrus (Gyrus rectus).l,1,1
+1725,Straight gyrus (Gyrus rectus).r,1,1
+1726,Superior frontal gyrus.l,1,1
+1727,Superior frontal gyrus.r,1,1
+1728,Superior frontal sulcus.l,1,1
+1729,Superior frontal sulcus.r,1,1
+1730,Transverse frontopolar gyrus and sulcus*.l,1,1
+1731,Transverse frontopolar gyrus and sulcus*.r,1,1
+1732,Triangular part of inferior frontal gyrus.l,1,1
+1733,Triangular part of inferior frontal gyrus.r,1,1
+1734,Insula (Subcentral gyrus and ant. and post. sulci*).l,1,1
+1735,Insula (Subcentral gyrus and ant. and post. sulci*).r,1,1
+1736,Posterior transverse collateral sulcus.l,2,2
+1737,Posterior transverse collateral sulcus.r,2,2
+1738,Anterior occipital sulcus*.l,1,1
+1739,Anterior occipital sulcus*.r,1,1
+1740,Central sulcus.l,1,1
+1741,Central sulcus.r,1,1
+1742,Circular sulcus of insula.l,1,1
+1743,Circular sulcus of insula.r,1,1
+1744,Collateral sulcus.l,1,1
+1745,Collateral sulcus.r,1,1
+1746,Lat_Fis-post.l,1,1
+1747,Lat_Fis-post.r,1,1
+1748,Parieto-occipital sulcus.l,3,3
+1749,Parieto-occipital sulcus.r,3,3
+1750,Subparietal sulcus.l,1,1
+1751,Subparietal sulcus.r,1,1
+1752,Sulcus interm_prim-Jensen.l,1,1
+1753,Sulcus interm_prim-Jensen.r,1,1
+1754,Lateral ventricle.l,1,1
+1755,Lateral ventricle.r,1,1
+1756,Cingulate gyrus (Posteroventral part*).l,5,5
+1757,Cingulate gyrus (Posteroventral part*).r,5,5
+1758,Cingulate gyrus and sulcus (Middle anterior part).l,1,1
+1759,Cingulate gyrus and sulcus (Middle anterior part).r,1,1
+1760,Cingulate gyrus and sulcus (Middle posterior part).l,1,1
+1761,Cingulate gyrus and sulcus (Middle posterior part).r,1,1
+1762,Cingulate gyrus and sulcus (Posterior dorsal part).l,1,1
+1763,Cingulate gyrus and sulcus (Posterior dorsal part).r,1,1
+1764,Cingulate sulcus (Marginal part*).l,1,1
+1765,Cingulate sulcus (Marginal part*).r,1,1
+1766,Hippocampus.l,1,1
+1767,Hippocampus.r,1,1
+1768,Calcarine sulcus.l,7,7
+1769,Calcarine sulcus.r,7,7
+1770,Cuneus.l,1,1
+1771,Cuneus.r,1,1
+1772,Inferior occipital gyrus and sulcus*.l,1,1
+1773,Inferior occipital gyrus and sulcus*.r,1,1
+1774,Lateral occipital gyrus (Middle occipital gyrus*).l,1,1
+1775,Lateral occipital gyrus (Middle occipital gyrus*).r,1,1
+1776,Lingual gyrus.l,3,3
+1777,Lingual gyrus.r,3,3
+1778,Lunate sulcus.l,5,5
+1779,Lunate sulcus.r,5,5
+1780,Occipital pole.l,1,1
+1781,Occipital pole.r,1,1
+1782,Superior occipital gyri.l,1,1
+1783,Superior occipital gyri.r,1,1
+1784,Transverse occipital sulcus.l,1,1
+1785,Transverse occipital sulcus.r,1,1
+1786,Angular gyrus.l,1,1
+1787,Angular gyrus.r,1,1
+1788,Postcentral gyrus.l,1,1
+1789,Postcentral gyrus.r,1,1
+1790,Precuneus.l,1,1
+1791,Precuneus.r,1,1
+1792,Intraparietal sulcus.l,1,1
+1793,Intraparietal sulcus.r,1,1
+1794,Postcentral sulcus.l,1,1
+1795,Postcentral sulcus.r,1,1
+1796,Superior parietal lobule.l,1,1
+1797,Superior parietal lobule.r,1,1
+1798,Supramarginal gyrus.l,1,1
+1799,Supramarginal gyrus.r,1,1
+1800,Inferior temporal gyrus.l,1,1
+1801,Inferior temporal gyrus.r,1,1
+1802,Lateral occipitotemporal gyrus.l,1,1
+1803,Lateral occipitotemporal gyrus.r,1,1
+1804,Medial occipitotemporal gyrus (Parahippocampal*).l,5,5
+1805,Medial occipitotemporal gyrus (Parahippocampal*).r,5,5
+1806,Middle temporal gyrus.l,1,1
+1807,Middle temporal gyrus.r,1,1
+1808,Occipitotemporal sulcus (Lateral part*).l,3,3
+1809,Occipitotemporal sulcus (Lateral part*).r,3,3
+1810,Inferior temporal sulcus.l,1,1
+1811,Inferior temporal sulcus.r,1,1
+1812,Superior temporal gyrus (Lateral part).l,1,1
+1813,Superior temporal gyrus (Lateral part).r,1,1
+1814,Superior temporal sulcus.l,1,1
+1815,Superior temporal sulcus.r,1,1
+1816,Temporal plane.l,1,1
+1817,Temporal plane.r,1,1
+1818,Temporal pole.l,2,2
+1819,Temporal pole.r,2,2
+1820,Transverse temporal gyri.l,1,1
+1821,Transverse temporal gyri.r,1,1
+1822,Septum pellucidum,24,24
+1823,White matter of telencephalon.l,2,2
+1824,Stria terminalis.l,1,1
+1825,Stria terminalis.r,1,1
+1826,Anterior commissure,2,2
+1827,Corpus callosum,1,1
+1828,Hippocampal commissure,56,56
+1829,Fornix.l,1,1
+1830,Fornix.r,1,1
+1831,White matter of telencephalon.r,2,2
+1832,Falx cerebri,6,6
+1833,Tentorium cerebelli.l,1,1
+1834,Tentorium cerebelli.r,1,1
+1835,Spinal dura,5323,5323
+1836,Choroid plexus.l,3,3
+1837,Choroid plexus.r,3,3
+1838,Central canal,1,1
+1839,Anterior horn of spinal cord,2,2
+1840,Nucleus of accessory nerve.l,1,1
+1841,Nucleus of accessory nerve.r,1,1
+1842,Intermediolateral nucleus,2,2
+1843,Intermediomedial nucleus,2,2
+1844,Lateral intermediate substance,1,1
+1845,Nucleus proprius,2,2
+1846,Posterior horn of spinal cord,2,2
+1847,Spinal reticular process,2,2
+1848,Anterior corticospinal tract,2,2
+1849,Anterior fasciculus proprius,1,1
+1850,Lateral vestibulospinal tract,2,2
+1851,Medial reticulospinal tract,2,2
+1852,Medial vestibulospinal tract,2,2
+1853,Tectospinal tract,2,2
+1854,Anterior spinothalamic tract,2,2
+1855,Lateral spinothalamic tract,2,2
+1856,Spinotectal tract,2,2
+1857,Anterior spinocerebellar tract,2,2
+1858,Lateral corticospinal tract,2,2
+1859,Lateral fasciculus proprius,2,2
+1860,Lateral reticulospinal tract,2,2
+1861,Posterior spinocerebellar tract,2,2
+1862,Rubrospinal tract,2,2
+1863,Cuneate fasciculus,2,2
+1864,Gracile fasciculus,2,2
+1865,Posterior fasciculus proprius,1,1
+1866,Posterolateral tract,2,2
+1867,White matter of spinal cord,1,1
+1868,Ganglia of sympathetic trunk.l,18,18
+1869,Ganglia of sympathetic trunk.r,18,18
+1870,Motor root of trigeminal nerve.l,1,1
+1871,Sensory root of trigeminal nerve.l,1,1
+1872,Motor root of trigeminal nerve.r,1,1
+1873,Sensory root of trigeminal nerve.r,1,1
+1874,Cochlear nerve,13,13
+1875,Spinal ganglion.l,21,21
+1876,Spinal ganglion.r,21,21
+1877,Auditory tube.l,1,1
+1878,Auditory tube.r,1,1
+1879,Lacrimal canaliculus.l,3,3
+1880,Ampulla of lacrimal canaliculus.l,1,1
+1881,Lacrimal canaliculus.r,3,3
+1882,Ampulla of lacrimal canaliculus.r,1,1
+1883,Lacrimal gland.l,1,1
+1884,Lacrimal gland.r,1,1
+1885,Lacrimal sac.l,1,1
+1886,Lacrimal sac.r,1,1
+1887,Nasolacrimal duct.l,1,1
+1888,Nasolacrimal duct.r,1,1
+1889,Suspensory ligament of eyeball.l,4,4
+1890,Suspensory ligament of eyeball.r,4,4
+1891,Anterior segment of eyeball.l,1,1
+1892,Anterior chamber of eyeball.l,1,1
+1893,Zonular fibres.l,1,1
+1894,Anterior segment of eyeball.r,1,1
+1895,Anterior chamber of eyeball.r,1,1
+1896,Zonular fibres.r,97,97
+1897,Cornea.l,1,1
+1898,Cornea.r,1,1
+1899,Iris.l,7,7
+1900,Iris.r,7,7
+1901,Lens.l,1,1
+1902,Lens.r,1,1
+1903,Posterior segment of eyeball.l,1,1
+1904,Vitreous body.l,1,1
+1905,Posterior segment of eyeball.r,1,1
+1906,Vitreous body.r,1,1
+1907,Retina.l,1,1
+1908,Retina.r,1,1
+1909,Sclera.l,1,1
+1910,Sclera.r,1,1
+1911,Bifurcation of pulmonary trunk,2,2
+1912,Superior lobar artery of right lung,1,1
+1913,Apical segmental artery of right lung,11,11
+1914,Anterior segmental artery of right lung,8,8
+1915,Posterior segmental artery of right lung,3,3
+1916,Middle lobar artery of right lung,1,1
+1917,Posterior basal segmental artery of right lung,2,2
+1918,Inferior lobar artery of right lung,1,1
+1919,Lateral basal segmental artery of right lung,3,3
+1920,Anterior basal segmental artery of right lung,4,4
+1921,Medial basal segmental artery of right lung,2,2
+1922,Medial segmental artery of right lung,3,3
+1923,Lateral segmental artery of right lung,4,4
+1924,Superior segmental artery of right lung,9,9
+1925,Superior lingular artery of left lung,3,3
+1926,Inferior lingular artery of left lung,2,2
+1927,Apical segmental artery of left lung,4,4
+1928,Posterior segmental artery of left lung,5,5
+1929,Anterior segmental artery of left lung,6,6
+1930,Superior segmental artery of left lung,4,4
+1931,Lateral basal segmental artery of left lung,5,5
+1932,Posterior basal segmental artery of left lung,5,5
+1933,Medial basal segmental artery of left lung,2,2
+1934,Anterior basal segmental artery of left lung,5,5
+1935,Left pulmonary artery,1,1
+1936,Right superior pulmonary vein,1,1
+1937,Medial vein of right lung,3,3
+1938,Apical vein of right lung,5,5
+1939,Posterior vein of right lung,8,8
+1940,Anterior vein of right lung,2,2
+1941,Lateral vein of right lung,5,5
+1942,Inferior basal vein of right lung,9,9
+1943,Superior vein of right lung,7,7
+1944,Superior basal vein of right lung,6,6
+1945,Anterior vein of left lung,3,3
+1946,Apicoposterior vein of left lung,12,12
+1947,Inferior lingular vein of left lung,2,2
+1948,Superior lingular vein of left lung,2,2
+1949,Superior basal vein of left lung,4,4
+1950,Superior vein of left lung,9,9
+1951,Inferior basal vein of left lung,4,4
+1952,Right coronary artery,14,14
+1953,Circumflex artery of heart,6,6
+1954,Anterior interventricular artery,6,6
+1955,Left coronary artery,1,1
+1956,Right inferolateral branch of right coronary artery,8,8
+1957,Septal branches of anterior interventricular artery,6,6
+1958,Great cardiac vein,8,8
+1959,Middle cardiac vein,13,13
+1960,Inferior vein of left ventricle (//Posterior ''),8,8
+1961,Coronary sinus,1,1
+1962,Inferior vein of left ventricle,4,4
+1963,Brachiocephalic trunk,1,1
+1964,Right common carotid artery,1,1
+1965,Right subclavian artery,1,1
+1966,Aortic arch,1,1
+1967,Left common carotid artery,1,1
+1968,Left subclavian artery,1,1
+1969,Posterior intercostal arteries.l,9,9
+1970,Posterior intercostal arteries.r,9,9
+1971,Subcostal artery.l,1,1
+1972,Subcostal artery.r,1,1
+1973,Superior phrenic arteries,7,7
+1974,Thoracic aorta,1,1
+1975,Inferior suprarenal artery.l,5,5
+1976,Inferior suprarenal artery.r,4,4
+1977,Inferior phrenic artery,1,1
+1978,Lumbar arteries.l,4,4
+1979,Lumbar arteries.r,4,4
+1980,Splenic artery,7,7
+1981,Anterior inferior pancreaticoduodenal artery,3,3
+1982,Colic branch of ileocolic artery,1,1
+1983,Ileocolic artery,1,1
+1984,Ileal branch of ileocolic artery,1,1
+1985,Appendicular artery,5,5
+1986,Superior mesenteric artery,8,8
+1987,Marginal artery,5,5
+1988,Right colic artery,2,2
+1989,Proper hepatic artery,3,3
+1990,Coeliac trunk,1,1
+1991,Left gastric artery,2,2
+1992,Common hepatic artery,1,1
+1993,Gastroduodenal artery,1,1
+1994,Anterior branch of renal artery.r,1,1
+1995,Anterior branch of renal artery.l,1,1
+1996,Posterior branch of renal artery.r,1,1
+1997,Posterior branch of renal artery.l,1,1
+1998,Intrarenal arteries of left kidney,8,8
+1999,Intrarenal arteries of right kidney,13,13
+2000,Right renal artery,1,1
+2001,Left renal artery,1,1
+2002,Right testicular artery.r,1,1
+2003,Descending branch of left colic artery,2,2
+2004,Left colic artery,1,1
+2005,Ascending branch of left colic artery,1,1
+2006,Inferior mesenteric artery,1,1
+2007,Sigmoid arteries,5,5
+2008,Abdominal aorta,1,1
+2009,Median sacral artery,1,1
+2010,Iliacus branch of iliolumbar artery.r,1,1
+2011,Iliacus branch of iliolumbar artery.l,1,1
+2012,Superior gluteal artery.r,8,8
+2013,Superior gluteal artery.l,8,8
+2014,Posterior division of internal iliac artery.r,1,1
+2015,Posterior division of internal iliac artery.l,1,1
+2016,Deep artery of penis.l,1,1
+2017,Dorsal artery of penis.r,13,13
+2018,Dorsal artery of penis.l,13,13
+2019,Inferior gluteal artery.r,3,3
+2020,Inferior gluteal artery.l,3,3
+2021,Anterior division of internal iliac artery.r,1,1
+2022,Anterior division of internal iliac artery.l,1,1
+2023,Internal iliac artery.r,1,1
+2024,Internal iliac artery.l,1,1
+2025,Inferior epigastric artery.r,1,1
+2026,Inferior epigastric artery.l,1,1
+2027,External iliac artery.r,1,1
+2028,External iliac artery.l,1,1
+2029,Common iliac artery.r,1,1
+2030,Common iliac artery.l,1,1
+2031,Ascending aorta,1,1
+2032,Ascending pharyngeal artery.r,3,3
+2033,Ascending pharyngeal artery.l,3,3
+2034,Superior labial artery.r,1,1
+2035,Superior labial artery.l,1,1
+2036,Facial artery.r,1,1
+2037,Angular artery.r,7,7
+2038,Inferior labial artery.r,1,1
+2039,Submental artery.r,3,3
+2040,Facial artery.l,1,1
+2041,Angular artery.l,7,7
+2042,Inferior labial artery.l,1,1
+2043,Submental artery.l,3,3
+2044,Occipital artery.r,9,9
+2045,Occipital artery.l,9,9
+2046,Superficial temporal artery.r,14,14
+2047,Frontal branch of superficial temporal artery.r,1,1
+2048,Superficial temporal artery.l,14,14
+2049,Transverse facial artery.l,1,1
+2050,Frontal branch of superficial temporal artery.l,1,1
+2051,Mental branch of inferior alveolar artery.l,2,2
+2052,Inferior alveolar artery.r,1,1
+2053,Mylohyoid branch of inferior alveolar artery.r,3,3
+2054,Mental branch of inferior alveolar artery.r,2,2
+2055,Inferior alveolar artery.l,1,1
+2056,Mylohyoid branch of inferior alveolar artery.l,3,3
+2057,Middle meningeal artery.r,1,1
+2058,Accessory branch of middle meningeal artery.r,1,1
+2059,Middle meningeal artery.l,1,1
+2060,Accessory branch of middle meningeal artery.l,1,1
+2061,Posterior deep temporal artery.r,3,3
+2062,Posterior deep temporal artery.l,3,3
+2063,Posterior superior alveolar artery.r,1,1
+2064,Posterior superior alveolar artery.l,1,1
+2065,Artery of pterygoid canal.r,1,1
+2066,Artery of pterygoid canal.l,1,1
+2067,Posterior lateral nasal branches of sphenopalatine artery..r,3,3
+2068,Posterior lateral nasal branches of sphenopalatine artery..l,3,3
+2069,Maxillary artery.r,9,9
+2070,Anterior deep temporal artery.r,3,3
+2071,Maxillary artery.l,9,9
+2072,Anterior deep temporal artery.l,3,3
+2073,External carotid artery.r,1,1
+2074,External carotid artery.l,1,1
+2075,Central retinal artery.r,78,78
+2076,Central retinal artery.l,78,78
+2077,Short posterior ciliary arteries.r,2,2
+2078,Short posterior ciliary arteries.l,2,2
+2079,Long posterior ciliary arteries.r,3,3
+2080,Long posterior ciliary arteries.l,3,3
+2081,Anterior ethmoidal artery.r,1,1
+2082,Anterior septal branches of anterior ethmoidal artery.l,1,1
+2083,Anterior ethmoidal artery.l,1,1
+2084,Anterior septal branches of anterior ethmoidal artery.r,1,1
+2085,Septal branches of posterior ethmoidal artery.r,1,1
+2086,Posterior ethmoidal artery.r,1,1
+2087,Septal branches of posterior ethmoidal artery.l,1,1
+2088,Posterior ethmoidal artery.l,1,1
+2089,Ophthalmic artery.r,1,1
+2090,Lacrimal artery.r,3,3
+2091,Supra-orbital artery.r,2,2
+2092,Supratrochlear artery.r,4,4
+2093,Ophthalmic artery.l,1,1
+2094,Lacrimal artery.l,3,3
+2095,Supra-orbital artery.l,2,2
+2096,Supratrochlear artery.l,4,4
+2097,Callosomarginal artery.r,6,6
+2098,Frontal branches of callosomarginal artery.r,1,1
+2099,Callosomarginal artery.l,6,6
+2100,Frontal branches of callosomarginal artery.l,1,1
+2101,Pericallosal artery.r,11,11
+2102,Pericallosal artery.l,11,11
+2103,Orbitofrontal branches of anterior cerebral artery.r,2,2
+2104,Orbitofrontal branches of anterior cerebral artery.l,2,2
+2105,Proximal lateral striate branches.r,6,6
+2106,Distal lateral striate branches.r,9,9
+2107,Proximal lateral striate branches.l,6,6
+2108,Distal lateral striate branches.l,9,9
+2109,Insular branches of middle cerebral artery (M2).r,2,2
+2110,Insular branches of middle cerebral artery (M2-segment).l,2,2
+2111,Anterior temporal branch.r,4,4
+2112,Temporal branches of middle cerebral artery.r,2,2
+2113,Posterior temporal branch.r,2,2
+2114,Branch to angular gyrus.r,1,1
+2115,Temporo-occipital branch.r,3,3
+2116,Anterior temporal branch.l,4,4
+2117,Temporal branches of middle cerebral artery.l,2,2
+2118,Posterior temporal branch.l,2,2
+2119,Branch to angular gyrus.l,1,1
+2120,Temporo-occipital branch.l,3,3
+2121,Prefrontal artery.r,2,2
+2122,Lateral frontobasal artery.r,2,2
+2123,Posterior parietal artery.r,4,4
+2124,Artery of central sulcus.r,1,1
+2125,Artery of precentral sulcus.r,8,8
+2126,Postcentral arterial branch.r,2,2
+2127,Parietal branches of middle cerebral artery.r,2,2
+2128,Prefrontal artery.l,2,2
+2129,Lateral frontobasal artery.l,2,2
+2130,Posterior parietal artery.l,4,4
+2131,Artery of central sulcus.l,1,1
+2132,Artery of precentral sulcus.l,8,8
+2133,Postcentral arterial branch.l,2,2
+2134,Parietal branches of middle cerebral artery.l,2,2
+2135,Middle cerebral artery (M3-segment).r,1,1
+2136,Middle cerebral artery (M1-segment).r,1,1
+2137,Middle cerebral artery (M3 segment).l,1,1
+2138,Middle cerebral artery (M1-segment).l,1,1
+2139,Internal carotid artery.r,1,1
+2140,Internal carotid artery.l,1,1
+2141,Posterior communicating artery.r,1,1
+2142,Posterior communicating artery.l,1,1
+2143,Anterior spinal artery.r,1,1
+2144,Anterior spinal artery.l,1,1
+2145,Anterior inferior cerebellar artery.r,1,1
+2146,Anterior inferior cerebellar artery.l,1,1
+2147,Lateral pontine branches of basilar artery.r,2,2
+2148,Medial pontine branches of basilar artery.r,2,2
+2149,Lateral pontine branches of basilar artery.l,2,2
+2150,Medial pontine branches of basilar artery.l,2,2
+2151,Lateral occipital artery.r,1,1
+2152,Lateral occipital artery.l,1,1
+2153,Medial occipital artery.r,1,1
+2154,Medial occipital artery.l,1,1
+2155,Posterior cerebral artery.r,12,12
+2156,Parieto-occipital artery.r,3,3
+2157,Posterior cerebral artery.l,12,12
+2158,Parieto-occipital artery.l,3,3
+2159,Basilar artery,1,1
+2160,Superior cerebellar artery.r,4,4
+2161,Superior cerebellar artery.l,4,4
+2162,Vertebral artery.r,1,1
+2163,Posterior inferior cerebellar artery.r,13,13
+2164,Vertebral artery.l,1,1
+2165,Posterior inferior cerebellar artery.l,13,13
+2166,Internal thoracic artery.l,1,1
+2167,Musculophrenic artery.l,1,1
+2168,Superior epigastric artery.l,2,2
+2169,Internal thoracic artery.r,1,1
+2170,Superior epigastric artery.r,2,2
+2171,Musculophrenic artery.r,1,1
+2172,Inferior thyroid artery.r,2,2
+2173,Inferior thyroid artery.l,2,2
+2174,Suprascapular artery.r,2,2
+2175,Suprascapular artery.l,2,2
+2176,(Deep branch of transverse cervical artery).r,3,3
+2177,Transverse cervical artery.r,3,3
+2178,(Deep branch of transverse cervical artery).l,3,3
+2179,Transverse cervical artery.l,3,3
+2180,(Superficial branch of transverse cervical artery).l,1,1
+2181,Thyrocervical trunk.r,1,1
+2182,Thyrocervical trunk.l,1,1
+2183,First posterior intercostal artery.l,1,1
+2184,First posterior intercostal artery.r,1,1
+2185,Second posterior intercostal artery.l,1,1
+2186,Second posterior intercostal artery.r,1,1
+2187,Costocervical trunk.l,1,1
+2188,Costocervical trunk.r,1,1
+2189,Deep cervical artery.r,1,1
+2190,Deep cervical artery.l,1,1
+2191,Thoraco-acromial artery.l,1,1
+2192,Pectoral branches of thoraco-acromial artery.r,1,1
+2193,Pectoral branches of thoraco-acromial artery.l,1,1
+2194,Thoraco-acromial artery.r,1,1
+2195,Lateral thoracic artery.r,2,2
+2196,Lateral thoracic artery.l,2,2
+2197,Thoracodorsal artery.r,1,1
+2198,Deep brachial artery.r,1,1
+2199,Radial collateral artery.r,1,1
+2200,Middle collateral artery.r,1,1
+2201,Deep brachial artery.l,1,1
+2202,Radial collateral artery.l,1,1
+2203,Middle collateral artery.l,1,1
+2204,Dorsal metacarpal arteries.r,5,5
+2205,Dorsal digital arteries of hand.r,8,8
+2206,Dorsal metacarpal arteries.l,5,5
+2207,Dorsal digital arteries of hand.l,8,8
+2208,Dorsal carpal anastomosis.r,1,1
+2209,Dorsal carpal anastomosis.l,1,1
+2210,Palmar metacarpal arteries.r,4,4
+2211,Palmar metacarpal arteries.l,4,4
+2212,Deep palmar arch.r,1,1
+2213,Deep palmar arch.l,1,1
+2214,Radial artery.r,1,1
+2215,Palmar carpal branch of radial artery.r,1,1
+2216,Radial artery.l,1,1
+2217,Palmar carpal branch of radial artery.l,1,1
+2218,(Ulnar recurrent artery).r,1,1
+2219,(Ulnar recurrent artery).l,1,1
+2220,Recurrent interosseous artery.r,1,1
+2221,Posterior interosseous artery.r,1,1
+2222,Recurrent interosseous artery.l,1,1
+2223,Posterior interosseous artery.l,1,1
+2224,Common palmar digital arteries.r,4,4
+2225,Proper palmar digital arteries.r,10,10
+2226,Common palmar digital arteries.l,4,4
+2227,Proper palmar digital arteries.l,10,10
+2228,Ulnar artery.r,1,1
+2229,Superficial palmar arch.r,1,1
+2230,Dorsal carpal branch of ulnar artery.r,1,1
+2231,Ulnar artery.l,1,1
+2232,Superficial palmar arch.l,1,1
+2233,Dorsal carpal branch of ulnar artery.l,1,1
+2234,Brachial artery.r,1,1
+2235,Superior ulnar collateral artery.r,1,1
+2236,Inferior ulnar collateral artery.r,1,1
+2237,Brachial artery.l,1,1
+2238,Superior ulnar collateral artery.l,1,1
+2239,Inferior ulnar collateral artery.l,1,1
+2240,Axillary artery.l,1,1
+2241,Anterior circumflex humeral artery.r,2,2
+2242,Posterior circumflex humeral artery.r,1,1
+2243,Axillary artery.r,1,1
+2244,Anterior circumflex humeral artery.l,2,2
+2245,Posterior circumflex humeral artery.l,1,1
+2246,Medial circumflex femoral artery.r,1,1
+2247,Medial circumflex femoral artery.l,1,1
+2248,Lateral circumflex femoral artery.r,2,2
+2249,Descending branch of lateral circumflex femoral artery,1,1
+2250,Lateral circumflex femoral artery.l,2,2
+2251,Descending branch of lateral circumflex femoral artery.l,1,1
+2252,Perforating femoral arteries.r,4,4
+2253,Deep femoral artery.r,1,1
+2254,Deep femoral artery.l,1,1
+2255,Dorsal digital arteries of foot.r,8,8
+2256,Dorsal digital arteries of foot.l,8,8
+2257,Arcuate artery.r,1,1
+2258,Arcuate artery.l,1,1
+2259,Dorsalis pedis artery.r,1,1
+2260,Deep plantar artery.r,1,1
+2261,Lateral tarsal artery.r,1,1
+2262,Dorsalis pedis artery.l,1,1
+2263,Deep plantar artery.l,1,1
+2264,Lateral tarsal artery.l,1,1
+2265,Anterior tibial artery.r,1,1
+2266,Anterior tibial artery.l,1,1
+2267,Calcaneal branches of fibular artery.r,1,1
+2268,Calcaneal branches of fibular artery.l,1,1
+2269,Fibular artery.r,5,5
+2270,Fibular artery.l,5,5
+2271,Superficial branch of medial plantar artery.r,1,1
+2272,Medial plantar artery.r,1,1
+2273,Superficial branch of medial plantar artery.l,1,1
+2274,Medial plantar artery.l,1,1
+2275,Common plantar digital arteries.r,4,4
+2276,Proper plantar digital arteries.r,9,9
+2277,Common plantar digital arteries.l,4,4
+2278,Proper plantar digital arteries.l,9,9
+2279,Plantar metatarsal arteries.r,4,4
+2280,Perforating branches of plantar metatarsal arteries.r,8,8
+2281,Plantar metatarsal arteries.l,4,4
+2282,Perforating branches of plantar metatarsal arteries.l,8,8
+2283,Plantar arch.r,1,1
+2284,Plantar arch.l,1,1
+2285,Lateral plantar artery.r,1,1
+2286,Lateral plantar artery.l,1,1
+2287,Posterior tibial artery.r,1,1
+2288,Calcaneal branches of posterior tibial artery.r,1,1
+2289,Posterior tibial artery.l,1,1
+2290,Calcaneal branches of posterior tibial artery.l,1,1
+2291,Popliteal artery.r,1,1
+2292,Superior medial genicular artery.r,3,3
+2293,Inferior medial genicular artery.r,1,1
+2294,Inferior lateral genicular artery.r,1,1
+2295,Middle genicular artery.r,5,5
+2296,Superior lateral genicular artery.r,1,1
+2297,Patellar anastomosis.r,5,5
+2298,Popliteal artery.l,1,1
+2299,Superior medial genicular artery.l,3,3
+2300,Inferior medial genicular artery.l,1,1
+2301,Inferior lateral genicular artery.l,1,1
+2302,Middle genicular artery.l,5,5
+2303,Superior lateral genicular artery.l,1,1
+2304,Patellar anastomosis.l,5,5
+2305,Femoral artery.r,1,1
+2306,Superficial epigastric artery.r,2,2
+2307,Femoral artery.l,1,1
+2308,Superficial epigastric artery.l,2,2
+2309,Accessory hemi-azygos vein,1,1
+2310,Left ascending lumbar vein,1,1
+2311,Hemi-azygos vein,1,1
+2312,Left subcostal vein,1,1
+2313,Azygos vein,1,1
+2314,Right ascending lumbar vein,4,4
+2315,Right superior phrenic vein,5,5
+2316,Right subcostal vein,1,1
+2317,Vertebral vein.r,1,1
+2318,Vertebral vein.l,1,1
+2319,Internal thoracic veins.l,1,1
+2320,Musculophrenic veins.l,1,1
+2321,Internal thoracic veins.r,1,1
+2322,Superior epigastric veins.r,1,1
+2323,Musculophrenic veins.r,1,1
+2324,Superior epigastric veins.l,1,1
+2325,Right brachiocephalic vein,1,1
+2326,Left superior intercostal vein,10,10
+2327,Right superior intercostal vein,11,11
+2328,Left brachiocephalic vein,1,1
+2329,Superior vena cava,1,1
+2330,Posterior division of retromandibular vein.r,1,1
+2331,Angular vein.r,2,2
+2332,Submental vein.r,1,1
+2333,Inferior labial veins.r,3,3
+2334,Superior labial vein.r,1,1
+2335,Facial vein.r,1,1
+2336,Inferior ophthalmic vein.r,1,1
+2337,Superior thyroid vein.r,1,1
+2338,Occipital vein.r,2,2
+2339,Superficial temporal veins.r,2,2
+2340,Posterior auricular vein.r,1,1
+2341,Maxillary veins.r,1,1
+2342,Lingual vein.r,1,1
+2343,Posterior division of retromandibular vein.l,1,1
+2344,Angular vein.l,2,2
+2345,Submental vein.l,1,1
+2346,Inferior labial veins.l,3,3
+2347,Superior labial vein.l,1,1
+2348,Facial vein.l,1,1
+2349,Inferior ophthalmic vein.l,1,1
+2350,Superior thyroid vein.l,1,1
+2351,Occipital vein.l,2,2
+2352,Superficial temporal veins.l,2,2
+2353,Posterior auricular vein.l,1,1
+2354,Maxillary veins.l,1,1
+2355,Lingual vein.l,1,1
+2356,Common facial vein.r,1,1
+2357,Common facial vein.l,1,1
+2358,Internal jugular vein.r,1,1
+2359,Internal jugular vein.l,1,1
+2360,Straight sinus,1,1
+2361,Inferior sagittal sinus,1,1
+2362,Superior sagittal sinus,1,1
+2363,Occipital sinus,1,1
+2364,Superior petrosal sinus.r,1,1
+2365,Transverse sinus.r,1,1
+2366,Superior petrosal sinus.l,1,1
+2367,Transverse sinus.l,1,1
+2368,Sigmoid sinus.r,1,1
+2369,Sigmoid sinus.l,1,1
+2370,Anterior jugular vein.l,1,1
+2371,Anterior jugular vein.r,1,1
+2372,Suprascapular vein.r,1,1
+2373,External jugular vein.r,1,1
+2374,Suprascapular vein.l,1,1
+2375,External jugular vein.l,1,1
+2376,Anterior division of retromandibular vein.l,1,1
+2377,Dorsal digital veins of hand.r,9,9
+2378,Dorsal digital veins of hand.l,9,9
+2379,Dorsal venous network of hand.r,1,1
+2380,Dorsal venous network of hand.l,1,1
+2381,Cephalic vein.r,1,1
+2382,Cephalic vein.l,1,1
+2383,Thoracodorsal vein.r,1,1
+2384,Circumflex scapular vein.r,1,1
+2385,Thoracodorsal vein.l,1,1
+2386,Circumflex scapular vein.l,1,1
+2387,Median cubital vein.r,2,2
+2388,Median antebrachial vein.r,3,3
+2389,Median cubital vein.l,2,2
+2390,Median antebrachial vein.l,3,3
+2391,Basilic vein.r,1,1
+2392,Basilic vein.l,1,1
+2393,Superficial venous palmar arch.r,1,1
+2394,Palmar digital veins.r,13,13
+2395,Superficial venous palmar arch.l,1,1
+2396,Palmar digital veins.l,13,13
+2397,Ulnar veins.r,1,1
+2398,Ulnar veins.l,1,1
+2399,Deep venous palmar arch.r,1,1
+2400,Deep venous palmar arch.l,1,1
+2401,Radial veins.r,1,1
+2402,Radial veins.l,1,1
+2403,Brachial veins.r,1,1
+2404,Brachial veins.l,1,1
+2405,Anterior circumflex humeral vein.r,2,2
+2406,Posterior circumflex humeral vein.r,1,1
+2407,Lateral thoracic vein.r,5,5
+2408,Axillary vein.r,1,1
+2409,Anterior circumflex humeral vein.l,2,2
+2410,Posterior circumflex humeral vein.l,1,1
+2411,Lateral thoracic vein.l,5,5
+2412,Axillary vein.l,1,1
+2413,Left subclavian vein,1,1
+2414,Right subclavian vein,1,1
+2415,Hepatic veins,2,2
+2416,Intrarenal veins of right kidney,16,16
+2417,Right renal vein,1,1
+2418,Intrarenal veins of left kidney,14,14
+2419,Left renal vein,1,1
+2420,Right testicular vein,1,1
+2421,Lateral sacral veins.r,1,1
+2422,Lateral sacral veins.l,1,1
+2423,Internal pudendal vein.r,1,1
+2424,Internal pudendal vein.l,1,1
+2425,Deep dorsal vein of penis,2,2
+2426,Inferior gluteal veins.r,4,4
+2427,Internal iliac vein.r,1,1
+2428,Superior gluteal veins.r,8,8
+2429,Inferior gluteal veins.l,4,4
+2430,Internal iliac vein.l,1,1
+2431,Superior gluteal veins.l,8,8
+2432,Inferior epigastric vein.r,1,1
+2433,Inferior epigastric vein.l,1,1
+2434,External iliac vein.r,1,1
+2435,External iliac vein.l,1,1
+2436,Common iliac vein.l,1,1
+2437,Common iliac vein.r,1,1
+2438,Iliolumbar vein.r,1,1
+2439,Iliolumbar vein.l,1,1
+2440,Inferior vena cava (thoracic part),1,1
+2441,Inferior vena cava (abdominal part),1,1
+2442,Lumbar veins.l,4,4
+2443,Lumbar veins.r,4,4
+2444,Superficial dorsal veins of penis,1,1
+2445,Great saphenous vein.r,2,2
+2446,Superficial epigastric vein.r,4,4
+2447,Great saphenous vein.l,2,2
+2448,Superficial epigastric vein.l,4,4
+2449,Deep femoral vein.r,1,1
+2450,Perforating veins.r,4,4
+2451,Deep femoral vein.l,1,1
+2452,Anterior tibial veins.r,1,1
+2453,Anterior tibial veins.l,1,1
+2454,Plantar digital veins.r,10,10
+2455,Plantar metatarsal veins.r,4,4
+2456,Plantar digital veins.l,10,10
+2457,Plantar metatarsal veins.l,4,4
+2458,Plantar venous arch.r,1,1
+2459,Plantar venous arch.l,1,1
+2460,Lateral plantar veins.r,1,1
+2461,Lateral plantar veins.l,1,1
+2462,Posterior tibial veins.r,1,1
+2463,Fibular veins.r,1,1
+2464,Medial plantar veins.r,1,1
+2465,Posterior tibial veins.l,1,1
+2466,Fibular veins.l,1,1
+2467,Medial plantar veins.l,1,1
+2468,Dorsal venous arch of foot.r,1,1
+2469,Intercapitular veins of foot.r,8,8
+2470,Dorsal venous arch of foot.l,1,1
+2471,Intercapitular veins of foot.l,8,8
+2472,Small saphenous vein.r,1,1
+2473,Small saphenous vein.l,1,1
+2474,Popliteal vein.r,1,1
+2475,Genicular veins.r,4,4
+2476,Popliteal vein.l,1,1
+2477,Genicular veins.l,4,4
+2478,Femoral vein.r,1,1
+2479,Lateral circumflex femoral veins.r,2,2
+2480,Medial circumflex femoral veins.r,1,1
+2481,Femoral vein.l,1,1
+2482,Lateral circumflex femoral veins.l,2,2
+2483,Medial circumflex femoral veins.l,1,1
+2484,Superior mesenteric vein,1,1
+2485,Middle colic vein,3,3
+2486,Right colic vein,3,3
+2487,Right gastro-omental vein,2,2
+2488,Left gastro-omental vein,1,1
+2489,Sigmoid veins,5,5
+2490,Splenic vein,7,7
+2491,Inferior mesenteric vein,1,1
+2492,Perforating femoral arteries.l,4,4
+2493,Perforating veins.l,4,4
+2494,Dorsal metatarsal arteries.r,4,4
+2495,Internal pudendal artery.r,1,1
+2496,Internal pudendal artery.l,1,1
+2497,Dorsal metatarsal arteries.l,4,4
+2498,Dorsal metatarsal veins.r,5,5
+2499,Dorsal digital veins of foot.r,8,8
+2500,Dorsal metatarsal veins.l,5,5
+2501,Dorsal digital veins of foot.l,8,8
+2502,Deep artery of penis.r,1,1
+2503,Common interosseous artery.l,1,1
+2504,Common interosseous artery.r,1,1
+2505,Left testicular artery,1,1
+2506,Left testicular vein,1,1
+2507,Supreme intercostal artery.r,1,1
+2508,Supreme intercostal artery.l,1,1
+2509,Subscapular artery.r,1,1
+2510,Subscapular artery.l,1,1
+2511,Thoracodorsal artery.l,1,1
+2512,Circumflex scapular artery.l,1,1
+2513,Circumflex scapular artery.r,1,1
+2514,Iliolumbar artery.r,1,1
+2515,Iliolumbar artery.l,1,1
+2516,Spinal branch of iliolumbar artery.r,1,1
+2517,Lumbar branch of iliolumbar artery.r,3,3
+2518,Spinal branch of iliolumbar artery.l,1,1
+2519,Lumbar branch of iliolumbar artery.l,3,3
+2520,Inferior pancreaticoduodenal artery,1,1
+2521,Hepatic portal vein,1,1
+2522,External pudendal veins.r,2,2
+2523,External pudendal veins.l,2,2
+2524,Superficial external pudendal artery.r,2,2
+2525,Deep external pudendal artery.r,1,1
+2526,Superficial external pudendal artery.l,2,2
+2527,Deep external pudendal artery.l,1,1
+2528,Subscapular vein.r,2,2
+2529,Subscapular vein.l,2,2
+2530,Retromandibular vein.l,1,1
+2531,Anterior division of retromandibular vein.r,1,1
+2532,Retromandibular vein.r,1,1
+2533,Inferior petrosal sinus.r,1,1
+2534,Inferior petrosal sinus.l,1,1
+2535,Posterior intercavernous sinus,1,1
+2536,Anterior intercavernous sinus,1,1
+2537,Superior ophthalmic vein.l,1,1
+2538,Anterior cerebral artery.r,1,1
+2539,Right pulmonary artery,1,1
+2540,Anterior cerebral artery.l,1,1
+2541,Right inferior pulmonary vein,2,2
+2542,Left inferior pulmonary vein,2,2
+2543,Left superior pulmonary vein,3,3
+2544,Lingular vein of left lung,2,2
+2545,Buccal artery.r,1,1
+2546,Buccal artery.l,1,1
+2547,Descending palatine artery.r,1,1
+2548,Posterior septal branches of sphenopalatine artery.r,1,1
+2549,Infra-orbital artery.r,1,1
+2550,Infra-orbital artery.l,1,1
+2551,Posterior septal branches of sphenopalatine artery.l,1,1
+2552,Greater palatine artery.l,1,1
+2553,Greater palatine artery.r,1,1
+2554,Middle colic artery,2,2
+2555,Superior anorectal artery,1,1
+2556,Obturator artery.r,1,1
+2557,Obturator artery.l,1,1
+2558,Transverse facial artery.r,1,1
+2559,Descending palatine artery.l,1,1
+2560,Superior ophthalmic vein.r,1,1
+2561,(Superficial branch of transverse cervical artery).r,1,1
+2562,Left atrium,1,1
+2563,Left ventricle,2,2
+2564,Inferior papillary muscle of left ventricle,1,1
+2565,Right atrium,1,1
+2566,Right ventricle,1,1
+2567,Anterior papillary muscle of right ventricle,1,1
+2568,Inferior papillary muscle of right ventricle,1,1
+2569,Septal papillary muscle of right ventricle,1,1
+2570,Inferior leaflet of right atrioventricular valve,1,1
+2571,Posterior leaflet of left atrioventricular valve,1,1
+2572,Septal leaflet of right atrioventricular valve,1,1
+2573,Left coronary leaflet,1,1
+2574,Non-coronary leaflet,1,1
+2575,Right coronary leaflet,1,1
+2576,Anterior semilunar leaflet of pulmonary valve,1,1
+2577,Left semilunar leaflet of pulmonary valve,1,1
+2578,Right semilunar leaflet of pulmonary valve,1,1
+2579,Pulmonary trunk,1,1
+2580,Anterior communicating artery,1,1
+2581,Basilar venous plexus,7,7
+2582,Cavernous sinus.l,3,3
+2583,Cavernous sinus.r,3,3
+2584,Left lobe of thymus,1,1
+2585,Right lobe of thymus,1,1
+2586,Inferior diaphragmatic nodes,6,6
+2587,Inferior epigastric nodes.l,2,2
+2588,Inferior epigastric nodes.r,2,2
+2589,Lateral aortic nodes,4,4
+2590,Pre-aortic nodes,5,5
+2591,Retro-aortic nodes,5,5
+2592,Lateral caval nodes,5,5
+2593,Precaval nodes,5,5
+2594,Retrocaval nodes,5,5
+2595,Coeliac nodes,4,4
+2596,Cystic node,1,1
+2597,Left colic nodes,3,3
+2598,Sigmoid nodes,6,6
+2599,Intermediate lumbar nodes,5,5
+2600,Inferior pancreatic nodes,5,5
+2601,Superior pancreatic nodes,4,4
+2602,Superior pancreaticoduodenal nodes,3,3
+2603,(Retropyloric nodes),1,1
+2604,(Subpyloric nodes),2,2
+2605,(Suprapyloric node),1,1
+2606,Right gastric nodes,5,5
+2607,Right gastro-omental nodes,7,7
+2608,Splenic nodes,3,3
+2609,Appendicular nodes,3,3
+2610,Central superior mesenteric nodes,3,3
+2611,Ileocolic nodes,2,2
+2612,Juxta-intestinal mesenteric nodes,15,15
+2613,Middle colic nodes,3,3
+2614,Paracolic superior mesenteric nodes,17,17
+2615,Precaecal nodes,2,2
+2616,Retrocaecal nodes,3,3
+2617,Right colic nodes,3,3
+2618,Infra-auricular nodes.l,2,2
+2619,Infra-auricular nodes.r,2,2
+2620,Intraglandular parotid nodes.l,3,3
+2621,Intraglandular parotid nodes.r,3,3
+2622,Pre-auricular nodes.l,3,3
+2623,Pre-auricular nodes.r,3,3
+2624,Bucinator node.l,3,3
+2625,Bucinator node.r,3,3
+2626,Mandibular node.l,3,3
+2627,Mandibular node.r,3,3
+2628,Nasolabial node.l,1,1
+2629,Nasolabial node.r,1,1
+2630,Mastoid nodes.l,5,5
+2631,Mastoid nodes.r,5,5
+2632,Occipital nodes.l,2,2
+2633,Occipital nodes.r,2,2
+2634,Superficial parotid nodes.l,3,3
+2635,Superficial parotid nodes.r,3,3
+2636,(Anterior tibial node).l,1,1
+2637,(Anterior tibial node).r,1,1
+2638,(Fibular node).l,1,1
+2639,(Fibular node).r,1,1
+2640,(Posterior tibial node).l,1,1
+2641,(Posterior tibial node).r,1,1
+2642,(Intermediate deep inguinal node).l,1,1
+2643,(Intermediate deep inguinal node).r,1,1
+2644,(Proximal deep inguinal node).l,1,1
+2645,(Proximal deep inguinal node).r,1,1
+2646,Inferior superficial inguinal nodes.l,4,4
+2647,Inferior superficial inguinal nodes.r,4,4
+2648,Superolateral superficial inguinal nodes.l,3,3
+2649,Superolateral superficial inguinal nodes.r,3,3
+2650,Superomedial superficial inguinal nodes.l,3,3
+2651,Superomedial superficial inguinal nodes.r,3,3
+2652,Deep popliteal nodes.l,2,2
+2653,Deep popliteal nodes.r,2,2
+2654,Superficial popliteal nodes.l,2,2
+2655,Superficial popliteal nodes.r,2,2
+2656,Paratracheal cervical nodes,6,6
+2657,Pretracheal nodes.l,3,3
+2658,Pretracheal nodes.r,3,3
+2659,Thyroid nodes.l,2,2
+2660,Thyroid nodes.r,2,2
+2661,Superficial anterior cervical nodes,6,6
+2662,Inferior deep lateral cervical nodes.l,4,4
+2663,Anterior inferior jugular nodes.l,6,6
+2664,Inferior deep lateral cervical nodes.r,4,4
+2665,Anterior inferior jugular nodes.r,6,6
+2666,Superficial lateral cervical nodes.l,6,6
+2667,Superficial lateral cervical nodes.r,6,6
+2668,Jugulodigastric node.l,1,1
+2669,Jugulodigastric node.r,1,1
+2670,Lateral superior jugular node.l,5,5
+2671,Lateral superior jugular node.r,5,5
+2672,Retropharyngeal nodes.l,2,2
+2673,Retropharyngeal nodes.r,2,2
+2674,Submandibular nodes.l,3,3
+2675,Submandibular nodes.r,3,3
+2676,Submental nodes.l,4,4
+2677,Submental nodes.r,4,4
+2678,Supraclavicular nodes.l,4,4
+2679,Supraclavicular nodes.r,4,4
+2680,Anterior axillary nodes.l,6,6
+2681,Anterior axillary nodes.r,6,6
+2682,Apical axillary nodes.l,2,2
+2683,Apical axillary nodes.r,2,2
+2684,Central axillary nodes.l,2,2
+2685,Central axillary nodes.r,2,2
+2686,Lateral axillary nodes.l,2,2
+2687,Lateral axillary nodes.r,2,2
+2688,Posterior axillary nodes.l,6,6
+2689,Posterior axillary nodes.r,6,6
+2690,Brachial nodes.l,5,5
+2691,Brachial nodes.r,5,5
+2692,Cubital nodes.l,6,6
+2693,Supratrochlear nodes.l,5,5
+2694,Cubital nodes.r,6,6
+2695,Supratrochlear nodes.r,5,5
+2696,Infraclavicular nodes.l,5,5
+2697,Infraclavicular nodes.r,5,5
+2698,Interpectoral nodes.l,5,5
+2699,Interpectoral nodes.r,5,5
+2700,Intermediate common iliac nodes,4,4
+2701,Lateral common iliac nodes,8,8
+2702,Medial common iliac nodes,6,6
+2703,Median sacral nodes,4,4
+2704,Subaortic nodes,3,3
+2705,(Intermediate lacunar node).l,1,1
+2706,(Intermediate lacunar node).r,1,1
+2707,(Lateral lacunar node).l,1,1
+2708,(Lateral lacunar node).r,1,1
+2709,(Medial lacunar node).l,1,1
+2710,(Medial lacunar node).r,1,1
+2711,Intermediate external iliac nodes.l,7,7
+2712,Intermediate external iliac nodes.r,7,7
+2713,Medial external iliac nodes.l,8,8
+2714,Medial external iliac nodes.r,8,8
+2715,Obturator nodes.l,4,4
+2716,Obturator nodes.r,4,4
+2717,Inferior gluteal nodes.l,4,4
+2718,Inferior gluteal nodes.r,4,4
+2719,Superior gluteal nodes.l,4,4
+2720,Superior gluteal nodes.r,4,4
+2721,Lateral sacral nodes.l,5,5
+2722,Lateral sacral nodes.r,5,5
+2723,Pararectal nodes,6,6
+2724,Lateral vesical nodes.l,6,6
+2725,Lateral vesical nodes.r,6,6
+2726,Postvesical nodes,6,6
+2727,Prevesical nodes,3,3
+2728,Brachiocephalic nodes,3,3
+2729,Inferior tracheobronchial nodes,10,10
+2730,Juxta-oesophageal nodes,10,10
+2731,Lateral pericardial nodes,4,4
+2732,Node of arch of azygos vein,1,1
+2733,Node of ligamentum arteriosum,1,1
+2734,Paratracheal thoracic nodes,10,10
+2735,Prepericardial nodes,4,4
+2736,Superior tracheobronchial nodes,5,5
+2737,Intercostal nodes.l,12,12
+2738,Intercostal nodes.r,12,12
+2739,Parasternal nodes.l,8,8
+2740,Parasternal nodes.r,8,8
+2741,Prevertebral nodes,10,10
+2742,Superior diaphragmatic nodes,6,6
+2743,Intrapulmonary nodes,23,23
+2744,Palatine tonsil.l,1,1
+2745,Palatine tonsil.r,1,1
+2746,Spleen,1,1
+2747,Parotid duct.l,1,1
+2748,Parotid duct.r,1,1
+2749,Submandibular duct.l,1,1
+2750,Submandibular duct.r,1,1
+2751,Oesophagus,1,1
+2752,Jejunum,1,1
+2753,Bile duct,1,1
+2754,Pancreatic duct,35,35
+2755,Accessory pancreatic duct,9,9
+2756,Greater omentum,1,1
+2757,Lesser omentum,1,1
+2758,Mesocolon,1,1
+2759,Meso-appendix,1,1
+2760,Ascending colon,1,1
+2761,Descending colon,1,1
+2762,Sigmoid colon,1,1
+2763,Free taenia,1,1
+2764,Mesocolic taenia,1,1
+2765,Omental taenia,1,1
+2766,Transverse colon,1,1
+2767,Vermiform appendix,1,1
+2768,Duodenum,1,1
+2769,Stomach,1,1
+2770,Mucosa of stomach,1,1
+2771,Liver,1,1
+2772,Anterior lateral segment of liver (VI),1,1
+2773,Anterior medial segment of liver (V),1,1
+2774,Left anterior lateral segment of liver (III),1,1
+2775,Left medial segment of liver (IV),1,1
+2776,Left posterior lateral segment of liver (II),1,1
+2777,Posterior lateral segment of liver (VII),1,1
+2778,Posterior medial segment of liver (VIII),1,1
+2779,Posterior segment of liver (I),1,1
+2780,Gingiva,3,3
+2781,(Accessory parotid gland).l,1,1
+2782,(Accessory parotid gland).r,1,1
+2783,Parotid gland.l,1,1
+2784,Parotid gland.r,1,1
+2785,Sublingual gland.l,1,1
+2786,Sublingual gland.r,1,1
+2787,Submandibular gland.l,1,1
+2788,Submandibular gland.r,1,1
+2789,Soft palate,1,1
+2790,Tongue,1,1
+2791,Uvula of palate,1,1
+2792,Pancreas,1,1
+2793,Superior segmental bronchus of right lung (BVI),9,9
+2794,Lateral segmental bronchus of right lung (BIV),4,4
+2795,Right inferior lobar bronchus,1,1
+2796,Posterior basal segmental bronchus of right lung (BX),4,4
+2797,Medial basal segmental bronchus of right lung (BVII),2,2
+2798,Lateral basal segmental bronchus of right lung (BIX),4,4
+2799,Anterior basal segmental bronchus of right lung (BVIII),3,3
+2800,Left superior lobar bronchus,2,2
+2801,Apicoposterior segmental bronchus of left lung (BI+BII),9,9
+2802,Anterior segmental bronchus of left lung (BIII),5,5
+2803,Superior lingular segmental bronchus of left lung (BIV),3,3
+2804,Inferior lingular segmental bronchus of left lung (BV),3,3
+2805,Superior segmental bronchus of left lung (BVI),6,6
+2806,Medial basal segmental bronchus of left lung (BVII),5,5
+2807,Anterior basal segmental bronchus of left lung (BVIII),2,2
+2808,Left inferior lobar bronchus,1,1
+2809,Lateral basal segmental bronchus of left lung (BIX),2,2
+2810,Left main bronchus,1,1
+2811,Anterior segmental bronchus of right lung (BIII),7,7
+2812,Apical segmental bronchus of right lung (BI),8,8
+2813,Posterior segmental bronchus of right lung (BII),6,6
+2814,Right superior lobar bronchus,1,1
+2815,Right main bronchus,1,1
+2816,Middle lobar bronchus.r,1,1
+2817,Intermediate bronchus.r,1,1
+2818,Medial segmental bronchus of right lung (BV),4,4
+2819,Posterior basal segmental bronchus of left lung (BX),1,1
+2820,(Anteromedial basal segmental bronchus of left lung),3,3
+2821,Laryngopharynx,1,1
+2822,Nasopharynx,1,1
+2823,Oropharynx,1,1
+2824,Epiglottis,1,1
+2825,Inferior lobe of left lung,1,1
+2826,Superior lobe of left lung,1,1
+2827,Inferior lobe of right lung,6,6
+2828,Middle lobe of right lung,1,1
+2829,Superior lobe of right lung,1,1
+2830,Mucosa of nasal cavity,3,3
+2831,Trachea,1,1
+2832,Urethra,1,1
+2833,Ureter.l,1,1
+2834,Ureter.r,1,1
+2835,Ductus deferens.l,1,1
+2836,Ductus deferens.r,1,1
+2837,Ejaculatory duct.l,1,1
+2838,Ejaculatory duct.r,1,1
+2839,Gallbladder,1,1
+2840,Adenohypophysis,1,1
+2841,Neurohypophysis,1,1
+2842,Inferior parathyroid gland.l,1,1
+2843,Inferior parathyroid gland.r,1,1
+2844,Superior parathyroid gland.l,1,1
+2845,Superior parathyroid gland.r,1,1
+2846,Pineal gland,1,1
+2847,Suprarenal gland.l,1,1
+2848,Suprarenal gland.r,1,1
+2849,Thyroid gland,1,1
+2850,Corpus cavernosum of penis,1,1
+2851,Corpus spongiosum of penis,1,1
+2852,Glans penis,1,1
+2853,Epididymis.l,1,1
+2854,Epididymis.r,1,1
+2855,Prostate,1,1
+2856,Seminal gland.l,1,1
+2857,Seminal gland.r,1,1
+2858,Testis.l,1,1
+2859,Testis.r,1,1
+2860,Urinary bladder,1,1
+2861,Left kidney,1,1
+2862,Right kidney,1,1
+2863,Human skin,100,100
+2864,Superficial investing cervical fascia.l,1,1
+2865,Superficial investing cervical fascia.r,1,1
+2866,Diaphragmatic fascia,1,1
+2867,Iliopsoas fascia.l,6,6
+2868,Iliopsoas fascia.r,6,6
+2869,Transversalis fascia,1,1
+2870,Investing abdominal fascia.l,1,1
+2871,Investing abdominal fascia.r,1,1
+2872,Masseteric fascia.l,1,1
+2873,Masseteric fascia.r,1,1
+2874,Superficial layer of temporal fascia.l,1,1
+2875,Superficial layer of temporal fascia.r,1,1
+2876,Crural fascia.l,1,1
+2877,Crural fascia.r,1,1
+2878,Fascia lata.l,2,2
+2879,Fascia lata.r,2,2
+2880,Piriformis fascia.l,1,1
+2881,Piriformis fascia.r,1,1
+2882,Popliteal fascia.l,1,1
+2883,Popliteal fascia.r,1,1
+2884,Clavipectoral fascia.l,13,13
+2885,Clavipectoral fascia.r,13,13
+2886,Pectoral fascia.l,1,1
+2887,Pectoral fascia.r,1,1
+2888,Antebrachial fascia.l,1,1
+2889,Antebrachial fascia.r,1,1
+2890,Brachial fascia.l,1,1
+2891,Brachial fascia.r,1,1
+2892,Deltoid fascia.l,7,7
+2893,Deltoid fascia.r,7,7
+2894,Dorsal fascia of hand.l,1,1
+2895,Dorsal fascia of hand.r,1,1
+2896,Anterior layer of thoracolumbar fascia.l,1,1
+2897,Anterior layer of thoracolumbar fascia.r,1,1
+2898,Middle layer of thoracolumbar fascia.l,1,1
+2899,Middle layer of thoracolumbar fascia.r,1,1
+2900,Posterior layer of thoracolumbar fascia.l,29,29
+2901,Posterior layer of thoracolumbar fascia.r,29,29

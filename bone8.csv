@@ -1,0 +1,1262 @@
+﻿骨ID,骨名,神經或血管ID,名稱,原版,V7,V8
+134,Ethmoid bone,1336,Olfactory nerve (I).r,1,1,1
+141,Frontal bone,1336,Olfactory nerve (I).r,1,1,1
+134,Ethmoid bone,1337,Olfactory nerve (I).l,1,1,1
+141,Frontal bone,1337,Olfactory nerve (I).l,1,1,1
+156,Sphenoid bone,1340,Oculomotor nerve (III).r,1,1,1
+156,Sphenoid bone,1341,Oculomotor nerve (III).l,1,1,1
+164,Mandible,1343,Inferior alveolar nerve.r,1,1,1
+177,Lower canine.r,1343,Inferior alveolar nerve.r,1,1,1
+179,Lower lateral incisor.r,1343,Inferior alveolar nerve.r,1,1,1
+180,Lower medial incisor.r,1343,Inferior alveolar nerve.r,1,1,1
+189,Lower first molar tooth.r,1343,Inferior alveolar nerve.r,1,1,1
+191,Lower first premolar.r,1343,Inferior alveolar nerve.r,1,1,1
+193,Lower second molar tooth.r,1343,Inferior alveolar nerve.r,1,1,1
+195,Lower second premolar.r,1343,Inferior alveolar nerve.r,1,1,1
+164,Mandible,1344,Mental nerve.r,1,1,1
+164,Mandible,1345,Nerve to mylohyoid muscle.r,1,1,1
+156,Sphenoid bone,1346,Buccal nerve.r,1,1,1
+164,Mandible,1346,Buccal nerve.r,1,1,1
+156,Sphenoid bone,1348,Anterior division of mandibular nerve.r,1,1,1
+148,Maxilla.r,1350,Maxillary nerve.r,1,1,1
+156,Sphenoid bone,1350,Maxillary nerve.r,1,1,1
+164,Mandible,1354,Mental nerve.l,1,1,1
+164,Mandible,1355,Nerve to mylohyoid muscle.l,1,1,1
+156,Sphenoid bone,1356,Buccal nerve.l,1,1,1
+164,Mandible,1356,Buccal nerve.l,1,1,1
+156,Sphenoid bone,1358,Anterior division of mandibular nerve.l,1,1,1
+147,Maxilla.l,1360,Maxillary nerve.l,1,1,1
+156,Sphenoid bone,1360,Maxillary nerve.l,1,1,1
+164,Mandible,1363,Inferior alveolar nerve.l,1,1,1
+176,Lower canine.l,1363,Inferior alveolar nerve.l,1,1,1
+178,Lower lateral incisor.l,1363,Inferior alveolar nerve.l,1,1,1
+181,Lower medial incisor.l,1363,Inferior alveolar nerve.l,1,1,1
+188,Lower first molar tooth.l,1363,Inferior alveolar nerve.l,1,1,1
+190,Lower first premolar.l,1363,Inferior alveolar nerve.l,1,1,1
+192,Lower second molar tooth.l,1363,Inferior alveolar nerve.l,1,1,1
+194,Lower second premolar.l,1363,Inferior alveolar nerve.l,1,1,1
+159,Temporal bone.r,1364,Chorda tympani.r,1,1,1
+158,Temporal bone.l,1365,Chorda tympani.l,1,1,1
+159,Temporal bone.r,1366,Facial nerve (VII).r,1,1,1
+158,Temporal bone.l,1367,Facial nerve (VII).l,1,1,1
+158,Temporal bone.l,1368,Vestibular nerve.l,1,1,1
+159,Temporal bone.r,1369,Vestibular nerve.r,1,1,1
+158,Temporal bone.l,1370,Cochlear nerve.l,1,1,1
+158,Temporal bone.l,1371,Vestibulocochlear nerve (VIII).l,1,1,1
+159,Temporal bone.r,1372,Vestibulocochlear nerve (VIII).r,1,1,1
+151,Occipital bone,1375,Vagus nerve (X).r,1,1,1
+272,Vertebra T5,1375,Vagus nerve (X).r,1,1,1
+273,Vertebra T6,1375,Vagus nerve (X).r,1,1,1
+274,Vertebra T7,1375,Vagus nerve (X).r,1,1,1
+151,Occipital bone,1376,Vagus nerve (X).l,1,1,1
+272,Vertebra T5,1376,Vagus nerve (X).l,1,1,1
+151,Occipital bone,1379,Hypoglossal nerve (XII).r,1,1,1
+151,Occipital bone,1380,Hypoglossal nerve (XII).l,1,1,1
+151,Occipital bone,1381,Abducens nerve (VI).r,1,1,1
+156,Sphenoid bone,1381,Abducens nerve (VI).r,1,1,1
+151,Occipital bone,1383,Abducens nerve (VI).l,1,1,1
+156,Sphenoid bone,1383,Abducens nerve (VI).l,1,1,1
+131,Clavicle.r,1391,Anterior division of middle trunk of brachial plexus.r,1,0,0
+130,Clavicle.l,1394,Anterior division of middle trunk of brachial plexus.l,1,0,0
+130,Clavicle.l,1399,Posterior division of inferior trunk of brachial plexus.l,1,0,0
+217,First rib.r,1400,Roots of brachial plexus.r,1,0,0
+254,Vertebra C4,1400,Roots of brachial plexus.r,1,1,1
+216,First rib.l,1401,Roots of brachial plexus.l,1,0,0
+254,Vertebra C4,1401,Roots of brachial plexus.l,1,1,1
+255,Vertebra C5,1402,Dorsal scapular nerve.r,1,1,1
+257,Vertebra C7,1402,Dorsal scapular nerve.r,1,1,1
+131,Clavicle.r,1403,Long thoracic nerve.r,1,1,1
+217,First rib.r,1403,Long thoracic nerve.r,1,1,1
+255,Vertebra C5,1403,Long thoracic nerve.r,1,1,1
+256,Vertebra C6,1403,Long thoracic nerve.r,1,1,1
+133,Scapula.r,1404,Suprascapular nerve.r,1,1,1
+217,First rib.r,1405,Subclavian nerve.r,1,1,1
+255,Vertebra C5,1406,Dorsal scapular nerve.l,1,1,1
+257,Vertebra C7,1406,Dorsal scapular nerve.l,1,1,1
+130,Clavicle.l,1407,Long thoracic nerve.l,1,1,1
+216,First rib.l,1407,Long thoracic nerve.l,1,1,1
+255,Vertebra C5,1407,Long thoracic nerve.l,1,1,1
+256,Vertebra C6,1407,Long thoracic nerve.l,1,1,1
+132,Scapula.l,1408,Suprascapular nerve.l,1,1,1
+216,First rib.l,1409,Subclavian nerve.l,1,1,1
+116,Radius.r,1424,Superficial branch of radial nerve.r,1,1,1
+99,Middle phalanx of second finger of hand.r,1425,Dorsal digital branches of radial nerve.r,1,1,1
+121,Third metacarpal bone.r,1425,Dorsal digital branches of radial nerve.r,1,1,1
+115,Radius.l,1426,Superficial branch of radial nerve.l,1,1,1
+98,Middle phalanx of second finger of hand.l,1427,Dorsal digital branches of radial nerve.l,1,1,1
+120,Third metacarpal bone.l,1427,Dorsal digital branches of radial nerve.l,1,1,1
+91,Humerus.r,1429,Radial nerve.r,1,1,1
+91,Humerus.r,1431,Muscular branches of radial nerve.r,1,1,1
+90,Humerus.l,1433,Radial nerve.l,1,1,1
+90,Humerus.l,1435,Muscular branches of radial nerve.l,1,1,1
+95,Middle phalanx of fifth finger of hand.r,1450,Proper palmar digital branches of ulnar nerve.r,1,1,1
+94,Middle phalanx of fifth finger of hand.l,1451,Proper palmar digital branches of ulnar nerve.l,1,1,1
+75,Distal phalanx of first finger of hand.r,1466,Proper palmar digital branches of median nerve.r,1,1,1
+79,Distal phalanx of second finger of hand.r,1466,Proper palmar digital branches of median nerve.r,1,1,1
+81,Distal phalanx of third finger of hand.r,1466,Proper palmar digital branches of median nerve.r,1,1,1
+99,Middle phalanx of second finger of hand.r,1466,Proper palmar digital branches of median nerve.r,1,1,1
+101,Middle phalanx of third finger of hand.r,1466,Proper palmar digital branches of median nerve.r,1,1,1
+74,Distal phalanx of first finger of hand.l,1467,Proper palmar digital branches of median nerve.l,1,1,1
+78,Distal phalanx of second finger of hand.l,1467,Proper palmar digital branches of median nerve.l,1,1,1
+80,Distal phalanx of third finger of hand.l,1467,Proper palmar digital branches of median nerve.l,1,1,1
+98,Middle phalanx of second finger of hand.l,1467,Proper palmar digital branches of median nerve.l,1,1,1
+100,Middle phalanx of third finger of hand.l,1467,Proper palmar digital branches of median nerve.l,1,1,1
+205,Eighth rib.r,1480,Intercostal nerves.r,1,1,1
+207,Eleventh rib.r,1480,Intercostal nerves.r,1,1,1
+211,Ninth rib.r,1480,Intercostal nerves.r,1,1,1
+213,Tenth rib.r,1480,Intercostal nerves.r,1,1,1
+215,Fifth rib.r,1480,Intercostal nerves.r,1,1,1
+217,First rib.r,1480,Intercostal nerves.r,1,1,1
+219,Fourth rib.r,1480,Intercostal nerves.r,1,1,1
+220,Second rib.r,1480,Intercostal nerves.r,1,1,1
+223,Seventh rib.r,1480,Intercostal nerves.r,1,1,1
+225,Sixth rib.r,1480,Intercostal nerves.r,1,1,1
+227,Third rib.r,1480,Intercostal nerves.r,1,1,1
+228,Body of sternum,1480,Intercostal nerves.r,1,1,1
+229,Manubrium of sternum,1480,Intercostal nerves.r,1,1,1
+232,Costal cartilage of eighth rib.r,1480,Intercostal nerves.r,1,1,1
+234,Costal cartilage of fifth rib.r,1480,Intercostal nerves.r,1,1,1
+236,Costal cartilage of first rib.r,1480,Intercostal nerves.r,1,1,1
+238,Costal cartilage of fourth rib.r,1480,Intercostal nerves.r,1,1,1
+240,Costal cartilage of ninth rib.r,1480,Intercostal nerves.r,1,1,1
+242,Costal cartilage of second rib.r,1480,Intercostal nerves.r,1,1,1
+244,Costal cartilage of seventh rib.r,1480,Intercostal nerves.r,1,1,1
+246,Costal cartilage of sixth rib.r,1480,Intercostal nerves.r,1,1,1
+248,Costal cartilage of tenth rib.r,1480,Intercostal nerves.r,1,1,1
+250,Costal cartilage of third rib.r,1480,Intercostal nerves.r,1,1,1
+204,Eighth rib.l,1481,Intercostal nerves.l,1,1,1
+206,Eleventh rib.l,1481,Intercostal nerves.l,1,1,1
+210,Ninth rib.l,1481,Intercostal nerves.l,1,1,1
+212,Tenth rib.l,1481,Intercostal nerves.l,1,1,1
+214,Fifth rib.l,1481,Intercostal nerves.l,1,1,1
+216,First rib.l,1481,Intercostal nerves.l,1,1,1
+218,Fourth rib.l,1481,Intercostal nerves.l,1,1,1
+221,Second rib.l,1481,Intercostal nerves.l,1,1,1
+222,Seventh rib.l,1481,Intercostal nerves.l,1,1,1
+224,Sixth rib.l,1481,Intercostal nerves.l,1,1,1
+226,Third rib.l,1481,Intercostal nerves.l,1,1,1
+228,Body of sternum,1481,Intercostal nerves.l,1,1,1
+229,Manubrium of sternum,1481,Intercostal nerves.l,1,1,1
+231,Costal cartilage of eighth rib.l,1481,Intercostal nerves.l,1,1,1
+233,Costal cartilage of fifth rib.l,1481,Intercostal nerves.l,1,1,1
+235,Costal cartilage of first rib.l,1481,Intercostal nerves.l,1,1,1
+237,Costal cartilage of fourth rib.l,1481,Intercostal nerves.l,1,1,1
+239,Costal cartilage of ninth rib.l,1481,Intercostal nerves.l,1,1,1
+241,Costal cartilage of second rib.l,1481,Intercostal nerves.l,1,1,1
+243,Costal cartilage of seventh rib.l,1481,Intercostal nerves.l,1,1,1
+245,Costal cartilage of sixth rib.l,1481,Intercostal nerves.l,1,1,1
+247,Costal cartilage of tenth rib.l,1481,Intercostal nerves.l,1,1,1
+249,Costal cartilage of third rib.l,1481,Intercostal nerves.l,1,1,1
+69,Hip bone.r,1484,Ilio-inguinal nerve.r,1,1,1
+68,Hip bone.l,1485,Ilio-inguinal nerve.l,1,1,1
+61,Femur.r,1487,Saphenous nerve.r,1,1,1
+67,Tibia.r,1487,Saphenous nerve.r,1,1,1
+7,Fifth metatarsal bone.r,1489,Sural nerve.r,1,1,1
+36,Proximal phalanx of fifth finger of foot.r,1489,Sural nerve.r,1,1,1
+60,Femur.l,1493,Saphenous nerve.l,1,1,1
+66,Tibia.l,1493,Saphenous nerve.l,1,1,1
+6,Fifth metatarsal bone.l,1495,Sural nerve.l,1,1,1
+35,Proximal phalanx of fifth finger of foot.l,1495,Sural nerve.l,1,1,1
+69,Hip bone.r,1506,Anterior branch of obturator nerve.r,1,1,1
+68,Hip bone.l,1509,Anterior branch of obturator nerve.l,1,1,1
+9,First metatarsal bone.r,1516,Dorsal digital branches of superficial fibular nerve.r,1,1,1
+12,Second metatarsal bone.r,1516,Dorsal digital branches of superficial fibular nerve.r,1,1,1
+20,Distal phalanx of first finger of foot.r,1516,Dorsal digital branches of superficial fibular nerve.r,1,1,1
+30,Middle phalanx of fourth finger of foot.r,1516,Dorsal digital branches of superficial fibular nerve.r,1,1,1
+38,Proximal phalanx of first finger of foot.r,1516,Dorsal digital branches of superficial fibular nerve.r,1,1,1
+63,Fibula.r,1517,Superficial fibular nerve.r,1,1,1
+9,First metatarsal bone.r,1518,Medial dorsal cutaneous nerve of foot.r,1,1,1
+12,Second metatarsal bone.r,1518,Medial dorsal cutaneous nerve of foot.r,1,1,1
+51,Intermediate cuneiform bone.r,1518,Medial dorsal cutaneous nerve of foot.r,1,1,1
+55,Medial cuneiform bone.r,1518,Medial dorsal cutaneous nerve of foot.r,1,1,1
+11,Fourth metatarsal bone.r,1519,Intermediate dorsal cutaneous nerve of foot.r,1,1,1
+49,Cuboid bone.r,1519,Intermediate dorsal cutaneous nerve of foot.r,1,1,1
+8,First metatarsal bone.l,1520,Dorsal digital branches of superficial fibular nerve.l,1,1,1
+13,Second metatarsal bone.l,1520,Dorsal digital branches of superficial fibular nerve.l,1,1,1
+19,Distal phalanx of first finger of foot.l,1520,Dorsal digital branches of superficial fibular nerve.l,1,1,1
+29,Middle phalanx of fourth finger of foot.l,1520,Dorsal digital branches of superficial fibular nerve.l,1,1,1
+37,Proximal phalanx of first finger of foot.l,1520,Dorsal digital branches of superficial fibular nerve.l,1,1,1
+62,Fibula.l,1521,Superficial fibular nerve.l,1,1,1
+8,First metatarsal bone.l,1522,Medial dorsal cutaneous nerve of foot.l,1,1,1
+13,Second metatarsal bone.l,1522,Medial dorsal cutaneous nerve of foot.l,1,1,1
+50,Intermediate cuneiform bone.l,1522,Medial dorsal cutaneous nerve of foot.l,1,1,1
+54,Medial cuneiform bone.l,1522,Medial dorsal cutaneous nerve of foot.l,1,1,1
+10,Fourth metatarsal bone.l,1523,Intermediate dorsal cutaneous nerve of foot.l,1,1,1
+48,Cuboid bone.l,1523,Intermediate dorsal cutaneous nerve of foot.l,1,1,1
+49,Cuboid bone.r,1525,Muscular branches of deep fibular nerve.r,1,1,1
+9,First metatarsal bone.r,1526,Deep fibular nerve.r,1,1,1
+55,Medial cuneiform bone.r,1526,Deep fibular nerve.r,1,1,1
+57,Navicular bone.r,1526,Deep fibular nerve.r,1,1,1
+59,Talus.r,1526,Deep fibular nerve.r,1,1,1
+48,Cuboid bone.l,1528,Muscular branches of deep fibular nerve.l,1,1,1
+8,First metatarsal bone.l,1529,Deep fibular nerve.l,1,1,1
+54,Medial cuneiform bone.l,1529,Deep fibular nerve.l,1,1,1
+56,Navicular bone.l,1529,Deep fibular nerve.l,1,1,1
+58,Talus.l,1529,Deep fibular nerve.l,1,1,1
+59,Talus.r,1531,Tibial nerve.r,1,1,1
+20,Distal phalanx of first finger of foot.r,1532,Proper plantar digital branches of medial plantar nerve.r,1,1,1
+38,Proximal phalanx of first finger of foot.r,1532,Proper plantar digital branches of medial plantar nerve.r,1,1,1
+7,Fifth metatarsal bone.r,1533,Common plantar digital branches of lateral plantar nerve.r,1,1,1
+58,Talus.l,1538,Tibial nerve.l,1,1,1
+19,Distal phalanx of first finger of foot.l,1539,Proper plantar digital branches of medial plantar nerve.l,1,1,1
+37,Proximal phalanx of first finger of foot.l,1539,Proper plantar digital branches of medial plantar nerve.l,1,1,1
+6,Fifth metatarsal bone.l,1540,Common plantar digital branches of lateral plantar nerve.l,1,1,1
+7,Fifth metatarsal bone.r,1544,Proper plantar digital branches of lateral plantar nerve.r,1,1,1
+28,Middle phalanx of fifth finger of foot.r,1544,Proper plantar digital branches of lateral plantar nerve.r,1,1,1
+36,Proximal phalanx of fifth finger of foot.r,1544,Proper plantar digital branches of lateral plantar nerve.r,1,1,1
+44,Proximal phalanx of third finger of foot.r,1544,Proper plantar digital branches of lateral plantar nerve.r,1,1,1
+6,Fifth metatarsal bone.l,1545,Proper plantar digital branches of lateral plantar nerve.l,1,1,1
+27,Middle phalanx of fifth finger of foot.l,1545,Proper plantar digital branches of lateral plantar nerve.l,1,1,1
+35,Proximal phalanx of fifth finger of foot.l,1545,Proper plantar digital branches of lateral plantar nerve.l,1,1,1
+43,Proximal phalanx of third finger of foot.l,1545,Proper plantar digital branches of lateral plantar nerve.l,1,1,1
+220,Second rib.r,1548,Sympathetic nerves.r,1,1,1
+255,Vertebra C5,1548,Sympathetic nerves.r,1,1,1
+256,Vertebra C6,1548,Sympathetic nerves.r,1,1,1
+265,Vertebra T1,1548,Sympathetic nerves.r,1,1,1
+269,Vertebra T2,1548,Sympathetic nerves.r,1,1,1
+270,Vertebra T3,1548,Sympathetic nerves.r,1,1,1
+272,Vertebra T5,1548,Sympathetic nerves.r,1,1,1
+273,Vertebra T6,1548,Sympathetic nerves.r,1,1,1
+205,Eighth rib.r,1549,Sympathetic trunk.r,1,1,1
+225,Sixth rib.r,1549,Sympathetic trunk.r,1,1,1
+265,Vertebra T1,1549,Sympathetic trunk.r,1,1,1
+270,Vertebra T3,1549,Sympathetic trunk.r,1,1,1
+271,Vertebra T4,1549,Sympathetic trunk.r,1,1,1
+272,Vertebra T5,1549,Sympathetic trunk.r,1,1,1
+273,Vertebra T6,1549,Sympathetic trunk.r,1,1,1
+274,Vertebra T7,1549,Sympathetic trunk.r,1,1,1
+275,Vertebra T8,1549,Sympathetic trunk.r,1,1,1
+221,Second rib.l,1550,Sympathetic nerves.l,1,1,1
+255,Vertebra C5,1550,Sympathetic nerves.l,1,1,1
+256,Vertebra C6,1550,Sympathetic nerves.l,1,1,1
+265,Vertebra T1,1550,Sympathetic nerves.l,1,1,1
+269,Vertebra T2,1550,Sympathetic nerves.l,1,1,1
+270,Vertebra T3,1550,Sympathetic nerves.l,1,1,1
+272,Vertebra T5,1550,Sympathetic nerves.l,1,1,1
+273,Vertebra T6,1550,Sympathetic nerves.l,1,1,1
+204,Eighth rib.l,1551,Sympathetic trunk.l,1,1,1
+224,Sixth rib.l,1551,Sympathetic trunk.l,1,1,1
+265,Vertebra T1,1551,Sympathetic trunk.l,1,1,1
+266,Vertebra T10,1551,Sympathetic trunk.l,1,1,1
+270,Vertebra T3,1551,Sympathetic trunk.l,1,1,1
+271,Vertebra T4,1551,Sympathetic trunk.l,1,1,1
+272,Vertebra T5,1551,Sympathetic trunk.l,1,1,1
+273,Vertebra T6,1551,Sympathetic trunk.l,1,1,1
+274,Vertebra T7,1551,Sympathetic trunk.l,1,1,1
+275,Vertebra T8,1551,Sympathetic trunk.l,1,1,1
+261,Vertebra L3,1552,Cauda equina,1,1,1
+273,Vertebra T6,1553,Posterior root of spinal nerve.r,1,1,1
+131,Clavicle.r,1557,Posterior division of inferior trunk of brachial plexus.r,1,0,0
+220,Second rib.r,1558,Medial pectoral nerve.r,1,1,1
+221,Second rib.l,1559,Medial pectoral nerve.l,1,1,1
+133,Scapula.r,1561,Inferior subscapular nerve.r,1,1,1
+215,Fifth rib.r,1561,Inferior subscapular nerve.r,1,1,1
+133,Scapula.r,1562,Thoracodorsal nerve.r,1,1,1
+132,Scapula.l,1563,Thoracodorsal nerve.l,1,1,1
+68,Hip bone.l,1564,Superior gluteal nerve.l,1,1,1
+264,Sacrum,1564,Superior gluteal nerve.l,1,1,1
+69,Hip bone.r,1565,Superior gluteal nerve.r,1,1,1
+264,Sacrum,1565,Superior gluteal nerve.r,1,1,1
+69,Hip bone.r,1568,Nerve to quadratus femoris muscle.r,1,1,1
+264,Sacrum,1568,Nerve to quadratus femoris muscle.r,1,1,1
+68,Hip bone.l,1569,Nerve to quadratus femoris muscle.l,1,1,1
+264,Sacrum,1569,Nerve to quadratus femoris muscle.l,1,1,1
+264,Sacrum,1572,Posterior root of posterior femoral cutaneous nerve.r,1,1,1
+264,Sacrum,1573,Posterior root of posterior femoral cutaneous nerve.l,1,1,1
+68,Hip bone.l,1574,Pudendal nerve.l,1,1,1
+264,Sacrum,1574,Pudendal nerve.l,1,1,1
+69,Hip bone.r,1575,Pudendal nerve.r,1,1,1
+264,Sacrum,1575,Pudendal nerve.r,1,1,1
+273,Vertebra T6,1576,Posterior root of spinal nerve.l,1,1,1
+132,Scapula.l,1581,Inferior subscapular nerve.l,1,1,1
+214,Fifth rib.l,1581,Inferior subscapular nerve.l,1,1,1
+151,Occipital bone,1583,Medulla oblongata.l,1,1,1
+151,Occipital bone,1585,Pyramid of medulla oblongata.l,1,1,1
+151,Occipital bone,1586,Medulla oblongata.r,1,1,1
+151,Occipital bone,1588,Pyramid of medulla oblongata.r,1,1,1
+151,Occipital bone,1622,Pons.l,1,1,1
+156,Sphenoid bone,1622,Pons.l,1,1,1
+151,Occipital bone,1623,Pons.r,1,1,1
+156,Sphenoid bone,1623,Pons.r,1,1,1
+158,Temporal bone.l,1639,Flocculus.l,1,1,1
+159,Temporal bone.r,1640,Flocculus.r,1,1,1
+151,Occipital bone,1644,Inferior semilunar lobule.l,1,1,1
+151,Occipital bone,1645,Inferior semilunar lobule.r,1,1,1
+158,Temporal bone.l,1648,Peduncle of flocculus.l,1,1,1
+159,Temporal bone.r,1649,Peduncle of flocculus.r,1,1,1
+151,Occipital bone,1655,Superior semilunar lobule.l,1,1,1
+151,Occipital bone,1656,Superior semilunar lobule.r,1,1,1
+141,Frontal bone,1692,Lat_Fis-ant-Horizont.l,1,1,1
+154,Parietal bone.l,1692,Lat_Fis-ant-Horizont.l,1,1,1
+141,Frontal bone,1693,Lat_Fis-ant-Horizont.r,1,1,1
+141,Frontal bone,1696,Middle frontal gyrus.l,1,1,1
+154,Parietal bone.l,1696,Middle frontal gyrus.l,1,1,1
+141,Frontal bone,1697,Middle frontal gyrus.r,1,1,1
+155,Parietal bone.r,1697,Middle frontal gyrus.r,1,1,1
+141,Frontal bone,1698,Orbital gyri (Frontomarginal gyrus and sulcus*).l,1,1,1
+141,Frontal bone,1699,Orbital gyri (Frontomarginal gyrus and sulcus*).r,1,1,1
+141,Frontal bone,1700,Orbital gyri.l,1,1,1
+156,Sphenoid bone,1700,Orbital gyri.l,1,1,1
+141,Frontal bone,1701,Orbital gyri.r,1,1,1
+156,Sphenoid bone,1701,Orbital gyri.r,1,1,1
+141,Frontal bone,1702,Orbital part of  inferior frontal gyrus.l,1,1,1
+154,Parietal bone.l,1702,Orbital part of  inferior frontal gyrus.l,1,1,1
+156,Sphenoid bone,1702,Orbital part of  inferior frontal gyrus.l,1,1,1
+141,Frontal bone,1703,Orbital sulci (H-shaped orbital sulci*).l,1,1,1
+141,Frontal bone,1704,Orbital sulci (H-shaped orbital sulci*).r,1,1,1
+141,Frontal bone,1705,Orbital sulci (Lateral Orbital sulcus*).l,1,1,1
+141,Frontal bone,1706,Orbital sulci (Lateral Orbital sulcus*).r,1,1,1
+154,Parietal bone.l,1707,Paracentral gyrus and sulcus*.l,1,1,1
+155,Parietal bone.r,1708,Paracentral gyrus and sulcus*.r,1,1,1
+154,Parietal bone.l,1709,Precentral gyrus.l,1,1,1
+155,Parietal bone.r,1710,Precentral gyrus.r,1,1,1
+141,Frontal bone,1711,Inferior frontal sulcus.l,1,1,1
+141,Frontal bone,1712,Inferior frontal sulcus.r,1,1,1
+141,Frontal bone,1713,Orbital part of  inferior frontal gyrus.r,1,1,1
+155,Parietal bone.r,1713,Orbital part of  inferior frontal gyrus.r,1,1,1
+156,Sphenoid bone,1713,Orbital part of  inferior frontal gyrus.r,1,1,1
+141,Frontal bone,1716,Opercular part of inferior frontal gyrus.l,1,1,1
+141,Frontal bone,1717,Opercular part of inferior frontal gyrus.r,1,1,1
+141,Frontal bone,1726,Superior frontal gyrus.l,1,1,1
+154,Parietal bone.l,1726,Superior frontal gyrus.l,1,1,1
+141,Frontal bone,1727,Superior frontal gyrus.r,1,1,1
+141,Frontal bone,1730,Transverse frontopolar gyrus and sulcus*.l,1,1,1
+141,Frontal bone,1731,Transverse frontopolar gyrus and sulcus*.r,1,1,1
+141,Frontal bone,1732,Triangular part of inferior frontal gyrus.l,1,1,1
+154,Parietal bone.l,1732,Triangular part of inferior frontal gyrus.l,1,1,1
+141,Frontal bone,1733,Triangular part of inferior frontal gyrus.r,1,1,1
+155,Parietal bone.r,1733,Triangular part of inferior frontal gyrus.r,1,1,1
+151,Occipital bone,1770,Cuneus.l,1,1,1
+151,Occipital bone,1771,Cuneus.r,1,1,1
+151,Occipital bone,1772,Inferior occipital gyrus and sulcus*.l,1,1,1
+151,Occipital bone,1773,Inferior occipital gyrus and sulcus*.r,1,1,1
+151,Occipital bone,1780,Occipital pole.l,1,1,1
+151,Occipital bone,1781,Occipital pole.r,1,1,1
+151,Occipital bone,1782,Superior occipital gyri.l,1,1,1
+154,Parietal bone.l,1782,Superior occipital gyri.l,1,1,1
+151,Occipital bone,1783,Superior occipital gyri.r,1,1,1
+155,Parietal bone.r,1783,Superior occipital gyri.r,1,1,1
+154,Parietal bone.l,1786,Angular gyrus.l,1,1,1
+155,Parietal bone.r,1787,Angular gyrus.r,1,1,1
+154,Parietal bone.l,1788,Postcentral gyrus.l,1,1,1
+155,Parietal bone.r,1789,Postcentral gyrus.r,1,1,1
+154,Parietal bone.l,1790,Precuneus.l,1,1,1
+155,Parietal bone.r,1791,Precuneus.r,1,1,1
+154,Parietal bone.l,1796,Superior parietal lobule.l,1,1,1
+155,Parietal bone.r,1797,Superior parietal lobule.r,1,1,1
+154,Parietal bone.l,1798,Supramarginal gyrus.l,1,1,1
+155,Parietal bone.r,1799,Supramarginal gyrus.r,1,1,1
+154,Parietal bone.l,1800,Inferior temporal gyrus.l,1,1,1
+158,Temporal bone.l,1800,Inferior temporal gyrus.l,1,1,1
+155,Parietal bone.r,1801,Inferior temporal gyrus.r,1,1,1
+159,Temporal bone.r,1801,Inferior temporal gyrus.r,1,1,1
+158,Temporal bone.l,1804,Medial occipitotemporal gyrus (Parahippocampal*).l,1,1,1
+159,Temporal bone.r,1805,Medial occipitotemporal gyrus (Parahippocampal*).r,1,1,1
+154,Parietal bone.l,1806,Middle temporal gyrus.l,1,1,1
+158,Temporal bone.l,1806,Middle temporal gyrus.l,1,1,1
+155,Parietal bone.r,1807,Middle temporal gyrus.r,1,1,1
+159,Temporal bone.r,1807,Middle temporal gyrus.r,1,1,1
+158,Temporal bone.l,1810,Inferior temporal sulcus.l,1,1,1
+159,Temporal bone.r,1811,Inferior temporal sulcus.r,1,1,1
+154,Parietal bone.l,1812,Superior temporal gyrus (Lateral part).l,1,1,1
+156,Sphenoid bone,1812,Superior temporal gyrus (Lateral part).l,1,1,1
+156,Sphenoid bone,1813,Superior temporal gyrus (Lateral part).r,1,1,1
+154,Parietal bone.l,1816,Temporal plane.l,1,1,1
+155,Parietal bone.r,1817,Temporal plane.r,1,1,1
+156,Sphenoid bone,1818,Temporal pole.l,1,1,1
+158,Temporal bone.l,1818,Temporal pole.l,1,1,1
+156,Sphenoid bone,1819,Temporal pole.r,1,1,1
+159,Temporal bone.r,1819,Temporal pole.r,1,1,1
+141,Frontal bone,1823,White matter of telencephalon.l,1,1,1
+151,Occipital bone,1823,White matter of telencephalon.l,1,1,1
+156,Sphenoid bone,1823,White matter of telencephalon.l,1,1,1
+158,Temporal bone.l,1823,White matter of telencephalon.l,1,1,1
+141,Frontal bone,1831,White matter of telencephalon.r,1,1,1
+151,Occipital bone,1831,White matter of telencephalon.r,1,1,1
+156,Sphenoid bone,1831,White matter of telencephalon.r,1,1,1
+159,Temporal bone.r,1831,White matter of telencephalon.r,1,1,1
+134,Ethmoid bone,1832,Falx cerebri,1,1,1
+141,Frontal bone,1832,Falx cerebri,1,1,1
+151,Occipital bone,1832,Falx cerebri,1,1,1
+154,Parietal bone.l,1832,Falx cerebri,1,1,1
+155,Parietal bone.r,1832,Falx cerebri,1,1,1
+156,Sphenoid bone,1832,Falx cerebri,1,1,1
+151,Occipital bone,1833,Tentorium cerebelli.l,1,1,1
+154,Parietal bone.l,1833,Tentorium cerebelli.l,1,1,1
+158,Temporal bone.l,1833,Tentorium cerebelli.l,1,1,1
+151,Occipital bone,1834,Tentorium cerebelli.r,1,1,1
+155,Parietal bone.r,1834,Tentorium cerebelli.r,1,1,1
+159,Temporal bone.r,1834,Tentorium cerebelli.r,1,1,1
+269,Vertebra T2,1835,Spinal dura,1,1,1
+270,Vertebra T3,1835,Spinal dura,1,1,1
+271,Vertebra T4,1835,Spinal dura,1,1,1
+272,Vertebra T5,1835,Spinal dura,1,1,1
+273,Vertebra T6,1835,Spinal dura,1,1,1
+274,Vertebra T7,1835,Spinal dura,1,1,1
+276,Vertebra T9,1835,Spinal dura,1,1,1
+265,Vertebra T1,1868,Ganglia of sympathetic trunk.l,1,1,1
+269,Vertebra T2,1868,Ganglia of sympathetic trunk.l,1,1,1
+270,Vertebra T3,1868,Ganglia of sympathetic trunk.l,1,1,1
+275,Vertebra T8,1868,Ganglia of sympathetic trunk.l,1,1,1
+265,Vertebra T1,1869,Ganglia of sympathetic trunk.r,1,1,1
+269,Vertebra T2,1869,Ganglia of sympathetic trunk.r,1,1,1
+270,Vertebra T3,1869,Ganglia of sympathetic trunk.r,1,1,1
+275,Vertebra T8,1869,Ganglia of sympathetic trunk.r,1,1,1
+159,Temporal bone.r,1874,Cochlear nerve,1,1,1
+151,Occipital bone,1877,Auditory tube.l,1,1,1
+156,Sphenoid bone,1877,Auditory tube.l,1,1,1
+158,Temporal bone.l,1877,Auditory tube.l,1,1,1
+151,Occipital bone,1878,Auditory tube.r,1,1,1
+156,Sphenoid bone,1878,Auditory tube.r,1,1,1
+159,Temporal bone.r,1878,Auditory tube.r,1,1,1
+145,Lacrimal bone.l,1879,Lacrimal canaliculus.l,1,1,1
+147,Maxilla.l,1879,Lacrimal canaliculus.l,1,1,1
+146,Lacrimal bone.r,1881,Lacrimal canaliculus.r,1,1,1
+148,Maxilla.r,1881,Lacrimal canaliculus.r,1,1,1
+141,Frontal bone,1883,Lacrimal gland.l,1,1,1
+161,Zygomatic bone.l,1883,Lacrimal gland.l,1,1,1
+141,Frontal bone,1884,Lacrimal gland.r,1,1,1
+162,Zygomatic bone.r,1884,Lacrimal gland.r,1,1,1
+145,Lacrimal bone.l,1885,Lacrimal sac.l,1,1,1
+147,Maxilla.l,1885,Lacrimal sac.l,1,1,1
+146,Lacrimal bone.r,1886,Lacrimal sac.r,1,1,1
+148,Maxilla.r,1886,Lacrimal sac.r,1,1,1
+143,Inferior nasal concha bone.l,1887,Nasolacrimal duct.l,1,1,1
+145,Lacrimal bone.l,1887,Nasolacrimal duct.l,1,1,1
+144,Inferior nasal concha bone.r,1888,Nasolacrimal duct.r,1,1,1
+146,Lacrimal bone.r,1888,Nasolacrimal duct.r,1,1,1
+141,Frontal bone,1889,Suspensory ligament of eyeball.l,1,1,1
+145,Lacrimal bone.l,1889,Suspensory ligament of eyeball.l,1,1,1
+161,Zygomatic bone.l,1889,Suspensory ligament of eyeball.l,1,1,1
+141,Frontal bone,1890,Suspensory ligament of eyeball.r,1,1,1
+146,Lacrimal bone.r,1890,Suspensory ligament of eyeball.r,1,1,1
+162,Zygomatic bone.r,1890,Suspensory ligament of eyeball.r,1,1,1
+217,First rib.r,1965,Right subclavian artery,1,0,0
+271,Vertebra T4,1966,Aortic arch,1,1,1
+216,First rib.l,1968,Left subclavian artery,1,0,0
+206,Eleventh rib.l,1969,Posterior intercostal arteries.l,1,1,1
+212,Tenth rib.l,1969,Posterior intercostal arteries.l,1,1,1
+218,Fourth rib.l,1969,Posterior intercostal arteries.l,1,1,1
+228,Body of sternum,1969,Posterior intercostal arteries.l,1,1,1
+231,Costal cartilage of eighth rib.l,1969,Posterior intercostal arteries.l,1,1,1
+239,Costal cartilage of ninth rib.l,1969,Posterior intercostal arteries.l,1,1,1
+243,Costal cartilage of seventh rib.l,1969,Posterior intercostal arteries.l,1,1,1
+247,Costal cartilage of tenth rib.l,1969,Posterior intercostal arteries.l,1,1,1
+266,Vertebra T10,1969,Posterior intercostal arteries.l,1,1,1
+274,Vertebra T7,1969,Posterior intercostal arteries.l,1,1,1
+275,Vertebra T8,1969,Posterior intercostal arteries.l,1,1,1
+276,Vertebra T9,1969,Posterior intercostal arteries.l,1,1,1
+207,Eleventh rib.r,1970,Posterior intercostal arteries.r,1,1,1
+213,Tenth rib.r,1970,Posterior intercostal arteries.r,1,1,1
+219,Fourth rib.r,1970,Posterior intercostal arteries.r,1,1,1
+228,Body of sternum,1970,Posterior intercostal arteries.r,1,1,1
+232,Costal cartilage of eighth rib.r,1970,Posterior intercostal arteries.r,1,1,1
+240,Costal cartilage of ninth rib.r,1970,Posterior intercostal arteries.r,1,1,1
+244,Costal cartilage of seventh rib.r,1970,Posterior intercostal arteries.r,1,1,1
+248,Costal cartilage of tenth rib.r,1970,Posterior intercostal arteries.r,1,1,1
+266,Vertebra T10,1970,Posterior intercostal arteries.r,1,1,1
+267,Vertebra T11,1970,Posterior intercostal arteries.r,1,1,1
+274,Vertebra T7,1970,Posterior intercostal arteries.r,1,1,1
+275,Vertebra T8,1970,Posterior intercostal arteries.r,1,1,1
+276,Vertebra T9,1970,Posterior intercostal arteries.r,1,1,1
+208,Twelfth rib.l,1971,Subcostal artery.l,1,1,1
+268,Vertebra T12,1971,Subcostal artery.l,1,1,1
+209,Twelfth rib.r,1972,Subcostal artery.r,1,1,1
+268,Vertebra T12,1972,Subcostal artery.r,1,1,1
+266,Vertebra T10,1974,Thoracic aorta,1,1,1
+271,Vertebra T4,1974,Thoracic aorta,1,1,1
+272,Vertebra T5,1974,Thoracic aorta,1,1,1
+273,Vertebra T6,1974,Thoracic aorta,1,1,1
+274,Vertebra T7,1974,Thoracic aorta,1,1,1
+275,Vertebra T8,1974,Thoracic aorta,1,1,1
+276,Vertebra T9,1974,Thoracic aorta,1,1,1
+259,Vertebra L1,1978,Lumbar arteries.l,1,1,1
+260,Vertebra L2,1978,Lumbar arteries.l,1,1,1
+261,Vertebra L3,1978,Lumbar arteries.l,1,1,1
+259,Vertebra L1,1979,Lumbar arteries.r,1,1,1
+260,Vertebra L2,1979,Lumbar arteries.r,1,1,1
+261,Vertebra L3,1979,Lumbar arteries.r,1,1,1
+259,Vertebra L1,2000,Right renal artery,1,1,1
+69,Hip bone.r,2002,Right testicular artery.r,1,1,1
+261,Vertebra L3,2008,Abdominal aorta,1,1,1
+266,Vertebra T10,2008,Abdominal aorta,1,1,1
+267,Vertebra T11,2008,Abdominal aorta,1,1,1
+262,Vertebra L4,2009,Median sacral artery,1,1,1
+263,Vertebra L5,2009,Median sacral artery,1,1,1
+264,Sacrum,2009,Median sacral artery,1,1,1
+69,Hip bone.r,2010,Iliacus branch of iliolumbar artery.r,1,1,1
+68,Hip bone.l,2011,Iliacus branch of iliolumbar artery.l,1,1,1
+69,Hip bone.r,2012,Superior gluteal artery.r,1,1,1
+68,Hip bone.l,2013,Superior gluteal artery.l,1,1,1
+69,Hip bone.r,2017,Dorsal artery of penis.r,1,1,1
+68,Hip bone.l,2018,Dorsal artery of penis.l,1,1,1
+69,Hip bone.r,2019,Inferior gluteal artery.r,1,1,1
+68,Hip bone.l,2020,Inferior gluteal artery.l,1,1,1
+148,Maxilla.r,2032,Ascending pharyngeal artery.r,1,1,1
+153,Palatine bone.r,2032,Ascending pharyngeal artery.r,1,1,1
+164,Mandible,2032,Ascending pharyngeal artery.r,1,1,1
+147,Maxilla.l,2033,Ascending pharyngeal artery.l,1,1,1
+152,Palatine bone.l,2033,Ascending pharyngeal artery.l,1,1,1
+164,Mandible,2033,Ascending pharyngeal artery.l,1,1,1
+148,Maxilla.r,2034,Superior labial artery.r,1,1,1
+147,Maxilla.l,2035,Superior labial artery.l,1,1,1
+164,Mandible,2036,Facial artery.r,1,1,1
+141,Frontal bone,2037,Angular artery.r,1,1,1
+148,Maxilla.r,2037,Angular artery.r,1,1,1
+164,Mandible,2038,Inferior labial artery.r,1,1,1
+177,Lower canine.r,2038,Inferior labial artery.r,1,1,1
+179,Lower lateral incisor.r,2038,Inferior labial artery.r,1,1,1
+191,Lower first premolar.r,2038,Inferior labial artery.r,1,1,1
+164,Mandible,2039,Submental artery.r,1,1,1
+164,Mandible,2040,Facial artery.l,1,1,1
+141,Frontal bone,2041,Angular artery.l,1,1,1
+147,Maxilla.l,2041,Angular artery.l,1,1,1
+164,Mandible,2042,Inferior labial artery.l,1,1,1
+176,Lower canine.l,2042,Inferior labial artery.l,1,1,1
+178,Lower lateral incisor.l,2042,Inferior labial artery.l,1,1,1
+190,Lower first premolar.l,2042,Inferior labial artery.l,1,1,1
+164,Mandible,2043,Submental artery.l,1,1,1
+151,Occipital bone,2044,Occipital artery.r,1,1,1
+155,Parietal bone.r,2044,Occipital artery.r,1,1,1
+159,Temporal bone.r,2044,Occipital artery.r,1,1,1
+151,Occipital bone,2045,Occipital artery.l,1,1,1
+154,Parietal bone.l,2045,Occipital artery.l,1,1,1
+158,Temporal bone.l,2045,Occipital artery.l,1,1,1
+141,Frontal bone,2046,Superficial temporal artery.r,1,1,1
+155,Parietal bone.r,2046,Superficial temporal artery.r,1,1,1
+159,Temporal bone.r,2046,Superficial temporal artery.r,1,1,1
+141,Frontal bone,2047,Frontal branch of superficial temporal artery.r,1,1,1
+141,Frontal bone,2048,Superficial temporal artery.l,1,1,1
+154,Parietal bone.l,2048,Superficial temporal artery.l,1,1,1
+158,Temporal bone.l,2048,Superficial temporal artery.l,1,1,1
+147,Maxilla.l,2049,Transverse facial artery.l,1,1,1
+158,Temporal bone.l,2049,Transverse facial artery.l,1,1,1
+161,Zygomatic bone.l,2049,Transverse facial artery.l,1,1,1
+141,Frontal bone,2050,Frontal branch of superficial temporal artery.l,1,1,1
+164,Mandible,2051,Mental branch of inferior alveolar artery.l,1,1,1
+164,Mandible,2052,Inferior alveolar artery.r,1,1,1
+189,Lower first molar tooth.r,2052,Inferior alveolar artery.r,1,1,1
+164,Mandible,2053,Mylohyoid branch of inferior alveolar artery.r,1,1,1
+164,Mandible,2054,Mental branch of inferior alveolar artery.r,1,1,1
+164,Mandible,2055,Inferior alveolar artery.l,1,1,1
+188,Lower first molar tooth.l,2055,Inferior alveolar artery.l,1,1,1
+164,Mandible,2056,Mylohyoid branch of inferior alveolar artery.l,1,1,1
+156,Sphenoid bone,2057,Middle meningeal artery.r,1,1,1
+156,Sphenoid bone,2058,Accessory branch of middle meningeal artery.r,1,1,1
+156,Sphenoid bone,2059,Middle meningeal artery.l,1,1,1
+156,Sphenoid bone,2060,Accessory branch of middle meningeal artery.l,1,1,1
+155,Parietal bone.r,2061,Posterior deep temporal artery.r,1,1,1
+159,Temporal bone.r,2061,Posterior deep temporal artery.r,1,1,1
+154,Parietal bone.l,2062,Posterior deep temporal artery.l,1,1,1
+158,Temporal bone.l,2062,Posterior deep temporal artery.l,1,1,1
+148,Maxilla.r,2063,Posterior superior alveolar artery.r,1,1,1
+147,Maxilla.l,2064,Posterior superior alveolar artery.l,1,1,1
+156,Sphenoid bone,2065,Artery of pterygoid canal.r,1,1,1
+156,Sphenoid bone,2066,Artery of pterygoid canal.l,1,1,1
+134,Ethmoid bone,2067,Posterior lateral nasal branches of sphenopalatine artery..r,1,1,1
+144,Inferior nasal concha bone.r,2067,Posterior lateral nasal branches of sphenopalatine artery..r,1,1,1
+148,Maxilla.r,2067,Posterior lateral nasal branches of sphenopalatine artery..r,1,1,1
+153,Palatine bone.r,2067,Posterior lateral nasal branches of sphenopalatine artery..r,1,1,1
+134,Ethmoid bone,2068,Posterior lateral nasal branches of sphenopalatine artery..l,1,1,1
+143,Inferior nasal concha bone.l,2068,Posterior lateral nasal branches of sphenopalatine artery..l,1,1,1
+147,Maxilla.l,2068,Posterior lateral nasal branches of sphenopalatine artery..l,1,1,1
+152,Palatine bone.l,2068,Posterior lateral nasal branches of sphenopalatine artery..l,1,1,1
+148,Maxilla.r,2069,Maxillary artery.r,1,1,1
+164,Mandible,2069,Maxillary artery.r,1,1,1
+197,Upper first molar tooth.r,2069,Maxillary artery.r,1,1,1
+201,Upper second molar tooth.r,2069,Maxillary artery.r,1,1,1
+156,Sphenoid bone,2070,Anterior deep temporal artery.r,1,1,1
+159,Temporal bone.r,2070,Anterior deep temporal artery.r,1,1,1
+147,Maxilla.l,2071,Maxillary artery.l,1,1,1
+164,Mandible,2071,Maxillary artery.l,1,1,1
+196,Upper first molar tooth.l,2071,Maxillary artery.l,1,1,1
+200,Upper second molar tooth.l,2071,Maxillary artery.l,1,1,1
+156,Sphenoid bone,2072,Anterior deep temporal artery.l,1,1,1
+158,Temporal bone.l,2072,Anterior deep temporal artery.l,1,1,1
+134,Ethmoid bone,2081,Anterior ethmoidal artery.r,1,1,1
+141,Frontal bone,2081,Anterior ethmoidal artery.r,1,1,1
+148,Maxilla.r,2081,Anterior ethmoidal artery.r,1,1,1
+134,Ethmoid bone,2082,Anterior septal branches of anterior ethmoidal artery.l,1,1,1
+134,Ethmoid bone,2083,Anterior ethmoidal artery.l,1,1,1
+141,Frontal bone,2083,Anterior ethmoidal artery.l,1,1,1
+147,Maxilla.l,2083,Anterior ethmoidal artery.l,1,1,1
+134,Ethmoid bone,2084,Anterior septal branches of anterior ethmoidal artery.r,1,1,1
+134,Ethmoid bone,2085,Septal branches of posterior ethmoidal artery.r,1,1,1
+160,Vomer,2085,Septal branches of posterior ethmoidal artery.r,1,1,1
+134,Ethmoid bone,2086,Posterior ethmoidal artery.r,1,1,1
+134,Ethmoid bone,2087,Septal branches of posterior ethmoidal artery.l,1,1,1
+160,Vomer,2087,Septal branches of posterior ethmoidal artery.l,1,1,1
+134,Ethmoid bone,2088,Posterior ethmoidal artery.l,1,1,1
+156,Sphenoid bone,2089,Ophthalmic artery.r,1,1,1
+141,Frontal bone,2091,Supra-orbital artery.r,1,1,1
+141,Frontal bone,2092,Supratrochlear artery.r,1,1,1
+156,Sphenoid bone,2093,Ophthalmic artery.l,1,1,1
+141,Frontal bone,2095,Supra-orbital artery.l,1,1,1
+141,Frontal bone,2096,Supratrochlear artery.l,1,1,1
+141,Frontal bone,2097,Callosomarginal artery.r,1,1,1
+155,Parietal bone.r,2097,Callosomarginal artery.r,1,1,1
+141,Frontal bone,2099,Callosomarginal artery.l,1,1,1
+154,Parietal bone.l,2099,Callosomarginal artery.l,1,1,1
+155,Parietal bone.r,2101,Pericallosal artery.r,1,1,1
+154,Parietal bone.l,2102,Pericallosal artery.l,1,1,1
+141,Frontal bone,2103,Orbitofrontal branches of anterior cerebral artery.r,1,1,1
+141,Frontal bone,2104,Orbitofrontal branches of anterior cerebral artery.l,1,1,1
+155,Parietal bone.r,2111,Anterior temporal branch.r,1,1,1
+159,Temporal bone.r,2111,Anterior temporal branch.r,1,1,1
+155,Parietal bone.r,2112,Temporal branches of middle cerebral artery.r,1,1,1
+159,Temporal bone.r,2112,Temporal branches of middle cerebral artery.r,1,1,1
+151,Occipital bone,2113,Posterior temporal branch.r,1,1,1
+155,Parietal bone.r,2113,Posterior temporal branch.r,1,1,1
+155,Parietal bone.r,2114,Branch to angular gyrus.r,1,1,1
+151,Occipital bone,2115,Temporo-occipital branch.r,1,1,1
+154,Parietal bone.l,2116,Anterior temporal branch.l,1,1,1
+158,Temporal bone.l,2116,Anterior temporal branch.l,1,1,1
+154,Parietal bone.l,2117,Temporal branches of middle cerebral artery.l,1,1,1
+158,Temporal bone.l,2117,Temporal branches of middle cerebral artery.l,1,1,1
+151,Occipital bone,2118,Posterior temporal branch.l,1,1,1
+154,Parietal bone.l,2118,Posterior temporal branch.l,1,1,1
+154,Parietal bone.l,2119,Branch to angular gyrus.l,1,1,1
+151,Occipital bone,2120,Temporo-occipital branch.l,1,1,1
+141,Frontal bone,2121,Prefrontal artery.r,1,1,1
+155,Parietal bone.r,2121,Prefrontal artery.r,1,1,1
+141,Frontal bone,2122,Lateral frontobasal artery.r,1,1,1
+155,Parietal bone.r,2122,Lateral frontobasal artery.r,1,1,1
+156,Sphenoid bone,2122,Lateral frontobasal artery.r,1,1,1
+155,Parietal bone.r,2123,Posterior parietal artery.r,1,1,1
+155,Parietal bone.r,2124,Artery of central sulcus.r,1,1,1
+141,Frontal bone,2125,Artery of precentral sulcus.r,1,1,1
+155,Parietal bone.r,2125,Artery of precentral sulcus.r,1,1,1
+155,Parietal bone.r,2126,Postcentral arterial branch.r,1,1,1
+155,Parietal bone.r,2127,Parietal branches of middle cerebral artery.r,1,1,1
+141,Frontal bone,2128,Prefrontal artery.l,1,1,1
+154,Parietal bone.l,2128,Prefrontal artery.l,1,1,1
+141,Frontal bone,2129,Lateral frontobasal artery.l,1,1,1
+154,Parietal bone.l,2129,Lateral frontobasal artery.l,1,1,1
+156,Sphenoid bone,2129,Lateral frontobasal artery.l,1,1,1
+154,Parietal bone.l,2130,Posterior parietal artery.l,1,1,1
+154,Parietal bone.l,2131,Artery of central sulcus.l,1,1,1
+141,Frontal bone,2132,Artery of precentral sulcus.l,1,1,1
+154,Parietal bone.l,2132,Artery of precentral sulcus.l,1,1,1
+154,Parietal bone.l,2133,Postcentral arterial branch.l,1,1,1
+154,Parietal bone.l,2134,Parietal branches of middle cerebral artery.l,1,1,1
+156,Sphenoid bone,2136,Middle cerebral artery (M1-segment).r,1,1,1
+156,Sphenoid bone,2138,Middle cerebral artery (M1-segment).l,1,1,1
+156,Sphenoid bone,2139,Internal carotid artery.r,1,1,1
+157,Sinus of sphenoid bone,2139,Internal carotid artery.r,1,1,1
+159,Temporal bone.r,2139,Internal carotid artery.r,1,1,1
+156,Sphenoid bone,2140,Internal carotid artery.l,1,1,1
+157,Sinus of sphenoid bone,2140,Internal carotid artery.l,1,1,1
+158,Temporal bone.l,2140,Internal carotid artery.l,1,1,1
+151,Occipital bone,2145,Anterior inferior cerebellar artery.r,1,1,1
+151,Occipital bone,2146,Anterior inferior cerebellar artery.l,1,1,1
+156,Sphenoid bone,2147,Lateral pontine branches of basilar artery.r,1,1,1
+156,Sphenoid bone,2148,Medial pontine branches of basilar artery.r,1,1,1
+156,Sphenoid bone,2149,Lateral pontine branches of basilar artery.l,1,1,1
+156,Sphenoid bone,2150,Medial pontine branches of basilar artery.l,1,1,1
+151,Occipital bone,2159,Basilar artery,1,1,1
+156,Sphenoid bone,2159,Basilar artery,1,1,1
+156,Sphenoid bone,2160,Superior cerebellar artery.r,1,1,1
+156,Sphenoid bone,2161,Superior cerebellar artery.l,1,1,1
+151,Occipital bone,2162,Vertebral artery.r,1,1,1
+251,Atlas (C1),2162,Vertebral artery.r,1,1,1
+252,Axis (C2),2162,Vertebral artery.r,1,1,1
+254,Vertebra C4,2162,Vertebral artery.r,1,1,1
+151,Occipital bone,2164,Vertebral artery.l,1,1,1
+251,Atlas (C1),2164,Vertebral artery.l,1,1,1
+252,Axis (C2),2164,Vertebral artery.l,1,1,1
+254,Vertebra C4,2164,Vertebral artery.l,1,1,1
+228,Body of sternum,2166,Internal thoracic artery.l,1,1,1
+237,Costal cartilage of fourth rib.l,2166,Internal thoracic artery.l,1,1,1
+228,Body of sternum,2167,Musculophrenic artery.l,1,1,1
+243,Costal cartilage of seventh rib.l,2167,Musculophrenic artery.l,1,1,1
+228,Body of sternum,2168,Superior epigastric artery.l,1,1,1
+243,Costal cartilage of seventh rib.l,2168,Superior epigastric artery.l,1,1,1
+228,Body of sternum,2169,Internal thoracic artery.r,1,1,1
+238,Costal cartilage of fourth rib.r,2169,Internal thoracic artery.r,1,1,1
+228,Body of sternum,2170,Superior epigastric artery.r,1,1,1
+244,Costal cartilage of seventh rib.r,2170,Superior epigastric artery.r,1,1,1
+228,Body of sternum,2171,Musculophrenic artery.r,1,1,1
+244,Costal cartilage of seventh rib.r,2171,Musculophrenic artery.r,1,1,1
+133,Scapula.r,2174,Suprascapular artery.r,1,1,1
+132,Scapula.l,2175,Suprascapular artery.l,1,1,1
+133,Scapula.r,2176,(Deep branch of transverse cervical artery).r,1,1,1
+225,Sixth rib.r,2176,(Deep branch of transverse cervical artery).r,1,1,1
+132,Scapula.l,2178,(Deep branch of transverse cervical artery).l,1,1,1
+224,Sixth rib.l,2178,(Deep branch of transverse cervical artery).l,1,1,1
+220,Second rib.r,2186,Second posterior intercostal artery.r,1,1,1
+242,Costal cartilage of second rib.r,2186,Second posterior intercostal artery.r,1,1,1
+217,First rib.r,2189,Deep cervical artery.r,1,1,1
+216,First rib.l,2190,Deep cervical artery.l,1,1,1
+223,Seventh rib.r,2195,Lateral thoracic artery.r,1,1,1
+225,Sixth rib.r,2195,Lateral thoracic artery.r,1,1,1
+222,Seventh rib.l,2196,Lateral thoracic artery.l,1,1,1
+224,Sixth rib.l,2196,Lateral thoracic artery.l,1,1,1
+91,Humerus.r,2198,Deep brachial artery.r,1,1,1
+91,Humerus.r,2199,Radial collateral artery.r,1,1,1
+91,Humerus.r,2200,Middle collateral artery.r,1,1,1
+90,Humerus.l,2201,Deep brachial artery.l,1,1,1
+90,Humerus.l,2202,Radial collateral artery.l,1,1,1
+90,Humerus.l,2203,Middle collateral artery.l,1,1,1
+71,Capitate bone.r,2204,Dorsal metacarpal arteries.r,1,1,1
+83,Fifth metacarpal bone.r,2204,Dorsal metacarpal arteries.r,1,1,1
+87,Fourth metacarpal bone.r,2204,Dorsal metacarpal arteries.r,1,1,1
+121,Third metacarpal bone.r,2204,Dorsal metacarpal arteries.r,1,1,1
+73,Distal phalanx of fifth finger of hand.r,2205,Dorsal digital arteries of hand.r,1,1,1
+75,Distal phalanx of first finger of hand.r,2205,Dorsal digital arteries of hand.r,1,1,1
+77,Distal phalanx of fourth finger of hand.r,2205,Dorsal digital arteries of hand.r,1,1,1
+79,Distal phalanx of second finger of hand.r,2205,Dorsal digital arteries of hand.r,1,1,1
+81,Distal phalanx of third finger of hand.r,2205,Dorsal digital arteries of hand.r,1,1,1
+83,Fifth metacarpal bone.r,2205,Dorsal digital arteries of hand.r,1,1,1
+85,First metacarpal bone.r,2205,Dorsal digital arteries of hand.r,1,1,1
+95,Middle phalanx of fifth finger of hand.r,2205,Dorsal digital arteries of hand.r,1,1,1
+97,Middle phalanx of fourth finger of hand.r,2205,Dorsal digital arteries of hand.r,1,1,1
+99,Middle phalanx of second finger of hand.r,2205,Dorsal digital arteries of hand.r,1,1,1
+101,Middle phalanx of third finger of hand.r,2205,Dorsal digital arteries of hand.r,1,1,1
+106,Proximal phalanx of fifth finger of hand.r,2205,Dorsal digital arteries of hand.r,1,1,1
+108,Proximal phalanx of first finger of hand.r,2205,Dorsal digital arteries of hand.r,1,1,1
+110,Proximal phalanx of fourth finger of hand.r,2205,Dorsal digital arteries of hand.r,1,1,1
+112,Proximal phalanx of second finger of hand.r,2205,Dorsal digital arteries of hand.r,1,1,1
+114,Proximal phalanx of third finger of hand.r,2205,Dorsal digital arteries of hand.r,1,1,1
+119,Second metacarpal bone.r,2205,Dorsal digital arteries of hand.r,1,1,1
+121,Third metacarpal bone.r,2205,Dorsal digital arteries of hand.r,1,1,1
+70,Capitate bone.l,2206,Dorsal metacarpal arteries.l,1,1,1
+82,Fifth metacarpal bone.l,2206,Dorsal metacarpal arteries.l,1,1,1
+86,Fourth metacarpal bone.l,2206,Dorsal metacarpal arteries.l,1,1,1
+120,Third metacarpal bone.l,2206,Dorsal metacarpal arteries.l,1,1,1
+72,Distal phalanx of fifth finger of hand.l,2207,Dorsal digital arteries of hand.l,1,1,1
+74,Distal phalanx of first finger of hand.l,2207,Dorsal digital arteries of hand.l,1,1,1
+76,Distal phalanx of fourth finger of hand.l,2207,Dorsal digital arteries of hand.l,1,1,1
+78,Distal phalanx of second finger of hand.l,2207,Dorsal digital arteries of hand.l,1,1,1
+80,Distal phalanx of third finger of hand.l,2207,Dorsal digital arteries of hand.l,1,1,1
+82,Fifth metacarpal bone.l,2207,Dorsal digital arteries of hand.l,1,1,1
+84,First metacarpal bone.l,2207,Dorsal digital arteries of hand.l,1,1,1
+94,Middle phalanx of fifth finger of hand.l,2207,Dorsal digital arteries of hand.l,1,1,1
+96,Middle phalanx of fourth finger of hand.l,2207,Dorsal digital arteries of hand.l,1,1,1
+98,Middle phalanx of second finger of hand.l,2207,Dorsal digital arteries of hand.l,1,1,1
+100,Middle phalanx of third finger of hand.l,2207,Dorsal digital arteries of hand.l,1,1,1
+105,Proximal phalanx of fifth finger of hand.l,2207,Dorsal digital arteries of hand.l,1,1,1
+107,Proximal phalanx of first finger of hand.l,2207,Dorsal digital arteries of hand.l,1,1,1
+109,Proximal phalanx of fourth finger of hand.l,2207,Dorsal digital arteries of hand.l,1,1,1
+111,Proximal phalanx of second finger of hand.l,2207,Dorsal digital arteries of hand.l,1,1,1
+113,Proximal phalanx of third finger of hand.l,2207,Dorsal digital arteries of hand.l,1,1,1
+118,Second metacarpal bone.l,2207,Dorsal digital arteries of hand.l,1,1,1
+120,Third metacarpal bone.l,2207,Dorsal digital arteries of hand.l,1,1,1
+83,Fifth metacarpal bone.r,2210,Palmar metacarpal arteries.r,1,1,1
+89,Hamate bone.r,2210,Palmar metacarpal arteries.r,1,1,1
+119,Second metacarpal bone.r,2210,Palmar metacarpal arteries.r,1,1,1
+121,Third metacarpal bone.r,2210,Palmar metacarpal arteries.r,1,1,1
+82,Fifth metacarpal bone.l,2211,Palmar metacarpal arteries.l,1,1,1
+88,Hamate bone.l,2211,Palmar metacarpal arteries.l,1,1,1
+118,Second metacarpal bone.l,2211,Palmar metacarpal arteries.l,1,1,1
+120,Third metacarpal bone.l,2211,Palmar metacarpal arteries.l,1,1,1
+87,Fourth metacarpal bone.r,2212,Deep palmar arch.r,1,1,1
+89,Hamate bone.r,2212,Deep palmar arch.r,1,1,1
+119,Second metacarpal bone.r,2212,Deep palmar arch.r,1,1,1
+121,Third metacarpal bone.r,2212,Deep palmar arch.r,1,1,1
+86,Fourth metacarpal bone.l,2213,Deep palmar arch.l,1,1,1
+88,Hamate bone.l,2213,Deep palmar arch.l,1,1,1
+118,Second metacarpal bone.l,2213,Deep palmar arch.l,1,1,1
+120,Third metacarpal bone.l,2213,Deep palmar arch.l,1,1,1
+116,Radius.r,2214,Radial artery.r,1,1,1
+115,Radius.l,2216,Radial artery.l,1,1,1
+91,Humerus.r,2220,Recurrent interosseous artery.r,1,1,1
+90,Humerus.l,2222,Recurrent interosseous artery.l,1,1,1
+119,Second metacarpal bone.r,2224,Common palmar digital arteries.r,1,1,1
+75,Distal phalanx of first finger of hand.r,2225,Proper palmar digital arteries.r,1,1,1
+112,Proximal phalanx of second finger of hand.r,2225,Proper palmar digital arteries.r,1,1,1
+119,Second metacarpal bone.r,2225,Proper palmar digital arteries.r,1,1,1
+118,Second metacarpal bone.l,2226,Common palmar digital arteries.l,1,1,1
+74,Distal phalanx of first finger of hand.l,2227,Proper palmar digital arteries.l,1,1,1
+111,Proximal phalanx of second finger of hand.l,2227,Proper palmar digital arteries.l,1,1,1
+118,Second metacarpal bone.l,2227,Proper palmar digital arteries.l,1,1,1
+83,Fifth metacarpal bone.r,2229,Superficial palmar arch.r,1,1,1
+93,Lunate bone.r,2229,Superficial palmar arch.r,1,1,1
+116,Radius.r,2229,Superficial palmar arch.r,1,1,1
+82,Fifth metacarpal bone.l,2232,Superficial palmar arch.l,1,1,1
+92,Lunate bone.l,2232,Superficial palmar arch.l,1,1,1
+115,Radius.l,2232,Superficial palmar arch.l,1,1,1
+129,Ulna.r,2236,Inferior ulnar collateral artery.r,1,1,1
+128,Ulna.l,2239,Inferior ulnar collateral artery.l,1,1,1
+130,Clavicle.l,2240,Axillary artery.l,1,0,0
+91,Humerus.r,2241,Anterior circumflex humeral artery.r,1,1,1
+91,Humerus.r,2242,Posterior circumflex humeral artery.r,1,1,1
+131,Clavicle.r,2243,Axillary artery.r,1,0,0
+90,Humerus.l,2244,Anterior circumflex humeral artery.l,1,1,1
+90,Humerus.l,2245,Posterior circumflex humeral artery.l,1,1,1
+61,Femur.r,2248,Lateral circumflex femoral artery.r,1,1,1
+60,Femur.l,2250,Lateral circumflex femoral artery.l,1,1,1
+61,Femur.r,2252,Perforating femoral arteries.r,1,1,1
+61,Femur.r,2253,Deep femoral artery.r,1,1,1
+60,Femur.l,2254,Deep femoral artery.l,1,1,1
+7,Fifth metatarsal bone.r,2255,Dorsal digital arteries of foot.r,1,1,1
+30,Middle phalanx of fourth finger of foot.r,2255,Dorsal digital arteries of foot.r,1,1,1
+32,Middle phalanx of second finger of foot.r,2255,Dorsal digital arteries of foot.r,1,1,1
+34,Middle phalanx of third finger of foot.r,2255,Dorsal digital arteries of foot.r,1,1,1
+36,Proximal phalanx of fifth finger of foot.r,2255,Dorsal digital arteries of foot.r,1,1,1
+40,Proximal phalanx of fourth finger of foot.r,2255,Dorsal digital arteries of foot.r,1,1,1
+42,Proximal phalanx of second finger of foot.r,2255,Dorsal digital arteries of foot.r,1,1,1
+44,Proximal phalanx of third finger of foot.r,2255,Dorsal digital arteries of foot.r,1,1,1
+6,Fifth metatarsal bone.l,2256,Dorsal digital arteries of foot.l,1,1,1
+29,Middle phalanx of fourth finger of foot.l,2256,Dorsal digital arteries of foot.l,1,1,1
+31,Middle phalanx of second finger of foot.l,2256,Dorsal digital arteries of foot.l,1,1,1
+33,Middle phalanx of third finger of foot.l,2256,Dorsal digital arteries of foot.l,1,1,1
+35,Proximal phalanx of fifth finger of foot.l,2256,Dorsal digital arteries of foot.l,1,1,1
+39,Proximal phalanx of fourth finger of foot.l,2256,Dorsal digital arteries of foot.l,1,1,1
+41,Proximal phalanx of second finger of foot.l,2256,Dorsal digital arteries of foot.l,1,1,1
+43,Proximal phalanx of third finger of foot.l,2256,Dorsal digital arteries of foot.l,1,1,1
+49,Cuboid bone.r,2257,Arcuate artery.r,1,1,1
+51,Intermediate cuneiform bone.r,2257,Arcuate artery.r,1,1,1
+53,Lateral cuneiform bone.r,2257,Arcuate artery.r,1,1,1
+55,Medial cuneiform bone.r,2257,Arcuate artery.r,1,1,1
+48,Cuboid bone.l,2258,Arcuate artery.l,1,1,1
+50,Intermediate cuneiform bone.l,2258,Arcuate artery.l,1,1,1
+52,Lateral cuneiform bone.l,2258,Arcuate artery.l,1,1,1
+54,Medial cuneiform bone.l,2258,Arcuate artery.l,1,1,1
+9,First metatarsal bone.r,2259,Dorsalis pedis artery.r,1,1,1
+51,Intermediate cuneiform bone.r,2259,Dorsalis pedis artery.r,1,1,1
+55,Medial cuneiform bone.r,2259,Dorsalis pedis artery.r,1,1,1
+57,Navicular bone.r,2259,Dorsalis pedis artery.r,1,1,1
+59,Talus.r,2259,Dorsalis pedis artery.r,1,1,1
+12,Second metatarsal bone.r,2260,Deep plantar artery.r,1,1,1
+49,Cuboid bone.r,2261,Lateral tarsal artery.r,1,1,1
+59,Talus.r,2261,Lateral tarsal artery.r,1,1,1
+8,First metatarsal bone.l,2262,Dorsalis pedis artery.l,1,1,1
+50,Intermediate cuneiform bone.l,2262,Dorsalis pedis artery.l,1,1,1
+54,Medial cuneiform bone.l,2262,Dorsalis pedis artery.l,1,1,1
+56,Navicular bone.l,2262,Dorsalis pedis artery.l,1,1,1
+58,Talus.l,2262,Dorsalis pedis artery.l,1,1,1
+13,Second metatarsal bone.l,2263,Deep plantar artery.l,1,1,1
+48,Cuboid bone.l,2264,Lateral tarsal artery.l,1,1,1
+58,Talus.l,2264,Lateral tarsal artery.l,1,1,1
+67,Tibia.r,2265,Anterior tibial artery.r,1,1,1
+66,Tibia.l,2266,Anterior tibial artery.l,1,1,1
+63,Fibula.r,2269,Fibular artery.r,1,1,1
+62,Fibula.l,2270,Fibular artery.l,1,1,1
+9,First metatarsal bone.r,2271,Superficial branch of medial plantar artery.r,1,1,1
+8,First metatarsal bone.l,2273,Superficial branch of medial plantar artery.l,1,1,1
+15,Third metatarsal bone.r,2275,Common plantar digital arteries.r,1,1,1
+15,Third metatarsal bone.r,2276,Proper plantar digital arteries.r,1,1,1
+22,Distal phalanx of fourth finger of foot.r,2276,Proper plantar digital arteries.r,1,1,1
+24,Distal phalanx of second finger of foot.r,2276,Proper plantar digital arteries.r,1,1,1
+26,Distal phalanx of third finger of foot.r,2276,Proper plantar digital arteries.r,1,1,1
+28,Middle phalanx of fifth finger of foot.r,2276,Proper plantar digital arteries.r,1,1,1
+30,Middle phalanx of fourth finger of foot.r,2276,Proper plantar digital arteries.r,1,1,1
+32,Middle phalanx of second finger of foot.r,2276,Proper plantar digital arteries.r,1,1,1
+34,Middle phalanx of third finger of foot.r,2276,Proper plantar digital arteries.r,1,1,1
+36,Proximal phalanx of fifth finger of foot.r,2276,Proper plantar digital arteries.r,1,1,1
+40,Proximal phalanx of fourth finger of foot.r,2276,Proper plantar digital arteries.r,1,1,1
+42,Proximal phalanx of second finger of foot.r,2276,Proper plantar digital arteries.r,1,1,1
+44,Proximal phalanx of third finger of foot.r,2276,Proper plantar digital arteries.r,1,1,1
+14,Third metatarsal bone.l,2277,Common plantar digital arteries.l,1,1,1
+14,Third metatarsal bone.l,2278,Proper plantar digital arteries.l,1,1,1
+21,Distal phalanx of fourth finger of foot.l,2278,Proper plantar digital arteries.l,1,1,1
+23,Distal phalanx of second finger of foot.l,2278,Proper plantar digital arteries.l,1,1,1
+25,Distal phalanx of third finger of foot.l,2278,Proper plantar digital arteries.l,1,1,1
+27,Middle phalanx of fifth finger of foot.l,2278,Proper plantar digital arteries.l,1,1,1
+29,Middle phalanx of fourth finger of foot.l,2278,Proper plantar digital arteries.l,1,1,1
+31,Middle phalanx of second finger of foot.l,2278,Proper plantar digital arteries.l,1,1,1
+33,Middle phalanx of third finger of foot.l,2278,Proper plantar digital arteries.l,1,1,1
+35,Proximal phalanx of fifth finger of foot.l,2278,Proper plantar digital arteries.l,1,1,1
+39,Proximal phalanx of fourth finger of foot.l,2278,Proper plantar digital arteries.l,1,1,1
+41,Proximal phalanx of second finger of foot.l,2278,Proper plantar digital arteries.l,1,1,1
+43,Proximal phalanx of third finger of foot.l,2278,Proper plantar digital arteries.l,1,1,1
+7,Fifth metatarsal bone.r,2279,Plantar metatarsal arteries.r,1,1,1
+15,Third metatarsal bone.r,2279,Plantar metatarsal arteries.r,1,1,1
+7,Fifth metatarsal bone.r,2280,Perforating branches of plantar metatarsal arteries.r,1,1,1
+11,Fourth metatarsal bone.r,2280,Perforating branches of plantar metatarsal arteries.r,1,1,1
+6,Fifth metatarsal bone.l,2281,Plantar metatarsal arteries.l,1,1,1
+14,Third metatarsal bone.l,2281,Plantar metatarsal arteries.l,1,1,1
+6,Fifth metatarsal bone.l,2282,Perforating branches of plantar metatarsal arteries.l,1,1,1
+10,Fourth metatarsal bone.l,2282,Perforating branches of plantar metatarsal arteries.l,1,1,1
+15,Third metatarsal bone.r,2283,Plantar arch.r,1,1,1
+14,Third metatarsal bone.l,2284,Plantar arch.l,1,1,1
+59,Talus.r,2287,Posterior tibial artery.r,1,1,1
+67,Tibia.r,2287,Posterior tibial artery.r,1,1,1
+47,Calcaneus.r,2288,Calcaneal branches of posterior tibial artery.r,1,1,1
+58,Talus.l,2289,Posterior tibial artery.l,1,1,1
+66,Tibia.l,2289,Posterior tibial artery.l,1,1,1
+46,Calcaneus.l,2290,Calcaneal branches of posterior tibial artery.l,1,1,1
+67,Tibia.r,2291,Popliteal artery.r,1,1,1
+61,Femur.r,2292,Superior medial genicular artery.r,1,1,1
+67,Tibia.r,2293,Inferior medial genicular artery.r,1,1,1
+61,Femur.r,2294,Inferior lateral genicular artery.r,1,1,1
+61,Femur.r,2295,Middle genicular artery.r,1,1,1
+61,Femur.r,2296,Superior lateral genicular artery.r,1,1,1
+66,Tibia.l,2298,Popliteal artery.l,1,1,1
+60,Femur.l,2299,Superior medial genicular artery.l,1,1,1
+66,Tibia.l,2300,Inferior medial genicular artery.l,1,1,1
+60,Femur.l,2301,Inferior lateral genicular artery.l,1,1,1
+60,Femur.l,2302,Middle genicular artery.l,1,1,1
+60,Femur.l,2303,Superior lateral genicular artery.l,1,1,1
+271,Vertebra T4,2309,Accessory hemi-azygos vein,1,1,1
+272,Vertebra T5,2309,Accessory hemi-azygos vein,1,1,1
+273,Vertebra T6,2309,Accessory hemi-azygos vein,1,1,1
+274,Vertebra T7,2309,Accessory hemi-azygos vein,1,1,1
+275,Vertebra T8,2309,Accessory hemi-azygos vein,1,1,1
+208,Twelfth rib.l,2310,Left ascending lumbar vein,1,1,1
+259,Vertebra L1,2310,Left ascending lumbar vein,1,1,1
+260,Vertebra L2,2310,Left ascending lumbar vein,1,1,1
+261,Vertebra L3,2310,Left ascending lumbar vein,1,1,1
+262,Vertebra L4,2310,Left ascending lumbar vein,1,1,1
+263,Vertebra L5,2310,Left ascending lumbar vein,1,1,1
+268,Vertebra T12,2310,Left ascending lumbar vein,1,1,1
+208,Twelfth rib.l,2311,Hemi-azygos vein,1,1,1
+266,Vertebra T10,2311,Hemi-azygos vein,1,1,1
+267,Vertebra T11,2311,Hemi-azygos vein,1,1,1
+276,Vertebra T9,2311,Hemi-azygos vein,1,1,1
+268,Vertebra T12,2312,Left subcostal vein,1,1,1
+266,Vertebra T10,2313,Azygos vein,1,1,1
+267,Vertebra T11,2313,Azygos vein,1,1,1
+268,Vertebra T12,2313,Azygos vein,1,1,1
+273,Vertebra T6,2313,Azygos vein,1,1,1
+274,Vertebra T7,2313,Azygos vein,1,1,1
+275,Vertebra T8,2313,Azygos vein,1,1,1
+276,Vertebra T9,2313,Azygos vein,1,1,1
+259,Vertebra L1,2314,Right ascending lumbar vein,1,1,1
+260,Vertebra L2,2314,Right ascending lumbar vein,1,1,1
+261,Vertebra L3,2314,Right ascending lumbar vein,1,1,1
+262,Vertebra L4,2314,Right ascending lumbar vein,1,1,1
+268,Vertebra T12,2314,Right ascending lumbar vein,1,1,1
+151,Occipital bone,2317,Vertebral vein.r,1,1,1
+159,Temporal bone.r,2317,Vertebral vein.r,1,1,1
+252,Axis (C2),2317,Vertebral vein.r,1,1,1
+254,Vertebra C4,2317,Vertebral vein.r,1,1,1
+255,Vertebra C5,2317,Vertebral vein.r,1,1,1
+256,Vertebra C6,2317,Vertebral vein.r,1,1,1
+151,Occipital bone,2318,Vertebral vein.l,1,1,1
+158,Temporal bone.l,2318,Vertebral vein.l,1,1,1
+252,Axis (C2),2318,Vertebral vein.l,1,1,1
+254,Vertebra C4,2318,Vertebral vein.l,1,1,1
+255,Vertebra C5,2318,Vertebral vein.l,1,1,1
+256,Vertebra C6,2318,Vertebral vein.l,1,1,1
+130,Clavicle.l,2319,Internal thoracic veins.l,1,1,1
+228,Body of sternum,2319,Internal thoracic veins.l,1,1,1
+228,Body of sternum,2320,Musculophrenic veins.l,1,1,1
+243,Costal cartilage of seventh rib.l,2320,Musculophrenic veins.l,1,1,1
+131,Clavicle.r,2321,Internal thoracic veins.r,1,1,1
+228,Body of sternum,2321,Internal thoracic veins.r,1,1,1
+228,Body of sternum,2322,Superior epigastric veins.r,1,1,1
+244,Costal cartilage of seventh rib.r,2322,Superior epigastric veins.r,1,1,1
+228,Body of sternum,2323,Musculophrenic veins.r,1,1,1
+244,Costal cartilage of seventh rib.r,2323,Musculophrenic veins.r,1,1,1
+228,Body of sternum,2324,Superior epigastric veins.l,1,1,1
+243,Costal cartilage of seventh rib.l,2324,Superior epigastric veins.l,1,1,1
+204,Eighth rib.l,2326,Left superior intercostal vein,1,1,1
+206,Eleventh rib.l,2326,Left superior intercostal vein,1,1,1
+210,Ninth rib.l,2326,Left superior intercostal vein,1,1,1
+212,Tenth rib.l,2326,Left superior intercostal vein,1,1,1
+214,Fifth rib.l,2326,Left superior intercostal vein,1,1,1
+218,Fourth rib.l,2326,Left superior intercostal vein,1,1,1
+219,Fourth rib.r,2326,Left superior intercostal vein,1,1,1
+221,Second rib.l,2326,Left superior intercostal vein,1,1,1
+222,Seventh rib.l,2326,Left superior intercostal vein,1,1,1
+224,Sixth rib.l,2326,Left superior intercostal vein,1,1,1
+226,Third rib.l,2326,Left superior intercostal vein,1,1,1
+228,Body of sternum,2326,Left superior intercostal vein,1,1,1
+229,Manubrium of sternum,2326,Left superior intercostal vein,1,1,1
+231,Costal cartilage of eighth rib.l,2326,Left superior intercostal vein,1,1,1
+233,Costal cartilage of fifth rib.l,2326,Left superior intercostal vein,1,1,1
+235,Costal cartilage of first rib.l,2326,Left superior intercostal vein,1,1,1
+237,Costal cartilage of fourth rib.l,2326,Left superior intercostal vein,1,1,1
+239,Costal cartilage of ninth rib.l,2326,Left superior intercostal vein,1,1,1
+243,Costal cartilage of seventh rib.l,2326,Left superior intercostal vein,1,1,1
+247,Costal cartilage of tenth rib.l,2326,Left superior intercostal vein,1,1,1
+249,Costal cartilage of third rib.l,2326,Left superior intercostal vein,1,1,1
+266,Vertebra T10,2326,Left superior intercostal vein,1,1,1
+267,Vertebra T11,2326,Left superior intercostal vein,1,1,1
+271,Vertebra T4,2326,Left superior intercostal vein,1,1,1
+272,Vertebra T5,2326,Left superior intercostal vein,1,1,1
+273,Vertebra T6,2326,Left superior intercostal vein,1,1,1
+274,Vertebra T7,2326,Left superior intercostal vein,1,1,1
+275,Vertebra T8,2326,Left superior intercostal vein,1,1,1
+205,Eighth rib.r,2327,Right superior intercostal vein,1,1,1
+207,Eleventh rib.r,2327,Right superior intercostal vein,1,1,1
+211,Ninth rib.r,2327,Right superior intercostal vein,1,1,1
+213,Tenth rib.r,2327,Right superior intercostal vein,1,1,1
+215,Fifth rib.r,2327,Right superior intercostal vein,1,1,1
+219,Fourth rib.r,2327,Right superior intercostal vein,1,1,1
+220,Second rib.r,2327,Right superior intercostal vein,1,1,1
+223,Seventh rib.r,2327,Right superior intercostal vein,1,1,1
+225,Sixth rib.r,2327,Right superior intercostal vein,1,1,1
+228,Body of sternum,2327,Right superior intercostal vein,1,1,1
+232,Costal cartilage of eighth rib.r,2327,Right superior intercostal vein,1,1,1
+234,Costal cartilage of fifth rib.r,2327,Right superior intercostal vein,1,1,1
+238,Costal cartilage of fourth rib.r,2327,Right superior intercostal vein,1,1,1
+240,Costal cartilage of ninth rib.r,2327,Right superior intercostal vein,1,1,1
+242,Costal cartilage of second rib.r,2327,Right superior intercostal vein,1,1,1
+244,Costal cartilage of seventh rib.r,2327,Right superior intercostal vein,1,1,1
+248,Costal cartilage of tenth rib.r,2327,Right superior intercostal vein,1,1,1
+266,Vertebra T10,2327,Right superior intercostal vein,1,1,1
+271,Vertebra T4,2327,Right superior intercostal vein,1,1,1
+273,Vertebra T6,2327,Right superior intercostal vein,1,1,1
+274,Vertebra T7,2327,Right superior intercostal vein,1,1,1
+275,Vertebra T8,2327,Right superior intercostal vein,1,1,1
+130,Clavicle.l,2328,Left brachiocephalic vein,1,1,1
+229,Manubrium of sternum,2328,Left brachiocephalic vein,1,1,1
+141,Frontal bone,2331,Angular vein.r,1,1,1
+148,Maxilla.r,2331,Angular vein.r,1,1,1
+164,Mandible,2332,Submental vein.r,1,1,1
+164,Mandible,2333,Inferior labial veins.r,1,1,1
+177,Lower canine.r,2333,Inferior labial veins.r,1,1,1
+148,Maxilla.r,2334,Superior labial vein.r,1,1,1
+164,Mandible,2335,Facial vein.r,1,1,1
+156,Sphenoid bone,2336,Inferior ophthalmic vein.r,1,1,1
+151,Occipital bone,2338,Occipital vein.r,1,1,1
+159,Temporal bone.r,2338,Occipital vein.r,1,1,1
+159,Temporal bone.r,2339,Superficial temporal veins.r,1,1,1
+159,Temporal bone.r,2340,Posterior auricular vein.r,1,1,1
+148,Maxilla.r,2341,Maxillary veins.r,1,1,1
+164,Mandible,2341,Maxillary veins.r,1,1,1
+141,Frontal bone,2344,Angular vein.l,1,1,1
+147,Maxilla.l,2344,Angular vein.l,1,1,1
+164,Mandible,2345,Submental vein.l,1,1,1
+164,Mandible,2346,Inferior labial veins.l,1,1,1
+176,Lower canine.l,2346,Inferior labial veins.l,1,1,1
+147,Maxilla.l,2347,Superior labial vein.l,1,1,1
+164,Mandible,2348,Facial vein.l,1,1,1
+156,Sphenoid bone,2349,Inferior ophthalmic vein.l,1,1,1
+151,Occipital bone,2351,Occipital vein.l,1,1,1
+158,Temporal bone.l,2351,Occipital vein.l,1,1,1
+158,Temporal bone.l,2352,Superficial temporal veins.l,1,1,1
+158,Temporal bone.l,2353,Posterior auricular vein.l,1,1,1
+147,Maxilla.l,2354,Maxillary veins.l,1,1,1
+164,Mandible,2354,Maxillary veins.l,1,1,1
+159,Temporal bone.r,2358,Internal jugular vein.r,1,1,1
+158,Temporal bone.l,2359,Internal jugular vein.l,1,1,1
+134,Ethmoid bone,2362,Superior sagittal sinus,1,1,1
+141,Frontal bone,2362,Superior sagittal sinus,1,1,1
+151,Occipital bone,2362,Superior sagittal sinus,1,1,1
+154,Parietal bone.l,2362,Superior sagittal sinus,1,1,1
+155,Parietal bone.r,2362,Superior sagittal sinus,1,1,1
+151,Occipital bone,2363,Occipital sinus,1,1,1
+159,Temporal bone.r,2364,Superior petrosal sinus.r,1,1,1
+151,Occipital bone,2365,Transverse sinus.r,1,1,1
+155,Parietal bone.r,2365,Transverse sinus.r,1,1,1
+159,Temporal bone.r,2365,Transverse sinus.r,1,1,1
+158,Temporal bone.l,2366,Superior petrosal sinus.l,1,1,1
+151,Occipital bone,2367,Transverse sinus.l,1,1,1
+154,Parietal bone.l,2367,Transverse sinus.l,1,1,1
+158,Temporal bone.l,2367,Transverse sinus.l,1,1,1
+159,Temporal bone.r,2368,Sigmoid sinus.r,1,1,1
+158,Temporal bone.l,2369,Sigmoid sinus.l,1,1,1
+131,Clavicle.r,2372,Suprascapular vein.r,1,1,1
+133,Scapula.r,2372,Suprascapular vein.r,1,1,1
+130,Clavicle.l,2374,Suprascapular vein.l,1,1,1
+132,Scapula.l,2374,Suprascapular vein.l,1,1,1
+164,Mandible,2376,Anterior division of retromandibular vein.l,1,1,1
+75,Distal phalanx of first finger of hand.r,2377,Dorsal digital veins of hand.r,1,1,1
+85,First metacarpal bone.r,2377,Dorsal digital veins of hand.r,1,1,1
+99,Middle phalanx of second finger of hand.r,2377,Dorsal digital veins of hand.r,1,1,1
+101,Middle phalanx of third finger of hand.r,2377,Dorsal digital veins of hand.r,1,1,1
+108,Proximal phalanx of first finger of hand.r,2377,Dorsal digital veins of hand.r,1,1,1
+110,Proximal phalanx of fourth finger of hand.r,2377,Dorsal digital veins of hand.r,1,1,1
+112,Proximal phalanx of second finger of hand.r,2377,Dorsal digital veins of hand.r,1,1,1
+119,Second metacarpal bone.r,2377,Dorsal digital veins of hand.r,1,1,1
+74,Distal phalanx of first finger of hand.l,2378,Dorsal digital veins of hand.l,1,1,1
+84,First metacarpal bone.l,2378,Dorsal digital veins of hand.l,1,1,1
+98,Middle phalanx of second finger of hand.l,2378,Dorsal digital veins of hand.l,1,1,1
+100,Middle phalanx of third finger of hand.l,2378,Dorsal digital veins of hand.l,1,1,1
+107,Proximal phalanx of first finger of hand.l,2378,Dorsal digital veins of hand.l,1,1,1
+109,Proximal phalanx of fourth finger of hand.l,2378,Dorsal digital veins of hand.l,1,1,1
+111,Proximal phalanx of second finger of hand.l,2378,Dorsal digital veins of hand.l,1,1,1
+118,Second metacarpal bone.l,2378,Dorsal digital veins of hand.l,1,1,1
+133,Scapula.r,2384,Circumflex scapular vein.r,1,1,1
+132,Scapula.l,2386,Circumflex scapular vein.l,1,1,1
+129,Ulna.r,2391,Basilic vein.r,1,1,1
+128,Ulna.l,2392,Basilic vein.l,1,1,1
+71,Capitate bone.r,2393,Superficial venous palmar arch.r,1,1,1
+83,Fifth metacarpal bone.r,2393,Superficial venous palmar arch.r,1,1,1
+87,Fourth metacarpal bone.r,2393,Superficial venous palmar arch.r,1,1,1
+93,Lunate bone.r,2393,Superficial venous palmar arch.r,1,1,1
+119,Second metacarpal bone.r,2393,Superficial venous palmar arch.r,1,1,1
+121,Third metacarpal bone.r,2393,Superficial venous palmar arch.r,1,1,1
+125,Trapezoid bone.r,2393,Superficial venous palmar arch.r,1,1,1
+73,Distal phalanx of fifth finger of hand.r,2394,Palmar digital veins.r,1,1,1
+83,Fifth metacarpal bone.r,2394,Palmar digital veins.r,1,1,1
+85,First metacarpal bone.r,2394,Palmar digital veins.r,1,1,1
+95,Middle phalanx of fifth finger of hand.r,2394,Palmar digital veins.r,1,1,1
+97,Middle phalanx of fourth finger of hand.r,2394,Palmar digital veins.r,1,1,1
+101,Middle phalanx of third finger of hand.r,2394,Palmar digital veins.r,1,1,1
+106,Proximal phalanx of fifth finger of hand.r,2394,Palmar digital veins.r,1,1,1
+110,Proximal phalanx of fourth finger of hand.r,2394,Palmar digital veins.r,1,1,1
+112,Proximal phalanx of second finger of hand.r,2394,Palmar digital veins.r,1,1,1
+114,Proximal phalanx of third finger of hand.r,2394,Palmar digital veins.r,1,1,1
+119,Second metacarpal bone.r,2394,Palmar digital veins.r,1,1,1
+121,Third metacarpal bone.r,2394,Palmar digital veins.r,1,1,1
+70,Capitate bone.l,2395,Superficial venous palmar arch.l,1,1,1
+82,Fifth metacarpal bone.l,2395,Superficial venous palmar arch.l,1,1,1
+86,Fourth metacarpal bone.l,2395,Superficial venous palmar arch.l,1,1,1
+92,Lunate bone.l,2395,Superficial venous palmar arch.l,1,1,1
+118,Second metacarpal bone.l,2395,Superficial venous palmar arch.l,1,1,1
+120,Third metacarpal bone.l,2395,Superficial venous palmar arch.l,1,1,1
+124,Trapezoid bone.l,2395,Superficial venous palmar arch.l,1,1,1
+72,Distal phalanx of fifth finger of hand.l,2396,Palmar digital veins.l,1,1,1
+82,Fifth metacarpal bone.l,2396,Palmar digital veins.l,1,1,1
+84,First metacarpal bone.l,2396,Palmar digital veins.l,1,1,1
+94,Middle phalanx of fifth finger of hand.l,2396,Palmar digital veins.l,1,1,1
+96,Middle phalanx of fourth finger of hand.l,2396,Palmar digital veins.l,1,1,1
+100,Middle phalanx of third finger of hand.l,2396,Palmar digital veins.l,1,1,1
+105,Proximal phalanx of fifth finger of hand.l,2396,Palmar digital veins.l,1,1,1
+109,Proximal phalanx of fourth finger of hand.l,2396,Palmar digital veins.l,1,1,1
+111,Proximal phalanx of second finger of hand.l,2396,Palmar digital veins.l,1,1,1
+113,Proximal phalanx of third finger of hand.l,2396,Palmar digital veins.l,1,1,1
+118,Second metacarpal bone.l,2396,Palmar digital veins.l,1,1,1
+120,Third metacarpal bone.l,2396,Palmar digital veins.l,1,1,1
+116,Radius.r,2397,Ulnar veins.r,1,1,1
+129,Ulna.r,2397,Ulnar veins.r,1,1,1
+115,Radius.l,2398,Ulnar veins.l,1,1,1
+128,Ulna.l,2398,Ulnar veins.l,1,1,1
+83,Fifth metacarpal bone.r,2399,Deep venous palmar arch.r,1,1,1
+87,Fourth metacarpal bone.r,2399,Deep venous palmar arch.r,1,1,1
+119,Second metacarpal bone.r,2399,Deep venous palmar arch.r,1,1,1
+121,Third metacarpal bone.r,2399,Deep venous palmar arch.r,1,1,1
+127,Triquetrum bone.r,2399,Deep venous palmar arch.r,1,1,1
+82,Fifth metacarpal bone.l,2400,Deep venous palmar arch.l,1,1,1
+86,Fourth metacarpal bone.l,2400,Deep venous palmar arch.l,1,1,1
+118,Second metacarpal bone.l,2400,Deep venous palmar arch.l,1,1,1
+120,Third metacarpal bone.l,2400,Deep venous palmar arch.l,1,1,1
+126,Triquetrum bone.l,2400,Deep venous palmar arch.l,1,1,1
+116,Radius.r,2401,Radial veins.r,1,1,1
+115,Radius.l,2402,Radial veins.l,1,1,1
+91,Humerus.r,2405,Anterior circumflex humeral vein.r,1,1,1
+91,Humerus.r,2406,Posterior circumflex humeral vein.r,1,1,1
+90,Humerus.l,2409,Anterior circumflex humeral vein.l,1,1,1
+90,Humerus.l,2410,Posterior circumflex humeral vein.l,1,1,1
+130,Clavicle.l,2413,Left subclavian vein,1,0,0
+216,First rib.l,2413,Left subclavian vein,1,0,0
+131,Clavicle.r,2414,Right subclavian vein,1,0,0
+217,First rib.r,2414,Right subclavian vein,1,0,0
+69,Hip bone.r,2420,Right testicular vein,1,1,1
+264,Sacrum,2421,Lateral sacral veins.r,1,1,1
+264,Sacrum,2422,Lateral sacral veins.l,1,1,1
+69,Hip bone.r,2423,Internal pudendal vein.r,1,1,1
+68,Hip bone.l,2424,Internal pudendal vein.l,1,1,1
+69,Hip bone.r,2428,Superior gluteal veins.r,1,1,1
+68,Hip bone.l,2431,Superior gluteal veins.l,1,1,1
+263,Vertebra L5,2436,Common iliac vein.l,1,1,1
+262,Vertebra L4,2437,Common iliac vein.r,1,1,1
+263,Vertebra L5,2437,Common iliac vein.r,1,1,1
+69,Hip bone.r,2438,Iliolumbar vein.r,1,1,1
+68,Hip bone.l,2439,Iliolumbar vein.l,1,1,1
+261,Vertebra L3,2441,Inferior vena cava (abdominal part),1,1,1
+259,Vertebra L1,2442,Lumbar veins.l,1,1,1
+261,Vertebra L3,2442,Lumbar veins.l,1,1,1
+259,Vertebra L1,2443,Lumbar veins.r,1,1,1
+67,Tibia.r,2445,Great saphenous vein.r,1,1,1
+66,Tibia.l,2447,Great saphenous vein.l,1,1,1
+61,Femur.r,2450,Perforating veins.r,1,1,1
+63,Fibula.r,2452,Anterior tibial veins.r,1,1,1
+62,Fibula.l,2453,Anterior tibial veins.l,1,1,1
+9,First metatarsal bone.r,2454,Plantar digital veins.r,1,1,1
+20,Distal phalanx of first finger of foot.r,2454,Plantar digital veins.r,1,1,1
+24,Distal phalanx of second finger of foot.r,2454,Plantar digital veins.r,1,1,1
+26,Distal phalanx of third finger of foot.r,2454,Plantar digital veins.r,1,1,1
+34,Middle phalanx of third finger of foot.r,2454,Plantar digital veins.r,1,1,1
+36,Proximal phalanx of fifth finger of foot.r,2454,Plantar digital veins.r,1,1,1
+38,Proximal phalanx of first finger of foot.r,2454,Plantar digital veins.r,1,1,1
+8,First metatarsal bone.l,2456,Plantar digital veins.l,1,1,1
+19,Distal phalanx of first finger of foot.l,2456,Plantar digital veins.l,1,1,1
+23,Distal phalanx of second finger of foot.l,2456,Plantar digital veins.l,1,1,1
+25,Distal phalanx of third finger of foot.l,2456,Plantar digital veins.l,1,1,1
+33,Middle phalanx of third finger of foot.l,2456,Plantar digital veins.l,1,1,1
+35,Proximal phalanx of fifth finger of foot.l,2456,Plantar digital veins.l,1,1,1
+37,Proximal phalanx of first finger of foot.l,2456,Plantar digital veins.l,1,1,1
+59,Talus.r,2462,Posterior tibial veins.r,1,1,1
+47,Calcaneus.r,2463,Fibular veins.r,1,1,1
+58,Talus.l,2465,Posterior tibial veins.l,1,1,1
+46,Calcaneus.l,2466,Fibular veins.l,1,1,1
+12,Second metatarsal bone.r,2468,Dorsal venous arch of foot.r,1,1,1
+53,Lateral cuneiform bone.r,2468,Dorsal venous arch of foot.r,1,1,1
+55,Medial cuneiform bone.r,2468,Dorsal venous arch of foot.r,1,1,1
+7,Fifth metatarsal bone.r,2469,Intercapitular veins of foot.r,1,1,1
+11,Fourth metatarsal bone.r,2469,Intercapitular veins of foot.r,1,1,1
+15,Third metatarsal bone.r,2469,Intercapitular veins of foot.r,1,1,1
+13,Second metatarsal bone.l,2470,Dorsal venous arch of foot.l,1,1,1
+52,Lateral cuneiform bone.l,2470,Dorsal venous arch of foot.l,1,1,1
+54,Medial cuneiform bone.l,2470,Dorsal venous arch of foot.l,1,1,1
+6,Fifth metatarsal bone.l,2471,Intercapitular veins of foot.l,1,1,1
+10,Fourth metatarsal bone.l,2471,Intercapitular veins of foot.l,1,1,1
+14,Third metatarsal bone.l,2471,Intercapitular veins of foot.l,1,1,1
+47,Calcaneus.r,2472,Small saphenous vein.r,1,1,1
+46,Calcaneus.l,2473,Small saphenous vein.l,1,1,1
+61,Femur.r,2474,Popliteal vein.r,1,1,1
+61,Femur.r,2475,Genicular veins.r,1,1,1
+67,Tibia.r,2475,Genicular veins.r,1,1,1
+60,Femur.l,2476,Popliteal vein.l,1,1,1
+60,Femur.l,2477,Genicular veins.l,1,1,1
+66,Tibia.l,2477,Genicular veins.l,1,1,1
+61,Femur.r,2479,Lateral circumflex femoral veins.r,1,1,1
+60,Femur.l,2482,Lateral circumflex femoral veins.l,1,1,1
+60,Femur.l,2492,Perforating femoral arteries.l,1,1,1
+60,Femur.l,2493,Perforating veins.l,1,1,1
+7,Fifth metatarsal bone.r,2494,Dorsal metatarsal arteries.r,1,1,1
+11,Fourth metatarsal bone.r,2494,Dorsal metatarsal arteries.r,1,1,1
+15,Third metatarsal bone.r,2494,Dorsal metatarsal arteries.r,1,1,1
+49,Cuboid bone.r,2494,Dorsal metatarsal arteries.r,1,1,1
+53,Lateral cuneiform bone.r,2494,Dorsal metatarsal arteries.r,1,1,1
+6,Fifth metatarsal bone.l,2497,Dorsal metatarsal arteries.l,1,1,1
+10,Fourth metatarsal bone.l,2497,Dorsal metatarsal arteries.l,1,1,1
+14,Third metatarsal bone.l,2497,Dorsal metatarsal arteries.l,1,1,1
+48,Cuboid bone.l,2497,Dorsal metatarsal arteries.l,1,1,1
+52,Lateral cuneiform bone.l,2497,Dorsal metatarsal arteries.l,1,1,1
+7,Fifth metatarsal bone.r,2498,Dorsal metatarsal veins.r,1,1,1
+12,Second metatarsal bone.r,2498,Dorsal metatarsal veins.r,1,1,1
+15,Third metatarsal bone.r,2498,Dorsal metatarsal veins.r,1,1,1
+55,Medial cuneiform bone.r,2498,Dorsal metatarsal veins.r,1,1,1
+30,Middle phalanx of fourth finger of foot.r,2499,Dorsal digital veins of foot.r,1,1,1
+32,Middle phalanx of second finger of foot.r,2499,Dorsal digital veins of foot.r,1,1,1
+40,Proximal phalanx of fourth finger of foot.r,2499,Dorsal digital veins of foot.r,1,1,1
+42,Proximal phalanx of second finger of foot.r,2499,Dorsal digital veins of foot.r,1,1,1
+6,Fifth metatarsal bone.l,2500,Dorsal metatarsal veins.l,1,1,1
+13,Second metatarsal bone.l,2500,Dorsal metatarsal veins.l,1,1,1
+14,Third metatarsal bone.l,2500,Dorsal metatarsal veins.l,1,1,1
+54,Medial cuneiform bone.l,2500,Dorsal metatarsal veins.l,1,1,1
+29,Middle phalanx of fourth finger of foot.l,2501,Dorsal digital veins of foot.l,1,1,1
+31,Middle phalanx of second finger of foot.l,2501,Dorsal digital veins of foot.l,1,1,1
+39,Proximal phalanx of fourth finger of foot.l,2501,Dorsal digital veins of foot.l,1,1,1
+41,Proximal phalanx of second finger of foot.l,2501,Dorsal digital veins of foot.l,1,1,1
+68,Hip bone.l,2505,Left testicular artery,1,1,1
+68,Hip bone.l,2506,Left testicular vein,1,1,1
+132,Scapula.l,2512,Circumflex scapular artery.l,1,1,1
+133,Scapula.r,2513,Circumflex scapular artery.r,1,1,1
+264,Sacrum,2514,Iliolumbar artery.r,1,1,1
+264,Sacrum,2515,Iliolumbar artery.l,1,1,1
+164,Mandible,2530,Retromandibular vein.l,1,1,1
+164,Mandible,2531,Anterior division of retromandibular vein.r,1,1,1
+164,Mandible,2532,Retromandibular vein.r,1,1,1
+151,Occipital bone,2533,Inferior petrosal sinus.r,1,1,1
+156,Sphenoid bone,2533,Inferior petrosal sinus.r,1,1,1
+159,Temporal bone.r,2533,Inferior petrosal sinus.r,1,1,1
+151,Occipital bone,2534,Inferior petrosal sinus.l,1,1,1
+156,Sphenoid bone,2534,Inferior petrosal sinus.l,1,1,1
+158,Temporal bone.l,2534,Inferior petrosal sinus.l,1,1,1
+141,Frontal bone,2537,Superior ophthalmic vein.l,1,1,1
+156,Sphenoid bone,2538,Anterior cerebral artery.r,1,1,1
+156,Sphenoid bone,2540,Anterior cerebral artery.l,1,1,1
+148,Maxilla.r,2545,Buccal artery.r,1,1,1
+147,Maxilla.l,2546,Buccal artery.l,1,1,1
+148,Maxilla.r,2547,Descending palatine artery.r,1,1,1
+153,Palatine bone.r,2547,Descending palatine artery.r,1,1,1
+134,Ethmoid bone,2548,Posterior septal branches of sphenopalatine artery.r,1,1,1
+147,Maxilla.l,2548,Posterior septal branches of sphenopalatine artery.r,1,1,1
+148,Maxilla.r,2548,Posterior septal branches of sphenopalatine artery.r,1,1,1
+148,Maxilla.r,2549,Infra-orbital artery.r,1,1,1
+147,Maxilla.l,2550,Infra-orbital artery.l,1,1,1
+134,Ethmoid bone,2551,Posterior septal branches of sphenopalatine artery.l,1,1,1
+147,Maxilla.l,2551,Posterior septal branches of sphenopalatine artery.l,1,1,1
+148,Maxilla.r,2551,Posterior septal branches of sphenopalatine artery.l,1,1,1
+147,Maxilla.l,2552,Greater palatine artery.l,1,1,1
+152,Palatine bone.l,2552,Greater palatine artery.l,1,1,1
+148,Maxilla.r,2553,Greater palatine artery.r,1,1,1
+153,Palatine bone.r,2553,Greater palatine artery.r,1,1,1
+69,Hip bone.r,2556,Obturator artery.r,1,1,1
+68,Hip bone.l,2557,Obturator artery.l,1,1,1
+148,Maxilla.r,2558,Transverse facial artery.r,1,1,1
+159,Temporal bone.r,2558,Transverse facial artery.r,1,1,1
+162,Zygomatic bone.r,2558,Transverse facial artery.r,1,1,1
+147,Maxilla.l,2559,Descending palatine artery.l,1,1,1
+152,Palatine bone.l,2559,Descending palatine artery.l,1,1,1
+141,Frontal bone,2560,Superior ophthalmic vein.r,1,1,1
+156,Sphenoid bone,2581,Basilar venous plexus,1,1,1
+156,Sphenoid bone,2582,Cavernous sinus.l,1,1,1
+156,Sphenoid bone,2583,Cavernous sinus.r,1,1,1

@@ -2,7 +2,9 @@ import * as T from 'three'
 import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js'
 import {loadLayers} from './layers'
 import patch from './candidate.json'
-import regional from './regional.json'
+import regional from './rules8.json'
+import refined from './candidate8.json'
+import follow from './follow8.json'
 import originalHits from './detailHits.json'
 import names from './structures.json'
 import fascia from './fascia.json'
@@ -24,10 +26,16 @@ const areas=[
  ['髖與臀',8,92,-4,24,/^Hip bone|^Sacrum|^Piriformis|^Sciatic nerve|^Femur/i],
  ['大腿與膝',9,46,-4,22,/^Femur|^Tibia\.|^Fibula\.|^Patella\.|^Popliteal (artery|vein)|^Tibial nerve|^Common fibular nerve/i],
  ['小腿',9,37,-4,20,/^Tibia\.|^Fibula\.|^Common fibular nerve|^Tibial nerve|^Soleus|^Deep fibular nerve/i],
- ['踝與足',8,7,-3,16,/^Talus|^Calcaneus|^Tibia\.|^Fibula\.|^Tibial nerve|^Posterior tibial artery|^Tibialis posterior/i]
+ ['踝與足',8,7,-3,16,/^Talus|^Calcaneus|^Tibia\.|^Fibula\.|^Tibial nerve|^Posterior tibial artery|^Tibialis posterior/i],
+ ['顳顎關節盤與咀嚼肌',5,165,2,13,null],
+ ['顱神經與腮腺',4,164,3,17,null],
+ ['枕下與椎動脈',3,162,-4,12,null],
+ ['頸動脈與迷走神經',3,155,1,17,null],
+ ['臂叢側支與後束',8,149,-1,23,null]
 ]
 const cn={'Scalenus anterior muscle':'前斜角肌','Scalenus medius muscle':'中斜角肌','Scalenus posterior muscle':'後斜角肌','First rib':'第一肋骨','Roots of brachial plexus':'臂神經叢根','Superior trunk of brachial plexus':'上幹','Middle trunk of brachial plexus':'中幹','Inferior trunk of brachial plexus':'下幹','subclavian artery':'鎖骨下動脈','subclavian vein':'鎖骨下靜脈','Axillary vein':'腋靜脈','Axillary artery':'腋動脈','Clavicle':'鎖骨','Subclavius muscle':'鎖骨下肌','Vertebral artery':'椎動脈','Pectoralis minor muscle':'胸小肌'}
 const newHits=originalHits.filter(([a,b])=>!patch.meshes[a]&&!patch.meshes[b]).concat(patch.hits)
+const fineHits=originalHits.filter(([a,b])=>!refined.meshes[a]&&!refined.meshes[b]).concat(refined.hits)
 const groups='骨骼 關節韌帶 肌肉肌腱 神經 心血管 淋巴 內臟 體表'.split(' ')
 const opts=a=>a.map((n,i)=>'<option value="'+i+'">'+n+'</option>').join('')
 let box
@@ -39,8 +47,8 @@ export async function review(){
  try{data=await loadLayers(true)}catch{box.innerHTML='<p>模型載入失敗，請重新整理後再試。</p><button onclick="this.parentNode.close()">返回</button>';return}
  box.innerHTML=`<div class="ihead"><b>結構驗證</b><span><span id="version6">原始圖譜</span></span><button id="quit6">返回索引 ×</button></div>
  <div class="ibody"><aside><strong>觀察區域</strong><div class="ir"><select id="area6">${opts(areas.map(a=>a[0]))}</select><select id="side6"><option value="1">左側</option><option value="-1">右側</option></select></div>
- <div class="ir" id="compare6"><button id="source6" class="sel">原始圖譜</button><button id="draft6">頸胸試版</button></div>
- <p id="note6"></p><div class="ir"><strong>組織疊加</strong><button id="empty6">清空</button><button id="reset6">還原</button></div>
+ <div class="ir" id="compare6"><button id="source6" class="sel">原始圖譜</button><button id="draft6">V7</button><button id="fine6">V8 精修</button></div>
+ <p id="note6"></p><select id="follow6" aria-label="追蹤 V7 新增相交"></select><div class="ir"><strong>組織疊加</strong><button id="empty6">清空</button><button id="reset6">還原</button></div>
  <select id="rel6" aria-label="分區比較"></select><p id="metric6"></p>
  <div id="chosen6"></div><div class="ir"><select id="group6"><option value="-1">全系統</option>${opts(groups)}</select><input id="search6" placeholder="名稱或 ID" aria-label="搜尋組織"></div><select id="found6" aria-label="組織"></select>
  <button id="add6">＋ 加入組織</button><p>共 2,902 個物件。可輸入英文名稱、編號或部分中文肌名。左右以人體為準。</p></aside>
@@ -62,8 +70,10 @@ export async function review(){
  }
  let ruler=[],center,size,mode=0,point=null,shown=[],pairs=[],renderer,control
  const originals=items.slice(),drafts={}
- let hits=originalHits,trial=false,relations=[]
+ let hits=originalHits,trial=0,relations=[]
  for(const [j,[v,f]] of Object.entries(patch.meshes))drafts[j]={...items[j],v:new Float32Array(v),f:new Uint32Array(f)}
+ const fine={}
+ for(const [j,[v,f]] of Object.entries(refined.meshes))fine[j]={...items[j],v:new Float32Array(v),f:new Uint32Array(f)}
  const plot=$('plot'),canvas=$('slice'),ctx=canvas.getContext('2d'),scene=new T.Scene(),camera=new T.OrthographicCamera(-1,1,1,-1,.01,800),objects=new T.Group()
  scene.add(new T.HemisphereLight(0xffffff,0x869aae,1.8),objects)
  const light=new T.DirectionalLight(0xffffff,2);light.position.set(4,7,6);scene.add(light)
@@ -153,26 +163,43 @@ export async function review(){
  }
  function message(){
   const i=+$('area').value
-  $('note').textContent=trial?'教學試版，僅調整頸部及胸廓出口。主段避開斜角肌與第一肋骨。全圖新增 44 對相交，含預期接續，未通過解剖審核。':i?'分區初篩，選取下方配對可比較兩版的表面最短距離。':'原版部分根段在中斜角肌後方。切換矢狀面及頸胸試版比較。兩個未辨明片段仍與中斜角肌相交。'
-  $('version').textContent=trial?'頸胸試版 · 待複核':'原始圖譜'
-  for(const name of ['source','draft']){
-   const on=trial===(name==='draft')
+  const record=follow[+$('follow').value-1]
+  $('note').textContent=record?'定位於 V7 樣點。V8 '+record[5]+'。切換版本可在同一切面對照。':
+   trial===2?'教學試版 · V7 新增的 44 對相交中，33 對已分離，11 對保留。椎動脈與部分根片段仍相交，尚待解剖複核。':
+   trial?'V7 教學試版 · 相較原版新增 44 對相交，含預期接續。':i?'選取配對比較三版的表面最短距離。':'切換矢狀面與 V8 精修，觀察臂叢根和前、中斜角肌的關係。'
+  $('version').textContent=['原始圖譜','V7 · 待複核','V8 · 待複核'][trial]
+  for(const [index,name] of ['source','draft','fine'].entries()){
+   const on=trial===index
    $(name).classList.toggle('sel',on);$(name).setAttribute('aria-pressed',on)
   }
  }
  function compare(on){
-  trial=on;hits=on?newHits:originalHits
-  for(const j of Object.keys(drafts))items[j]=on?drafts[j]:originals[j]
+  trial=on;hits=[originalHits,newHits,fineHits][on]
+  for(const j of Object.keys(fine))items[j]=[originals,drafts,fine][on][j]||originals[j]
   message();refresh()
  }
- $('source').onclick=()=>compare(false)
- $('draft').onclick=()=>compare(true)
+ $('source').onclick=()=>compare(0)
+ $('draft').onclick=()=>compare(1)
+ $('fine').onclick=()=>compare(2)
+ $('follow').innerHTML=opts(['追蹤 V7 新增相交 · 44 組',...follow.map(([a,b,x,y,z,status])=>status+' · '+items[a].label+' × '+items[b].label)])
+ $('follow').onchange=()=>{
+  const r=follow[+$('follow').value-1]
+  if(!r){preset();return}
+  const [a,b,x,y,z]=r
+  $('side').value=x>0?1:-1
+  $('area').value=y<149?3:0
+  const saved=$('follow').value
+  preset();$('follow').value=saved
+  sel.clear();off.clear();sel.add(a);sel.add(b)
+  center=[x,y,z];size=8;message();focus();refresh();tab(mode)
+ }
  $('rel').onchange=()=>{
   const row=relations[+$('rel').value-1]
   if(!row){preset();return}
-  const [,a,b,x,y,h,k]=row
+  $('follow').value=0;message()
+  const [,a,b,x,y,h,k,l,m]=row
   const desc=(d,c)=>c?'相交':d<.01?'小於 0.01 mm':d.toFixed(2)+' mm'
-  $('metric').textContent='全物件最短距離 · 原版 '+desc(x,h)+' ／ 試版 '+desc(y,k)+'。接觸不代表連續或正確。'
+  $('metric').textContent='全物件最短距離 · 原版 '+desc(x,h)+' ／ V7 '+desc(l,m)+' ／ V8 '+desc(y,k)+'。接觸不代表連續或正確。'
   sel.clear();off.clear();sel.add(a);sel.add(b)
   const [,u,v,w,d]=areas[+$('area').value];size=d;center=[u*+$('side').value,v,w]
   focus();refresh();tab(mode)
@@ -180,9 +207,10 @@ export async function review(){
  function preset(){
   const i=+$('area').value,[name,x,y,z,d,re]=areas[i],s=+$('side').value
   center=[s*x,y,z];size=d;sel.clear();off.clear()
-  items.forEach((m,j)=>{if((!m.side||m.side===s)&&re.test(m.name))sel.add(j)})
-  message()
+  items.forEach((m,j)=>{if((!m.side||m.side===s)&&re?.test(m.name))sel.add(j)})
+  $('follow').value=0;message()
   relations=regional[i].filter(([side])=>!side||side===s)
+  if(!re)for(const [,a,b] of relations){sel.add(a);sel.add(b)}
   $('rel').innerHTML=opts(['配對比較 · '+relations.length+' 組',...relations.map(([,a,b])=>items[a].label+' × '+items[b].label)])
   $('metric').textContent=''
   focus();refresh();tab(mode)

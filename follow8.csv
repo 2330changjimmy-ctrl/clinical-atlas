@@ -1,0 +1,45 @@
+﻿ID1,ID2,結構一,結構二,V7樣點X,Y,Z,V8狀態,V8最短距離mm
+1386,1385,Posterior division of superior trunk of brachial plexus.r,Superior trunk of brachial plexus.r,-9.1651,149.2279,-2.7553,預期接續,0.0
+1388,1387,Posterior division of superior trunk of brachial plexus.l,Superior trunk of brachial plexus.l,9.1651,149.2279,-2.7553,預期接續,0.0
+1403,743,Long thoracic nerve.r,Scalenus medius muscle.r,-3.2206,155.1797,-1.2218,走向待辨,0.0
+1405,706,Subclavian nerve.r,Omohyoid muscle.r,-5.9735,150.4382,-0.1173,仍相交,0.0
+1407,742,Long thoracic nerve.l,Scalenus medius muscle.l,3.2206,155.1797,-1.2218,走向待辨,0.0
+1409,705,Subclavian nerve.l,Omohyoid muscle.l,5.9412,150.3588,-0.1294,仍相交,0.0
+2172,1400,Inferior thyroid artery.r,Roots of brachial plexus.r,-4.5,151.1389,0.059,仍相交,0.0
+2173,1401,Inferior thyroid artery.l,Roots of brachial plexus.l,4.5,150.949,0.0389,仍相交,0.0
+2176,1404,(Deep branch of transverse cervical artery).r,Suprascapular nerve.r,-7.2265,150.95,-1.9324,仍相交,0.0
+2178,1408,(Deep branch of transverse cervical artery).l,Suprascapular nerve.l,7.2265,150.95,-1.9324,仍相交,0.0
+2412,1285,Axillary vein.l,Clavicular head of pectoralis major muscle.l,10.5,147.363,0.5083,仍相交,0.0
+1390,747,Middle trunk of brachial plexus.r,Platysma.r,-6.7118,151.0706,-0.8554,已分離,0.4247
+1393,746,Middle trunk of brachial plexus.l,Platysma.l,5.8588,151.6853,-0.2779,已分離,0.4247
+1396,747,Inferior trunk of brachial plexus.r,Platysma.r,-7.3529,150.4353,-0.7117,已分離,0.7453
+1397,746,Inferior trunk of brachial plexus.l,Platysma.l,5.9529,151.1029,-0.0588,已分離,0.7453
+1558,1390,Medial pectoral nerve.r,Middle trunk of brachial plexus.r,-6.8735,150.6706,-1.1294,已分離,0.9315
+1559,1393,Medial pectoral nerve.l,Middle trunk of brachial plexus.l,6.8735,150.6706,-1.1294,已分離,0.9315
+1965,706,Right subclavian artery,Omohyoid muscle.r,-6.8333,149.8368,-0.0742,已分離,0.4003
+1968,746,Left subclavian artery,Platysma.l,6.6667,150.2211,0.2438,已分離,0.1911
+2175,1968,Suprascapular artery.l,Left subclavian artery,6.4382,150.2085,0.3269,已分離,0.3451
+2176,1390,(Deep branch of transverse cervical artery).r,Middle trunk of brachial plexus.r,-6.9971,150.8706,-1.3812,已分離,0.7593
+2176,1396,(Deep branch of transverse cervical artery).r,Inferior trunk of brachial plexus.r,-6.5265,150.8441,-0.4265,已分離,1.3809
+2177,1385,Transverse cervical artery.r,Superior trunk of brachial plexus.r,-6.3324,151.9824,-0.5853,已分離,0.2791
+2177,1396,Transverse cervical artery.r,Inferior trunk of brachial plexus.r,-6.2559,151.0029,-0.2985,已分離,0.5289
+2177,1404,Transverse cervical artery.r,Suprascapular nerve.r,-6.2588,152.1235,-0.5565,已分離,2.6966
+2177,1405,Transverse cervical artery.r,Subclavian nerve.r,-5.9882,150.6588,0.0735,已分離,0.0108
+2178,1393,(Deep branch of transverse cervical artery).l,Middle trunk of brachial plexus.l,6.9971,150.8706,-1.3812,已分離,0.7593
+2178,1397,(Deep branch of transverse cervical artery).l,Inferior trunk of brachial plexus.l,6.5265,150.8441,-0.4265,已分離,1.3809
+2179,1387,Transverse cervical artery.l,Superior trunk of brachial plexus.l,6.3324,151.9824,-0.5853,已分離,0.2791
+2179,1397,Transverse cervical artery.l,Inferior trunk of brachial plexus.l,6.1412,150.7823,-0.1555,已分離,0.5289
+2179,1408,Transverse cervical artery.l,Suprascapular nerve.l,6.2588,152.1235,-0.5565,已分離,2.6966
+2179,1409,Transverse cervical artery.l,Subclavian nerve.l,6.0118,150.8353,0.0757,已分離,0.0159
+2373,1400,External jugular vein.r,Roots of brachial plexus.r,-4.6667,153.0605,0.0924,已分離,0.0734
+2375,1401,External jugular vein.l,Roots of brachial plexus.l,4.6667,153.1734,0.0722,已分離,0.0734
+2408,1286,Axillary vein.r,Clavicular head of pectoralis major muscle.r,-11.1667,146.8919,0.4795,已分離,0.0677
+2413,1285,Left subclavian vein,Clavicular head of pectoralis major muscle.l,9.9353,147.4007,0.8181,已分離,0.4296
+2414,1286,Right subclavian vein,Clavicular head of pectoralis major muscle.r,-9.9206,147.3517,0.8505,已分離,0.2658
+2697,2414,Infraclavicular nodes.r,Right subclavian vein,-9.6794,147.6824,0.6294,已分離,0.0837
+2801,1968,Apicoposterior segmental bronchus of left lung (BI+BII),Left subclavian artery,4.5,149.7509,-0.1147,已分離,0.0075
+2864,1393,Superficial investing cervical fascia.l,Middle trunk of brachial plexus.l,5.5618,151.8647,-0.3318,已分離,0.0711
+2864,1397,Superficial investing cervical fascia.l,Inferior trunk of brachial plexus.l,6.9941,150.3588,-0.565,已分離,0.2291
+2864,1968,Superficial investing cervical fascia.l,Left subclavian artery,6.8333,150.1246,-0.1192,已分離,0.4431
+2865,1390,Superficial investing cervical fascia.r,Middle trunk of brachial plexus.r,-7.3088,150.7029,-1.5545,已分離,0.0711
+2865,1396,Superficial investing cervical fascia.r,Inferior trunk of brachial plexus.r,-7.2529,150.3676,-0.9212,已分離,0.2291
