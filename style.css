@@ -283,3 +283,4 @@ main.atlas:before,.atlas #floor{display:none}
 #inspect6 .ibody aside{gap:9px}
 #inspect6 .ibody aside>*:not(#chosen6){flex-shrink:0}
 @media(max-width:760px){#inspect6 #version6{display:inline}#inspect6 .ihead>span{display:block;font-size:12px}#inspect6 .ibody section{height:max(54dvh,425px)}}
+#stage6{flex:1;min-width:0}#inspect6 #route6[hidden],#inspect6 #rel6[hidden]{display:none}#inspect6 #route6{color:#81ebde}#inspect6 #compare6 button{min-width:0;padding-inline:4px}

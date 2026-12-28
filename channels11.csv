@@ -1,0 +1,391 @@
+﻿版本,區域,關係,側,ID1,ID2,結構一,結構二,V8間距mm,V11間距mm,V8相交,V11相交,定位X,Y,Z
+8.1,臂叢與椎動脈,接續,左,1968,2164,Left subclavian artery,Vertebral artery.l,0,0,1,1,4.3882,149.6324,-0.0618
+8.1,臂叢與椎動脈,接續,右,1965,2162,Right subclavian artery,Vertebral artery.r,0,0,1,1,-4.3333,149.7285,-0.258
+8.1,臂叢與椎動脈,接續,左,2164,2159,Vertebral artery.l,Basilar artery,0,0,1,1,0.1147,166.1265,-0.2765
+8.1,臂叢與椎動脈,接續,右,2162,2159,Vertebral artery.r,Basilar artery,0,0,1,1,-0.1147,166.1265,-0.2765
+8.1,臂叢與椎動脈,接續,左,1401,1387,Roots of brachial plexus.l,Superior trunk of brachial plexus.l,0,0,1,1,5.5853,152.8348,-0.3068
+8.1,臂叢與椎動脈,接續,右,1400,1385,Roots of brachial plexus.r,Superior trunk of brachial plexus.r,0,0,1,1,-5.6235,152.8853,-0.4512
+8.1,臂叢與椎動脈,接續,左,1401,1393,Roots of brachial plexus.l,Middle trunk of brachial plexus.l,0,0,1,1,5.5177,151.7941,-0.4674
+8.1,臂叢與椎動脈,接續,右,1400,1390,Roots of brachial plexus.r,Middle trunk of brachial plexus.r,0,0,1,1,-5.45,151.6529,-0.4459
+8.1,臂叢與椎動脈,接續,左,1401,1397,Roots of brachial plexus.l,Inferior trunk of brachial plexus.l,0,0,1,1,5.7647,150.9634,-0.216
+8.1,臂叢與椎動脈,接續,右,1400,1396,Roots of brachial plexus.r,Inferior trunk of brachial plexus.r,0,0,1,1,-5.8882,151.0265,-0.3471
+8.1,臂叢與椎動脈,鄰近,左,1401,2164,Roots of brachial plexus.l,Vertebral artery.l,0,0.0663,1,0,2.2441,154.6706,-1.55
+8.1,臂叢與椎動脈,鄰近,右,1400,2162,Roots of brachial plexus.r,Vertebral artery.r,0,0.0663,1,0,-2.2441,154.6706,-1.55
+8.1,臂叢與椎動脈,鄰近,左,1401,2173,Roots of brachial plexus.l,Inferior thyroid artery.l,0,0,1,1,4.5,150.949,0.0389
+8.1,臂叢與椎動脈,鄰近,右,1400,2172,Roots of brachial plexus.r,Inferior thyroid artery.r,0,0,1,1,-4.5,150.955,0.0472
+8.1,臂叢與椎動脈,鄰近,左,1401,2318,Roots of brachial plexus.l,Vertebral vein.l,0,0,1,1,2.3333,156.3422,-1.4233
+8.1,臂叢與椎動脈,鄰近,右,1400,2317,Roots of brachial plexus.r,Vertebral vein.r,0,0,1,1,-2.1667,156.362,-1.4091
+8.1,臂叢與椎動脈,鄰近,左,1401,740,Roots of brachial plexus.l,Scalenus anterior muscle.l,0.5286,0.5286,0,0,4.32045,152.18738,0.17067
+8.1,臂叢與椎動脈,鄰近,右,1400,741,Roots of brachial plexus.r,Scalenus anterior muscle.r,0.5286,0.5286,0,0,-4.32045,152.18738,0.17067
+8.1,臂叢與椎動脈,鄰近,左,1401,742,Roots of brachial plexus.l,Scalenus medius muscle.l,0,0,1,1,3.3333,155.6734,-1.1555
+8.1,臂叢與椎動脈,鄰近,右,1400,743,Roots of brachial plexus.r,Scalenus medius muscle.r,0,0,1,1,-3.3333,155.6734,-1.1555
+8.1,臂叢與椎動脈,鄰近,左,2164,253,Vertebral artery.l,Vertebra C3,0.6893,0.6893,0,0,1.68667,159.02293,-1.42676
+8.1,臂叢與椎動脈,鄰近,右,2162,253,Vertebral artery.r,Vertebra C3,0.6893,0.6893,0,0,-1.68667,159.02293,-1.42676
+8.1,臂叢與椎動脈,鄰近,左,2164,254,Vertebral artery.l,Vertebra C4,0,0,1,1,1.7824,157.5706,-1.4382
+8.1,臂叢與椎動脈,鄰近,右,2162,254,Vertebral artery.r,Vertebra C4,0,0,1,1,-1.7647,157.5706,-1.4382
+8.1,臂叢與椎動脈,鄰近,左,2164,255,Vertebral artery.l,Vertebra C5,0.5202,0.5202,0,0,1.72428,155.78113,-1.41478
+8.1,臂叢與椎動脈,鄰近,右,2162,255,Vertebral artery.r,Vertebra C5,0.5202,0.5202,0,0,-1.72428,155.78113,-1.41478
+8.1,臂叢與椎動脈,鄰近,左,2164,256,Vertebral artery.l,Vertebra C6,0.3158,0.3158,0,0,2.47048,153.91779,-1.8835
+8.1,臂叢與椎動脈,鄰近,右,2162,256,Vertebral artery.r,Vertebra C6,0.3158,0.3158,0,0,-2.47048,153.91779,-1.8835
+8.1,肋鎖與鎖骨下血管,接續,左,1968,2240,Left subclavian artery,Axillary artery.l,0,0,1,1,8.4588,148.7759,-0.454
+8.1,肋鎖與鎖骨下血管,接續,右,1965,2243,Right subclavian artery,Axillary artery.r,0,0,1,1,-8.3882,148.6763,-0.5758
+8.1,肋鎖與鎖骨下血管,接續,左,2413,2412,Left subclavian vein,Axillary vein.l,0,0,1,1,9.6735,146.9471,0.4009
+8.1,肋鎖與鎖骨下血管,接續,右,2414,2408,Right subclavian vein,Axillary vein.r,0,0,1,1,-9.6735,146.9471,0.3071
+8.1,肋鎖與鎖骨下血管,鄰近,左,2240,1293,Axillary artery.l,Subclavius muscle.l,0,0,1,1,9.3333,148.0603,-0.2562
+8.1,肋鎖與鎖骨下血管,鄰近,右,2243,1294,Axillary artery.r,Subclavius muscle.r,0,0,1,1,-9.6667,148.1127,-0.4043
+8.1,肋鎖與鎖骨下血管,鄰近,左,2413,1293,Left subclavian vein,Subclavius muscle.l,0,0,1,1,8.3333,147.6625,0.799
+8.1,肋鎖與鎖骨下血管,鄰近,右,2414,1294,Right subclavian vein,Subclavius muscle.r,0,0,1,1,-8.7706,147.9618,0.3735
+8.1,肋鎖與鎖骨下血管,鄰近,左,1968,740,Left subclavian artery,Scalenus anterior muscle.l,0.0249,0.0249,0,0,4.65633,149.87591,0.40543
+8.1,肋鎖與鎖骨下血管,鄰近,右,1965,741,Right subclavian artery,Scalenus anterior muscle.r,0.57,0.57,0,0,-5.21811,149.63208,0.38147
+8.1,肋鎖與鎖骨下血管,鄰近,左,1968,742,Left subclavian artery,Scalenus medius muscle.l,0.4873,0.4873,0,0,5.07757,150.15749,-0.16814
+8.1,肋鎖與鎖骨下血管,鄰近,右,1965,743,Right subclavian artery,Scalenus medius muscle.r,0.5692,0.5692,0,0,-5.31349,149.72713,-0.18854
+8.1,肋鎖與鎖骨下血管,鄰近,左,2413,740,Left subclavian vein,Scalenus anterior muscle.l,2.809,2.809,0,0,5.19281,149.11852,0.90441
+8.1,肋鎖與鎖骨下血管,鄰近,右,2414,741,Right subclavian vein,Scalenus anterior muscle.r,3.5511,3.5511,0,0,-5.39678,148.94089,0.86992
+8.1,肋鎖與鎖骨下血管,鄰近,左,1968,2413,Left subclavian artery,Left subclavian vein,4.5381,4.5381,0,0,8.05244,148.3677,0.057
+8.1,肋鎖與鎖骨下血管,鄰近,右,1965,2414,Right subclavian artery,Right subclavian vein,3.1713,3.1713,0,0,-8.2117,148.27345,-0.04986
+8.1,肋鎖與鎖骨下血管,鄰近,左,1409,705,Subclavian nerve.l,Omohyoid muscle.l,0,0,1,1,5.5706,150.4735,0.6
+8.1,肋鎖與鎖骨下血管,鄰近,右,1405,706,Subclavian nerve.r,Omohyoid muscle.r,0,0,1,1,-5.9412,150.3588,-0.1294
+8.1,肋鎖與鎖骨下血管,鄰近,左,2178,1408,(Deep branch of transverse cervical artery).l,Suprascapular nerve.l,0,0.0826,1,0,7.1353,151.0618,-1.7938
+8.1,肋鎖與鎖骨下血管,鄰近,右,2176,1404,(Deep branch of transverse cervical artery).r,Suprascapular nerve.r,0,0.0419,1,0,-7.1353,151.0618,-1.7938
+8.1,肋鎖與鎖骨下血管,鄰近,左,2412,1285,Axillary vein.l,Clavicular head of pectoralis major muscle.l,0,0.1122,1,0,10.5,147.363,0.5083
+8.1,肋鎖與鎖骨下血管,鄰近,右,2408,1286,Axillary vein.r,Clavicular head of pectoralis major muscle.r,0.0677,0.0677,0,0,-10.6479,147.19347,0.4597
+8.2,顱底與枕下,接續,左,1353,1360,Trigeminal nerve (V).l,Maxillary nerve.l,0,0,1,1,1.1971,168.3059,0.2529
+8.2,顱底與枕下,接續,右,1342,1350,Trigeminal nerve (V).r,Maxillary nerve.r,0,0,1,1,-1.1971,168.3059,0.2529
+8.2,顱底與枕下,接續,左,1353,1361,Trigeminal nerve (V).l,Ophthalmic nerve.l,0,0,1,1,1.2147,168.3647,0.2588
+8.2,顱底與枕下,接續,右,1342,1351,Trigeminal nerve (V).r,Ophthalmic nerve.r,0,0,1,1,-1.2147,168.3647,0.2588
+8.2,顱底與枕下,接續,左,876,251,Obliquus inferior capitis muscle.l,Atlas (C1),0,0,1,1,4.0382,162.2265,-1.9647
+8.2,顱底與枕下,接續,右,877,251,Obliquus inferior capitis muscle.r,Atlas (C1),0,0,1,1,-4.3441,162.1176,-1.9324
+8.2,顱底與枕下,接續,左,876,252,Obliquus inferior capitis muscle.l,Axis (C2),0.2998,0.2998,0,0,0.36277,159.42301,-5.13962
+8.2,顱底與枕下,接續,右,877,252,Obliquus inferior capitis muscle.r,Axis (C2),0.3264,0.3264,0,0,-0.36125,159.42263,-5.14006
+8.2,顱底與枕下,接續,左,878,151,Obliquus superior capitis muscle.l,Occipital bone,0,0,1,1,3.0559,164.3059,-6.5294
+8.2,顱底與枕下,接續,右,879,151,Obliquus superior capitis muscle.r,Occipital bone,0,0,1,1,-3.9147,164.3735,-5.8706
+8.2,顱底與枕下,接續,左,878,251,Obliquus superior capitis muscle.l,Atlas (C1),0,0,1,1,4.1588,162.5382,-1.9882
+8.2,顱底與枕下,接續,右,879,251,Obliquus superior capitis muscle.r,Atlas (C1),0,0,1,1,-4.4529,162.3059,-1.9294
+8.2,顱底與枕下,接續,左,882,151,Rectus posterior minor capitis muscle.l,Occipital bone,0,0,1,1,1.6529,163.8765,-6.0588
+8.2,顱底與枕下,接續,右,883,151,Rectus posterior minor capitis muscle.r,Occipital bone,0,0,1,1,-2.5118,164.3235,-6.9176
+8.2,顱底與枕下,接續,左,882,251,Rectus posterior minor capitis muscle.l,Atlas (C1),0,0,1,1,0.0176,162.0029,-4.8294
+8.2,顱底與枕下,接續,右,883,251,Rectus posterior minor capitis muscle.r,Atlas (C1),0,0,1,1,-0.3794,161.9206,-4.7029
+8.2,顱底與枕下,接續,左,880,151,Rectus posterior major capitis muscle.l,Occipital bone,0,0,1,1,3.4265,164.1765,-5.75
+8.2,顱底與枕下,接續,右,881,151,Rectus posterior major capitis muscle.r,Occipital bone,0,0,1,1,-3.4265,164.1765,-5.75
+8.2,顱底與枕下,接續,左,880,252,Rectus posterior major capitis muscle.l,Axis (C2),0,0,1,1,0.15,159.5882,-5.3471
+8.2,顱底與枕下,接續,右,881,252,Rectus posterior major capitis muscle.r,Axis (C2),0,0,1,1,-0.15,159.5912,-5.3441
+8.2,顱底與枕下,鄰近,左,1374,2164,Glossopharyngeal nerve (IX).l,Vertebral artery.l,0,0.3075,1,0,1.4618,165.1206,-2.0882
+8.2,顱底與枕下,鄰近,右,1373,2162,Glossopharyngeal nerve (IX).r,Vertebral artery.r,0,0.0957,1,0,-1.4618,165.1206,-2.0882
+8.2,顱底與枕下,鄰近,左,1376,2164,Vagus nerve (X).l,Vertebral artery.l,0,0,1,1,1.4882,165.3471,-1.6794
+8.2,顱底與枕下,鄰近,右,1375,2162,Vagus nerve (X).r,Vertebral artery.r,0,0,1,1,-1.4088,165.4118,-1.6265
+8.2,顱底與枕下,鄰近,左,1378,2164,Accessory nerve (XI).l,Vertebral artery.l,0,0.0876,1,0,1.4618,164.8059,-2.2176
+8.2,顱底與枕下,鄰近,右,1377,2162,Accessory nerve (XI).r,Vertebral artery.r,0,0.0876,1,0,-1.5794,164.7971,-2.1882
+8.2,顱底與枕下,鄰近,左,2164,880,Vertebral artery.l,Rectus posterior major capitis muscle.l,12.0411,12.0411,0,0,2.7404,163.15614,-3.60028
+8.2,顱底與枕下,鄰近,右,2162,881,Vertebral artery.r,Rectus posterior major capitis muscle.r,12.0411,12.0411,0,0,-2.7404,163.15614,-3.60028
+8.2,顱底與枕下,鄰近,左,2164,878,Vertebral artery.l,Obliquus superior capitis muscle.l,8.2287,8.2287,0,0,3.73884,163.15263,-2.05426
+8.2,顱底與枕下,鄰近,右,2162,879,Vertebral artery.r,Obliquus superior capitis muscle.r,8.2287,8.2287,0,0,-3.73884,163.15263,-2.05426
+8.2,顱底與枕下,鄰近,左,2164,251,Vertebral artery.l,Atlas (C1),0,0,1,1,2.6412,161.3588,-1.4353
+8.2,顱底與枕下,鄰近,右,2162,251,Vertebral artery.r,Atlas (C1),0,0,1,1,-2.6382,161.3588,-1.4353
+8.2,顳顎與顏面,接續,左,463,465,Articular capsule of temporomandibular joint.l,Articular disc of temporomandibular joint.l,0,0,1,1,3.8618,165.1853,0.4971
+8.2,顳顎與顏面,接續,右,464,466,Articular capsule of temporomandibular joint.r,Articular disc of temporomandibular joint.r,0,0,1,1,-5.6088,165.7088,1.2941
+8.2,顳顎與顏面,接續,左,796,465,Superior head of lateral pterygoid muscle.l,Articular disc of temporomandibular joint.l,0,0,1,1,4.2647,165.5882,1.3647
+8.2,顳顎與顏面,接續,右,797,466,Superior head of lateral pterygoid muscle.r,Articular disc of temporomandibular joint.r,0,0,1,1,-4.4588,165.9824,1.1206
+8.2,顳顎與顏面,接續,左,1357,1363,Posterior division of mandibular nerve.l,Inferior alveolar nerve.l,0,0,1,1,3.7353,162.6618,2.0353
+8.2,顳顎與顏面,接續,右,1347,1343,Posterior division of mandibular nerve.r,Inferior alveolar nerve.r,0,0,1,1,-3.7353,162.6618,2.0353
+8.2,顳顎與顏面,鄰近,左,465,164,Articular disc of temporomandibular joint.l,Mandible,0,0,1,1,4.3765,164.8118,0.3882
+8.2,顳顎與顏面,鄰近,右,466,164,Articular disc of temporomandibular joint.r,Mandible,0,0,1,1,-5.2941,165.3559,0.4
+8.2,顳顎與顏面,鄰近,左,465,158,Articular disc of temporomandibular joint.l,Temporal bone.l,0,0,1,1,3.8176,165.8853,0.4971
+8.2,顳顎與顏面,鄰近,右,466,159,Articular disc of temporomandibular joint.r,Temporal bone.r,0,0,1,1,-5.2412,166.1941,0.3706
+8.2,顳顎與顏面,鄰近,左,1367,2783,Facial nerve (VII).l,Parotid gland.l,0,0,1,1,5.0235,163.1941,1.4706
+8.2,顳顎與顏面,鄰近,右,1366,2784,Facial nerve (VII).r,Parotid gland.r,0,0,1,1,-5.0235,163.1941,1.4706
+8.2,顳顎與顏面,鄰近,左,1367,788,Facial nerve (VII).l,Deep part of masseter.l,0,0,1,1,5.0235,163.1559,1.3882
+8.2,顳顎與顏面,鄰近,右,1366,789,Facial nerve (VII).r,Deep part of masseter.r,0,0,1,1,-5.0235,163.1559,1.3882
+8.2,顳顎與顏面,鄰近,左,1363,164,Inferior alveolar nerve.l,Mandible,0,0,1,1,2.6618,158.9794,5.4971
+8.2,顳顎與顏面,鄰近,右,1343,164,Inferior alveolar nerve.r,Mandible,0,0,1,1,-2.6618,158.9794,5.4971
+8.2,顳顎與顏面,鄰近,左,1357,2059,Posterior division of mandibular nerve.l,Middle meningeal artery.l,6.7878,6.7878,0,0,3.70241,164.87714,1.59624
+8.2,顳顎與顏面,鄰近,右,1347,2057,Posterior division of mandibular nerve.r,Middle meningeal artery.r,6.7878,6.7878,0,0,-3.70241,164.87714,1.59624
+8.2,深頸部,接續,左,1967,2140,Left common carotid artery,Internal carotid artery.l,0,0,1,1,3.3471,155.5059,-0.3676
+8.2,深頸部,接續,右,1964,2139,Right common carotid artery,Internal carotid artery.r,0,0,1,1,-3.3441,156.3647,0.4088
+8.2,深頸部,接續,左,1967,2074,Left common carotid artery,External carotid artery.l,0.034,0.034,0,0,2.92475,156.42406,0.03569
+8.2,深頸部,接續,右,1964,2073,Right common carotid artery,External carotid artery.r,0.0148,0.0148,0,0,-3.64018,156.35418,-0.12639
+8.2,深頸部,接續,左,2359,2328,Internal jugular vein.l,Left brachiocephalic vein,0,0,1,1,2.2206,148.6794,2.3529
+8.2,深頸部,接續,右,2358,2325,Internal jugular vein.r,Right brachiocephalic vein,0,0,1,1,-2.9559,148.5471,1.6088
+8.2,深頸部,鄰近,左,1376,2140,Vagus nerve (X).l,Internal carotid artery.l,0,0.1018,1,0,2.8,163.0382,0.0206
+8.2,深頸部,鄰近,右,1375,2139,Vagus nerve (X).r,Internal carotid artery.r,0,0.0219,1,0,-2.8,163.0382,0.0206
+8.2,深頸部,鄰近,左,1376,1967,Vagus nerve (X).l,Left common carotid artery,0,0,1,1,1.7294,151.3706,0.0824
+8.2,深頸部,鄰近,右,1375,1964,Vagus nerve (X).r,Right common carotid artery,0,0,1,1,-2.8088,153.6412,0.2176
+8.2,深頸部,鄰近,左,1376,2359,Vagus nerve (X).l,Internal jugular vein.l,0.6695,0.6695,0,0,2.72734,159.39532,0.19646
+8.2,深頸部,鄰近,右,1375,2358,Vagus nerve (X).r,Internal jugular vein.r,0.6818,0.6818,0,0,-2.72736,159.40625,0.19471
+8.2,深頸部,鄰近,左,2359,2140,Internal jugular vein.l,Internal carotid artery.l,0,0,1,1,3.3294,161.4971,0.0265
+8.2,深頸部,鄰近,右,2358,2139,Internal jugular vein.r,Internal carotid artery.r,0,0,1,1,-3.3294,161.4971,0.0265
+8.2,深頸部,鄰近,左,1374,2359,Glossopharyngeal nerve (IX).l,Internal jugular vein.l,0,0.1122,1,0,3.6029,162.6235,-0.4471
+8.2,深頸部,鄰近,右,1373,2358,Glossopharyngeal nerve (IX).r,Internal jugular vein.r,0,0.0256,1,0,-3.6029,162.6235,-0.4471
+8.2,深頸部,鄰近,左,1378,2359,Accessory nerve (XI).l,Internal jugular vein.l,0,0.0322,1,0,3.8118,163.45,-0.4529
+8.2,深頸部,鄰近,右,1377,2358,Accessory nerve (XI).r,Internal jugular vein.r,0,0.2927,1,0,-3.8118,163.45,-0.4529
+8.2,深頸部,鄰近,左,2375,752,External jugular vein.l,Sternocleidomastoid muscle.l,0,0,1,1,4.3,155.9059,-0.0382
+8.2,深頸部,鄰近,右,2373,753,External jugular vein.r,Sternocleidomastoid muscle.r,0,0,1,1,-4.3,155.9059,-0.0382
+9,肩胛與腋窩,接續,左,1413,1433,Posterior cord of brachial plexus.l,Radial nerve.l,0,0,1,1,12.7265,145.0471,-2.7118
+9,肩胛與腋窩,接續,右,1411,1429,Posterior cord of brachial plexus.r,Radial nerve.r,0,0,1,1,-12.7265,145.0471,-2.7118
+9,肩胛與腋窩,接續,左,1413,1412,Posterior cord of brachial plexus.l,Axillary nerve.l,7.2724,7.2724,0,0,13.02693,145.276,-2.30676
+9,肩胛與腋窩,接續,右,1411,1410,Posterior cord of brachial plexus.r,Axillary nerve.r,7.2724,7.2724,0,0,-13.02693,145.276,-2.30676
+9,肩胛與腋窩,接續,左,1412,1439,Axillary nerve.l,Muscular branches of axillary nerve.l,0,0,1,1,17.2059,142.1235,-3.8706
+9,肩胛與腋窩,接續,右,1410,1437,Axillary nerve.r,Muscular branches of axillary nerve.r,0,0,1,1,-17.1912,142.1265,-3.8647
+9,肩胛與腋窩,接續,左,2240,2237,Axillary artery.l,Brachial artery.l,0,0,1,1,14.1735,143.5765,-0.9235
+9,肩胛與腋窩,接續,右,2243,2234,Axillary artery.r,Brachial artery.r,0,0,1,1,-14.1735,143.5765,-0.9235
+9,肩胛與腋窩,接續,左,2240,2245,Axillary artery.l,Posterior circumflex humeral artery.l,0,0,1,1,14.2588,143.8029,-1.2029
+9,肩胛與腋窩,接續,右,2243,2242,Axillary artery.r,Posterior circumflex humeral artery.r,0,0,1,1,-14.3441,143.7588,-1.0853
+9,肩胛與腋窩,鄰近,左,1408,132,Suprascapular nerve.l,Scapula.l,0,0.1123,1,0,12.2471,145.3382,-7.4412
+9,肩胛與腋窩,鄰近,右,1404,133,Suprascapular nerve.r,Scapula.r,0,0.1123,1,0,-12.5588,145.3559,-7.05
+9,肩胛與腋窩,鄰近,左,1408,2175,Suprascapular nerve.l,Suprascapular artery.l,0,0,1,1,14.8618,145.6765,-5.9441
+9,肩胛與腋窩,鄰近,右,1404,2174,Suprascapular nerve.r,Suprascapular artery.r,0,0,1,1,-14.85,145.7206,-5.8059
+9,肩胛與腋窩,鄰近,左,1412,2245,Axillary nerve.l,Posterior circumflex humeral artery.l,4.7221,4.7221,0,0,15.15815,143.55808,-2.22051
+9,肩胛與腋窩,鄰近,右,1410,2242,Axillary nerve.r,Posterior circumflex humeral artery.r,4.7221,4.7221,0,0,-15.15815,143.55808,-2.22051
+9,肩胛與腋窩,鄰近,左,1412,90,Axillary nerve.l,Humerus.l,5.1622,5.1622,0,0,17.37921,142.27358,-3.68555
+9,肩胛與腋窩,鄰近,右,1410,91,Axillary nerve.r,Humerus.r,5.1622,5.1622,0,0,-17.37921,142.27358,-3.68555
+9,肩胛與腋窩,鄰近,左,2240,1289,Axillary artery.l,Pectoralis minor muscle.l,0,0.0091,1,0,12.8333,145.4504,-0.5102
+9,肩胛與腋窩,鄰近,右,2243,1290,Axillary artery.r,Pectoralis minor muscle.r,0,0.0091,1,0,-12.8333,145.4504,-0.5102
+9,肩胛與腋窩,鄰近,左,2412,1289,Axillary vein.l,Pectoralis minor muscle.l,0,0,1,1,13.3559,145.0618,-0.1
+9,肩胛與腋窩,鄰近,右,2408,1290,Axillary vein.r,Pectoralis minor muscle.r,0,0,1,1,-13.1667,144.727,0.1021
+9,肩胛與腋窩,鄰近,左,2240,1413,Axillary artery.l,Posterior cord of brachial plexus.l,14.5986,13.0576,0,0,13.02483,145.08786,-1.87023
+9,肩胛與腋窩,鄰近,右,2243,1411,Axillary artery.r,Posterior cord of brachial plexus.r,14.5986,13.0576,0,0,-13.02483,145.08786,-1.87023
+9,上臂與肘前,接續,左,1433,1422,Radial nerve.l,Deep branch of radial nerve.l,0,0,1,1,24.6206,114.9147,-1.7676
+9,上臂與肘前,接續,右,1429,1420,Radial nerve.r,Deep branch of radial nerve.r,0,0,1,1,-24.6206,114.9147,-1.7676
+9,上臂與肘前,接續,左,1433,1426,Radial nerve.l,Superficial branch of radial nerve.l,0,0,1,1,24.5382,114.8912,-1.7324
+9,上臂與肘前,接續,右,1429,1424,Radial nerve.r,Superficial branch of radial nerve.r,0,0,1,1,-24.5382,114.8912,-1.7324
+9,上臂與肘前,接續,左,2237,2216,Brachial artery.l,Radial artery.l,0,0,1,1,23.8382,113.2618,-1.2
+9,上臂與肘前,接續,右,2234,2214,Brachial artery.r,Radial artery.r,0,0,1,1,-23.8382,113.2618,-1.2
+9,上臂與肘前,接續,左,2237,2231,Brachial artery.l,Ulnar artery.l,0,0,1,1,23.5265,114.6794,-1.5441
+9,上臂與肘前,接續,右,2234,2228,Brachial artery.r,Ulnar artery.r,0,0,1,1,-23.5265,114.6794,-1.5441
+9,上臂與肘前,鄰近,左,1433,90,Radial nerve.l,Humerus.l,0,0.012,1,0,21.4529,130.6,-4.8382
+9,上臂與肘前,鄰近,右,1429,91,Radial nerve.r,Humerus.r,0,0.0542,1,0,-21.4529,130.6,-4.8382
+9,上臂與肘前,鄰近,左,1476,2244,Median nerve.l,Anterior circumflex humeral artery.l,0,0.0315,1,0,16.4735,142.2,-0.9382
+9,上臂與肘前,鄰近,右,1470,2241,Median nerve.r,Anterior circumflex humeral artery.r,0,0.0315,1,0,-16.4735,142.2,-0.9382
+9,上臂與肘前,鄰近,左,1476,2237,Median nerve.l,Brachial artery.l,0,0,1,1,19.1382,125.0529,-2.3971
+9,上臂與肘前,鄰近,右,1470,2234,Median nerve.r,Brachial artery.r,0,0,1,1,-19.1382,125.0529,-2.3971
+9,上臂與肘前,鄰近,左,1463,2392,Ulnar nerve.l,Basilic vein.l,0,0.523,1,0,22.8235,98.7559,-0.1618
+9,上臂與肘前,鄰近,右,1459,2391,Ulnar nerve.r,Basilic vein.r,0,0.523,1,0,-22.8235,98.7559,-0.1618
+9,上臂與肘前,鄰近,左,1463,2404,Ulnar nerve.l,Brachial veins.l,0,0.3595,1,0,19.1588,131.6706,-2.5971
+9,上臂與肘前,鄰近,右,1459,2403,Ulnar nerve.r,Brachial veins.r,0,0.3595,1,0,-19.1588,131.6706,-2.5971
+9,上臂與肘前,鄰近,左,1463,90,Ulnar nerve.l,Humerus.l,2.3851,2.3851,0,0,19.5433,116.25623,-4.41546
+9,上臂與肘前,鄰近,右,1459,91,Ulnar nerve.r,Humerus.r,2.3851,2.3851,0,0,-19.5433,116.25623,-4.41546
+9,上臂與肘前,鄰近,左,1463,128,Ulnar nerve.l,Ulna.l,6.3243,6.3243,0,0,24.64214,94.81415,1.10617
+9,上臂與肘前,鄰近,右,1459,129,Ulnar nerve.r,Ulna.r,6.3243,6.3243,0,0,-24.64214,94.81415,1.10617
+9,上臂與肘前,鄰近,左,1418,1140,Musculocutaneous nerve.l,Coracobrachialis muscle.l,8.2138,8.2138,0,0,18.05843,137.91833,-1.24327
+9,上臂與肘前,鄰近,右,1416,1141,Musculocutaneous nerve.r,Coracobrachialis muscle.r,8.2138,8.2138,0,0,-18.05843,137.91833,-1.24327
+9,前臂與手腕,接續,左,1422,1423,Deep branch of radial nerve.l,Posterior interosseous nerve of forearm.l,0,0,1,1,26.1088,111.9176,-3.15
+9,前臂與手腕,接續,右,1420,1421,Deep branch of radial nerve.r,Posterior interosseous nerve of forearm.r,0,0,1,1,-26.1088,111.9176,-3.15
+9,前臂與手腕,接續,左,1463,1449,Ulnar nerve.l,Dorsal branch of ulnar nerve.l,0,0,1,1,24.9265,92.9441,1.9412
+9,前臂與手腕,接續,右,1459,1447,Ulnar nerve.r,Dorsal branch of ulnar nerve.r,0,0,1,1,-24.9265,92.9441,1.9412
+9,前臂與手腕,接續,左,2216,2213,Radial artery.l,Deep palmar arch.l,0,0,1,1,30.1706,88.9265,1.6324
+9,前臂與手腕,接續,右,2214,2212,Radial artery.r,Deep palmar arch.r,0,0,1,1,-30.1706,88.9265,1.6324
+9,前臂與手腕,接續,左,2231,2232,Ulnar artery.l,Superficial palmar arch.l,0.0028,0.0028,0,0,26.6879,90.52705,2.74776
+9,前臂與手腕,接續,右,2228,2229,Ulnar artery.r,Superficial palmar arch.r,0.0028,0.0028,0,0,-26.6879,90.52705,2.74776
+9,前臂與手腕,鄰近,左,1476,1148,Median nerve.l,Deep head of pronator teres.l,0,0,1,1,23.8706,110.8382,-1.7059
+9,前臂與手腕,鄰近,右,1470,1149,Median nerve.r,Deep head of pronator teres.r,0,0,1,1,-23.8706,110.8382,-1.7059
+9,前臂與手腕,鄰近,左,1476,1160,Median nerve.l,Superficial head of pronator teres.l,0,0,1,1,23.7294,112.55,-1.3235
+9,前臂與手腕,鄰近,右,1470,1161,Median nerve.r,Superficial head of pronator teres.r,0,0,1,1,-23.7294,112.55,-1.3235
+9,前臂與手腕,鄰近,左,1476,1325,Median nerve.l,Flexor retinaculum of wrist.l,6.0103,5.8228,0,0,27.09745,90.83618,3.43565
+9,前臂與手腕,鄰近,右,1470,1326,Median nerve.r,Flexor retinaculum of wrist.r,6.0103,5.8228,0,0,-27.09745,90.83618,3.43565
+9,前臂與手腕,鄰近,左,1476,2395,Median nerve.l,Superficial venous palmar arch.l,0,0.0386,1,0,27.1382,91.1441,2.9029
+9,前臂與手腕,鄰近,右,1470,2393,Median nerve.r,Superficial venous palmar arch.r,0,0.0386,1,0,-27.1382,91.1441,2.9029
+9,前臂與手腕,鄰近,左,1476,2217,Median nerve.l,Palmar carpal branch of radial artery.l,0,0,1,1,26.8382,92.1529,2.65
+9,前臂與手腕,鄰近,右,1470,2215,Median nerve.r,Palmar carpal branch of radial artery.r,0,0,1,1,-26.8412,92.2471,2.6235
+9,前臂與手腕,鄰近,左,1463,2231,Ulnar nerve.l,Ulnar artery.l,6.2987,6.2987,0,0,24.94953,94.44138,1.7225
+9,前臂與手腕,鄰近,右,1459,2228,Ulnar nerve.r,Ulnar artery.r,6.2987,6.2987,0,0,-24.94953,94.44138,1.7225
+9,前臂與手腕,鄰近,左,1463,102,Ulnar nerve.l,Pisiform bone.l,33.9355,33.9355,0,0,25.20735,91.26618,2.57794
+9,前臂與手腕,鄰近,右,1459,103,Ulnar nerve.r,Pisiform bone.r,33.9355,33.9355,0,0,-25.20735,91.26618,2.57794
+9,掌弓與指神經,接續,左,1476,1474,Median nerve.l,Common palmar digital branches of median nerve.l,0,0,1,1,27.7676,88.0147,3.6059
+9,掌弓與指神經,接續,右,1470,1468,Median nerve.r,Common palmar digital branches of median nerve.r,0,0,1,1,-27.7676,88.0147,3.6059
+9,掌弓與指神經,接續,左,1474,1467,Common palmar digital branches of median nerve.l,Proper palmar digital branches of median nerve.l,0,0,1,1,28.0382,81.8088,4.6794
+9,掌弓與指神經,接續,右,1468,1466,Common palmar digital branches of median nerve.r,Proper palmar digital branches of median nerve.r,0,0,1,1,-31.4647,83.0441,4.3206
+9,掌弓與指神經,接續,左,1463,1455,Ulnar nerve.l,Superficial branch of ulnar nerve.l,0,0,1,1,25.1529,92.3853,2.2206
+9,掌弓與指神經,接續,右,1459,1453,Ulnar nerve.r,Superficial branch of ulnar nerve.r,0,0,1,1,-25.1529,92.3853,2.2206
+9,掌弓與指神經,接續,左,1455,1454,Superficial branch of ulnar nerve.l,Common palmar digital branches of ulnar nerve.l,0,0,1,1,26.1676,88.7382,3.6706
+9,掌弓與指神經,接續,右,1453,1452,Superficial branch of ulnar nerve.r,Common palmar digital branches of ulnar nerve.r,0,0,1,1,-26.1676,88.7382,3.6706
+9,掌弓與指神經,接續,左,1454,1451,Common palmar digital branches of ulnar nerve.l,Proper palmar digital branches of ulnar nerve.l,0,0,1,1,26.1176,82.3735,4.4118
+9,掌弓與指神經,接續,右,1452,1450,Common palmar digital branches of ulnar nerve.r,Proper palmar digital branches of ulnar nerve.r,0,0,1,1,-26.1176,82.3735,4.4118
+9,掌弓與指神經,接續,左,1449,1448,Dorsal branch of ulnar nerve.l,Dorsal digital branches of ulnar nerve.l,0,0,1,1,24.3294,82.2941,3.8118
+9,掌弓與指神經,接續,右,1447,1446,Dorsal branch of ulnar nerve.r,Dorsal digital branches of ulnar nerve.r,0,0,1,1,-24.3294,82.2941,3.8118
+9,掌弓與指神經,接續,左,1426,1427,Superficial branch of radial nerve.l,Dorsal digital branches of radial nerve.l,0,0,1,1,29.3912,86.6853,1.4353
+9,掌弓與指神經,接續,右,1424,1425,Superficial branch of radial nerve.r,Dorsal digital branches of radial nerve.r,0,0,1,1,-31.4029,87.7265,2.3235
+9,掌弓與指神經,接續,左,2232,2226,Superficial palmar arch.l,Common palmar digital arteries.l,0,0,1,1,26.5029,85.3,3.1618
+9,掌弓與指神經,接續,右,2229,2224,Superficial palmar arch.r,Common palmar digital arteries.r,0,0,1,1,-28.8176,85.3882,3.3618
+9,掌弓與指神經,接續,左,2226,2227,Common palmar digital arteries.l,Proper palmar digital arteries.l,0,0,1,1,25.9235,82.9676,5.1794
+9,掌弓與指神經,接續,右,2224,2225,Common palmar digital arteries.r,Proper palmar digital arteries.r,0,0,1,1,-31.8088,81.2971,4.2706
+9,掌弓與指神經,鄰近,左,1467,2227,Proper palmar digital branches of median nerve.l,Proper palmar digital arteries.l,0,0,1,1,27.7118,77.8176,6.5559
+9,掌弓與指神經,鄰近,右,1466,2225,Proper palmar digital branches of median nerve.r,Proper palmar digital arteries.r,0,0,1,1,-31.8676,77.1824,6.3471
+9,掌弓與指神經,鄰近,左,1451,2227,Proper palmar digital branches of ulnar nerve.l,Proper palmar digital arteries.l,0.7621,0.7621,0,0,24.83399,78.20117,7.04935
+9,掌弓與指神經,鄰近,右,1450,2225,Proper palmar digital branches of ulnar nerve.r,Proper palmar digital arteries.r,0.7621,0.7621,0,0,-24.83399,78.20117,7.04935
+9,掌弓與指神經,鄰近,左,1427,2207,Dorsal digital branches of radial nerve.l,Dorsal digital arteries of hand.l,0,0,1,1,27.5412,81.35,3.6971
+9,掌弓與指神經,鄰近,右,1425,2205,Dorsal digital branches of radial nerve.r,Dorsal digital arteries of hand.r,0,0,1,1,-27.7941,81.4324,3.4647
+9,掌弓與指神經,鄰近,左,1448,2207,Dorsal digital branches of ulnar nerve.l,Dorsal digital arteries of hand.l,0.9808,0.9808,0,0,24.48184,76.55945,7.90351
+9,掌弓與指神經,鄰近,右,1446,2205,Dorsal digital branches of ulnar nerve.r,Dorsal digital arteries of hand.r,0.9808,0.9808,0,0,-24.48184,76.55945,7.90351
+10,胸廓與橫膈,接續,左,2328,2329,Left brachiocephalic vein,Superior vena cava,0,0,1,1,-2.5676,144.4206,2.7
+10,胸廓與橫膈,接續,右,2325,2329,Right brachiocephalic vein,Superior vena cava,0,0,1,1,-1.8441,144.9529,1.45
+10,胸廓與橫膈,接續,共用,1974,2008,Thoracic aorta,Abdominal aorta,0,0,1,1,0.5353,125.2912,-1.3882
+10,胸廓與橫膈,接續,共用,2440,2441,Inferior vena cava (thoracic part),Inferior vena cava (abdominal part),0,0,1,1,-0.6294,123.5118,2.3794
+10,胸廓與橫膈,鄰近,左,1376,1974,Vagus nerve (X).l,Thoracic aorta,0,0,1,1,0.9382,142.0853,-3.6118
+10,胸廓與橫膈,鄰近,右,1375,1974,Vagus nerve (X).r,Thoracic aorta,0,0,1,1,2.3912,132.1706,-1.8971
+10,胸廓與橫膈,鄰近,左,1481,1969,Intercostal nerves.l,Posterior intercostal arteries.l,0,0,1,1,11.6412,112.4853,-1.2853
+10,胸廓與橫膈,鄰近,右,1480,1970,Intercostal nerves.r,Posterior intercostal arteries.r,0,0,1,1,-11.6412,112.4853,-1.2971
+10,胸廓與橫膈,鄰近,左,1481,2166,Intercostal nerves.l,Internal thoracic artery.l,0,0,1,1,1.2618,134.2441,9.9235
+10,胸廓與橫膈,鄰近,右,1480,2169,Intercostal nerves.r,Internal thoracic artery.r,0,0,1,1,-1.6824,134.0588,9.9235
+10,胸廓與橫膈,鄰近,左,1481,222,Intercostal nerves.l,Seventh rib.l,0,0,1,1,11.5412,123.7265,7.7676
+10,胸廓與橫膈,鄰近,右,1480,223,Intercostal nerves.r,Seventh rib.r,0,0,1,1,-12.1588,124.1912,7.1618
+10,胸廓與橫膈,鄰近,共用,1272,1974,Diaphragm,Thoracic aorta,0,0,1,1,0.3676,127.3441,-0.3294
+10,胸廓與橫膈,鄰近,共用,1272,2441,Diaphragm,Inferior vena cava (abdominal part),0,0,1,1,-1.0853,120.8441,1.2382
+10,胸廓與橫膈,鄰近,共用,1272,2008,Diaphragm,Abdominal aorta,0,0,1,1,1.6176,121.4029,0.3794
+10,腹部與腎血管,接續,左,2008,2001,Abdominal aorta,Left renal artery,0,0,1,1,1.5941,117.0471,1.9206
+10,腹部與腎血管,接續,右,2008,2000,Abdominal aorta,Right renal artery,0,0,1,1,0.0176,117.1971,1.5912
+10,腹部與腎血管,接續,共用,2008,1986,Abdominal aorta,Superior mesenteric artery,0,0,1,1,0.2912,118.6294,2.6059
+10,腹部與腎血管,接續,左,2008,2030,Abdominal aorta,Common iliac artery.l,0,0,1,1,-0.2559,108.3471,2.85
+10,腹部與腎血管,接續,右,2008,2029,Abdominal aorta,Common iliac artery.r,0,0,1,1,-0.2559,108.3471,2.85
+10,腹部與腎血管,接續,左,2419,2441,Left renal vein,Inferior vena cava (abdominal part),0,0,1,1,-0.3618,116.2,3.1971
+10,腹部與腎血管,接續,右,2417,2441,Right renal vein,Inferior vena cava (abdominal part),0,0,1,1,-1.8206,115.7559,2.5265
+10,腹部與腎血管,接續,左,2030,2024,Common iliac artery.l,Internal iliac artery.l,0,0,1,1,2.6941,103.5,0.6353
+10,腹部與腎血管,接續,右,2029,2023,Common iliac artery.r,Internal iliac artery.r,0,0,1,1,-2.9529,103.0529,1.6529
+10,腹部與腎血管,接續,左,2030,2028,Common iliac artery.l,External iliac artery.l,0,0,1,1,2.9471,103.7059,0.5941
+10,腹部與腎血管,接續,右,2029,2027,Common iliac artery.r,External iliac artery.r,0,0,1,1,-3.5647,103.7912,1.1794
+10,腹部與腎血管,鄰近,左,2419,1986,Left renal vein,Superior mesenteric artery,0,0,1,1,-0.1912,116.6,3.3647
+10,腹部與腎血管,鄰近,右,2417,1986,Right renal vein,Superior mesenteric artery,15.5524,15.5524,0,0,-1.04905,115.67977,2.99336
+10,腹部與腎血管,鄰近,左,2419,2008,Left renal vein,Abdominal aorta,0,0,1,1,0.4353,116.8412,3.3441
+10,腹部與腎血管,鄰近,右,2417,2008,Right renal vein,Abdominal aorta,8.5246,8.5246,0,0,-0.44663,116.05157,1.79122
+10,腹部與腎血管,鄰近,左,2001,2419,Left renal artery,Left renal vein,0,0,1,1,2.5912,117.0618,0.8235
+10,腹部與腎血管,鄰近,右,2000,2417,Right renal artery,Right renal vein,2.4496,2.4496,0,0,-2.44232,116.17514,0.74846
+10,腹部與腎血管,鄰近,共用,2008,2441,Abdominal aorta,Inferior vena cava (abdominal part),0,0,1,1,-0.4088,108.9206,3.1882
+10,腰叢與骨盆底,接續,左,2028,2307,External iliac artery.l,Femoral artery.l,0,0,1,1,5.55,94.5118,3.4471
+10,腰叢與骨盆底,接續,右,2027,2305,External iliac artery.r,Femoral artery.r,0,0,1,1,-5.55,94.5118,3.4471
+10,腰叢與骨盆底,接續,左,1502,1493,Femoral nerve.l,Saphenous nerve.l,0,0,1,1,6.5794,90.6824,4.3059
+10,腰叢與骨盆底,接續,右,1500,1487,Femoral nerve.r,Saphenous nerve.r,0,0,1,1,-6.5794,90.6824,4.3059
+10,腰叢與骨盆底,鄰近,左,1502,2254,Femoral nerve.l,Deep femoral artery.l,0,0.2769,1,0,6.9471,88.1088,3.7912
+10,腰叢與骨盆底,鄰近,右,1500,2253,Femoral nerve.r,Deep femoral artery.r,0,0.2769,1,0,-6.55,87.75,4.5088
+10,腰叢與骨盆底,鄰近,左,1502,2442,Femoral nerve.l,Lumbar veins.l,0,0.0684,1,0,4.7471,111.2647,-2.4765
+10,腰叢與骨盆底,鄰近,右,1500,2443,Femoral nerve.r,Lumbar veins.r,0,0.0062,1,0,-4.6971,111.3382,-2.4265
+10,腰叢與骨盆底,鄰近,左,1502,2527,Femoral nerve.l,Deep external pudendal artery.l,0,0,1,1,6.5088,87.9618,4.5441
+10,腰叢與骨盆底,鄰近,右,1500,2525,Femoral nerve.r,Deep external pudendal artery.r,0,0,1,1,-6.5088,87.9618,4.5441
+10,腰叢與骨盆底,鄰近,左,1502,1014,Femoral nerve.l,Psoas major.l,0,0,1,1,7.3559,95.7824,2.8706
+10,腰叢與骨盆底,鄰近,右,1500,1015,Femoral nerve.r,Psoas major.r,0,0,1,1,-7.3559,95.7824,2.8706
+10,腰叢與骨盆底,鄰近,左,1507,1014,Obturator nerve.l,Psoas major.l,0,0,1,1,5.1941,100.3471,-2.3882
+10,腰叢與骨盆底,鄰近,右,1504,1015,Obturator nerve.r,Psoas major.r,0,0,1,1,-5.1941,100.3471,-2.3882
+10,腰叢與骨盆底,鄰近,左,1507,1004,Obturator nerve.l,Obturator internus.l,0,0.1043,1,0,4.2647,90.7235,1.3265
+10,腰叢與骨盆底,鄰近,右,1504,1005,Obturator nerve.r,Obturator internus.r,0,0.1043,1,0,-4.2647,90.7235,1.3265
+10,腰叢與骨盆底,鄰近,左,1574,68,Pudendal nerve.l,Hip bone.l,0,0.0424,1,0,1.2118,86.0353,1.4618
+10,腰叢與骨盆底,鄰近,右,1575,69,Pudendal nerve.r,Hip bone.r,0,0.0424,1,0,-1.2118,86.0353,1.4618
+10,腰叢與骨盆底,鄰近,左,1574,264,Pudendal nerve.l,Sacrum,0,0,1,1,1.9059,93.0059,-7.7588
+10,腰叢與骨盆底,鄰近,右,1575,264,Pudendal nerve.r,Sacrum,0,0,1,1,-2.6471,92.4618,-7.1176
+10,腰叢與骨盆底,鄰近,左,1574,2496,Pudendal nerve.l,Internal pudendal artery.l,15.879,15.879,0,0,3.00573,86.02322,-3.83899
+10,腰叢與骨盆底,鄰近,右,1575,2495,Pudendal nerve.r,Internal pudendal artery.r,15.879,15.879,0,0,-3.00573,86.02322,-3.83899
+10,腰叢與骨盆底,鄰近,左,1574,2424,Pudendal nerve.l,Internal pudendal vein.l,1.1332,1.154,0,0,1.35603,86.073,0.81079
+10,腰叢與骨盆底,鄰近,右,1575,2423,Pudendal nerve.r,Internal pudendal vein.r,1.1332,1.154,0,0,-1.35603,86.073,0.81079
+10,腰叢與骨盆底,鄰近,左,1574,1262,Pudendal nerve.l,Iliococcygeus muscle.l,0,0,1,1,2.5088,87.2029,-5.4
+10,腰叢與骨盆底,鄰近,右,1575,1263,Pudendal nerve.r,Iliococcygeus muscle.r,0,0,1,1,-2.5088,87.2029,-5.4
+10,薦叢分支與骨盆出口,接續,左,1573,1578,Posterior root of posterior femoral cutaneous nerve.l,Posterior femoral cutaneous nerve.l,0,0,1,1,4.6706,93.5794,-5.0676
+10,薦叢分支與骨盆出口,接續,右,1572,1570,Posterior root of posterior femoral cutaneous nerve.r,Posterior femoral cutaneous nerve.r,0,0,1,1,-4.6706,93.5794,-5.0676
+10,薦叢分支與骨盆出口,接續,左,1579,1578,Anterior root of posterior femoral cutaneous nerve.l,Posterior femoral cutaneous nerve.l,0,0,1,1,4.1088,94.7118,-5.7324
+10,薦叢分支與骨盆出口,接續,右,1571,1570,Anterior root of posterior femoral cutaneous nerve.r,Posterior femoral cutaneous nerve.r,0,0,1,1,-4.3265,94.4971,-5.5412
+10,薦叢分支與骨盆出口,鄰近,共用,1552,264,Cauda equina,Sacrum,0.2867,0.2867,0,0,0.81421,93.91273,-8.64425
+10,薦叢分支與骨盆出口,鄰近,左,1564,2013,Superior gluteal nerve.l,Superior gluteal artery.l,0.5683,0.5683,0,0,3.55958,97.6272,-3.03681
+10,薦叢分支與骨盆出口,鄰近,右,1565,2012,Superior gluteal nerve.r,Superior gluteal artery.r,0.5683,0.5683,0,0,-3.55958,97.6272,-3.03681
+10,薦叢分支與骨盆出口,鄰近,左,1564,1006,Superior gluteal nerve.l,Piriformis muscle.l,0,0,1,1,7.8529,95.2941,-3.9765
+10,薦叢分支與骨盆出口,鄰近,右,1565,1007,Superior gluteal nerve.r,Piriformis muscle.r,0,0,1,1,-8.1824,95.2,-3.9618
+10,薦叢分支與骨盆出口,鄰近,左,1567,1006,Nerve to piriformis muscle.l,Piriformis muscle.l,0,0,1,1,4.4618,94.6824,-4.6853
+10,薦叢分支與骨盆出口,鄰近,右,1566,1007,Nerve to piriformis muscle.r,Piriformis muscle.r,0,0,1,1,-6.9618,93.6971,-4.3706
+10,薦叢分支與骨盆出口,鄰近,左,1569,1537,Nerve to quadratus femoris muscle.l,Sciatic nerve.l,0,0,1,1,2.7176,97.5794,-3.7294
+10,薦叢分支與骨盆出口,鄰近,右,1568,1530,Nerve to quadratus femoris muscle.r,Sciatic nerve.r,0,0,1,1,-2.6235,97.7471,-3.7853
+10,薦叢分支與骨盆出口,鄰近,左,1578,1537,Posterior femoral cutaneous nerve.l,Sciatic nerve.l,2.07,2.07,0,0,4.43999,94.568,-5.61039
+10,薦叢分支與骨盆出口,鄰近,右,1570,1530,Posterior femoral cutaneous nerve.r,Sciatic nerve.r,2.07,2.07,0,0,-4.43999,94.568,-5.61039
+10,薦叢分支與骨盆出口,鄰近,左,1574,445,Pudendal nerve.l,Sacrospinous ligament.l,0,0,1,1,2.6176,92.3147,-7.0588
+10,薦叢分支與骨盆出口,鄰近,右,1575,446,Pudendal nerve.r,Sacrospinous ligament.r,0.1391,0.1391,0,0,-2.61499,92.44505,-7.01618
+10,薦叢分支與骨盆出口,鄰近,左,1574,447,Pudendal nerve.l,Sacrotuberous ligament.l,0,0,1,1,3.4412,89.3588,-6.9559
+10,薦叢分支與骨盆出口,鄰近,右,1575,448,Pudendal nerve.r,Sacrotuberous ligament.r,0,0,1,1,-2.8941,89.6647,-7.0294
+10,薦叢分支與骨盆出口,鄰近,左,1574,1004,Pudendal nerve.l,Obturator internus.l,11.8858,11.8858,0,0,1.8932,86.3232,0.34617
+10,薦叢分支與骨盆出口,鄰近,右,1575,1005,Pudendal nerve.r,Obturator internus.r,11.8858,11.8858,0,0,-1.8932,86.3232,0.34617
+10,薦叢分支與骨盆出口,鄰近,左,1574,1552,Pudendal nerve.l,Cauda equina,0,0,1,1,1.3853,93.6559,-8.5441
+10,薦叢分支與骨盆出口,鄰近,右,1575,1552,Pudendal nerve.r,Cauda equina,0,0,1,1,-1.3912,93.6618,-8.6353
+11,髖臀與大腿,接續,左,2307,2254,Femoral artery.l,Deep femoral artery.l,0,0,1,1,5.9529,88.9,4.3088
+11,髖臀與大腿,接續,右,2305,2253,Femoral artery.r,Deep femoral artery.r,0,0,1,1,-6.2441,89.2206,4.5706
+11,髖臀與大腿,接續,左,2307,2298,Femoral artery.l,Popliteal artery.l,0,0,1,1,7.2706,59.1882,-1.3059
+11,髖臀與大腿,接續,右,2305,2291,Femoral artery.r,Popliteal artery.r,0,0,1,1,-7.2706,59.1882,-1.3059
+11,髖臀與大腿,接續,左,1537,1538,Sciatic nerve.l,Tibial nerve.l,0,0,1,1,8.2,56.8676,-4.3441
+11,髖臀與大腿,接續,右,1530,1531,Sciatic nerve.r,Tibial nerve.r,0,0,1,1,-8.2,56.8676,-4.3441
+11,髖臀與大腿,接續,左,1537,1543,Sciatic nerve.l,Common fibular nerve.l,1.2328,1.2328,0,0,8.07575,56.85714,-4.30211
+11,髖臀與大腿,接續,右,1530,1536,Sciatic nerve.r,Common fibular nerve.r,1.2328,1.2328,0,0,-8.07575,56.85714,-4.30211
+11,髖臀與大腿,鄰近,左,1537,1006,Sciatic nerve.l,Piriformis muscle.l,0,0,1,1,5.0176,92.4265,-5.3647
+11,髖臀與大腿,鄰近,右,1530,1007,Sciatic nerve.r,Piriformis muscle.r,0,0,1,1,-5.7,92.2382,-5.6676
+11,髖臀與大腿,鄰近,左,1537,2020,Sciatic nerve.l,Inferior gluteal artery.l,0,0,1,1,7.0059,85.2618,-6.3853
+11,髖臀與大腿,鄰近,右,1530,2019,Sciatic nerve.r,Inferior gluteal artery.r,0,0,1,1,-7.0059,85.2618,-6.3853
+11,髖臀與大腿,鄰近,左,1537,2429,Sciatic nerve.l,Inferior gluteal veins.l,0,0,1,1,6.6618,85.9265,-6.1824
+11,髖臀與大腿,鄰近,右,1530,2426,Sciatic nerve.r,Inferior gluteal veins.r,0,0,1,1,-6.6618,85.9265,-6.1824
+11,髖臀與大腿,鄰近,左,1502,2307,Femoral nerve.l,Femoral artery.l,0,0,1,1,6.5588,72.4971,4.0088
+11,髖臀與大腿,鄰近,右,1500,2305,Femoral nerve.r,Femoral artery.r,0,0,1,1,-6.5588,72.4971,4.0088
+11,髖臀與大腿,鄰近,左,1502,2481,Femoral nerve.l,Femoral vein.l,0,0,1,1,6.5882,77.2941,3.6588
+11,髖臀與大腿,鄰近,右,1500,2478,Femoral nerve.r,Femoral vein.r,0,0,1,1,-6.5882,77.2941,3.6588
+11,髖臀與大腿,鄰近,左,2307,2481,Femoral artery.l,Femoral vein.l,0,0,1,1,7.1588,59.5118,-1.7912
+11,髖臀與大腿,鄰近,右,2305,2478,Femoral artery.r,Femoral vein.r,0,0,1,1,-7.1588,59.5118,-1.7912
+11,髖臀與大腿,鄰近,左,1493,2307,Saphenous nerve.l,Femoral artery.l,0,0,1,1,5.0441,64.0353,1.4529
+11,髖臀與大腿,鄰近,右,1487,2305,Saphenous nerve.r,Femoral artery.r,0,0,1,1,-5.0441,64.0353,1.4529
+11,髖臀與大腿,鄰近,左,1493,1022,Saphenous nerve.l,Adductor longus.l,0.2278,0.2278,0,0,5.70202,76.81011,4.07003
+11,髖臀與大腿,鄰近,右,1487,1023,Saphenous nerve.r,Adductor longus.r,0.2278,0.2278,0,0,-5.70202,76.81011,4.07003
+11,髖臀與大腿,鄰近,左,2307,1024,Femoral artery.l,Adductor magnus.l,0,0,1,1,6.1471,60.6088,-0.8529
+11,髖臀與大腿,鄰近,右,2305,1026,Femoral artery.r,Adductor magnus.r,0,0,1,1,-7.1118,59.5588,-1.0618
+11,髖臀與大腿,鄰近,左,1537,1082,Sciatic nerve.l,Long head of biceps femoris.l,0,0,1,1,8.1941,62.8618,-4.0382
+11,髖臀與大腿,鄰近,右,1530,1083,Sciatic nerve.r,Long head of biceps femoris.r,0,0,1,1,-8.1941,62.8618,-4.0382
+11,膝窩與小腿,接續,左,2298,2266,Popliteal artery.l,Anterior tibial artery.l,0,0,1,1,9.5471,40.6706,-5.75
+11,膝窩與小腿,接續,右,2291,2265,Popliteal artery.r,Anterior tibial artery.r,0,0,1,1,-9.8147,40.6559,-5.6029
+11,膝窩與小腿,接續,左,2298,2289,Popliteal artery.l,Posterior tibial artery.l,0,0,1,1,9.7265,38.7176,-4.9265
+11,膝窩與小腿,接續,右,2291,2287,Popliteal artery.r,Posterior tibial artery.r,0,0,1,1,-9.7265,38.7176,-4.9265
+11,膝窩與小腿,接續,左,1543,1521,Common fibular nerve.l,Superficial fibular nerve.l,0,0,1,1,12.8735,40.5529,-4.9147
+11,膝窩與小腿,接續,右,1536,1517,Common fibular nerve.r,Superficial fibular nerve.r,0,0,1,1,-12.8735,40.5529,-4.9147
+11,膝窩與小腿,接續,左,1543,1529,Common fibular nerve.l,Deep fibular nerve.l,0,0,1,1,12.9,40.5765,-4.8471
+11,膝窩與小腿,接續,右,1536,1526,Common fibular nerve.r,Deep fibular nerve.r,0,0,1,1,-12.9,40.5765,-4.8471
+11,膝窩與小腿,接續,左,1493,1492,Saphenous nerve.l,Infrapatellar branch of saphenous nerve.l,0,0,1,1,5.6412,37.7676,-2.1324
+11,膝窩與小腿,接續,右,1487,1486,Saphenous nerve.r,Infrapatellar branch of saphenous nerve.r,0,0,1,1,-5.6176,37.6853,-2.1559
+11,膝窩與小腿,鄰近,左,2298,2476,Popliteal artery.l,Popliteal vein.l,0,0,1,1,8.4324,44.3,-6.8618
+11,膝窩與小腿,鄰近,右,2291,2474,Popliteal artery.r,Popliteal vein.r,0,0,1,1,-8.4324,44.3,-6.8618
+11,膝窩與小腿,鄰近,左,1538,2476,Tibial nerve.l,Popliteal vein.l,0,0,1,1,8.4676,44.2824,-7.0353
+11,膝窩與小腿,鄰近,右,1531,2474,Tibial nerve.r,Popliteal vein.r,0,0,1,1,-8.4676,44.2824,-7.0353
+11,膝窩與小腿,鄰近,左,1543,2302,Common fibular nerve.l,Middle genicular artery.l,0,0.0073,1,0,10.3912,49.0412,-5.9324
+11,膝窩與小腿,鄰近,右,1536,2295,Common fibular nerve.r,Middle genicular artery.r,0,0.0073,1,0,-10.3912,49.0412,-5.9324
+11,膝窩與小腿,鄰近,左,1538,2301,Tibial nerve.l,Inferior lateral genicular artery.l,0,0.117,1,0,9.0471,46.2324,-6.7059
+11,膝窩與小腿,鄰近,右,1531,2294,Tibial nerve.r,Inferior lateral genicular artery.r,0,0.1387,1,0,-8.7794,45.3765,-6.7029
+11,膝窩與小腿,鄰近,左,1543,62,Common fibular nerve.l,Fibula.l,1.7739,1.7739,0,0,12.00843,41.49557,-5.54805
+11,膝窩與小腿,鄰近,右,1536,63,Common fibular nerve.r,Fibula.r,1.7739,1.7739,0,0,-12.00843,41.49557,-5.54805
+11,膝窩與小腿,鄰近,左,1529,2266,Deep fibular nerve.l,Anterior tibial artery.l,4.049,4.049,0,0,10.0892,15.48808,-2.61521
+11,膝窩與小腿,鄰近,右,1526,2265,Deep fibular nerve.r,Anterior tibial artery.r,4.049,4.049,0,0,-10.0892,15.48808,-2.61521
+11,膝窩與小腿,鄰近,左,1538,1080,Tibial nerve.l,Soleus muscle.l,0,0,1,1,10.05,40.5853,-6.3353
+11,膝窩與小腿,鄰近,右,1531,1081,Tibial nerve.r,Soleus muscle.r,0,0,1,1,-10.3324,39.4618,-5.7559
+11,踝管與足底,接續,左,1538,1541,Tibial nerve.l,Lateral plantar nerve.l,0,0,1,1,6.0412,6.0676,-5.7853
+11,踝管與足底,接續,右,1531,1534,Tibial nerve.r,Lateral plantar nerve.r,0,0,1,1,-6.0412,6.0676,-5.7853
+11,踝管與足底,接續,左,1538,1542,Tibial nerve.l,Medial plantar nerve.l,0,0,1,1,6.0471,6.0618,-5.8
+11,踝管與足底,接續,右,1531,1535,Tibial nerve.r,Medial plantar nerve.r,0,0,1,1,-6.0471,6.0618,-5.8
+11,踝管與足底,接續,左,2289,2274,Posterior tibial artery.l,Medial plantar artery.l,0,0,1,1,6.8353,4.2176,-3.2324
+11,踝管與足底,接續,右,2287,2272,Posterior tibial artery.r,Medial plantar artery.r,0,0,1,1,-6.8353,4.2176,-3.2324
+11,踝管與足底,接續,左,2289,2286,Posterior tibial artery.l,Lateral plantar artery.l,0,0,1,1,6.7794,4.1176,-2.9735
+11,踝管與足底,接續,右,2287,2285,Posterior tibial artery.r,Lateral plantar artery.r,0,0,1,1,-6.7794,4.1176,-2.9735
+11,踝管與足底,接續,左,2266,2262,Anterior tibial artery.l,Dorsalis pedis artery.l,0.0036,0.0036,0,0,7.66986,8.94522,-1.49436
+11,踝管與足底,接續,右,2265,2259,Anterior tibial artery.r,Dorsalis pedis artery.r,0.0036,0.0036,0,0,-7.66986,8.94522,-1.49436
+11,踝管與足底,接續,左,1541,1540,Lateral plantar nerve.l,Common plantar digital branches of lateral plantar nerve.l,0,0,1,1,10.0735,2.4059,0.3265
+11,踝管與足底,接續,右,1534,1533,Lateral plantar nerve.r,Common plantar digital branches of lateral plantar nerve.r,0,0,1,1,-10.0735,2.4059,0.3265
+11,踝管與足底,接續,左,1540,1545,Common plantar digital branches of lateral plantar nerve.l,Proper plantar digital branches of lateral plantar nerve.l,0,0,1,1,11.5294,2.2176,7.0618
+11,踝管與足底,接續,右,1533,1544,Common plantar digital branches of lateral plantar nerve.r,Proper plantar digital branches of lateral plantar nerve.r,0,0,1,1,-11.5294,2.2176,7.0618
+11,踝管與足底,鄰近,左,1538,1299,Tibial nerve.l,Flexor retinaculum of ankle.l,6.7755,6.7742,0,0,5.60591,8.30867,-6.30268
+11,踝管與足底,鄰近,右,1531,1300,Tibial nerve.r,Flexor retinaculum of ankle.r,6.7755,6.7821,0,0,-5.60591,8.30867,-6.30268
+11,踝管與足底,鄰近,左,2289,1299,Posterior tibial artery.l,Flexor retinaculum of ankle.l,2.1992,2.1992,0,0,5.46239,5.36259,-6.01242
+11,踝管與足底,鄰近,右,2287,1300,Posterior tibial artery.r,Flexor retinaculum of ankle.r,2.1992,2.1992,0,0,-5.46239,5.36259,-6.01242
+11,踝管與足底,鄰近,左,1538,58,Tibial nerve.l,Talus.l,0,0.0732,1,0,6.0529,6.4618,-5.8853
+11,踝管與足底,鄰近,右,1531,59,Tibial nerve.r,Talus.r,0,0.0732,1,0,-6.0529,6.4618,-5.8853
+11,踝管與足底,鄰近,左,2289,58,Posterior tibial artery.l,Talus.l,0,0,1,1,6.1382,6.5059,-5.7324
+11,踝管與足底,鄰近,右,2287,59,Posterior tibial artery.r,Talus.r,0,0,1,1,-6.1382,6.5059,-5.7324
+11,踝管與足底,鄰近,左,2289,66,Posterior tibial artery.l,Tibia.l,0,0,1,1,6.9382,9.0206,-5.4618
+11,踝管與足底,鄰近,右,2287,67,Posterior tibial artery.r,Tibia.r,0,0,1,1,-6.9382,9.0206,-5.4618
+11,踝管與足底,鄰近,左,1538,2289,Tibial nerve.l,Posterior tibial artery.l,0,0,1,1,6.1059,6.3353,-5.8471
+11,踝管與足底,鄰近,右,1531,2287,Tibial nerve.r,Posterior tibial artery.r,0,0,1,1,-6.1059,6.3353,-5.8471
+11,踝管與足底,鄰近,左,1538,2465,Tibial nerve.l,Posterior tibial veins.l,0,0.1907,1,0,6.4147,9.8059,-6.2059
+11,踝管與足底,鄰近,右,1531,2462,Tibial nerve.r,Posterior tibial veins.r,0,0.2347,1,0,-6.4147,9.8059,-6.2059
+11,踝管與足底,鄰近,左,1542,2274,Medial plantar nerve.l,Medial plantar artery.l,0,0.2423,1,0,7.0382,4.3706,-1.4824
+11,踝管與足底,鄰近,右,1535,2272,Medial plantar nerve.r,Medial plantar artery.r,0,0.2423,1,0,-7.0382,4.3706,-1.4824
+11,踝管與足底,鄰近,左,1542,2284,Medial plantar nerve.l,Plantar arch.l,0,0.0841,1,0,7.2059,3.6706,1.2324
+11,踝管與足底,鄰近,右,1535,2283,Medial plantar nerve.r,Plantar arch.r,0,0.0841,1,0,-7.1059,3.5353,1.6941
+11,踝管與足底,鄰近,左,1541,2461,Lateral plantar nerve.l,Lateral plantar veins.l,0,0.0608,1,0,7.7088,2.9147,-2.8559
+11,踝管與足底,鄰近,右,1534,2460,Lateral plantar nerve.r,Lateral plantar veins.r,0,0.0819,1,0,-7.6794,2.9559,-2.8206
+11,踝管與足底,鄰近,左,1542,2459,Medial plantar nerve.l,Plantar venous arch.l,0,0,1,1,7.9382,3.2206,1.3559
+11,踝管與足底,鄰近,右,1535,2458,Medial plantar nerve.r,Plantar venous arch.r,0,0,1,1,-7.7647,3.1618,1.4029
+11,踝管與足底,鄰近,左,1539,2278,Proper plantar digital branches of medial plantar nerve.l,Proper plantar digital arteries.l,0,0,1,1,9.9647,1.4471,12.4647
+11,踝管與足底,鄰近,右,1532,2276,Proper plantar digital branches of medial plantar nerve.r,Proper plantar digital arteries.r,0,0,1,1,-9.8941,1.3912,12.4971
+11,踝管與足底,鄰近,左,1545,2278,Proper plantar digital branches of lateral plantar nerve.l,Proper plantar digital arteries.l,0,0,1,1,11.9529,1.7324,8.5059
+11,踝管與足底,鄰近,右,1544,2276,Proper plantar digital branches of lateral plantar nerve.r,Proper plantar digital arteries.r,0,0,1,1,-14.2618,1.3735,8.2824

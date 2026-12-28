@@ -1,0 +1,113 @@
+﻿側,根片段,組織,間距mm,相交
+左,1,Scalenus anterior muscle.l,0.59777,0
+左,1,Scalenus medius muscle.l,0.18467,0
+左,1,Scalenus posterior muscle.l,2.75724,0
+左,1,First rib.l,23.91084,0
+左,1,Clavicle.l,46.34132,0
+左,1,Left subclavian artery,24.01086,0
+左,1,Left subclavian vein,34.61642,0
+左,1,Vertebral artery.l,0.38076,0
+左,2,Scalenus anterior muscle.l,0.77291,0
+左,2,Scalenus medius muscle.l,0.825,0
+左,2,Scalenus posterior muscle.l,4.84092,0
+左,2,First rib.l,23.22056,0
+左,2,Clavicle.l,46.07178,0
+左,2,Left subclavian artery,23.75731,0
+左,2,Left subclavian vein,34.37192,0
+左,2,Vertebral artery.l,0.06631,0
+左,3,Scalenus anterior muscle.l,0.52863,0
+左,3,Scalenus medius muscle.l,1.31549,0
+左,3,Scalenus posterior muscle.l,6.23413,0
+左,3,First rib.l,11.94732,0
+左,3,Clavicle.l,38.93272,0
+左,3,Left subclavian artery,12.26985,0
+左,3,Left subclavian vein,24.3309,0
+左,3,Vertebral artery.l,1.83211,0
+左,4,Scalenus anterior muscle.l,1.15858,0
+左,4,Scalenus medius muscle.l,1.96562,0
+左,4,Scalenus posterior muscle.l,10.43415,0
+左,4,First rib.l,3.00038,0
+左,4,Clavicle.l,32.4613,0
+左,4,Left subclavian artery,6.02561,0
+左,4,Left subclavian vein,18.91445,0
+左,4,Vertebral artery.l,1.76388,0
+左,5,Scalenus anterior muscle.l,1.64827,0
+左,5,Scalenus medius muscle.l,1.07489,0
+左,5,Scalenus posterior muscle.l,15.81624,0
+左,5,First rib.l,2.02285,0
+左,5,Clavicle.l,32.25454,0
+左,5,Left subclavian artery,5.71226,0
+左,5,Left subclavian vein,17.48659,0
+左,5,Vertebral artery.l,1.9386,0
+左,6,Scalenus anterior muscle.l,4.75884,0
+左,6,Scalenus medius muscle.l,0.0,1
+左,6,Scalenus posterior muscle.l,17.21605,0
+左,6,First rib.l,50.79265,0
+左,6,Clavicle.l,85.65269,0
+左,6,Left subclavian artery,64.36473,0
+左,6,Left subclavian vein,74.93847,0
+左,6,Vertebral artery.l,0.12511,0
+左,7,Scalenus anterior muscle.l,2.67097,0
+左,7,Scalenus medius muscle.l,0.0,1
+左,7,Scalenus posterior muscle.l,2.6699,0
+左,7,First rib.l,36.20009,0
+左,7,Clavicle.l,76.02804,0
+左,7,Left subclavian artery,52.70968,0
+左,7,Left subclavian vein,64.57616,0
+左,7,Vertebral artery.l,6.73349,0
+右,1,Scalenus anterior muscle.r,0.59777,0
+右,1,Scalenus medius muscle.r,0.18467,0
+右,1,Scalenus posterior muscle.r,2.75724,0
+右,1,First rib.r,23.92869,0
+右,1,Clavicle.r,46.34132,0
+右,1,Right subclavian artery,27.48303,0
+右,1,Right subclavian vein,35.35711,0
+右,1,Vertebral artery.r,0.38076,0
+右,2,Scalenus anterior muscle.r,0.77291,0
+右,2,Scalenus medius muscle.r,0.825,0
+右,2,Scalenus posterior muscle.r,4.84092,0
+右,2,First rib.r,23.22056,0
+右,2,Clavicle.r,46.07178,0
+右,2,Right subclavian artery,27.24372,0
+右,2,Right subclavian vein,35.09628,0
+右,2,Vertebral artery.r,0.06631,0
+右,3,Scalenus anterior muscle.r,0.52863,0
+右,3,Scalenus medius muscle.r,1.31549,0
+右,3,Scalenus posterior muscle.r,6.23413,0
+右,3,First rib.r,11.94732,0
+右,3,Clavicle.r,38.93272,0
+右,3,Right subclavian artery,15.77471,0
+右,3,Right subclavian vein,25.22046,0
+右,3,Vertebral artery.r,1.83211,0
+右,4,Scalenus anterior muscle.r,1.15858,0
+右,4,Scalenus medius muscle.r,1.96562,0
+右,4,Scalenus posterior muscle.r,10.43415,0
+右,4,First rib.r,3.00038,0
+右,4,Clavicle.r,32.4613,0
+右,4,Right subclavian artery,9.44265,0
+右,4,Right subclavian vein,19.35815,0
+右,4,Vertebral artery.r,1.76388,0
+右,5,Scalenus anterior muscle.r,1.64827,0
+右,5,Scalenus medius muscle.r,1.07489,0
+右,5,Scalenus posterior muscle.r,15.81624,0
+右,5,First rib.r,2.04076,0
+右,5,Clavicle.r,32.25454,0
+右,5,Right subclavian artery,8.99716,0
+右,5,Right subclavian vein,18.78028,0
+右,5,Vertebral artery.r,1.9386,0
+右,6,Scalenus anterior muscle.r,4.75884,0
+右,6,Scalenus medius muscle.r,0.0,1
+右,6,Scalenus posterior muscle.r,17.21605,0
+右,6,First rib.r,50.79265,0
+右,6,Clavicle.r,85.65269,0
+右,6,Right subclavian artery,67.04717,0
+右,6,Right subclavian vein,76.23211,0
+右,6,Vertebral artery.r,0.12511,0
+右,7,Scalenus anterior muscle.r,2.67097,0
+右,7,Scalenus medius muscle.r,0.0,1
+右,7,Scalenus posterior muscle.r,2.6699,0
+右,7,First rib.r,36.20009,0
+右,7,Clavicle.r,76.02804,0
+右,7,Right subclavian artery,55.09775,0
+右,7,Right subclavian vein,66.02406,0
+右,7,Vertebral artery.r,6.73349,0

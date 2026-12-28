@@ -3,6 +3,7 @@ import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js'
 import {loadLayers} from './layers'
 import patch from './candidate.json'
 import regional from './rules8.json'
+import latest from './candidate11.json'
 import refined from './candidate8.json'
 import follow from './follow8.json'
 import originalHits from './detailHits.json'
@@ -34,8 +35,12 @@ const areas=[
  ['臂叢側支與後束',8,149,-1,23,null]
 ]
 const cn={'Scalenus anterior muscle':'前斜角肌','Scalenus medius muscle':'中斜角肌','Scalenus posterior muscle':'後斜角肌','First rib':'第一肋骨','Roots of brachial plexus':'臂神經叢根','Superior trunk of brachial plexus':'上幹','Middle trunk of brachial plexus':'中幹','Inferior trunk of brachial plexus':'下幹','subclavian artery':'鎖骨下動脈','subclavian vein':'鎖骨下靜脈','Axillary vein':'腋靜脈','Axillary artery':'腋動脈','Clavicle':'鎖骨','Subclavius muscle':'鎖骨下肌','Vertebral artery':'椎動脈','Pectoralis minor muscle':'胸小肌'}
+Object.assign(cn,{"(Deep branch of transverse cervical artery)": "頸橫動脈深支", "Suprascapular nerve": "肩胛上神經", "Clavicular head of pectoralis major muscle": "胸大肌鎖骨頭", "Internal carotid artery": "頸內動脈", "Vagus nerve (X)": "迷走神經", "Glossopharyngeal nerve (IX)": "舌咽神經", "Accessory nerve (XI)": "副神經", "Internal jugular vein": "頸內靜脈", "Radial nerve": "橈神經", "Humerus": "肱骨", "Basilic vein": "貴要靜脈", "Ulnar nerve": "尺神經", "Superficial venous palmar arch": "掌淺靜脈弓", "Median nerve": "正中神經", "Anterior circumflex humeral artery": "旋肱前動脈", "Brachial veins": "肱靜脈", "Scapula": "肩胛骨", "Deep femoral artery": "股深動脈", "Femoral nerve": "股神經", "Pudendal nerve": "陰部神經", "Hip bone": "髖骨", "Lumbar veins": "腰靜脈", "Obturator nerve": "閉孔神經", "Obturator internus": "閉孔內肌", "Tibial nerve": "脛神經", "Talus": "距骨", "Middle genicular artery": "膝中動脈", "Common fibular nerve": "腓總神經", "Inferior lateral genicular artery": "膝下外側動脈", "Medial plantar artery": "足底內側動脈", "Medial plantar nerve": "足底內側神經", "Plantar arch": "足底弓", "Lateral plantar veins": "足底外側靜脈", "Lateral plantar nerve": "足底外側神經", "Posterior tibial veins": "脛後靜脈", "Subclavian nerve": "鎖骨下神經", "Omohyoid muscle": "肩胛舌骨肌", "Inferior thyroid artery": "甲狀腺下動脈", "Long thoracic nerve": "長胸神經", "Posterior cord of brachial plexus": "臂叢後束", "Axillary nerve": "腋神經", "Sciatic nerve": "坐骨神經", "Articular disc of temporomandibular joint": "顳顎關節盤", "Articular capsule of temporomandibular joint": "顳顎關節囊", "Mandible": "下顎骨", "Temporal bone": "顳骨", "Obliquus inferior capitis muscle": "下頭斜肌", "Obliquus superior capitis muscle": "上頭斜肌", "Rectus posterior major capitis muscle": "頭後大直肌", "Rectus posterior minor capitis muscle": "頭後小直肌", "Cauda equina": "馬尾", "Sacrum": "薦骨", "Piriformis muscle": "梨狀肌", "common carotid artery": "頸總動脈", "External carotid artery": "頸外動脈", "Brachial artery": "肱動脈", "Radial artery": "橈動脈", "Ulnar artery": "尺動脈", "Femoral artery": "股動脈", "Popliteal artery": "膕動脈", "Posterior tibial artery": "脛後動脈", "Anterior tibial artery": "脛前動脈", "Dorsalis pedis artery": "足背動脈"})
 const newHits=originalHits.filter(([a,b])=>!patch.meshes[a]&&!patch.meshes[b]).concat(patch.hits)
 const fineHits=originalHits.filter(([a,b])=>!refined.meshes[a]&&!refined.meshes[b]).concat(refined.hits)
+const latestHits=fineHits.filter(([a,b])=>!latest.meshes[a]&&!latest.meshes[b]).concat(latest.hits)
+const stages=['8.1','8.2','9','10','11']
+const systems=['頸部與胸廓出口','顱底、顳顎與深頸','肩胛至手指','胸腹、腰叢與骨盆','髖臀至踝足']
 const groups='骨骼 關節韌帶 肌肉肌腱 神經 心血管 淋巴 內臟 體表'.split(' ')
 const opts=a=>a.map((n,i)=>'<option value="'+i+'">'+n+'</option>').join('')
 let box
@@ -47,8 +52,9 @@ export async function review(){
  try{data=await loadLayers(true)}catch{box.innerHTML='<p>模型載入失敗，請重新整理後再試。</p><button onclick="this.parentNode.close()">返回</button>';return}
  box.innerHTML=`<div class="ihead"><b>結構驗證</b><span><span id="version6">原始圖譜</span></span><button id="quit6">返回索引 ×</button></div>
  <div class="ibody"><aside><strong>觀察區域</strong><div class="ir"><select id="area6">${opts(areas.map(a=>a[0]))}</select><select id="side6"><option value="1">左側</option><option value="-1">右側</option></select></div>
- <div class="ir" id="compare6"><button id="source6" class="sel">原始圖譜</button><button id="draft6">V7</button><button id="fine6">V8 精修</button></div>
- <p id="note6"></p><select id="follow6" aria-label="追蹤 V7 新增相交"></select><div class="ir"><strong>組織疊加</strong><button id="empty6">清空</button><button id="reset6">還原</button></div>
+ <div class="ir" id="compare6"><button id="source6" class="sel">原版</button><button id="draft6">V7</button><button id="fine6">V8</button><button id="latest6">V11</button></div>
+ <div class="ir"><select id="stage6" aria-label="分期檢查">${opts(['分期檢查 · V8.1 至 V11',...systems.map((n,i)=>'V'+stages[i]+' '+n)])}</select><button id="only6" aria-pressed="false">只看調整</button></div>
+ <select hidden id="route6" aria-label="通道定位"></select><p id="note6"></p><select id="follow6" aria-label="追蹤 V7 新增相交"></select><div class="ir"><strong>組織疊加</strong><button id="empty6">清空</button><button id="reset6">還原</button></div>
  <select id="rel6" aria-label="分區比較"></select><p id="metric6"></p>
  <div id="chosen6"></div><div class="ir"><select id="group6"><option value="-1">全系統</option>${opts(groups)}</select><input id="search6" placeholder="名稱或 ID" aria-label="搜尋組織"></div><select id="found6" aria-label="組織"></select>
  <button id="add6">＋ 加入組織</button><p>共 2,902 個物件。可輸入英文名稱、編號或部分中文肌名。左右以人體為準。</p></aside>
@@ -74,6 +80,10 @@ export async function review(){
  for(const [j,[v,f]] of Object.entries(patch.meshes))drafts[j]={...items[j],v:new Float32Array(v),f:new Uint32Array(f)}
  const fine={}
  for(const [j,[v,f]] of Object.entries(refined.meshes))fine[j]={...items[j],v:new Float32Array(v),f:new Uint32Array(f)}
+ const updated={...fine}
+ for(const [j,v] of Object.entries(latest.meshes))updated[j]={...(fine[j]||items[j]),v:new Float32Array(v)}
+ let active=null,records=[],only=false
+ const desc=(d,c)=>c?'相交':d<.01?'小於 0.01 mm':d.toFixed(2)+' mm'
  const plot=$('plot'),canvas=$('slice'),ctx=canvas.getContext('2d'),scene=new T.Scene(),camera=new T.OrthographicCamera(-1,1,1,-1,.01,800),objects=new T.Group()
  scene.add(new T.HemisphereLight(0xffffff,0x869aae,1.8),objects)
  const light=new T.DirectionalLight(0xffffff,2);light.position.set(4,7,6);scene.add(light)
@@ -164,23 +174,59 @@ export async function review(){
  function message(){
   const i=+$('area').value
   const record=follow[+$('follow').value-1]
-  $('note').textContent=record?'定位於 V7 樣點。V8 '+record[5]+'。切換版本可在同一切面對照。':
+  if(active){
+   const [stage,title,kind,side,a,b,x,y,h,k]=active
+   $('note').textContent=title+' · '+side+' · '+kind+'　V8 '+desc(x,h)+' ／ V11 '+desc(y,k)+'。'+(kind==='接續'?'表面接觸不能證明連續。':'相交可能是正常接觸，分離也不保證走向正確。')
+  }else $('note').textContent=record?'定位於 V7 樣點。V8 '+record[5]+'。切換版本可在同一切面對照。':
+   trial===3?'V11 累積試版 · 含 V8.1 至 V11 調整。選擇分期檢查，定位 V8 樣點或最近點中點。尚待解剖複核。':
    trial===2?'教學試版 · V7 新增的 44 對相交中，33 對已分離，11 對保留。椎動脈與部分根片段仍相交，尚待解剖複核。':
-   trial?'V7 教學試版 · 相較原版新增 44 對相交，含預期接續。':i?'選取配對比較三版的表面最短距離。':'切換矢狀面與 V8 精修，觀察臂叢根和前、中斜角肌的關係。'
-  $('version').textContent=['原始圖譜','V7 · 待複核','V8 · 待複核'][trial]
-  for(const [index,name] of ['source','draft','fine'].entries()){
+   trial?'V7 教學試版 · 相較原版新增 44 對相交，含預期接續。':i?'選取配對比較四版的表面最短距離。':'切換矢狀面與 V11，觀察臂叢根和前、中斜角肌的關係。'
+  $('version').textContent=['原始圖譜','V7 · 待複核','V8 · 待複核','V11 · 待複核'][trial]
+  for(const [index,name] of ['source','draft','fine','latest'].entries()){
    const on=trial===index
    $(name).classList.toggle('sel',on);$(name).setAttribute('aria-pressed',on)
   }
  }
  function compare(on){
-  trial=on;hits=[originalHits,newHits,fineHits][on]
-  for(const j of Object.keys(fine))items[j]=[originals,drafts,fine][on][j]||originals[j]
+  trial=on;hits=[originalHits,newHits,fineHits,latestHits][on]
+  for(const j of Object.keys(updated))items[j]=[originals,drafts,fine,updated][on][j]||originals[j]
   message();refresh()
  }
  $('source').onclick=()=>compare(0)
  $('draft').onclick=()=>compare(1)
  $('fine').onclick=()=>compare(2)
+ $('latest').onclick=()=>compare(3)
+ function leaveRoute(){
+  active=null;$('stage').value=0;$('route').hidden=true;$('rel').hidden=false
+ }
+ function locate(){
+  active=records[+$('route').value]
+  if(!active)return
+  const [,section,,side,a,b,,,,,x,y,z]=active
+  const zone={'臂叢與椎動脈':0,'肋鎖與鎖骨下血管':3,'顱底與枕下':19,'顳顎與顏面':17,'深頸部':20,'肩胛與腋窩':5,'上臂與肘前':6,'前臂與手腕':7,'掌弓與指神經':8,'胸廓與橫膈':9,'腹部與腎血管':10,'腰叢與骨盆底':11,'薦叢分支與骨盆出口':12,'髖臀與大腿':13,'膝窩與小腿':15,'踝管與足底':16}
+  $('area').value=zone[section]??0;$('rel').hidden=true
+  $('rel').value=0;$('follow').value=0
+  sel.clear();off.clear();sel.add(a);sel.add(b)
+  center=[x,y,z];size=9;message();focus();refresh();tab(mode)
+ }
+ function stage(){
+  const k=+$('stage').value
+  if(!k){preset();return}
+  const side=+$('side').value===1?'左':'右'
+  records=latest.routes.filter(r=>r[0]===stages[k-1]&&(r[3]===side||r[3]==='共用')&&(!only||r[8]!==r[9]))
+  records.sort((a,b)=>(b[8]-b[9])-(a[8]-a[9]))
+  $('route').hidden=false
+  $('route').innerHTML=opts(records.map(([,title,kind,,a,b,,,h,t],i)=>(i+1)+'/'+records.length+' '+(h!==t?'已分離':kind==='接續'&&!t?'接續待查':kind)+' · '+title+' · '+items[a].label+' × '+items[b].label))
+  if(!records.length){$('route').innerHTML=opts(['此側無調整，請關閉篩選']);active=null;sel.clear();off.clear();message();refresh();return}
+  compare(3);locate()
+ }
+ $('route').onchange=locate
+ $('stage').onchange=stage
+ $('only').onclick=()=>{
+  only=!only;$('only').classList.toggle('sel',only);$('only').setAttribute('aria-pressed',only)
+  if(!+$('stage').value)$('stage').value=1
+  stage()
+ }
  $('follow').innerHTML=opts(['追蹤 V7 新增相交 · 44 組',...follow.map(([a,b,x,y,z,status])=>status+' · '+items[a].label+' × '+items[b].label)])
  $('follow').onchange=()=>{
   const r=follow[+$('follow').value-1]
@@ -196,10 +242,10 @@ export async function review(){
  $('rel').onchange=()=>{
   const row=relations[+$('rel').value-1]
   if(!row){preset();return}
-  $('follow').value=0;message()
+  leaveRoute();$('follow').value=0;message()
   const [,a,b,x,y,h,k,l,m]=row
-  const desc=(d,c)=>c?'相交':d<.01?'小於 0.01 mm':d.toFixed(2)+' mm'
-  $('metric').textContent='全物件最短距離 · 原版 '+desc(x,h)+' ／ V7 '+desc(l,m)+' ／ V8 '+desc(y,k)+'。接觸不代表連續或正確。'
+  const current=latest.dist[a+'-'+b]
+  $('metric').textContent='全物件最短距離 · 原版 '+desc(x,h)+' ／ V7 '+desc(l,m)+' ／ V8 '+desc(y,k)+' ／ V11 '+desc(...current)+'。接觸不代表連續或正確。'
   sel.clear();off.clear();sel.add(a);sel.add(b)
   const [,u,v,w,d]=areas[+$('area').value];size=d;center=[u*+$('side').value,v,w]
   focus();refresh();tab(mode)
@@ -208,7 +254,7 @@ export async function review(){
   const i=+$('area').value,[name,x,y,z,d,re]=areas[i],s=+$('side').value
   center=[s*x,y,z];size=d;sel.clear();off.clear()
   items.forEach((m,j)=>{if((!m.side||m.side===s)&&re?.test(m.name))sel.add(j)})
-  $('follow').value=0;message()
+  leaveRoute();$('follow').value=0;message()
   relations=regional[i].filter(([side])=>!side||side===s)
   if(!re)for(const [,a,b] of relations){sel.add(a);sel.add(b)}
   $('rel').innerHTML=opts(['配對比較 · '+relations.length+' 組',...relations.map(([,a,b])=>items[a].label+' × '+items[b].label)])
@@ -224,10 +270,11 @@ export async function review(){
  $('add').onclick=()=>{if(!$('found').value)return;let j=+$('found').value;sel.add(j);off.delete(j);refresh()
  if(sel.size===1){const b=new T.Box3().setFromArray(items[j].v);center=b.getCenter(new T.Vector3()).toArray();size=Math.max(2,...b.getSize(new T.Vector3()).toArray())*1.2;focus();tab(mode)}}
  $('pair').onchange=()=>{point=pairs[+$('pair').value-1];if(!point){preset();return}center=point.slice(2);size=8;focus();tab(mode)}
- $('area').onchange=$('side').onchange=$('reset').onclick=preset
+ $('area').onchange=$('reset').onclick=preset
+ $('side').onchange=()=>{if(+$('stage').value){const k=$('stage').value;preset();$('stage').value=k;stage()}else preset()}
  $('empty').onclick=()=>{sel.clear();off.clear();refresh()}
  $('quit').onclick=()=>box.close()
- $('center').onclick=()=>{const [,x,y,z,d]=areas[+$('area').value];center=[x*+$('side').value,y,z];size=d;point=null;$('pair').value=0;focus();tab(mode)}
+ $('center').onclick=()=>{if(active){locate();return}const [,x,y,z,d]=areas[+$('area').value];center=[x*+$('side').value,y,z];size=d;point=null;$('pair').value=0;focus();tab(mode)}
  $('dots').onchange=$('fade').onchange=()=>{rebuild();draw()}
  $('pos').oninput=()=>{ruler=[];draw()}
  Array.from($('tabs').children).forEach((b,i)=>b.onclick=()=>tab(i))
