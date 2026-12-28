@@ -1,8 +1,10 @@
+import {createGPU,trace} from './renderer'
+import {loadLayers} from './layers'
 import mesh from './mesh.json'
 export const joints=mesh.j
 const v=Float32Array.from(mesh.v,x=>x/1000), n=Float32Array.from(mesh.n,x=>x/1000)
 const num=mesh.a.length
-const X=new Float32Array(Math.max(num,65536)),Y=X.slice(),Z=X.slice(),R=X.slice(),G=X.slice(),B=X.slice()
+const X=new Float32Array(Math.max(num,110000)),Y=X.slice(),Z=X.slice(),R=X.slice(),G=X.slice(),B=X.slice()
 const b=Uint16Array.from(mesh.b), ao=mesh.a
 const {min,max,floor,ceil,abs,cos,sin}=Math
 // Map interaction points only. All anatomy vertices stay in one atlas frame.
@@ -47,7 +49,30 @@ export function init(canvas,overlay,onClick,onHover,onChange){
   let u=(x-cx)/k,t=(cy-y)/k,l=cB*d-sB*t
   return [center[0]+cA*u+sA*l,center[1]+cB*t+sB*d,center[2]-sA*u+cA*l]
  }
- let systems=[],anatomy,internal=false,touched,used=0,layerDepth,layerPixels,hitDepth
+ let systems=[],anatomy,internal=false,touched,used=0,layerDepth,layerPixels
+ let gpu,base,fine,requested=false,active=[],settings,visible=[],head,fragments
+ function prepare(fast){
+  const detailed=zoom>=1.65&&!fast
+  if(detailed&&!requested){
+   requested=true
+   loadLayers(true).then(result=>{fine=result;if(systems.length)redraw()}).catch(()=>{document.querySelector('#quality').textContent='高細節載入失敗，使用標準版'})
+  }
+  anatomy=detailed&&fine?fine:base
+  active=settings.filter(([,a])=>a>0)
+  const output=document.querySelector('#quality')
+  if(!output.textContent.includes('失敗'))output.textContent=anatomy===fine?'高細節':detailed?'細節載入中…':'標準細節'
+  if(gpu===undefined){
+   try{gpu=createGPU(canvas,redraw)}catch{gpu=null}
+  }
+  if(gpu){
+   try{return gpu.render({W,H,k,cx,cy,cA,sA,cB,sB,center,fast,active,data:anatomy})}
+   catch(e){console.warn(e);gpu.el.remove();gpu=null}
+  }
+  return false
+ }
+ function cast(x,y,ids){
+  return trace(unproject(x,y,350),[-sA*cB,-sB,-cA*cB],ids.map(id=>anatomy[id]))
+ }
  function triangle(i,j,l){
   const x=X[i],y=Y[i],dx=X[j]-x,dy=Y[j]-y,ex=X[l]-x,ey=Y[l]-y,det=dx*ey-dy*ex
   if(internal?abs(det)<.00001:det>=-.001)return
@@ -77,17 +102,16 @@ export function init(canvas,overlay,onClick,onHover,onChange){
   if(!systems.length)return
   if(!layerDepth||layerDepth.length!==depth.length){
    layerDepth=new Float32Array(w*h).fill(-1e4)
-   hitDepth=new Float32Array(w*h)
+   head=new Int32Array(w*h)
    touched=new Uint32Array(w*h)
    layerPixels=new Uint8ClampedArray(w*h*4)
   }
   const skinDepth=depth,output=pixels
   depth=layerDepth;pixels=layerPixels;internal=true
-  hitDepth.fill(-1e4)
-  output.fill(0)
-  // Native skin also provides a picking surface in sparse views.
-  for(const id of [7,6,2,0,1,4,3,5]){
-   if(id!==7&&!systems.includes(id))continue
+  head.fill(-1)
+  fragments=[]
+  let offset=0
+  for(const [id,alpha] of active){
    used=0
    for(const {v,n,f,count,rgb} of anatomy[id]){
     let left=w,right=0,top=h,bottom=0
@@ -105,30 +129,52 @@ export function init(canvas,overlay,onClick,onHover,onChange){
     }
     for(let j=0;j<f.length;j+=3)triangle(f[j],f[j+1],f[j+2])
    }
-   const ghost=id===0&&systems.length>1
-   const alpha=ghost?.32:[1,.86,.73,.96,.94,1,.8,.24][id]
+   // Sparse depth-sorted fragments for browsers without WebGL2.
+   const group={next:new Int32Array(used),z:new Float32Array(used),colors:new Uint8Array(3*used),alpha,start:offset}
+   fragments.push(group)
    for(let j=0;j<used;j++){
     const p=touched[j],q=p*4,d=depth[p]
-    hitDepth[p]=max(hitDepth[p],d)
     depth[p]=-1e4
-    if(id===7){
-     skinDepth[p]=d
-     if(!systems.includes(7))continue
-    }
-    // Straight-alpha source-over, including bones over empty canvas.
-    const bg=output[q+3]/255
-    const src=ghost||id===7||bg?alpha:1
-    const total=src+bg*(1-src),a=src/total
-    for(let m=q;m<q+3;m++)output[m]=output[m]*(1-a)+pixels[m]*a
-    output[q+3]=255*total
+    group.z[j]=d
+    for(let m=0;m<3;m++)group.colors[3*j+m]=pixels[q+m]
+    group.next[j]=head[p];head[p]=offset++
    }
-
   }
+  const stack=[]
+  for(let p=0;p<head.length;p++){
+   if(head[p]<0)continue
+   let idx=head[p],count=0
+   for(let g=fragments.length-1;idx>=0;g--){
+    const layer=fragments[g],j=idx-layer.start
+    if(j<0)continue
+    let pos=count++
+    while(pos>0&&stack[pos-1].d<layer.z[j])pos--
+    let item=stack[count-1]||{}
+    for(let q=count-1;q>pos;q--)stack[q]=stack[q-1]
+    item.d=layer.z[j];item.c=layer.colors;item.j=3*j;item.a=layer.alpha
+    stack[pos]=item;idx=layer.next[j]
+   }
+   let a=0,r=0,g=0,b=0
+   for(let i=0;i<count;i++){
+    const t=stack[i],m=(1-a)*t.a
+    r+=t.c[t.j]*m;g+=t.c[t.j+1]*m;b+=t.c[t.j+2]*m;a+=m
+   }
+   const q=4*p
+   output[q]=r/a;output[q+1]=g/a;output[q+2]=b/a;output[q+3]=255*a
+  }
+  fragments=null
   depth=skinDepth;pixels=output;internal=false
  }
  function draw(fast){
   basis()
-  ratio=min(fast?1:systems.length?2.65:2.2,Math.sqrt((fast?1250000:4700000)/(W*H)))
+  if(!W||!H)return
+  const accelerated=systems.length&&prepare(fast)
+  if(gpu)gpu.el.hidden=!accelerated
+  canvas.style.opacity=accelerated?'0':'1'
+  canvas.dataset.engine=accelerated?'WebGL2':'Canvas'
+  if(systems.length){visible=active.map(a=>a[0])}
+  if(!accelerated){
+  ratio=min(fast?1:2.2,Math.sqrt((fast?950000:systems.length?2250000:4700000)/(W*H)))
   const nw=Math.round(W*ratio),nh=Math.round(H*ratio)
   if(w!==nw||h!==nh){
    canvas.width=w=nw;canvas.height=h=nh
@@ -158,6 +204,7 @@ export function init(canvas,overlay,onClick,onHover,onChange){
   }
   }else drawSystems()
   ctx.putImageData(frame,0,0)
+  }
   overlay({W,H,k,project:systems.length?p=>project(atlasPoint(p)):project,zoom,angle,tilt,pan})
  }
  function redraw(){
@@ -165,12 +212,13 @@ export function init(canvas,overlay,onClick,onHover,onChange){
   clearTimeout(settle);settle=setTimeout(()=>draw(false),115)
  }
  function pick(x,y,forgiving=false){
+  if(systems.length&&anatomy)return cast(x,y,[7])[0]?.point||(forgiving?cast(x,y,visible)[0]?.point:null)
   if(!depth)return
   let dist=1e5,pt,m=forgiving?Math.ceil(6*ratio):0
   for(let i=-m;i<=m;i++)for(let j=-m;j<=m;j++){
    let u=Math.round(x*ratio)+i,t=Math.round(y*ratio)+j
    if(u<0||u>=w||t<0||t>=h||i*i+j*j>=dist)continue
-   let d=depth[t*w+u];if(d< -999&&systems.length)d=hitDepth[t*w+u];if(d< -999)continue
+   let d=depth[t*w+u];if(d< -999)continue
    dist=i*i+j*j;pt=unproject(u/ratio,t/ratio,d)
   }
   return pt
@@ -235,7 +283,9 @@ export function init(canvas,overlay,onClick,onHover,onChange){
  }
  canvas.onpointerup=e=>{
   pointers.delete(e.pointerId);canvas.style.cursor='grab'
-  if(!drag&&e.button===0){let pt=pick(...local(e),true);if(pt)onClick(systems.length?indexPoint(pt):pt)}
+  if(!drag&&e.button===0){const [x,y]=local(e),hits=systems.length&&anatomy?cast(x,y,visible):[]
+   const pt=pick(x,y,true)||hits[0]?.point
+   if(pt)onClick(systems.length?indexPoint(pt):pt,hits)}
  }
  canvas.onpointercancel=e=>{drag=true;pointers.delete(e.pointerId)}
  canvas.onpointerleave=()=>onHover()
@@ -246,9 +296,9 @@ export function init(canvas,overlay,onClick,onHover,onChange){
   if(cmd){e.preventDefault();if(pan)move(...cmd);else rotate(...cmd);redraw()}
  }
  new ResizeObserver(()=>{W=canvas.clientWidth;H=canvas.clientHeight;if(W&&H)draw(false)}).observe(canvas)
- return {view,layers:(ids,data)=>{if(!!systems.length!==!!ids.length&&zoom>1){
+ return {view,layers:(ids,data,options)=>{if(!!systems.length!==!!ids.length&&zoom>1){
   cancelAnimationFrame(anim)
   center=ids.length?atlasPoint(center):indexPoint(center)
  }
- systems=ids;anatomy=data;redraw()},adjust:f=>{scale(f);redraw()},toggle:()=>{pan=!pan;redraw()},reset:()=>{pan=false;view()},refresh:()=>draw(false)}
+ systems=ids;base=anatomy=data;settings=options;visible=options?.filter(([,a])=>a>0).map(([i])=>i)||[];redraw()},adjust:f=>{scale(f);redraw()},toggle:()=>{pan=!pan;redraw()},reset:()=>{pan=false;view()},refresh:()=>draw(false)}
 }

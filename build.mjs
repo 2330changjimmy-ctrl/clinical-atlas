@@ -7,5 +7,6 @@ for(const [id,p] of Object.entries(pages)){
 }
 await build({entryPoints:['main.js'],bundle:true,minify:true,outfile:'app.js',
  banner:{js:`fetch('./pages.json',{cache:'no-cache'}).then(r=>r.json()).then(data=>{window.atlasPages=data;`},
- footer:{js:`}).catch(()=>{document.querySelector('main').textContent='無法載入方位資料，請重新整理。'})\n/* ${read('node_modules/lucide/LICENSE')} */`}})
+ footer:{js:`}).catch(()=>{document.querySelector('main').textContent='無法載入方位資料，請重新整理。'})\n/* ${read('node_modules/lucide/LICENSE')}
+${read('node_modules/three/LICENSE')} */`}})
 console.log('Verified',Object.keys(pages).length,'locations')
