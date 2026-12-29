@@ -1,0 +1,52 @@
+﻿區域,骨ID,骨,組織ID,組織,X,Y,Z,舊骨內點,新骨內點,新相交,結果
+肋溝與肋下緣,225,Sixth rib.r,1480,Intercostal nerves.r,-10.7941,127.4853,8.8618,0,0,0,未再檢出
+肋溝與肋下緣,224,Sixth rib.l,1481,Intercostal nerves.l,10.7941,127.4853,8.8618,0,0,0,未再檢出
+肋溝與肋下緣,220,Second rib.r,2327,Right superior intercostal vein,-6.0147,142.6824,5.6618,169,81,1,仍有相交
+肋溝與肋下緣,219,Fourth rib.r,1480,Intercostal nerves.r,-9.3059,135.2147,7.8029,59,0,1,仍有相交
+肋溝與肋下緣,218,Fourth rib.l,1481,Intercostal nerves.l,9.3059,135.2147,7.8029,59,59,1,仍有相交
+肋溝與肋下緣,213,Tenth rib.r,1480,Intercostal nerves.r,-12.3765,118.0206,-3.9735,0,0,0,未再檢出
+肋溝與肋下緣,212,Tenth rib.l,1481,Intercostal nerves.l,12.3765,118.0206,-3.9735,0,0,0,未再檢出
+肋溝與肋下緣,211,Ninth rib.r,1480,Intercostal nerves.r,-12.8206,116.3194,3.2382,9,0,0,未再檢出
+肋溝與肋下緣,210,Ninth rib.l,1481,Intercostal nerves.l,12.8206,116.3194,3.2382,9,0,0,未再檢出
+肋溝與肋下緣,205,Eighth rib.r,1480,Intercostal nerves.r,-12.5882,119.9235,5.7588,0,0,0,未再檢出
+肋溝與肋下緣,204,Eighth rib.l,1481,Intercostal nerves.l,12.5882,119.9235,5.7588,0,0,0,未再檢出
+肋溝與肋下緣,215,Fifth rib.r,1480,Intercostal nerves.r,-8.9471,131.0118,10.0294,58,0,0,未再檢出
+肋溝與肋下緣,214,Fifth rib.l,1481,Intercostal nerves.l,8.9471,131.0118,10.0294,56,56,1,仍有相交
+肋溝與肋下緣,223,Seventh rib.r,1480,Intercostal nerves.r,-11.5147,123.7529,7.8853,0,0,0,未再檢出
+肋溝與肋下緣,222,Seventh rib.l,1481,Intercostal nerves.l,11.5147,123.7529,7.8853,0,0,0,未再檢出
+肋溝與肋下緣,227,Third rib.r,1480,Intercostal nerves.r,-6.1176,138.3412,7.3147,76,0,1,仍有相交
+肋溝與肋下緣,226,Third rib.l,1481,Intercostal nerves.l,6.1176,138.3412,7.3147,76,0,1,仍有相交
+肋溝與肋下緣,220,Second rib.r,2186,Second posterior intercostal artery.r,-5.2471,142.0735,6.2706,27,27,1,仍有相交
+肋溝與肋下緣,212,Tenth rib.l,2326,Left superior intercostal vein,3.8794,127.1,-6.8882,66,0,0,未再檢出
+肋溝與肋下緣,207,Eleventh rib.r,2327,Right superior intercostal vein,-6.3838,120.8316,-7.5715,5,0,0,未再檢出
+肋溝與肋下緣,213,Tenth rib.r,2327,Right superior intercostal vein,-3.9176,127.0647,-6.9412,0,0,0,未再檢出
+肋溝與肋下緣,223,Seventh rib.r,2195,Lateral thoracic artery.r,-13.6676,125.9441,5.5206,24,24,1,仍有相交
+肋溝與肋下緣,222,Seventh rib.l,2196,Lateral thoracic artery.l,13.6676,125.9441,5.5206,24,24,1,仍有相交
+肋溝與肋下緣,221,Second rib.l,2326,Left superior intercostal vein,8.0588,148.5588,-3.1324,19,19,1,仍有相交
+胸骨旁深層,228,Body of sternum,2169,Internal thoracic artery.r,-1.5676,132.4529,10.5059,45,45,1,仍有相交
+胸骨旁深層,228,Body of sternum,2166,Internal thoracic artery.l,1.5676,132.4529,10.5059,45,45,1,仍有相交
+掌弓與腕掌骨,87,Fourth metacarpal bone.r,2393,Superficial venous palmar arch.r,-26.9235,86.5824,2.2912,15,9,1,仍有相交
+掌弓與腕掌骨,86,Fourth metacarpal bone.l,2395,Superficial venous palmar arch.l,26.9235,86.5824,2.2912,15,10,1,仍有相交
+掌弓與腕掌骨,87,Fourth metacarpal bone.r,2399,Deep venous palmar arch.r,-27.0588,87.2176,2.5059,17,17,1,仍有相交
+掌弓與腕掌骨,86,Fourth metacarpal bone.l,2400,Deep venous palmar arch.l,27.0588,87.2176,2.5059,17,17,1,仍有相交
+掌弓與腕掌骨,121,Third metacarpal bone.r,2393,Superficial venous palmar arch.r,-28.3206,85.3118,2.4676,0,0,0,未再檢出
+掌弓與腕掌骨,120,Third metacarpal bone.l,2395,Superficial venous palmar arch.l,28.3206,85.3118,2.4676,0,0,0,未再檢出
+掌弓與腕掌骨,83,Fifth metacarpal bone.r,2399,Deep venous palmar arch.r,-26.0882,87.4088,2.6147,31,31,1,仍有相交
+掌弓與腕掌骨,82,Fifth metacarpal bone.l,2400,Deep venous palmar arch.l,26.0882,87.4088,2.6147,31,31,1,仍有相交
+掌弓與腕掌骨,121,Third metacarpal bone.r,2399,Deep venous palmar arch.r,-28.2676,86.8412,2.2588,17,17,1,仍有相交
+掌弓與腕掌骨,120,Third metacarpal bone.l,2400,Deep venous palmar arch.l,28.2676,86.8412,2.2588,17,17,1,仍有相交
+掌弓與腕掌骨,89,Hamate bone.r,2212,Deep palmar arch.r,-26.4412,88.2941,2.6853,14,14,1,仍有相交
+掌弓與腕掌骨,88,Hamate bone.l,2213,Deep palmar arch.l,26.4412,88.2941,2.6853,14,14,1,仍有相交
+掌弓與腕掌骨,71,Capitate bone.r,2393,Superficial venous palmar arch.r,-27.6147,89.0706,2.2529,0,0,0,未再檢出
+掌弓與腕掌骨,70,Capitate bone.l,2395,Superficial venous palmar arch.l,27.6147,89.0706,2.2529,0,0,0,未再檢出
+掌弓與腕掌骨,119,Second metacarpal bone.r,2393,Superficial venous palmar arch.r,-29.0794,87.4088,3.0735,9,9,1,仍有相交
+掌弓與腕掌骨,118,Second metacarpal bone.l,2395,Superficial venous palmar arch.l,29.0794,87.4088,3.0735,9,9,1,仍有相交
+顱腔及骨板,155,Parietal bone.r,2101,Pericallosal artery.r,-2.9324,178.5177,-1.4029,0,0,0,未再檢出
+顱腔及骨板,154,Parietal bone.l,2102,Pericallosal artery.l,2.9324,178.5177,-1.4029,0,0,0,未再檢出
+顱腔及骨板,154,Parietal bone.l,2129,Lateral frontobasal artery.l,5.6265,170.5206,3.6441,35,35,1,仍有相交
+顱腔及骨板,155,Parietal bone.r,2121,Prefrontal artery.r,-6.2136,171.7509,3.4647,26,17,1,仍有相交
+顱腔及骨板,154,Parietal bone.l,2128,Prefrontal artery.l,6.2412,171.8676,3.3,35,30,1,仍有相交
+腓骨旁,63,Fibula.r,1517,Superficial fibular nerve.r,-10.9235,14.1176,-4.5088,0,0,0,未再檢出
+腓骨旁,62,Fibula.l,1521,Superficial fibular nerve.l,10.9235,14.1176,-4.5088,0,0,0,未再檢出
+足背及足底,7,Fifth metatarsal bone.r,2469,Intercapitular veins of foot.r,-11.5971,3.0147,1.5618,0,0,0,未再檢出
+足背及足底,6,Fifth metatarsal bone.l,2471,Intercapitular veins of foot.l,11.5971,3.0147,1.5618,0,0,0,未再檢出
