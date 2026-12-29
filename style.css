@@ -342,3 +342,6 @@ main.atlas:before,.atlas #floor{display:none}
 #report144 p{color:#b3cade}
 #report144 a,#report144 small{color:#73ecda;flex-shrink:0}
 @media(max-width:760px){#inspect6.local14 .topicbar14{flex-wrap:wrap}#slot144{width:100%}#inspect6.local14 .ibody section{gap:7px}#inspect6.local14 #plot6{height:36dvh}}
+#report144 button[data-step145]{display:grid;gap:5px;line-height:1.5}
+#report144 button[data-step145] small{font-size:13px;white-space:normal}
+#report144 hr{border:0;border-top:1px solid #385574;margin:20px 0}

@@ -1,3 +1,4 @@
+import reviews from './review145.json'
 import outlet from './outlet143.json'
 import registry from './registry.json'
 import study from './regional144.json'
@@ -372,10 +373,21 @@ export async function review(local=false,to=null){
  checks.id='report144';document.body.append(checks)
  const relevant=rows=>rows.filter(([r,t,v,s])=>r===+$('region').value&&t===+$('topic').value&&v===(trial?4:0)&&(r===16||s===+$('side').value))
  const checkBtn=box.querySelector('#checks144')
+ const reviewKey=()=>[$('region').value,$('topic').value,trial?4:0,$('side').value].join('-')
+ const notes={
+  '6-0':'逐片核對兩肌邊界。點入優先查看待查切面。片段編號不代表神經節段。切換模型來源比較原始與 V12。',
+  '6-1':'舊切面合併前後肋弧。此處分開前弧，核對截面中心排列，無法推論間隙是否足夠。',
+  '5-0':'典型頸內靜脈偏外，迷走神經多在兩血管之間偏後。比較不同高度，注意分叉與前後重疊。',
+  '7-0':'合併查看神經、肩胛骨與肩胛上橫韌帶。表面接觸不保證神經纖維相連。',
+  '8-1':'核對小圓肌、大圓肌、肱三頭肌長頭及肱骨之間的腋神經和旋肱後動脈。跨面不保證通過孔內。',
+  '20-0':'腹股溝韌帶下方典型順序為神經、動脈、靜脈。往遠端須另辨分支。',
+  '12-1':'以淺支截面中心的橫向位置對照屈肌支持帶。掌背以圖譜前後軸近似，須考慮手掌旋轉及支持帶分片。'
+ }
  function summary144(){
   const rr=relevant(study.results),paths=relevant(study.routes)
   const warn=rr.some(q=>q[9]!=='方向符合')||paths.some(q=>!q[8])
   checkBtn.textContent=(warn?'待查 · ':'')+'方向與路徑 '+(rr.length+paths.length)
+  if(reviews[reviewKey()])checkBtn.textContent='分段複核 · 方向與路徑'
   checkBtn.classList.toggle('warn144',warn)
   checkBtn.disabled=!rr.length&&!paths.length
   if(checkBtn.disabled)checkBtn.textContent='待人工核對'
@@ -383,7 +395,9 @@ export async function review(local=false,to=null){
  }
  checkBtn.onclick=()=>{
   const rr=relevant(study.results),paths=relevant(study.routes)
-  checks.innerHTML='<header><b>'+topic()[0]+' · '+(+$('region').value===16?'全腹':$('side').selectedOptions[0].text)+' </b><button id="back144">關閉 ×</button></header><p>'+ $('version').textContent+' · 按一項回到模型。切面只顯示比較的兩個物件，路徑只保留選定物件。按「還原」恢復主題。</p><h3>典型關係與單一切面</h3>'+
+  const series=reviews[reviewKey()]||[]
+  const intro=series.length?'<h3>分段複核 · V14.5</h3><p>'+notes[reviewKey().split('-').slice(0,2).join('-')]+' 數字為圖譜座標或取樣次數。點選查看相關組織。</p>'+series.map(([label,ids,a,x,result],i)=>'<button data-step145="'+i+'"><b>'+label+'</b><small>'+result+'</small></button>').join('')+'<a href="./review145.csv" download>下載分段紀錄 ↓</a><hr><h3>V14.4 初篩紀錄</h3><p>舊參照面與單片測試保留供比較。待查不代表斷裂或錯位。</p>':''
+  checks.innerHTML='<header><b>'+topic()[0]+' · '+(+$('region').value===16?'全腹':$('side').selectedOptions[0].text)+' </b><button id="back144">關閉 ×</button></header><p>'+ $('version').textContent+' · 按一項回到模型。按「還原」恢復主題。</p>'+intro+'<h3>典型關係與單一切面</h3>'+
    rr.map((q,i)=>'<button data-cut144="'+i+'">'+q[8]+'<small>'+['矢狀','橫切','冠狀'][q[4]]+' · '+q[9]+'</small></button>').join('')+
    '<p>比較截面中心的方向，腕部另在相同位置比較深淺。缺少邊界、彎曲或多分支可能影響結果。仍需核對完整通道。</p>'+
    (paths.length?'<h3>兩個參照面間的網格</h3>'+paths.map((q,i)=>'<button data-path144="'+i+'">'+items[q[4]].label+'<small>'+(q[8]?'同一片跨越':'未見同片跨越 · 待查')+'</small></button>').join('')+'<p>跨越只表示同一連通片延伸至兩個參照面，不保證走行與接續正確。</p>':'')+
@@ -391,6 +405,18 @@ export async function review(local=false,to=null){
   checks.onclick=e=>{
    const b=e.target.closest('button');if(!b)return
    checks.close();if(b.id==='back144')return
+   const step=series[b.dataset.step145]
+   if(step){
+    const [label,ids,a,p,result,n]=step
+    $('part').value=n;preset();off.clear()
+    for(const j of sel)if(!ids.includes(j))off.add(j)
+    const key=reviewKey().split('-').slice(0,2).join('-')
+    const [x,y,z,d]={'6-0':[4,[153,155,154,153,152,151][n],0,9],'6-1':[6,149,1,10],'5-0':[3,p,1,7],'7-0':[p,146,-5,9],'8-1':[p,144,-2,12],'20-0':[6,p,4,9],'12-1':[26,p,3,7]}[key]
+    center=[Math.abs(x)*+$('side').value,y,z];size=d;focus()
+    refresh();tab([2,1,3][a]);$('pos').value=p;draw()
+    $('guide').textContent='指定切面 '+ 'XYZ'[a]+' = '+p+' · '+label+' ｜ '+result
+    box.scrollTop=0;return
+   }
    $('part').value=0;preset()
    const q=rr[b.dataset.cut144],path=paths[b.dataset.path144]
    off.clear()
@@ -438,7 +464,7 @@ export async function review(local=false,to=null){
  $('add').onclick=()=>{if(!$('found').value)return;let j=+$('found').value;sel.add(j);off.delete(j);refresh()
  if(sel.size===1){const b=new T.Box3().setFromArray(items[j].v);center=b.getCenter(new T.Vector3()).toArray();size=Math.max(2,...b.getSize(new T.Vector3()).toArray())*1.2;focus();tab(mode)}}
  $('pair').onchange=()=>{point=pairs[+$('pair').value-1];if(!point){preset();return}center=point.slice(2);size=8;focus();tab(mode)}
- $('area').onchange=$('reset').onclick=preset
+ $('area').onchange=preset;$('reset').onclick=()=>{$('part').value=0;preset()}
  $('side').onchange=()=>{if(regionalView){find();preset();return}if(site){loadSite(+$('site').value,trial);return}if(+$('stage').value){const k=$('stage').value;preset();$('stage').value=k;stage()}else preset()}
  $('empty').onclick=()=>{leaveRoute();message();sel.clear();off.clear();refresh()}
  $('quit').onclick=()=>box.close()
@@ -471,12 +497,12 @@ export async function review(local=false,to=null){
   if(r!==6&&trial===5){$('model').value=4;trial=4}
   preset();compare(+$('model').value)
  }
- $('model').onchange=()=>compare(+$('model').value)
+ $('model').onchange=()=>{$('guide').textContent=topic()[3];compare(+$('model').value)}
  enter=local=>{
   if(local===regionalView&&center&&!destination){draw();return}
   regionalView=local
   box.classList.toggle('local14',local)
-  $('title').textContent=local?'局部觀察 · V14.4':'結構驗證'
+  $('title').textContent=local?'局部觀察 · V14.5':'結構驗證'
   $('quit').textContent=local?'返回 ×':'返回索引 ×'
   ;(local?$('sideSlot'):sideHome).append($('side'))
   leaveRoute();$('follow').value=0;$('area').value=0;$('search').value='';$('group').value=-1
