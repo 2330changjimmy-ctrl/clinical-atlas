@@ -1,0 +1,41 @@
+﻿血管,名稱,鄰近物件,名稱,舊內點,舊相交面取樣,新內點,新相交面取樣
+2166,Internal thoracic artery.l,228,Body of sternum,45,21,45,21
+2166,Internal thoracic artery.l,1295,Transversus thoracis muscle.l,1,12,1,12
+2166,Internal thoracic artery.l,1296,Transversus thoracis muscle.r,0,0,0,0
+2166,Internal thoracic artery.l,2825,Inferior lobe of left lung,0,0,0,0
+2166,Internal thoracic artery.l,2826,Superior lobe of left lung,53,55,53,55
+2166,Internal thoracic artery.l,2827,Inferior lobe of right lung,0,0,0,0
+2166,Internal thoracic artery.l,2828,Middle lobe of right lung,0,0,0,0
+2166,Internal thoracic artery.l,2829,Superior lobe of right lung,0,0,0,0
+2166,Internal thoracic artery.l,1952,Right coronary artery,0,0,0,0
+2166,Internal thoracic artery.l,2566,Right ventricle,0,0,0,0
+2319,Internal thoracic veins.l,228,Body of sternum,51,44,48,42
+2319,Internal thoracic veins.l,1295,Transversus thoracis muscle.l,0,0,0,0
+2319,Internal thoracic veins.l,1296,Transversus thoracis muscle.r,0,0,0,0
+2319,Internal thoracic veins.l,2825,Inferior lobe of left lung,0,0,0,0
+2319,Internal thoracic veins.l,2826,Superior lobe of left lung,0,4,0,4
+2319,Internal thoracic veins.l,2827,Inferior lobe of right lung,0,0,0,0
+2319,Internal thoracic veins.l,2828,Middle lobe of right lung,0,0,0,0
+2319,Internal thoracic veins.l,2829,Superior lobe of right lung,0,0,0,0
+2319,Internal thoracic veins.l,1952,Right coronary artery,0,0,0,0
+2319,Internal thoracic veins.l,2566,Right ventricle,0,0,0,0
+2169,Internal thoracic artery.r,228,Body of sternum,45,21,45,21
+2169,Internal thoracic artery.r,1295,Transversus thoracis muscle.l,0,0,0,0
+2169,Internal thoracic artery.r,1296,Transversus thoracis muscle.r,1,12,1,12
+2169,Internal thoracic artery.r,2825,Inferior lobe of left lung,0,0,0,0
+2169,Internal thoracic artery.r,2826,Superior lobe of left lung,0,0,0,0
+2169,Internal thoracic artery.r,2827,Inferior lobe of right lung,0,0,0,0
+2169,Internal thoracic artery.r,2828,Middle lobe of right lung,0,0,0,0
+2169,Internal thoracic artery.r,2829,Superior lobe of right lung,66,42,66,42
+2169,Internal thoracic artery.r,1952,Right coronary artery,0,0,0,0
+2169,Internal thoracic artery.r,2566,Right ventricle,0,0,0,0
+2321,Internal thoracic veins.r,228,Body of sternum,59,44,59,44
+2321,Internal thoracic veins.r,1295,Transversus thoracis muscle.l,0,0,0,0
+2321,Internal thoracic veins.r,1296,Transversus thoracis muscle.r,0,0,0,0
+2321,Internal thoracic veins.r,2825,Inferior lobe of left lung,0,0,0,0
+2321,Internal thoracic veins.r,2826,Superior lobe of left lung,0,0,0,0
+2321,Internal thoracic veins.r,2827,Inferior lobe of right lung,0,0,0,0
+2321,Internal thoracic veins.r,2828,Middle lobe of right lung,0,0,0,0
+2321,Internal thoracic veins.r,2829,Superior lobe of right lung,68,46,68,46
+2321,Internal thoracic veins.r,1952,Right coronary artery,0,0,0,0
+2321,Internal thoracic veins.r,2566,Right ventricle,0,0,0,0

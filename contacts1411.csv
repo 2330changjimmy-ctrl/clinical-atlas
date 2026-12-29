@@ -1,0 +1,233 @@
+﻿甲,名稱,乙,名稱,舊相交面取樣,新相交面取樣
+130,Clavicle.l,2319,Internal thoracic veins.l,45,45
+151,Occipital bone,1376,Vagus nerve (X).l,21,21
+204,Eighth rib.l,2326,Left superior intercostal vein,63,63
+205,Eighth rib.r,2327,Right superior intercostal vein,39,39
+206,Eleventh rib.l,1481,Intercostal nerves.l,50,50
+206,Eleventh rib.l,2326,Left superior intercostal vein,102,102
+207,Eleventh rib.r,1480,Intercostal nerves.r,50,50
+207,Eleventh rib.r,2327,Right superior intercostal vein,76,20
+210,Ninth rib.l,1481,Intercostal nerves.l,82,33
+210,Ninth rib.l,2326,Left superior intercostal vein,71,71
+211,Ninth rib.r,1480,Intercostal nerves.r,82,33
+211,Ninth rib.r,2327,Right superior intercostal vein,15,15
+212,Tenth rib.l,2326,Left superior intercostal vein,108,87
+213,Tenth rib.r,2327,Right superior intercostal vein,92,3
+214,Fifth rib.l,1481,Intercostal nerves.l,85,57
+214,Fifth rib.l,2326,Left superior intercostal vein,25,25
+215,Fifth rib.r,1480,Intercostal nerves.r,85,65
+215,Fifth rib.r,2327,Right superior intercostal vein,11,11
+216,First rib.l,1481,Intercostal nerves.l,86,86
+217,First rib.r,1480,Intercostal nerves.r,86,86
+218,Fourth rib.l,1481,Intercostal nerves.l,50,50
+218,Fourth rib.l,2326,Left superior intercostal vein,9,9
+219,Fourth rib.r,1480,Intercostal nerves.r,50,50
+219,Fourth rib.r,2326,Left superior intercostal vein,6,6
+219,Fourth rib.r,2327,Right superior intercostal vein,12,12
+220,Second rib.r,1480,Intercostal nerves.r,72,72
+220,Second rib.r,2327,Right superior intercostal vein,224,208
+221,Second rib.l,1481,Intercostal nerves.l,72,72
+221,Second rib.l,2326,Left superior intercostal vein,59,54
+222,Seventh rib.l,2326,Left superior intercostal vein,62,62
+223,Seventh rib.r,2327,Right superior intercostal vein,42,42
+224,Sixth rib.l,2326,Left superior intercostal vein,32,32
+226,Third rib.l,1481,Intercostal nerves.l,133,46
+226,Third rib.l,2326,Left superior intercostal vein,42,42
+227,Third rib.r,1480,Intercostal nerves.r,133,46
+228,Body of sternum,1480,Intercostal nerves.r,70,70
+228,Body of sternum,1481,Intercostal nerves.l,70,70
+228,Body of sternum,2319,Internal thoracic veins.l,44,42
+228,Body of sternum,2326,Left superior intercostal vein,43,43
+228,Body of sternum,2327,Right superior intercostal vein,58,58
+229,Manubrium of sternum,1480,Intercostal nerves.r,31,31
+229,Manubrium of sternum,1481,Intercostal nerves.l,34,34
+229,Manubrium of sternum,2326,Left superior intercostal vein,10,10
+231,Costal cartilage of eighth rib.l,1481,Intercostal nerves.l,43,43
+231,Costal cartilage of eighth rib.l,2326,Left superior intercostal vein,25,25
+232,Costal cartilage of eighth rib.r,1480,Intercostal nerves.r,42,42
+232,Costal cartilage of eighth rib.r,2327,Right superior intercostal vein,36,36
+233,Costal cartilage of fifth rib.l,1481,Intercostal nerves.l,50,50
+233,Costal cartilage of fifth rib.l,2326,Left superior intercostal vein,46,46
+234,Costal cartilage of fifth rib.r,1480,Intercostal nerves.r,49,49
+234,Costal cartilage of fifth rib.r,2327,Right superior intercostal vein,47,47
+235,Costal cartilage of first rib.l,1481,Intercostal nerves.l,36,36
+235,Costal cartilage of first rib.l,2326,Left superior intercostal vein,7,7
+236,Costal cartilage of first rib.r,1480,Intercostal nerves.r,36,36
+237,Costal cartilage of fourth rib.l,1481,Intercostal nerves.l,46,46
+237,Costal cartilage of fourth rib.l,2326,Left superior intercostal vein,43,43
+238,Costal cartilage of fourth rib.r,1480,Intercostal nerves.r,46,46
+238,Costal cartilage of fourth rib.r,2327,Right superior intercostal vein,18,18
+239,Costal cartilage of ninth rib.l,1481,Intercostal nerves.l,73,60
+239,Costal cartilage of ninth rib.l,2326,Left superior intercostal vein,51,51
+240,Costal cartilage of ninth rib.r,1480,Intercostal nerves.r,73,60
+240,Costal cartilage of ninth rib.r,2327,Right superior intercostal vein,40,40
+241,Costal cartilage of second rib.l,1481,Intercostal nerves.l,4,4
+242,Costal cartilage of second rib.r,1480,Intercostal nerves.r,4,4
+242,Costal cartilage of second rib.r,2327,Right superior intercostal vein,61,61
+243,Costal cartilage of seventh rib.l,2326,Left superior intercostal vein,32,32
+244,Costal cartilage of seventh rib.r,2327,Right superior intercostal vein,80,80
+247,Costal cartilage of tenth rib.l,1481,Intercostal nerves.l,36,36
+247,Costal cartilage of tenth rib.l,2326,Left superior intercostal vein,12,12
+248,Costal cartilage of tenth rib.r,1480,Intercostal nerves.r,36,36
+248,Costal cartilage of tenth rib.r,2327,Right superior intercostal vein,21,21
+249,Costal cartilage of third rib.l,1481,Intercostal nerves.l,36,36
+249,Costal cartilage of third rib.l,2326,Left superior intercostal vein,27,27
+250,Costal cartilage of third rib.r,1480,Intercostal nerves.r,36,36
+266,Vertebra T10,2326,Left superior intercostal vein,3,3
+266,Vertebra T10,2327,Right superior intercostal vein,6,6
+267,Vertebra T11,2326,Left superior intercostal vein,6,6
+271,Vertebra T4,2326,Left superior intercostal vein,16,16
+271,Vertebra T4,2327,Right superior intercostal vein,13,13
+272,Vertebra T5,1376,Vagus nerve (X).l,21,21
+272,Vertebra T5,2326,Left superior intercostal vein,14,14
+273,Vertebra T6,2326,Left superior intercostal vein,10,10
+273,Vertebra T6,2327,Right superior intercostal vein,11,0
+274,Vertebra T7,2326,Left superior intercostal vein,17,17
+274,Vertebra T7,2327,Right superior intercostal vein,21,21
+275,Vertebra T8,2326,Left superior intercostal vein,16,16
+275,Vertebra T8,2327,Right superior intercostal vein,24,24
+605,Articular capsule of sternoclavicular joint.l,2319,Internal thoracic veins.l,41,41
+609,Costoclavicular ligament.l,2319,Internal thoracic veins.l,12,12
+613,Posterior sternoclavicular ligament.l,2319,Internal thoracic veins.l,39,39
+662,Anterior longitudinal ligament,1376,Vagus nerve (X).l,21,21
+662,Anterior longitudinal ligament,2326,Left superior intercostal vein,10,10
+662,Anterior longitudinal ligament,2327,Right superior intercostal vein,126,122
+680,External intercostal membrane.l,2326,Left superior intercostal vein,34,34
+681,External intercostal membrane.r,2327,Right superior intercostal vein,77,77
+682,Internal intercostal membrane.l,1481,Intercostal nerves.l,326,323
+682,Internal intercostal membrane.l,2326,Left superior intercostal vein,225,245
+683,Internal intercostal membrane.r,1480,Intercostal nerves.r,326,323
+683,Internal intercostal membrane.r,2327,Right superior intercostal vein,194,193
+688,Radiate ligament of head of rib.l,2326,Left superior intercostal vein,20,20
+689,Radiate ligament of head of rib.r,2327,Right superior intercostal vein,32,11
+690,External abdominal oblique muscle.l,1481,Intercostal nerves.l,123,116
+690,External abdominal oblique muscle.l,2326,Left superior intercostal vein,159,157
+692,External abdominal oblique muscle.r,1480,Intercostal nerves.r,88,81
+692,External abdominal oblique muscle.r,2327,Right superior intercostal vein,79,75
+694,Internal abdominal oblique muscle.l,1481,Intercostal nerves.l,259,259
+694,Internal abdominal oblique muscle.l,2326,Left superior intercostal vein,55,55
+695,Internal abdominal oblique muscle.r,1480,Intercostal nerves.r,258,258
+695,Internal abdominal oblique muscle.r,2327,Right superior intercostal vein,41,41
+701,Rectus abdominis muscle.l,2326,Left superior intercostal vein,3,3
+702,Rectus abdominis muscle.r,2327,Right superior intercostal vein,15,15
+703,Transversus abdominis muscle.l,1481,Intercostal nerves.l,490,490
+703,Transversus abdominis muscle.l,2326,Left superior intercostal vein,182,182
+704,Transversus abdominis muscle.r,1480,Intercostal nerves.r,514,514
+704,Transversus abdominis muscle.r,2327,Right superior intercostal vein,251,251
+707,Sternohyoid muscle.l,2319,Internal thoracic veins.l,14,14
+738,Superior pharyngeal constrictor.l,1376,Vagus nerve (X).l,34,34
+1152,Humeral head of flexor carpi ulnaris.l,1455,Superficial branch of ulnar nerve.l,46,46
+1153,Humeral head of flexor carpi ulnaris.r,1453,Superficial branch of ulnar nerve.r,45,45
+1272,Diaphragm,1480,Intercostal nerves.r,104,104
+1272,Diaphragm,1481,Intercostal nerves.l,169,171
+1272,Diaphragm,2326,Left superior intercostal vein,171,171
+1272,Diaphragm,2327,Right superior intercostal vein,108,149
+1273,External intercostal muscles.l,1481,Intercostal nerves.l,149,149
+1273,External intercostal muscles.l,2326,Left superior intercostal vein,107,111
+1274,External intercostal muscles.r,1480,Intercostal nerves.r,75,75
+1274,External intercostal muscles.r,2327,Right superior intercostal vein,64,114
+1275,Innermost intercostal muscles.l,1481,Intercostal nerves.l,870,899
+1275,Innermost intercostal muscles.l,2326,Left superior intercostal vein,997,997
+1276,Innermost intercostal muscles.r,1480,Intercostal nerves.r,864,937
+1276,Innermost intercostal muscles.r,2327,Right superior intercostal vein,912,908
+1277,Internal intercostal muscles.l,1481,Intercostal nerves.l,584,620
+1277,Internal intercostal muscles.l,2326,Left superior intercostal vein,716,715
+1278,Internal intercostal muscles.r,1480,Intercostal nerves.r,623,688
+1278,Internal intercostal muscles.r,2327,Right superior intercostal vein,471,489
+1287,Sternocostal head of pectoralis major muscle.l,2326,Left superior intercostal vein,20,20
+1288,Sternocostal head of pectoralis major muscle.r,2327,Right superior intercostal vein,42,42
+1295,Transversus thoracis muscle.l,1481,Intercostal nerves.l,140,140
+1295,Transversus thoracis muscle.l,2326,Left superior intercostal vein,124,124
+1296,Transversus thoracis muscle.r,1480,Intercostal nerves.r,140,140
+1296,Transversus thoracis muscle.r,2327,Right superior intercostal vein,21,21
+1374,Glossopharyngeal nerve (IX).l,1376,Vagus nerve (X).l,22,22
+1376,Vagus nerve (X).l,1378,Accessory nerve (XI).l,15,15
+1376,Vagus nerve (X).l,1380,Hypoglossal nerve (XII).l,23,23
+1376,Vagus nerve (X).l,1583,Medulla oblongata.l,66,66
+1376,Vagus nerve (X).l,1584,Olive.l,9,9
+1376,Vagus nerve (X).l,1593,Nucleus ambiguus.l,46,46
+1376,Vagus nerve (X).l,1597,Nucleus of solitary tract.l,14,14
+1376,Vagus nerve (X).l,1601,Posterior nucleus of vagus nerve.l,21,21
+1376,Vagus nerve (X).l,1966,Aortic arch,44,44
+1376,Vagus nerve (X).l,1974,Thoracic aorta,15,15
+1376,Vagus nerve (X).l,2164,Vertebral artery.l,24,24
+1376,Vagus nerve (X).l,2165,Posterior inferior cerebellar artery.l,76,76
+1376,Vagus nerve (X).l,2790,Tongue,22,22
+1376,Vagus nerve (X).l,2810,Left main bronchus,34,34
+1376,Vagus nerve (X).l,2823,Oropharynx,28,28
+1376,Vagus nerve (X).l,2826,Superior lobe of left lung,11,11
+1376,Vagus nerve (X).l,2849,Thyroid gland,52,52
+1400,Roots of brachial plexus.r,1480,Intercostal nerves.r,14,14
+1401,Roots of brachial plexus.l,1481,Intercostal nerves.l,14,14
+1447,Dorsal branch of ulnar nerve.r,1453,Superficial branch of ulnar nerve.r,14,14
+1449,Dorsal branch of ulnar nerve.l,1455,Superficial branch of ulnar nerve.l,16,16
+1450,Proper palmar digital branches of ulnar nerve.r,1453,Superficial branch of ulnar nerve.r,4,4
+1451,Proper palmar digital branches of ulnar nerve.l,1455,Superficial branch of ulnar nerve.l,4,4
+1452,Common palmar digital branches of ulnar nerve.r,1453,Superficial branch of ulnar nerve.r,5,5
+1453,Superficial branch of ulnar nerve.r,1457,Deep branch of ulnar nerve.r,16,16
+1453,Superficial branch of ulnar nerve.r,1459,Ulnar nerve.r,5,5
+1453,Superficial branch of ulnar nerve.r,1469,(Communicating branch of median nerve with ulnar nerve).r,9,9
+1453,Superficial branch of ulnar nerve.r,2889,Antebrachial fascia.r,12,12
+1454,Common palmar digital branches of ulnar nerve.l,1455,Superficial branch of ulnar nerve.l,5,5
+1455,Superficial branch of ulnar nerve.l,1461,Deep branch of ulnar nerve.l,16,16
+1455,Superficial branch of ulnar nerve.l,1463,Ulnar nerve.l,6,6
+1455,Superficial branch of ulnar nerve.l,1475,(Communicating branch of median nerve with ulnar nerve).l,9,9
+1455,Superficial branch of ulnar nerve.l,2888,Antebrachial fascia.l,13,13
+1480,Intercostal nerves.r,1548,Sympathetic nerves.r,21,21
+1480,Intercostal nerves.r,1553,Posterior root of spinal nerve.r,27,27
+1480,Intercostal nerves.r,1554,Anterior root of spinal nerve.r,33,33
+1480,Intercostal nerves.r,1835,Spinal dura,2,2
+1480,Intercostal nerves.r,1876,Spinal ganglion.r,159,159
+1480,Intercostal nerves.r,1970,Posterior intercostal arteries.r,594,611
+1480,Intercostal nerves.r,2169,Internal thoracic artery.r,77,77
+1480,Intercostal nerves.r,2321,Internal thoracic veins.r,86,86
+1480,Intercostal nerves.r,2323,Musculophrenic veins.r,10,10
+1480,Intercostal nerves.r,2327,Right superior intercostal vein,740,702
+1480,Intercostal nerves.r,2811,Anterior segmental bronchus of right lung (BIII),18,18
+1480,Intercostal nerves.r,2827,Inferior lobe of right lung,84,84
+1480,Intercostal nerves.r,2828,Middle lobe of right lung,19,19
+1480,Intercostal nerves.r,2829,Superior lobe of right lung,71,71
+1481,Intercostal nerves.l,1550,Sympathetic nerves.l,21,21
+1481,Intercostal nerves.l,1576,Posterior root of spinal nerve.l,27,26
+1481,Intercostal nerves.l,1577,Anterior root of spinal nerve.l,33,31
+1481,Intercostal nerves.l,1875,Spinal ganglion.l,159,159
+1481,Intercostal nerves.l,1969,Posterior intercostal arteries.l,691,734
+1481,Intercostal nerves.l,2166,Internal thoracic artery.l,77,77
+1481,Intercostal nerves.l,2319,Internal thoracic veins.l,86,85
+1481,Intercostal nerves.l,2320,Musculophrenic veins.l,9,9
+1481,Intercostal nerves.l,2326,Left superior intercostal vein,871,835
+1481,Intercostal nerves.l,2825,Inferior lobe of left lung,98,98
+1481,Intercostal nerves.l,2826,Superior lobe of left lung,59,59
+1966,Aortic arch,2326,Left superior intercostal vein,7,7
+1969,Posterior intercostal arteries.l,2319,Internal thoracic veins.l,17,17
+1969,Posterior intercostal arteries.l,2326,Left superior intercostal vein,66,87
+1970,Posterior intercostal arteries.r,2327,Right superior intercostal vein,634,826
+2166,Internal thoracic artery.l,2319,Internal thoracic veins.l,18,21
+2166,Internal thoracic artery.l,2326,Left superior intercostal vein,46,46
+2167,Musculophrenic artery.l,2326,Left superior intercostal vein,14,14
+2169,Internal thoracic artery.r,2327,Right superior intercostal vein,58,58
+2170,Superior epigastric artery.r,2327,Right superior intercostal vein,6,6
+2171,Musculophrenic artery.r,2327,Right superior intercostal vein,8,8
+2183,First posterior intercostal artery.l,2319,Internal thoracic veins.l,13,13
+2184,First posterior intercostal artery.r,2327,Right superior intercostal vein,85,82
+2309,Accessory hemi-azygos vein,2326,Left superior intercostal vein,75,75
+2311,Hemi-azygos vein,2326,Left superior intercostal vein,45,45
+2313,Azygos vein,2327,Right superior intercostal vein,124,124
+2319,Internal thoracic veins.l,2320,Musculophrenic veins.l,1,1
+2319,Internal thoracic veins.l,2324,Superior epigastric veins.l,1,1
+2319,Internal thoracic veins.l,2326,Left superior intercostal vein,35,37
+2319,Internal thoracic veins.l,2328,Left brachiocephalic vein,21,21
+2319,Internal thoracic veins.l,2826,Superior lobe of left lung,4,4
+2320,Musculophrenic veins.l,2326,Left superior intercostal vein,9,9
+2321,Internal thoracic veins.r,2327,Right superior intercostal vein,29,29
+2323,Musculophrenic veins.r,2327,Right superior intercostal vein,11,11
+2326,Left superior intercostal vein,2751,Oesophagus,10,10
+2326,Left superior intercostal vein,2825,Inferior lobe of left lung,150,150
+2326,Left superior intercostal vein,2826,Superior lobe of left lung,180,176
+2326,Left superior intercostal vein,2829,Superior lobe of right lung,12,12
+2327,Right superior intercostal vein,2740,Parasternal nodes.r,4,4
+2327,Right superior intercostal vein,2751,Oesophagus,11,11
+2327,Right superior intercostal vein,2798,Lateral basal segmental bronchus of right lung (BIX),9,9
+2327,Right superior intercostal vein,2827,Inferior lobe of right lung,301,298
+2327,Right superior intercostal vein,2828,Middle lobe of right lung,86,86
+2327,Right superior intercostal vein,2829,Superior lobe of right lung,252,245
