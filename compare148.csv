@@ -1,0 +1,256 @@
+﻿甲,名稱,乙,名稱,V12,合併未微調,V14.8
+60,Femur.l,1493,Saphenous nerve.l,1,1,1
+61,Femur.r,1487,Saphenous nerve.r,1,1,1
+66,Tibia.l,1493,Saphenous nerve.l,1,1,0
+67,Tibia.r,1487,Saphenous nerve.r,1,1,0
+90,Humerus.l,2245,Posterior circumflex humeral artery.l,1,0,0
+90,Humerus.l,2410,Posterior circumflex humeral vein.l,1,0,0
+91,Humerus.r,2242,Posterior circumflex humeral artery.r,1,0,0
+91,Humerus.r,2406,Posterior circumflex humeral vein.r,1,0,0
+151,Occipital bone,1375,Vagus nerve (X).r,1,1,1
+151,Occipital bone,1376,Vagus nerve (X).l,1,1,1
+272,Vertebra T5,1375,Vagus nerve (X).r,1,1,1
+272,Vertebra T5,1376,Vagus nerve (X).l,1,1,1
+273,Vertebra T6,1375,Vagus nerve (X).r,1,1,1
+274,Vertebra T7,1375,Vagus nerve (X).r,1,1,1
+401,Articular capsule of knee joint.l,1493,Saphenous nerve.l,1,1,0
+402,Articular capsule of knee joint.r,1487,Saphenous nerve.r,1,1,0
+403,Deep part of tibial collateral ligament.l,1493,Saphenous nerve.l,1,1,1
+404,Deep part of tibial collateral ligament.r,1487,Saphenous nerve.r,1,1,1
+411,Medial meniscus.l,1493,Saphenous nerve.l,1,1,0
+412,Medial meniscus.r,1487,Saphenous nerve.r,1,1,0
+425,Superficial part of tibial collateral ligament.l,1493,Saphenous nerve.l,1,1,1
+426,Superficial part of tibial collateral ligament.r,1487,Saphenous nerve.r,1,1,1
+489,Articular capsule of glenohumeral joint.l,2245,Posterior circumflex humeral artery.l,1,1,1
+489,Articular capsule of glenohumeral joint.l,2410,Posterior circumflex humeral vein.l,1,1,1
+490,Articular capsule of glenohumeral joint.r,2242,Posterior circumflex humeral artery.r,1,1,1
+490,Articular capsule of glenohumeral joint.r,2406,Posterior circumflex humeral vein.r,1,1,1
+579,Ulnocapitate ligament.l,1455,Superficial branch of ulnar nerve.l,1,0,0
+633,Intervertebral disc T5-T6,1375,Vagus nerve (X).r,1,1,1
+634,Intervertebral disc T6-T7,1375,Vagus nerve (X).r,1,1,1
+662,Anterior longitudinal ligament,1375,Vagus nerve (X).r,1,1,1
+662,Anterior longitudinal ligament,1376,Vagus nerve (X).l,1,1,1
+738,Superior pharyngeal constrictor.l,1376,Vagus nerve (X).l,1,1,1
+739,Superior pharyngeal constrictor.r,1375,Vagus nerve (X).r,1,1,1
+916,Ventral parts of lateral intertransversarii lumborum muscles.l,1502,Femoral nerve.l,1,1,1
+917,Ventral parts of lateral intertransversarii lumborum muscles.r,1500,Femoral nerve.r,1,1,1
+990,Medial patellar retinaculum.l,1493,Saphenous nerve.l,1,1,1
+991,Medial patellar retinaculum.r,1487,Saphenous nerve.r,1,1,1
+994,Sartorius muscle.l,1493,Saphenous nerve.l,1,1,1
+994,Sartorius muscle.l,1499,Anterior cutaneous branches of femoral nerve.l,1,1,1
+994,Sartorius muscle.l,1502,Femoral nerve.l,1,1,1
+995,Sartorius muscle.r,1487,Saphenous nerve.r,1,1,1
+995,Sartorius muscle.r,1498,Anterior cutaneous branches of femoral nerve.r,1,1,1
+995,Sartorius muscle.r,1500,Femoral nerve.r,1,1,1
+1000,Vastus medialis muscle.l,1499,Anterior cutaneous branches of femoral nerve.l,1,1,1
+1000,Vastus medialis muscle.l,1502,Femoral nerve.l,1,1,1
+1001,Vastus medialis muscle.r,1498,Anterior cutaneous branches of femoral nerve.r,1,1,1
+1001,Vastus medialis muscle.r,1500,Femoral nerve.r,1,1,1
+1012,Iliacus muscle.l,1502,Femoral nerve.l,1,1,1
+1013,Iliacus muscle.r,1500,Femoral nerve.r,1,1,1
+1014,Psoas major.l,1502,Femoral nerve.l,1,1,1
+1015,Psoas major.r,1500,Femoral nerve.r,1,1,1
+1022,Adductor longus.l,1494,Medial crural cutaneous branches of saphenous nerve.l,1,1,1
+1023,Adductor longus.r,1488,Medial crural cutaneous branches of saphenous nerve.r,1,1,1
+1028,Gracilis muscle.l,1493,Saphenous nerve.l,1,1,1
+1029,Gracilis muscle.r,1487,Saphenous nerve.r,1,1,1
+1032,Pectineus muscle.l,1493,Saphenous nerve.l,1,0,0
+1032,Pectineus muscle.l,1499,Anterior cutaneous branches of femoral nerve.l,1,1,1
+1032,Pectineus muscle.l,1502,Femoral nerve.l,1,1,1
+1033,Pectineus muscle.r,1487,Saphenous nerve.r,1,0,0
+1033,Pectineus muscle.r,1498,Anterior cutaneous branches of femoral nerve.r,1,1,1
+1033,Pectineus muscle.r,1500,Femoral nerve.r,1,1,1
+1064,Flexor digitorum longus.l,1493,Saphenous nerve.l,1,1,0
+1065,Flexor digitorum longus.r,1487,Saphenous nerve.r,1,1,0
+1076,Medial head of gastrocnemius.l,1493,Saphenous nerve.l,1,1,1
+1077,Medial head of gastrocnemius.r,1487,Saphenous nerve.r,1,1,1
+1080,Soleus muscle.l,1493,Saphenous nerve.l,1,1,0
+1081,Soleus muscle.r,1487,Saphenous nerve.r,1,1,0
+1084,Semimembranosus muscle.l,1493,Saphenous nerve.l,1,1,1
+1085,Semimembranosus muscle.r,1487,Saphenous nerve.r,1,1,1
+1086,Semitendinosus muscle.l,1493,Saphenous nerve.l,1,1,0
+1087,Semitendinosus muscle.r,1487,Saphenous nerve.r,1,1,0
+1140,Coracobrachialis muscle.l,2410,Posterior circumflex humeral vein.l,1,1,1
+1141,Coracobrachialis muscle.r,2406,Posterior circumflex humeral vein.r,1,1,1
+1142,Flexor digitorum profundus.l,1475,(Communicating branch of median nerve with ulnar nerve).l,1,1,1
+1143,Flexor digitorum profundus.r,1469,(Communicating branch of median nerve with ulnar nerve).r,1,1,1
+1152,Humeral head of flexor carpi ulnaris.l,1455,Superficial branch of ulnar nerve.l,1,1,1
+1153,Humeral head of flexor carpi ulnaris.r,1453,Superficial branch of ulnar nerve.r,1,1,1
+1228,Subscapularis muscle.l,2245,Posterior circumflex humeral artery.l,1,1,1
+1229,Subscapularis muscle.r,2242,Posterior circumflex humeral artery.r,1,1,1
+1248,Common flexor tendon sheath.l,1475,(Communicating branch of median nerve with ulnar nerve).l,1,1,1
+1249,Common flexor tendon sheath.r,1469,(Communicating branch of median nerve with ulnar nerve).r,1,1,1
+1272,Diaphragm,1375,Vagus nerve (X).r,1,1,1
+1309,Medial femoral intermuscular septum.l,1493,Saphenous nerve.l,1,1,1
+1309,Medial femoral intermuscular septum.l,1499,Anterior cutaneous branches of femoral nerve.l,1,1,1
+1309,Medial femoral intermuscular septum.l,1502,Femoral nerve.l,1,1,1
+1310,Medial femoral intermuscular septum.r,1487,Saphenous nerve.r,1,1,1
+1310,Medial femoral intermuscular septum.r,1498,Anterior cutaneous branches of femoral nerve.r,1,1,1
+1310,Medial femoral intermuscular septum.r,1500,Femoral nerve.r,1,1,1
+1321,Transverse intermuscular septum of leg.l,1493,Saphenous nerve.l,1,1,1
+1322,Transverse intermuscular septum of leg.r,1487,Saphenous nerve.r,1,1,1
+1373,Glossopharyngeal nerve (IX).r,1375,Vagus nerve (X).r,1,1,1
+1374,Glossopharyngeal nerve (IX).l,1376,Vagus nerve (X).l,1,1,1
+1375,Vagus nerve (X).r,1377,Accessory nerve (XI).r,1,1,1
+1375,Vagus nerve (X).r,1379,Hypoglossal nerve (XII).r,1,1,1
+1375,Vagus nerve (X).r,1586,Medulla oblongata.r,1,1,1
+1375,Vagus nerve (X).r,1587,Olive.r,1,1,1
+1375,Vagus nerve (X).r,1594,Nucleus ambiguus.r,1,1,1
+1375,Vagus nerve (X).r,1598,Nucleus of solitary tract.r,1,1,1
+1375,Vagus nerve (X).r,1602,Posterior nucleus of vagus nerve.r,1,1,1
+1375,Vagus nerve (X).r,1964,Right common carotid artery,1,0,0
+1375,Vagus nerve (X).r,1974,Thoracic aorta,1,1,1
+1375,Vagus nerve (X).r,1980,Splenic artery,1,1,1
+1375,Vagus nerve (X).r,1981,Anterior inferior pancreaticoduodenal artery,1,1,1
+1375,Vagus nerve (X).r,2008,Abdominal aorta,1,1,1
+1375,Vagus nerve (X).r,2162,Vertebral artery.r,1,1,1
+1375,Vagus nerve (X).r,2163,Posterior inferior cerebellar artery.r,1,1,1
+1375,Vagus nerve (X).r,2313,Azygos vein,1,1,1
+1375,Vagus nerve (X).r,2441,Inferior vena cava (abdominal part),1,1,1
+1375,Vagus nerve (X).r,2488,Left gastro-omental vein,1,1,1
+1375,Vagus nerve (X).r,2490,Splenic vein,1,1,1
+1375,Vagus nerve (X).r,2491,Inferior mesenteric vein,1,1,1
+1375,Vagus nerve (X).r,2732,Node of arch of azygos vein,1,1,1
+1375,Vagus nerve (X).r,2758,Mesocolon,1,1,1
+1375,Vagus nerve (X).r,2769,Stomach,1,1,1
+1375,Vagus nerve (X).r,2770,Mucosa of stomach,1,1,1
+1375,Vagus nerve (X).r,2771,Liver,1,1,1
+1375,Vagus nerve (X).r,2776,Left posterior lateral segment of liver (II),1,1,1
+1375,Vagus nerve (X).r,2790,Tongue,1,1,1
+1375,Vagus nerve (X).r,2792,Pancreas,1,1,1
+1375,Vagus nerve (X).r,2815,Right main bronchus,1,1,1
+1375,Vagus nerve (X).r,2823,Oropharynx,1,1,1
+1375,Vagus nerve (X).r,2825,Inferior lobe of left lung,1,1,1
+1375,Vagus nerve (X).r,2829,Superior lobe of right lung,1,1,1
+1375,Vagus nerve (X).r,2849,Thyroid gland,1,1,1
+1375,Vagus nerve (X).r,2866,Diaphragmatic fascia,1,1,1
+1376,Vagus nerve (X).l,1378,Accessory nerve (XI).l,1,1,1
+1376,Vagus nerve (X).l,1380,Hypoglossal nerve (XII).l,1,1,1
+1376,Vagus nerve (X).l,1583,Medulla oblongata.l,1,1,1
+1376,Vagus nerve (X).l,1584,Olive.l,1,1,1
+1376,Vagus nerve (X).l,1593,Nucleus ambiguus.l,1,1,1
+1376,Vagus nerve (X).l,1597,Nucleus of solitary tract.l,1,1,1
+1376,Vagus nerve (X).l,1601,Posterior nucleus of vagus nerve.l,1,1,1
+1376,Vagus nerve (X).l,1966,Aortic arch,1,1,1
+1376,Vagus nerve (X).l,1967,Left common carotid artery,1,0,0
+1376,Vagus nerve (X).l,1974,Thoracic aorta,1,1,1
+1376,Vagus nerve (X).l,2164,Vertebral artery.l,1,1,1
+1376,Vagus nerve (X).l,2165,Posterior inferior cerebellar artery.l,1,1,1
+1376,Vagus nerve (X).l,2790,Tongue,1,1,1
+1376,Vagus nerve (X).l,2810,Left main bronchus,1,1,1
+1376,Vagus nerve (X).l,2823,Oropharynx,1,1,1
+1376,Vagus nerve (X).l,2826,Superior lobe of left lung,1,1,1
+1376,Vagus nerve (X).l,2849,Thyroid gland,1,1,1
+1447,Dorsal branch of ulnar nerve.r,1453,Superficial branch of ulnar nerve.r,1,1,1
+1449,Dorsal branch of ulnar nerve.l,1455,Superficial branch of ulnar nerve.l,1,1,1
+1450,Proper palmar digital branches of ulnar nerve.r,1453,Superficial branch of ulnar nerve.r,1,1,1
+1451,Proper palmar digital branches of ulnar nerve.l,1455,Superficial branch of ulnar nerve.l,1,1,1
+1452,Common palmar digital branches of ulnar nerve.r,1453,Superficial branch of ulnar nerve.r,1,1,1
+1453,Superficial branch of ulnar nerve.r,1457,Deep branch of ulnar nerve.r,1,1,1
+1453,Superficial branch of ulnar nerve.r,1459,Ulnar nerve.r,1,1,1
+1453,Superficial branch of ulnar nerve.r,1469,(Communicating branch of median nerve with ulnar nerve).r,1,1,1
+1453,Superficial branch of ulnar nerve.r,2889,Antebrachial fascia.r,1,1,1
+1454,Common palmar digital branches of ulnar nerve.l,1455,Superficial branch of ulnar nerve.l,1,1,1
+1455,Superficial branch of ulnar nerve.l,1461,Deep branch of ulnar nerve.l,1,1,1
+1455,Superficial branch of ulnar nerve.l,1463,Ulnar nerve.l,1,1,1
+1455,Superficial branch of ulnar nerve.l,1475,(Communicating branch of median nerve with ulnar nerve).l,1,1,1
+1455,Superficial branch of ulnar nerve.l,2888,Antebrachial fascia.l,1,1,1
+1469,(Communicating branch of median nerve with ulnar nerve).r,1470,Median nerve.r,1,1,1
+1469,(Communicating branch of median nerve with ulnar nerve).r,2212,Deep palmar arch.r,1,1,1
+1469,(Communicating branch of median nerve with ulnar nerve).r,2393,Superficial venous palmar arch.r,1,0,0
+1469,(Communicating branch of median nerve with ulnar nerve).r,2399,Deep venous palmar arch.r,1,1,1
+1470,Median nerve.r,2406,Posterior circumflex humeral vein.r,1,1,1
+1475,(Communicating branch of median nerve with ulnar nerve).l,1476,Median nerve.l,1,1,1
+1475,(Communicating branch of median nerve with ulnar nerve).l,2213,Deep palmar arch.l,1,1,1
+1475,(Communicating branch of median nerve with ulnar nerve).l,2395,Superficial venous palmar arch.l,1,0,0
+1475,(Communicating branch of median nerve with ulnar nerve).l,2400,Deep venous palmar arch.l,1,1,1
+1476,Median nerve.l,2410,Posterior circumflex humeral vein.l,1,1,1
+1482,Iliohypogastric nerve.r,1500,Femoral nerve.r,1,1,1
+1483,Iliohypogastric nerve.l,1502,Femoral nerve.l,1,1,1
+1486,Infrapatellar branch of saphenous nerve.r,1487,Saphenous nerve.r,1,1,1
+1487,Saphenous nerve.r,1488,Medial crural cutaneous branches of saphenous nerve.r,1,1,1
+1487,Saphenous nerve.r,1498,Anterior cutaneous branches of femoral nerve.r,1,1,1
+1487,Saphenous nerve.r,1500,Femoral nerve.r,1,1,1
+1487,Saphenous nerve.r,2253,Deep femoral artery.r,1,0,0
+1487,Saphenous nerve.r,2305,Femoral artery.r,1,1,1
+1487,Saphenous nerve.r,2445,Great saphenous vein.r,1,1,1
+1487,Saphenous nerve.r,2478,Femoral vein.r,1,0,0
+1487,Saphenous nerve.r,2863,Human skin,1,1,1
+1487,Saphenous nerve.r,2877,Crural fascia.r,1,1,1
+1488,Medial crural cutaneous branches of saphenous nerve.r,1498,Anterior cutaneous branches of femoral nerve.r,1,1,1
+1488,Medial crural cutaneous branches of saphenous nerve.r,1500,Femoral nerve.r,1,1,1
+1488,Medial crural cutaneous branches of saphenous nerve.r,2253,Deep femoral artery.r,1,0,0
+1488,Medial crural cutaneous branches of saphenous nerve.r,2305,Femoral artery.r,1,0,0
+1488,Medial crural cutaneous branches of saphenous nerve.r,2445,Great saphenous vein.r,1,1,1
+1488,Medial crural cutaneous branches of saphenous nerve.r,2478,Femoral vein.r,1,0,0
+1488,Medial crural cutaneous branches of saphenous nerve.r,2879,Fascia lata.r,1,1,1
+1492,Infrapatellar branch of saphenous nerve.l,1493,Saphenous nerve.l,1,1,1
+1493,Saphenous nerve.l,1494,Medial crural cutaneous branches of saphenous nerve.l,1,1,1
+1493,Saphenous nerve.l,1499,Anterior cutaneous branches of femoral nerve.l,1,1,1
+1493,Saphenous nerve.l,1502,Femoral nerve.l,1,1,1
+1493,Saphenous nerve.l,2254,Deep femoral artery.l,1,0,0
+1493,Saphenous nerve.l,2307,Femoral artery.l,1,1,1
+1493,Saphenous nerve.l,2447,Great saphenous vein.l,1,1,1
+1493,Saphenous nerve.l,2481,Femoral vein.l,1,0,0
+1493,Saphenous nerve.l,2863,Human skin,1,1,1
+1493,Saphenous nerve.l,2876,Crural fascia.l,1,1,1
+1494,Medial crural cutaneous branches of saphenous nerve.l,1499,Anterior cutaneous branches of femoral nerve.l,1,1,1
+1494,Medial crural cutaneous branches of saphenous nerve.l,1502,Femoral nerve.l,1,1,1
+1494,Medial crural cutaneous branches of saphenous nerve.l,2254,Deep femoral artery.l,1,0,0
+1494,Medial crural cutaneous branches of saphenous nerve.l,2307,Femoral artery.l,1,0,0
+1494,Medial crural cutaneous branches of saphenous nerve.l,2447,Great saphenous vein.l,1,1,1
+1494,Medial crural cutaneous branches of saphenous nerve.l,2481,Femoral vein.l,1,0,0
+1494,Medial crural cutaneous branches of saphenous nerve.l,2878,Fascia lata.l,1,1,1
+1498,Anterior cutaneous branches of femoral nerve.r,1500,Femoral nerve.r,1,1,1
+1498,Anterior cutaneous branches of femoral nerve.r,2253,Deep femoral artery.r,1,0,0
+1498,Anterior cutaneous branches of femoral nerve.r,2305,Femoral artery.r,1,1,1
+1498,Anterior cutaneous branches of femoral nerve.r,2478,Femoral vein.r,1,1,1
+1498,Anterior cutaneous branches of femoral nerve.r,2879,Fascia lata.r,1,1,1
+1499,Anterior cutaneous branches of femoral nerve.l,1502,Femoral nerve.l,1,1,1
+1499,Anterior cutaneous branches of femoral nerve.l,2254,Deep femoral artery.l,1,0,0
+1499,Anterior cutaneous branches of femoral nerve.l,2307,Femoral artery.l,1,1,1
+1499,Anterior cutaneous branches of femoral nerve.l,2481,Femoral vein.l,1,1,1
+1499,Anterior cutaneous branches of femoral nerve.l,2878,Fascia lata.l,1,1,1
+1500,Femoral nerve.r,1501,Lateral femoral cutaneous nerve.r,1,1,1
+1500,Femoral nerve.r,1504,Obturator nerve.r,1,1,1
+1500,Femoral nerve.r,1510,Genitofemoral nerve.r,1,1,1
+1500,Femoral nerve.r,1553,Posterior root of spinal nerve.r,1,1,1
+1500,Femoral nerve.r,1554,Anterior root of spinal nerve.r,1,1,1
+1500,Femoral nerve.r,1876,Spinal ganglion.r,1,1,1
+1500,Femoral nerve.r,2002,Right testicular artery.r,1,1,1
+1500,Femoral nerve.r,2305,Femoral artery.r,1,1,1
+1500,Femoral nerve.r,2420,Right testicular vein,1,1,1
+1500,Femoral nerve.r,2478,Femoral vein.r,1,1,1
+1500,Femoral nerve.r,2525,Deep external pudendal artery.r,1,0,0
+1500,Femoral nerve.r,2760,Ascending colon,1,1,1
+1500,Femoral nerve.r,2763,Free taenia,1,1,1
+1500,Femoral nerve.r,2767,Vermiform appendix,1,1,1
+1500,Femoral nerve.r,2862,Right kidney,1,1,1
+1500,Femoral nerve.r,2868,Iliopsoas fascia.r,1,1,1
+1500,Femoral nerve.r,2879,Fascia lata.r,1,1,1
+1502,Femoral nerve.l,1503,Lateral femoral cutaneous nerve.l,1,1,1
+1502,Femoral nerve.l,1507,Obturator nerve.l,1,1,1
+1502,Femoral nerve.l,1513,Genitofemoral nerve.l,1,1,1
+1502,Femoral nerve.l,1576,Posterior root of spinal nerve.l,1,1,1
+1502,Femoral nerve.l,1577,Anterior root of spinal nerve.l,1,1,1
+1502,Femoral nerve.l,1875,Spinal ganglion.l,1,1,1
+1502,Femoral nerve.l,2307,Femoral artery.l,1,1,1
+1502,Femoral nerve.l,2481,Femoral vein.l,1,1,1
+1502,Femoral nerve.l,2505,Left testicular artery,1,1,1
+1502,Femoral nerve.l,2506,Left testicular vein,1,1,1
+1502,Femoral nerve.l,2527,Deep external pudendal artery.l,1,0,0
+1502,Femoral nerve.l,2761,Descending colon,1,1,1
+1502,Femoral nerve.l,2763,Free taenia,1,1,1
+1502,Femoral nerve.l,2861,Left kidney,1,1,1
+1502,Femoral nerve.l,2867,Iliopsoas fascia.l,1,1,1
+1502,Femoral nerve.l,2878,Fascia lata.l,1,1,1
+2234,Brachial artery.r,2242,Posterior circumflex humeral artery.r,1,1,1
+2237,Brachial artery.l,2245,Posterior circumflex humeral artery.l,1,1,1
+2240,Axillary artery.l,2245,Posterior circumflex humeral artery.l,1,1,1
+2242,Posterior circumflex humeral artery.r,2243,Axillary artery.r,1,1,1
+2242,Posterior circumflex humeral artery.r,2406,Posterior circumflex humeral vein.r,1,0,0
+2245,Posterior circumflex humeral artery.l,2410,Posterior circumflex humeral vein.l,1,0,0
+2406,Posterior circumflex humeral vein.r,2408,Axillary vein.r,1,1,1
+2406,Posterior circumflex humeral vein.r,2885,Clavipectoral fascia.r,1,1,1
+2410,Posterior circumflex humeral vein.l,2412,Axillary vein.l,1,1,1
+2410,Posterior circumflex humeral vein.l,2884,Clavipectoral fascia.l,1,1,1

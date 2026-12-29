@@ -1,0 +1,131 @@
+﻿相鄰三層最多命中,X,Y,Z,骨ID,骨名,對象ID,名稱,X位置,Y位置,Z位置
+3,3,3,3,225,Sixth rib.r,1480,Intercostal nerves.r,-10.7941,127.4853,8.8618
+3,3,3,3,224,Sixth rib.l,1481,Intercostal nerves.l,10.7941,127.4853,8.8618
+3,3,3,3,220,Second rib.r,2327,Right superior intercostal vein,-6.0147,142.6824,5.6618
+3,3,3,3,219,Fourth rib.r,1480,Intercostal nerves.r,-9.3059,135.2147,7.8029
+3,3,3,3,218,Fourth rib.l,1481,Intercostal nerves.l,9.3059,135.2147,7.8029
+3,3,3,3,213,Tenth rib.r,1480,Intercostal nerves.r,-12.3765,118.0206,-3.9735
+3,3,3,3,212,Tenth rib.l,1481,Intercostal nerves.l,12.3765,118.0206,-3.9735
+3,3,3,3,211,Ninth rib.r,1480,Intercostal nerves.r,-13.0824,116.8618,2.6294
+3,3,3,3,210,Ninth rib.l,1481,Intercostal nerves.l,13.0824,116.8618,2.6294
+3,3,3,3,205,Eighth rib.r,1480,Intercostal nerves.r,-12.5882,119.9235,5.7588
+3,3,3,3,204,Eighth rib.l,1481,Intercostal nerves.l,12.5882,119.9235,5.7588
+3,3,3,2,87,Fourth metacarpal bone.r,2393,Superficial venous palmar arch.r,-26.9235,86.5824,2.2912
+3,3,3,2,86,Fourth metacarpal bone.l,2395,Superficial venous palmar arch.l,26.9235,86.5824,2.2912
+3,3,3,1,59,Talus.r,2287,Posterior tibial artery.r,-6.5529,7.0088,-5.5147
+3,3,3,1,58,Talus.l,2289,Posterior tibial artery.l,6.5529,7.0088,-5.5147
+3,3,3,1,155,Parietal bone.r,2101,Pericallosal artery.r,-2.9324,178.5177,-1.4029
+3,3,3,1,154,Parietal bone.l,2102,Pericallosal artery.l,2.9324,178.5177,-1.4029
+3,3,3,0,87,Fourth metacarpal bone.r,2399,Deep venous palmar arch.r,-27.0588,87.2176,2.5059
+3,3,3,0,86,Fourth metacarpal bone.l,2400,Deep venous palmar arch.l,27.0588,87.2176,2.5059
+3,3,2,3,215,Fifth rib.r,1480,Intercostal nerves.r,-8.9471,131.0118,10.0294
+3,3,2,3,214,Fifth rib.l,1481,Intercostal nerves.l,8.9471,131.0118,10.0294
+3,3,2,2,223,Seventh rib.r,1480,Intercostal nerves.r,-11.5147,123.7529,7.8853
+3,3,2,2,222,Seventh rib.l,1481,Intercostal nerves.l,11.5147,123.7529,7.8853
+3,3,2,1,121,Third metacarpal bone.r,2393,Superficial venous palmar arch.r,-28.3206,85.3118,2.4676
+3,3,2,1,120,Third metacarpal bone.l,2395,Superficial venous palmar arch.l,28.3206,85.3118,2.4676
+3,3,1,3,227,Third rib.r,1480,Intercostal nerves.r,-6.1176,138.3412,7.3147
+3,3,1,3,226,Third rib.l,1481,Intercostal nerves.l,6.1176,138.3412,7.3147
+3,3,1,3,220,Second rib.r,2186,Second posterior intercostal artery.r,-5.2471,142.0735,6.2706
+3,3,1,3,212,Tenth rib.l,2326,Left superior intercostal vein,3.8794,127.1,-6.8882
+3,3,1,3,207,Eleventh rib.r,2327,Right superior intercostal vein,-2.5765,124.6118,-4.4824
+3,3,1,1,83,Fifth metacarpal bone.r,2399,Deep venous palmar arch.r,-26.0882,87.4088,2.6147
+3,3,1,1,82,Fifth metacarpal bone.l,2400,Deep venous palmar arch.l,26.0882,87.4088,2.6147
+3,3,1,1,121,Third metacarpal bone.r,2399,Deep venous palmar arch.r,-28.2676,86.8412,2.2588
+3,3,1,1,120,Third metacarpal bone.l,2400,Deep venous palmar arch.l,28.2676,86.8412,2.2588
+3,2,2,3,7,Fifth metatarsal bone.r,2469,Intercapitular veins of foot.r,-11.5971,3.0147,1.5618
+3,2,2,3,6,Fifth metatarsal bone.l,2471,Intercapitular veins of foot.l,11.5971,3.0147,1.5618
+3,2,1,3,213,Tenth rib.r,2327,Right superior intercostal vein,-3.9176,127.0647,-6.9412
+3,2,1,3,154,Parietal bone.l,2129,Lateral frontobasal artery.l,5.6265,170.5206,3.6441
+3,1,3,3,155,Parietal bone.r,2121,Prefrontal artery.r,-6.2412,171.8676,3.3
+3,1,3,3,154,Parietal bone.l,2128,Prefrontal artery.l,6.2412,171.8676,3.3
+3,1,3,1,223,Seventh rib.r,2195,Lateral thoracic artery.r,-13.6676,125.9441,5.5206
+3,1,3,1,222,Seventh rib.l,2196,Lateral thoracic artery.l,13.6676,125.9441,5.5206
+3,1,3,0,89,Hamate bone.r,2212,Deep palmar arch.r,-26.4412,88.2941,2.6853
+3,1,3,0,88,Hamate bone.l,2213,Deep palmar arch.l,26.4412,88.2941,2.6853
+3,0,3,1,71,Capitate bone.r,2393,Superficial venous palmar arch.r,-27.6147,89.0706,2.2529
+3,0,3,1,70,Capitate bone.l,2395,Superficial venous palmar arch.l,27.6147,89.0706,2.2529
+3,0,3,1,67,Tibia.r,2287,Posterior tibial artery.r,-7.1294,9.6647,-5.5882
+3,0,3,1,66,Tibia.l,2289,Posterior tibial artery.l,7.1294,9.6647,-5.5882
+3,0,3,1,63,Fibula.r,1517,Superficial fibular nerve.r,-10.9235,14.1176,-4.5088
+3,0,3,1,62,Fibula.l,1521,Superficial fibular nerve.l,10.9235,14.1176,-4.5088
+3,0,3,1,228,Body of sternum,2169,Internal thoracic artery.r,-1.5676,132.4529,10.5059
+3,0,3,1,228,Body of sternum,2166,Internal thoracic artery.l,1.5676,132.4529,10.5059
+3,0,3,0,119,Second metacarpal bone.r,2393,Superficial venous palmar arch.r,-29.0794,87.4088,3.0735
+3,0,3,0,118,Second metacarpal bone.l,2395,Superficial venous palmar arch.l,29.0794,87.4088,3.0735
+3,0,0,3,221,Second rib.l,2326,Left superior intercostal vein,3.8206,149.9912,-3.8324
+2,2,2,0,229,Manubrium of sternum,1481,Intercostal nerves.l,2.5765,144.9559,4.9471
+2,2,2,0,229,Manubrium of sternum,1480,Intercostal nerves.r,-2.5765,144.9559,4.9471
+2,2,0,0,228,Body of sternum,2327,Right superior intercostal vein,-1.8353,135.4382,9.6029
+2,1,2,0,155,Parietal bone.r,2046,Superficial temporal artery.r,-6.0471,175.6559,0.7853
+2,1,1,2,221,Second rib.l,1559,Medial pectoral nerve.l,8.9441,144.8118,2.2441
+2,1,1,2,220,Second rib.r,1558,Medial pectoral nerve.r,-8.9441,144.8118,2.2441
+2,1,0,2,119,Second metacarpal bone.r,2399,Deep venous palmar arch.r,-29.1941,87.0912,3.0382
+2,1,0,2,118,Second metacarpal bone.l,2400,Deep venous palmar arch.l,29.1941,87.0912,3.0382
+2,0,2,2,61,Femur.r,2292,Superior medial genicular artery.r,-4.8235,49.8088,-1.55
+2,0,2,2,60,Femur.l,2299,Superior medial genicular artery.l,4.8235,49.8088,-1.55
+2,0,0,2,155,Parietal bone.r,2124,Artery of central sulcus.r,-6.1206,175.6353,-0.8059
+2,0,0,2,154,Parietal bone.l,2131,Artery of central sulcus.l,6.1382,175.5824,-0.6853
+1,1,1,1,61,Femur.r,2295,Middle genicular artery.r,-6.1147,48.7618,-5.0735
+1,1,1,0,131,Clavicle.r,1403,Long thoracic nerve.r,-8.6765,148.3765,0.4353
+1,1,1,0,130,Clavicle.l,1407,Long thoracic nerve.l,8.6765,148.3765,0.4353
+1,1,0,1,228,Body of sternum,2326,Left superior intercostal vein,1.3588,134.1471,9.9824
+1,1,0,0,228,Body of sternum,1481,Intercostal nerves.l,1.3529,134.3412,9.9824
+1,1,0,0,228,Body of sternum,1480,Intercostal nerves.r,-1.3529,134.3412,9.9824
+1,1,0,0,206,Eleventh rib.l,2326,Left superior intercostal vein,2.6206,124.6118,-4.1
+1,0,1,1,60,Femur.l,2302,Middle genicular artery.l,6.1147,48.7618,-5.0735
+1,0,1,1,228,Body of sternum,2324,Superior epigastric veins.l,1.2618,132.7294,10.5294
+1,0,1,1,228,Body of sternum,2322,Superior epigastric veins.r,-1.2618,132.7294,10.5294
+1,0,1,0,228,Body of sternum,2323,Musculophrenic veins.r,-1.2824,132.7294,10.5265
+1,0,1,0,228,Body of sternum,2321,Internal thoracic veins.r,-1.2324,132.7294,10.5176
+1,0,1,0,228,Body of sternum,2320,Musculophrenic veins.l,1.2824,132.7294,10.5265
+1,0,1,0,228,Body of sternum,2319,Internal thoracic veins.l,1.2324,132.7294,10.5176
+1,0,1,0,228,Body of sternum,2171,Musculophrenic artery.r,-1.5412,131.4441,10.7
+1,0,1,0,228,Body of sternum,2170,Superior epigastric artery.r,-1.5235,131.4794,10.7118
+1,0,1,0,228,Body of sternum,2168,Superior epigastric artery.l,1.5235,131.4794,10.7118
+1,0,1,0,228,Body of sternum,2167,Musculophrenic artery.l,1.5412,131.4441,10.7
+1,0,1,0,155,Parietal bone.r,2061,Posterior deep temporal artery.r,-6.2912,170.4176,2.6588
+1,0,1,0,154,Parietal bone.l,2062,Posterior deep temporal artery.l,6.2912,170.4176,2.6588
+1,0,1,0,119,Second metacarpal bone.r,2212,Deep palmar arch.r,-29.6294,87.6853,2.85
+1,0,1,0,118,Second metacarpal bone.l,2213,Deep palmar arch.l,29.6294,87.6853,2.85
+1,0,0,1,61,Femur.r,2479,Lateral circumflex femoral veins.r,-11.9029,86.6294,-0.05
+1,0,0,1,60,Femur.l,2482,Lateral circumflex femoral veins.l,11.9029,86.6294,-0.05
+0,0,0,0,7,Fifth metatarsal bone.r,2498,Dorsal metatarsal veins.r,-12.6853,3.0529,2.0029
+0,0,0,0,67,Tibia.r,2475,Genicular veins.r,-4.0912,43.8029,-3.5941
+0,0,0,0,67,Tibia.r,2445,Great saphenous vein.r,-6.9176,12.5706,-2.4882
+0,0,0,0,67,Tibia.r,2293,Inferior medial genicular artery.r,-4.1235,44.1118,-4.0088
+0,0,0,0,66,Tibia.l,2477,Genicular veins.l,4.0912,43.8029,-3.5941
+0,0,0,0,66,Tibia.l,2447,Great saphenous vein.l,6.9176,12.5706,-2.4882
+0,0,0,0,66,Tibia.l,2300,Inferior medial genicular artery.l,4.1235,44.1118,-4.0088
+0,0,0,0,61,Femur.r,2475,Genicular veins.r,-11.5088,48.0588,-5.3794
+0,0,0,0,61,Femur.r,2450,Perforating veins.r,-11.5618,70.1647,0.7412
+0,0,0,0,61,Femur.r,2248,Lateral circumflex femoral artery.r,-11.8471,86.0676,-0.1471
+0,0,0,0,60,Femur.l,2493,Perforating veins.l,11.5618,70.1647,0.7412
+0,0,0,0,60,Femur.l,2477,Genicular veins.l,11.5088,48.0588,-5.3794
+0,0,0,0,60,Femur.l,2250,Lateral circumflex femoral artery.l,11.8471,86.0676,-0.1471
+0,0,0,0,6,Fifth metatarsal bone.l,2500,Dorsal metatarsal veins.l,12.6853,3.0529,2.0029
+0,0,0,0,55,Medial cuneiform bone.r,2259,Dorsalis pedis artery.r,-8.4088,6.6412,2.4441
+0,0,0,0,54,Medial cuneiform bone.l,2262,Dorsalis pedis artery.l,8.4088,6.6412,2.4441
+0,0,0,0,51,Intermediate cuneiform bone.r,2257,Arcuate artery.r,-9.5588,6.6618,1.9118
+0,0,0,0,50,Intermediate cuneiform bone.l,2258,Arcuate artery.l,9.5588,6.6618,1.9118
+0,0,0,0,47,Calcaneus.r,2472,Small saphenous vein.r,-10.3118,4.15,-4.4088
+0,0,0,0,46,Calcaneus.l,2473,Small saphenous vein.l,10.3118,4.15,-4.4088
+0,0,0,0,229,Manubrium of sternum,2328,Left brachiocephalic vein,0.5529,146.3265,3.7059
+0,0,0,0,226,Third rib.l,2326,Left superior intercostal vein,6.2353,138.2147,7.2706
+0,0,0,0,224,Sixth rib.l,2326,Left superior intercostal vein,10.8206,127.3588,8.85
+0,0,0,0,217,First rib.r,1403,Long thoracic nerve.r,-5.6824,150.7853,-2.0677
+0,0,0,0,216,First rib.l,1407,Long thoracic nerve.l,5.6824,150.7853,-2.0677
+0,0,0,0,214,Fifth rib.l,2326,Left superior intercostal vein,8.9412,130.8676,10.0265
+0,0,0,0,210,Ninth rib.l,2326,Left superior intercostal vein,13.0206,116.6971,2.6824
+0,0,0,0,208,Twelfth rib.l,2311,Hemi-azygos vein,2.3588,121.0471,-2.8059
+0,0,0,0,208,Twelfth rib.l,2310,Left ascending lumbar vein,2.3794,120.6941,-2.75
+0,0,0,0,15,Third metatarsal bone.r,2469,Intercapitular veins of foot.r,-10.5088,4.2059,4.9265
+0,0,0,0,15,Third metatarsal bone.r,2283,Plantar arch.r,-9.6176,4.4206,1.7559
+0,0,0,0,14,Third metatarsal bone.l,2471,Intercapitular veins of foot.l,10.5088,4.2059,4.9265
+0,0,0,0,14,Third metatarsal bone.l,2284,Plantar arch.l,9.6176,4.4206,1.7559
+0,0,0,0,131,Clavicle.r,2321,Internal thoracic veins.r,-2.4912,147.6206,3.8147
+0,0,0,0,130,Clavicle.l,2319,Internal thoracic veins.l,2.4912,147.6206,3.8147
+0,0,0,0,13,Second metatarsal bone.l,2263,Deep plantar artery.l,9.1029,4.7059,2.3765
+0,0,0,0,12,Second metatarsal bone.r,2260,Deep plantar artery.r,-9.1029,4.7059,2.3765
+0,0,0,0,116,Radius.r,2397,Ulnar veins.r,-24.65,111.3794,-2.0176
+0,0,0,0,115,Radius.l,2398,Ulnar veins.l,24.65,111.3794,-2.0176
