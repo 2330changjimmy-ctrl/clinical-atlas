@@ -327,3 +327,18 @@ main.atlas:before,.atlas #floor{display:none}
 #inspect6 #track6 a{color:#72e5dc;font-size:12px;margin-left:6px}
 #inspect6 #target6{font-size:12px}
 #inspect6.local14 #chosen6{min-height:200px}
+#slot144{width:38%;min-width:0}
+#inspect6 #region6{width:100%;color:#d0fffa}
+#actions144,#cases144{display:flex;flex-wrap:wrap;gap:5px}
+#inspect6 #actions144 button{font-size:13px;padding:6px 9px;color:#89e9e3}
+#inspect6 #actions144 button.warn144{color:#ffd088;border-color:#947244}
+#report144{padding:20px;width:min(94vw,510px);max-height:86dvh;background:#102338;color:#daf0ff;border:1px solid #345674;border-radius:14px;overflow:auto}
+#report144::backdrop{background:#030914cc}
+#report144 header,#report144 button{display:flex;justify-content:space-between;align-items:center;gap:10px}
+#report144 button{font-size:14px;border:1px solid #365974;border-radius:7px;background:#132e47;color:#e8f6ff;text-align:left;padding:10px}
+#report144>button{width:100%;margin:6px 0}
+#report144 button:hover{background:#124c54}
+#report144 p,#report144 h3{font-size:14px;line-height:1.6;margin:12px 0}
+#report144 p{color:#b3cade}
+#report144 a,#report144 small{color:#73ecda;flex-shrink:0}
+@media(max-width:760px){#inspect6.local14 .topicbar14{flex-wrap:wrap}#slot144{width:100%}#inspect6.local14 .ibody section{gap:7px}#inspect6.local14 #plot6{height:36dvh}}
