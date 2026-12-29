@@ -1,0 +1,15 @@
+﻿側,片段,最近兩椎骨,接觸神經幹,前斜角肌相交,中斜角肌相交,兩肌之間,待查,缺界
+左,1,"Vertebra C5,Vertebra C4",上幹,0,0,37,0,141
+左,2,"Vertebra C6,Vertebra C5",上幹,0,0,46,0,113
+左,3,"Vertebra C7,Vertebra C6",中幹,0,0,34,0,124
+左,4,"Vertebra C7,Vertebra T1",下幹,0,0,25,0,150
+左,5,"Vertebra T1,Vertebra T2",下幹,0,0,20,0,158
+左,6,"Vertebra C4,Vertebra C3",未接觸,0,1,0,0,94
+左,7,"Vertebra C4,Vertebra C5",未接觸,0,1,0,0,38
+右,1,"Vertebra C5,Vertebra C4",上幹,0,0,37,0,141
+右,2,"Vertebra C6,Vertebra C5",上幹,0,0,46,0,113
+右,3,"Vertebra C7,Vertebra C6",中幹,0,0,34,0,124
+右,4,"Vertebra C7,Vertebra T1",下幹,0,0,25,0,150
+右,5,"Vertebra T1,Vertebra T2",下幹,0,0,20,0,158
+右,6,"Vertebra C4,Vertebra C3",未接觸,0,1,0,0,94
+右,7,"Vertebra C4,Vertebra C5",未接觸,0,1,0,0,38
