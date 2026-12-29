@@ -1,0 +1,465 @@
+﻿甲,名稱,乙,名稱,舊相交面取樣,新相交面取樣
+82,Fifth metacarpal bone.l,2232,Superficial palmar arch.l,17,17
+83,Fifth metacarpal bone.r,2229,Superficial palmar arch.r,17,17
+86,Fourth metacarpal bone.l,2213,Deep palmar arch.l,10,10
+87,Fourth metacarpal bone.r,2212,Deep palmar arch.r,10,10
+88,Hamate bone.l,2213,Deep palmar arch.l,32,30
+89,Hamate bone.r,2212,Deep palmar arch.r,32,30
+92,Lunate bone.l,2232,Superficial palmar arch.l,6,6
+93,Lunate bone.r,2229,Superficial palmar arch.r,6,6
+115,Radius.l,2232,Superficial palmar arch.l,10,10
+116,Radius.r,2229,Superficial palmar arch.r,10,10
+118,Second metacarpal bone.l,2213,Deep palmar arch.l,43,43
+119,Second metacarpal bone.r,2212,Deep palmar arch.r,43,43
+120,Third metacarpal bone.l,2213,Deep palmar arch.l,3,3
+121,Third metacarpal bone.r,2212,Deep palmar arch.r,3,3
+141,Frontal bone,2129,Lateral frontobasal artery.l,58,58
+151,Occipital bone,1375,Vagus nerve (X).r,21,21
+151,Occipital bone,1376,Vagus nerve (X).l,21,21
+154,Parietal bone.l,2129,Lateral frontobasal artery.l,36,36
+205,Eighth rib.r,2327,Right superior intercostal vein,39,39
+206,Eleventh rib.l,1481,Intercostal nerves.l,50,50
+206,Eleventh rib.l,1969,Posterior intercostal arteries.l,36,36
+207,Eleventh rib.r,1480,Intercostal nerves.r,50,50
+211,Ninth rib.r,2327,Right superior intercostal vein,15,15
+212,Tenth rib.l,1969,Posterior intercostal arteries.l,60,60
+214,Fifth rib.l,1481,Intercostal nerves.l,57,57
+215,Fifth rib.r,2327,Right superior intercostal vein,11,11
+216,First rib.l,1481,Intercostal nerves.l,86,86
+217,First rib.r,1480,Intercostal nerves.r,86,86
+218,Fourth rib.l,1481,Intercostal nerves.l,50,50
+218,Fourth rib.l,1969,Posterior intercostal arteries.l,32,32
+219,Fourth rib.r,1480,Intercostal nerves.r,6,6
+219,Fourth rib.r,2327,Right superior intercostal vein,12,12
+220,Second rib.r,1480,Intercostal nerves.r,72,72
+220,Second rib.r,2186,Second posterior intercostal artery.r,40,35
+220,Second rib.r,2327,Right superior intercostal vein,105,93
+221,Second rib.l,1481,Intercostal nerves.l,72,72
+222,Seventh rib.l,2196,Lateral thoracic artery.l,33,23
+223,Seventh rib.r,2195,Lateral thoracic artery.r,33,23
+223,Seventh rib.r,2327,Right superior intercostal vein,42,42
+224,Sixth rib.l,2196,Lateral thoracic artery.l,8,8
+225,Sixth rib.r,2195,Lateral thoracic artery.r,8,8
+226,Third rib.l,1481,Intercostal nerves.l,11,11
+227,Third rib.r,1480,Intercostal nerves.r,11,11
+228,Body of sternum,1480,Intercostal nerves.r,70,70
+228,Body of sternum,1481,Intercostal nerves.l,70,70
+228,Body of sternum,1969,Posterior intercostal arteries.l,21,21
+228,Body of sternum,2327,Right superior intercostal vein,58,58
+229,Manubrium of sternum,1480,Intercostal nerves.r,31,31
+229,Manubrium of sternum,1481,Intercostal nerves.l,34,34
+231,Costal cartilage of eighth rib.l,1481,Intercostal nerves.l,43,43
+231,Costal cartilage of eighth rib.l,1969,Posterior intercostal arteries.l,13,13
+232,Costal cartilage of eighth rib.r,1480,Intercostal nerves.r,42,42
+232,Costal cartilage of eighth rib.r,2327,Right superior intercostal vein,36,36
+233,Costal cartilage of fifth rib.l,1481,Intercostal nerves.l,50,50
+234,Costal cartilage of fifth rib.r,1480,Intercostal nerves.r,49,49
+234,Costal cartilage of fifth rib.r,2327,Right superior intercostal vein,47,47
+235,Costal cartilage of first rib.l,1481,Intercostal nerves.l,36,36
+236,Costal cartilage of first rib.r,1480,Intercostal nerves.r,36,36
+237,Costal cartilage of fourth rib.l,1481,Intercostal nerves.l,46,46
+238,Costal cartilage of fourth rib.r,1480,Intercostal nerves.r,46,46
+238,Costal cartilage of fourth rib.r,2327,Right superior intercostal vein,18,18
+239,Costal cartilage of ninth rib.l,1481,Intercostal nerves.l,34,34
+239,Costal cartilage of ninth rib.l,1969,Posterior intercostal arteries.l,28,28
+240,Costal cartilage of ninth rib.r,1480,Intercostal nerves.r,34,34
+240,Costal cartilage of ninth rib.r,2327,Right superior intercostal vein,40,40
+241,Costal cartilage of second rib.l,1481,Intercostal nerves.l,4,4
+242,Costal cartilage of second rib.r,1480,Intercostal nerves.r,4,4
+242,Costal cartilage of second rib.r,2186,Second posterior intercostal artery.r,46,44
+242,Costal cartilage of second rib.r,2327,Right superior intercostal vein,61,59
+243,Costal cartilage of seventh rib.l,1969,Posterior intercostal arteries.l,15,15
+244,Costal cartilage of seventh rib.r,2327,Right superior intercostal vein,80,80
+247,Costal cartilage of tenth rib.l,1481,Intercostal nerves.l,36,36
+247,Costal cartilage of tenth rib.l,1969,Posterior intercostal arteries.l,20,20
+248,Costal cartilage of tenth rib.r,1480,Intercostal nerves.r,36,36
+248,Costal cartilage of tenth rib.r,2327,Right superior intercostal vein,21,21
+249,Costal cartilage of third rib.l,1481,Intercostal nerves.l,35,35
+250,Costal cartilage of third rib.r,1480,Intercostal nerves.r,35,35
+266,Vertebra T10,1969,Posterior intercostal arteries.l,25,25
+266,Vertebra T10,2327,Right superior intercostal vein,6,6
+271,Vertebra T4,2327,Right superior intercostal vein,13,13
+272,Vertebra T5,1375,Vagus nerve (X).r,39,39
+272,Vertebra T5,1376,Vagus nerve (X).l,21,21
+273,Vertebra T6,1375,Vagus nerve (X).r,40,40
+274,Vertebra T7,1375,Vagus nerve (X).r,38,38
+274,Vertebra T7,1969,Posterior intercostal arteries.l,9,9
+274,Vertebra T7,2327,Right superior intercostal vein,21,21
+275,Vertebra T8,1969,Posterior intercostal arteries.l,18,18
+275,Vertebra T8,2327,Right superior intercostal vein,24,24
+276,Vertebra T9,1969,Posterior intercostal arteries.l,10,10
+505,Palmar carpometacarpal ligaments.l,2213,Deep palmar arch.l,22,22
+505,Palmar carpometacarpal ligaments.l,2232,Superficial palmar arch.l,1,1
+506,Palmar carpometacarpal ligaments.r,2212,Deep palmar arch.r,22,22
+506,Palmar carpometacarpal ligaments.r,2229,Superficial palmar arch.r,1,1
+521,Palmar scaphotriquetral ligament.l,2213,Deep palmar arch.l,3,3
+521,Palmar scaphotriquetral ligament.l,2232,Superficial palmar arch.l,6,6
+522,Palmar scaphotriquetral ligament.r,2212,Deep palmar arch.r,3,3
+522,Palmar scaphotriquetral ligament.r,2229,Superficial palmar arch.r,6,6
+532,Radiate carpal ligament.l,2213,Deep palmar arch.l,22,22
+533,Radiate carpal ligament.r,2212,Deep palmar arch.r,22,22
+549,Dorsal metacarpal ligaments.l,2213,Deep palmar arch.l,7,7
+550,Dorsal metacarpal ligaments.r,2212,Deep palmar arch.r,7,7
+551,Interosseous metacarpal ligaments.l,2213,Deep palmar arch.l,10,10
+552,Interosseous metacarpal ligaments.r,2212,Deep palmar arch.r,10,10
+569,Articular capsule of radiocarpal joint.l,2213,Deep palmar arch.l,52,52
+569,Articular capsule of radiocarpal joint.l,2232,Superficial palmar arch.l,65,65
+570,Articular capsule of radiocarpal joint.r,2212,Deep palmar arch.r,52,52
+570,Articular capsule of radiocarpal joint.r,2229,Superficial palmar arch.r,65,65
+574,Radioscaphocapitate ligament.l,2232,Superficial palmar arch.l,4,4
+575,Radioscaphocapitate ligament.r,2229,Superficial palmar arch.r,4,4
+576,Radiocapitate ligament.l,2232,Superficial palmar arch.l,10,10
+577,Radiocapitate ligament.r,2229,Superficial palmar arch.r,10,10
+580,Ulnocapitate ligament.r,2212,Deep palmar arch.r,9,9
+580,Ulnocapitate ligament.r,2229,Superficial palmar arch.r,12,12
+633,Intervertebral disc T5-T6,1375,Vagus nerve (X).r,31,31
+634,Intervertebral disc T6-T7,1375,Vagus nerve (X).r,31,31
+634,Intervertebral disc T6-T7,1969,Posterior intercostal arteries.l,4,4
+662,Anterior longitudinal ligament,1375,Vagus nerve (X).r,42,42
+662,Anterior longitudinal ligament,1376,Vagus nerve (X).l,21,21
+662,Anterior longitudinal ligament,1969,Posterior intercostal arteries.l,55,55
+662,Anterior longitudinal ligament,2327,Right superior intercostal vein,114,119
+680,External intercostal membrane.l,1969,Posterior intercostal arteries.l,25,25
+681,External intercostal membrane.r,2327,Right superior intercostal vein,77,77
+682,Internal intercostal membrane.l,1481,Intercostal nerves.l,323,323
+682,Internal intercostal membrane.l,1969,Posterior intercostal arteries.l,214,214
+683,Internal intercostal membrane.r,1480,Intercostal nerves.r,322,322
+683,Internal intercostal membrane.r,2327,Right superior intercostal vein,147,147
+688,Radiate ligament of head of rib.l,1969,Posterior intercostal arteries.l,16,16
+689,Radiate ligament of head of rib.r,2327,Right superior intercostal vein,11,11
+690,External abdominal oblique muscle.l,1481,Intercostal nerves.l,116,111
+690,External abdominal oblique muscle.l,1969,Posterior intercostal arteries.l,146,146
+690,External abdominal oblique muscle.l,2196,Lateral thoracic artery.l,34,34
+692,External abdominal oblique muscle.r,1480,Intercostal nerves.r,81,73
+692,External abdominal oblique muscle.r,2195,Lateral thoracic artery.r,34,34
+692,External abdominal oblique muscle.r,2327,Right superior intercostal vein,75,75
+694,Internal abdominal oblique muscle.l,1481,Intercostal nerves.l,259,259
+694,Internal abdominal oblique muscle.l,1969,Posterior intercostal arteries.l,58,58
+695,Internal abdominal oblique muscle.r,1480,Intercostal nerves.r,258,258
+695,Internal abdominal oblique muscle.r,2327,Right superior intercostal vein,41,41
+702,Rectus abdominis muscle.r,2327,Right superior intercostal vein,15,15
+703,Transversus abdominis muscle.l,1481,Intercostal nerves.l,490,486
+703,Transversus abdominis muscle.l,1969,Posterior intercostal arteries.l,142,142
+704,Transversus abdominis muscle.r,1480,Intercostal nerves.r,514,513
+704,Transversus abdominis muscle.r,2327,Right superior intercostal vein,246,244
+738,Superior pharyngeal constrictor.l,1376,Vagus nerve (X).l,34,34
+739,Superior pharyngeal constrictor.r,1375,Vagus nerve (X).r,30,30
+798,Temporalis muscle.l,2129,Lateral frontobasal artery.l,14,17
+916,Ventral parts of lateral intertransversarii lumborum muscles.l,1502,Femoral nerve.l,42,42
+917,Ventral parts of lateral intertransversarii lumborum muscles.r,1500,Femoral nerve.r,42,42
+994,Sartorius muscle.l,1502,Femoral nerve.l,24,24
+995,Sartorius muscle.r,1500,Femoral nerve.r,24,24
+1000,Vastus medialis muscle.l,1502,Femoral nerve.l,5,5
+1001,Vastus medialis muscle.r,1500,Femoral nerve.r,5,5
+1012,Iliacus muscle.l,1502,Femoral nerve.l,21,21
+1013,Iliacus muscle.r,1500,Femoral nerve.r,21,21
+1014,Psoas major.l,1502,Femoral nerve.l,72,72
+1015,Psoas major.r,1500,Femoral nerve.r,71,71
+1032,Pectineus muscle.l,1502,Femoral nerve.l,34,32
+1033,Pectineus muscle.r,1500,Femoral nerve.r,33,32
+1142,Flexor digitorum profundus.l,1475,(Communicating branch of median nerve with ulnar nerve).l,78,78
+1142,Flexor digitorum profundus.l,2213,Deep palmar arch.l,18,18
+1142,Flexor digitorum profundus.l,2232,Superficial palmar arch.l,71,71
+1143,Flexor digitorum profundus.r,1469,(Communicating branch of median nerve with ulnar nerve).r,79,79
+1143,Flexor digitorum profundus.r,2212,Deep palmar arch.r,18,18
+1143,Flexor digitorum profundus.r,2229,Superficial palmar arch.r,71,71
+1144,Flexor pollicis longus.l,2232,Superficial palmar arch.l,9,9
+1145,Flexor pollicis longus.r,2229,Superficial palmar arch.r,9,9
+1146,Pronator quadratus.l,2232,Superficial palmar arch.l,10,10
+1147,Pronator quadratus.r,2229,Superficial palmar arch.r,10,10
+1150,Flexor carpi radialis.l,2232,Superficial palmar arch.l,17,17
+1151,Flexor carpi radialis.r,2229,Superficial palmar arch.r,17,17
+1152,Humeral head of flexor carpi ulnaris.l,1455,Superficial branch of ulnar nerve.l,46,36
+1153,Humeral head of flexor carpi ulnaris.r,1453,Superficial branch of ulnar nerve.r,45,35
+1154,Humero-ulnar head of flexor digitorum superficialis.l,2232,Superficial palmar arch.l,10,10
+1155,Humero-ulnar head of flexor digitorum superficialis.r,2229,Superficial palmar arch.r,10,10
+1174,Lumbrical muscles of hand.l,2232,Superficial palmar arch.l,48,48
+1175,Lumbrical muscles of hand.r,2229,Superficial palmar arch.r,48,48
+1176,Oblique head of adductor pollicis.l,2213,Deep palmar arch.l,35,35
+1176,Oblique head of adductor pollicis.l,2232,Superficial palmar arch.l,30,30
+1177,Oblique head of adductor pollicis.r,2212,Deep palmar arch.r,35,35
+1177,Oblique head of adductor pollicis.r,2229,Superficial palmar arch.r,30,30
+1180,Opponens pollicis muscle.l,2232,Superficial palmar arch.l,20,20
+1181,Opponens pollicis muscle.r,2229,Superficial palmar arch.r,20,20
+1182,Palmar interossei muscles.l,2232,Superficial palmar arch.l,17,17
+1183,Palmar interossei muscles.r,2229,Superficial palmar arch.r,17,17
+1200,Extensor pollicis longus.l,2213,Deep palmar arch.l,18,18
+1201,Extensor pollicis longus.r,2212,Deep palmar arch.r,18,18
+1210,Extensor carpi radialis longus.l,2213,Deep palmar arch.l,2,2
+1211,Extensor carpi radialis longus.r,2212,Deep palmar arch.r,2,2
+1244,Tendon sheath of extensor pollicis longus.l,2213,Deep palmar arch.l,22,22
+1245,Tendon sheath of extensor pollicis longus.r,2212,Deep palmar arch.r,22,22
+1248,Common flexor tendon sheath.l,1475,(Communicating branch of median nerve with ulnar nerve).l,30,30
+1248,Common flexor tendon sheath.l,2232,Superficial palmar arch.l,64,64
+1249,Common flexor tendon sheath.r,1469,(Communicating branch of median nerve with ulnar nerve).r,30,30
+1249,Common flexor tendon sheath.r,2229,Superficial palmar arch.r,68,68
+1252,Tendon sheath of flexor pollicis longus.l,2232,Superficial palmar arch.l,32,32
+1253,Tendon sheath of flexor pollicis longus.r,2229,Superficial palmar arch.r,32,32
+1272,Diaphragm,1375,Vagus nerve (X).r,177,177
+1272,Diaphragm,1480,Intercostal nerves.r,104,104
+1272,Diaphragm,1481,Intercostal nerves.l,180,180
+1272,Diaphragm,1969,Posterior intercostal arteries.l,175,175
+1272,Diaphragm,2327,Right superior intercostal vein,144,144
+1273,External intercostal muscles.l,1481,Intercostal nerves.l,149,221
+1273,External intercostal muscles.l,1969,Posterior intercostal arteries.l,208,208
+1273,External intercostal muscles.l,2196,Lateral thoracic artery.l,10,10
+1274,External intercostal muscles.r,1480,Intercostal nerves.r,75,115
+1274,External intercostal muscles.r,2195,Lateral thoracic artery.r,10,10
+1274,External intercostal muscles.r,2327,Right superior intercostal vein,113,113
+1275,Innermost intercostal muscles.l,1481,Intercostal nerves.l,924,921
+1275,Innermost intercostal muscles.l,1969,Posterior intercostal arteries.l,753,753
+1275,Innermost intercostal muscles.l,2196,Lateral thoracic artery.l,49,44
+1276,Innermost intercostal muscles.r,1480,Intercostal nerves.r,944,941
+1276,Innermost intercostal muscles.r,2186,Second posterior intercostal artery.r,87,91
+1276,Innermost intercostal muscles.r,2195,Lateral thoracic artery.r,49,51
+1276,Innermost intercostal muscles.r,2327,Right superior intercostal vein,899,919
+1277,Internal intercostal muscles.l,1481,Intercostal nerves.l,608,567
+1277,Internal intercostal muscles.l,1969,Posterior intercostal arteries.l,707,708
+1277,Internal intercostal muscles.l,2196,Lateral thoracic artery.l,33,33
+1278,Internal intercostal muscles.r,1480,Intercostal nerves.r,713,702
+1278,Internal intercostal muscles.r,2195,Lateral thoracic artery.r,33,32
+1278,Internal intercostal muscles.r,2327,Right superior intercostal vein,518,518
+1287,Sternocostal head of pectoralis major muscle.l,1969,Posterior intercostal arteries.l,34,34
+1288,Sternocostal head of pectoralis major muscle.r,2327,Right superior intercostal vein,42,42
+1289,Pectoralis minor muscle.l,2196,Lateral thoracic artery.l,4,4
+1290,Pectoralis minor muscle.r,2195,Lateral thoracic artery.r,4,4
+1291,Serratus anterior muscle.l,2196,Lateral thoracic artery.l,74,74
+1292,Serratus anterior muscle.r,2195,Lateral thoracic artery.r,74,74
+1295,Transversus thoracis muscle.l,1481,Intercostal nerves.l,140,140
+1295,Transversus thoracis muscle.l,1969,Posterior intercostal arteries.l,91,91
+1296,Transversus thoracis muscle.r,1480,Intercostal nerves.r,140,140
+1296,Transversus thoracis muscle.r,2327,Right superior intercostal vein,21,21
+1309,Medial femoral intermuscular septum.l,1502,Femoral nerve.l,15,15
+1310,Medial femoral intermuscular septum.r,1500,Femoral nerve.r,15,15
+1373,Glossopharyngeal nerve (IX).r,1375,Vagus nerve (X).r,15,15
+1374,Glossopharyngeal nerve (IX).l,1376,Vagus nerve (X).l,22,22
+1375,Vagus nerve (X).r,1377,Accessory nerve (XI).r,15,15
+1375,Vagus nerve (X).r,1379,Hypoglossal nerve (XII).r,22,22
+1375,Vagus nerve (X).r,1586,Medulla oblongata.r,59,59
+1375,Vagus nerve (X).r,1587,Olive.r,9,9
+1375,Vagus nerve (X).r,1594,Nucleus ambiguus.r,42,42
+1375,Vagus nerve (X).r,1598,Nucleus of solitary tract.r,13,13
+1375,Vagus nerve (X).r,1602,Posterior nucleus of vagus nerve.r,21,21
+1375,Vagus nerve (X).r,1974,Thoracic aorta,41,41
+1375,Vagus nerve (X).r,1980,Splenic artery,99,99
+1375,Vagus nerve (X).r,1981,Anterior inferior pancreaticoduodenal artery,36,36
+1375,Vagus nerve (X).r,2008,Abdominal aorta,67,67
+1375,Vagus nerve (X).r,2162,Vertebral artery.r,24,24
+1375,Vagus nerve (X).r,2163,Posterior inferior cerebellar artery.r,68,68
+1375,Vagus nerve (X).r,2313,Azygos vein,49,49
+1375,Vagus nerve (X).r,2441,Inferior vena cava (abdominal part),42,42
+1375,Vagus nerve (X).r,2488,Left gastro-omental vein,30,30
+1375,Vagus nerve (X).r,2490,Splenic vein,121,121
+1375,Vagus nerve (X).r,2491,Inferior mesenteric vein,87,87
+1375,Vagus nerve (X).r,2732,Node of arch of azygos vein,22,22
+1375,Vagus nerve (X).r,2758,Mesocolon,14,14
+1375,Vagus nerve (X).r,2769,Stomach,250,250
+1375,Vagus nerve (X).r,2770,Mucosa of stomach,212,212
+1375,Vagus nerve (X).r,2771,Liver,88,88
+1375,Vagus nerve (X).r,2776,Left posterior lateral segment of liver (II),67,67
+1375,Vagus nerve (X).r,2790,Tongue,19,19
+1375,Vagus nerve (X).r,2792,Pancreas,93,93
+1375,Vagus nerve (X).r,2815,Right main bronchus,33,33
+1375,Vagus nerve (X).r,2823,Oropharynx,33,33
+1375,Vagus nerve (X).r,2825,Inferior lobe of left lung,35,35
+1375,Vagus nerve (X).r,2829,Superior lobe of right lung,47,47
+1375,Vagus nerve (X).r,2849,Thyroid gland,51,51
+1375,Vagus nerve (X).r,2866,Diaphragmatic fascia,113,113
+1376,Vagus nerve (X).l,1378,Accessory nerve (XI).l,15,15
+1376,Vagus nerve (X).l,1380,Hypoglossal nerve (XII).l,23,23
+1376,Vagus nerve (X).l,1583,Medulla oblongata.l,66,66
+1376,Vagus nerve (X).l,1584,Olive.l,9,9
+1376,Vagus nerve (X).l,1593,Nucleus ambiguus.l,46,46
+1376,Vagus nerve (X).l,1597,Nucleus of solitary tract.l,14,14
+1376,Vagus nerve (X).l,1601,Posterior nucleus of vagus nerve.l,21,21
+1376,Vagus nerve (X).l,1966,Aortic arch,44,44
+1376,Vagus nerve (X).l,1974,Thoracic aorta,15,15
+1376,Vagus nerve (X).l,2164,Vertebral artery.l,24,24
+1376,Vagus nerve (X).l,2165,Posterior inferior cerebellar artery.l,76,76
+1376,Vagus nerve (X).l,2790,Tongue,22,22
+1376,Vagus nerve (X).l,2810,Left main bronchus,34,34
+1376,Vagus nerve (X).l,2823,Oropharynx,28,28
+1376,Vagus nerve (X).l,2826,Superior lobe of left lung,11,11
+1376,Vagus nerve (X).l,2849,Thyroid gland,52,52
+1400,Roots of brachial plexus.r,1480,Intercostal nerves.r,14,14
+1401,Roots of brachial plexus.l,1481,Intercostal nerves.l,14,14
+1424,Superficial branch of radial nerve.r,2212,Deep palmar arch.r,7,7
+1426,Superficial branch of radial nerve.l,2213,Deep palmar arch.l,7,7
+1447,Dorsal branch of ulnar nerve.r,1453,Superficial branch of ulnar nerve.r,14,14
+1449,Dorsal branch of ulnar nerve.l,1455,Superficial branch of ulnar nerve.l,16,16
+1450,Proper palmar digital branches of ulnar nerve.r,1453,Superficial branch of ulnar nerve.r,4,3
+1451,Proper palmar digital branches of ulnar nerve.l,1455,Superficial branch of ulnar nerve.l,4,2
+1452,Common palmar digital branches of ulnar nerve.r,1453,Superficial branch of ulnar nerve.r,5,2
+1453,Superficial branch of ulnar nerve.r,1457,Deep branch of ulnar nerve.r,16,4
+1453,Superficial branch of ulnar nerve.r,1459,Ulnar nerve.r,5,5
+1453,Superficial branch of ulnar nerve.r,1469,(Communicating branch of median nerve with ulnar nerve).r,9,9
+1453,Superficial branch of ulnar nerve.r,2889,Antebrachial fascia.r,12,12
+1454,Common palmar digital branches of ulnar nerve.l,1455,Superficial branch of ulnar nerve.l,5,2
+1455,Superficial branch of ulnar nerve.l,1461,Deep branch of ulnar nerve.l,16,4
+1455,Superficial branch of ulnar nerve.l,1463,Ulnar nerve.l,6,6
+1455,Superficial branch of ulnar nerve.l,1475,(Communicating branch of median nerve with ulnar nerve).l,9,9
+1455,Superficial branch of ulnar nerve.l,2888,Antebrachial fascia.l,13,13
+1457,Deep branch of ulnar nerve.r,2229,Superficial palmar arch.r,6,6
+1461,Deep branch of ulnar nerve.l,2232,Superficial palmar arch.l,6,6
+1469,(Communicating branch of median nerve with ulnar nerve).r,1470,Median nerve.r,32,32
+1469,(Communicating branch of median nerve with ulnar nerve).r,2212,Deep palmar arch.r,4,2
+1469,(Communicating branch of median nerve with ulnar nerve).r,2399,Deep venous palmar arch.r,21,22
+1475,(Communicating branch of median nerve with ulnar nerve).l,1476,Median nerve.l,32,32
+1475,(Communicating branch of median nerve with ulnar nerve).l,2213,Deep palmar arch.l,4,4
+1475,(Communicating branch of median nerve with ulnar nerve).l,2400,Deep venous palmar arch.l,21,21
+1480,Intercostal nerves.r,1548,Sympathetic nerves.r,21,21
+1480,Intercostal nerves.r,1553,Posterior root of spinal nerve.r,27,27
+1480,Intercostal nerves.r,1554,Anterior root of spinal nerve.r,33,33
+1480,Intercostal nerves.r,1835,Spinal dura,2,2
+1480,Intercostal nerves.r,1876,Spinal ganglion.r,159,159
+1480,Intercostal nerves.r,1970,Posterior intercostal arteries.r,617,667
+1480,Intercostal nerves.r,2169,Internal thoracic artery.r,77,77
+1480,Intercostal nerves.r,2321,Internal thoracic veins.r,86,86
+1480,Intercostal nerves.r,2323,Musculophrenic veins.r,10,10
+1480,Intercostal nerves.r,2327,Right superior intercostal vein,592,615
+1480,Intercostal nerves.r,2811,Anterior segmental bronchus of right lung (BIII),18,18
+1480,Intercostal nerves.r,2827,Inferior lobe of right lung,84,84
+1480,Intercostal nerves.r,2828,Middle lobe of right lung,19,19
+1480,Intercostal nerves.r,2829,Superior lobe of right lung,71,71
+1481,Intercostal nerves.l,1550,Sympathetic nerves.l,21,21
+1481,Intercostal nerves.l,1576,Posterior root of spinal nerve.l,26,26
+1481,Intercostal nerves.l,1577,Anterior root of spinal nerve.l,31,31
+1481,Intercostal nerves.l,1875,Spinal ganglion.l,159,159
+1481,Intercostal nerves.l,1969,Posterior intercostal arteries.l,795,811
+1481,Intercostal nerves.l,2166,Internal thoracic artery.l,77,77
+1481,Intercostal nerves.l,2319,Internal thoracic veins.l,85,85
+1481,Intercostal nerves.l,2320,Musculophrenic veins.l,9,9
+1481,Intercostal nerves.l,2326,Left superior intercostal vein,844,826
+1481,Intercostal nerves.l,2825,Inferior lobe of left lung,98,98
+1481,Intercostal nerves.l,2826,Superior lobe of left lung,59,59
+1482,Iliohypogastric nerve.r,1500,Femoral nerve.r,6,6
+1483,Iliohypogastric nerve.l,1502,Femoral nerve.l,6,6
+1487,Saphenous nerve.r,1500,Femoral nerve.r,9,9
+1488,Medial crural cutaneous branches of saphenous nerve.r,1500,Femoral nerve.r,9,9
+1493,Saphenous nerve.l,1502,Femoral nerve.l,9,9
+1494,Medial crural cutaneous branches of saphenous nerve.l,1502,Femoral nerve.l,9,9
+1498,Anterior cutaneous branches of femoral nerve.r,1500,Femoral nerve.r,14,11
+1499,Anterior cutaneous branches of femoral nerve.l,1502,Femoral nerve.l,14,12
+1500,Femoral nerve.r,1501,Lateral femoral cutaneous nerve.r,8,8
+1500,Femoral nerve.r,1504,Obturator nerve.r,19,19
+1500,Femoral nerve.r,1510,Genitofemoral nerve.r,12,12
+1500,Femoral nerve.r,1553,Posterior root of spinal nerve.r,7,7
+1500,Femoral nerve.r,1554,Anterior root of spinal nerve.r,3,3
+1500,Femoral nerve.r,1876,Spinal ganglion.r,23,23
+1500,Femoral nerve.r,2002,Right testicular artery.r,4,4
+1500,Femoral nerve.r,2305,Femoral artery.r,68,64
+1500,Femoral nerve.r,2420,Right testicular vein,3,3
+1500,Femoral nerve.r,2478,Femoral vein.r,44,44
+1500,Femoral nerve.r,2760,Ascending colon,60,60
+1500,Femoral nerve.r,2763,Free taenia,18,18
+1500,Femoral nerve.r,2767,Vermiform appendix,28,28
+1500,Femoral nerve.r,2862,Right kidney,28,28
+1500,Femoral nerve.r,2868,Iliopsoas fascia.r,92,92
+1500,Femoral nerve.r,2879,Fascia lata.r,3,3
+1502,Femoral nerve.l,1503,Lateral femoral cutaneous nerve.l,8,8
+1502,Femoral nerve.l,1507,Obturator nerve.l,19,19
+1502,Femoral nerve.l,1513,Genitofemoral nerve.l,12,12
+1502,Femoral nerve.l,1576,Posterior root of spinal nerve.l,7,7
+1502,Femoral nerve.l,1577,Anterior root of spinal nerve.l,3,3
+1502,Femoral nerve.l,1875,Spinal ganglion.l,23,23
+1502,Femoral nerve.l,2307,Femoral artery.l,69,64
+1502,Femoral nerve.l,2481,Femoral vein.l,42,42
+1502,Femoral nerve.l,2505,Left testicular artery,4,4
+1502,Femoral nerve.l,2506,Left testicular vein,4,4
+1502,Femoral nerve.l,2761,Descending colon,62,62
+1502,Femoral nerve.l,2763,Free taenia,10,10
+1502,Femoral nerve.l,2861,Left kidney,26,26
+1502,Femoral nerve.l,2867,Iliopsoas fascia.l,53,53
+1502,Femoral nerve.l,2878,Fascia lata.l,3,3
+1696,Middle frontal gyrus.l,2129,Lateral frontobasal artery.l,99,99
+1698,Orbital gyri (Frontomarginal gyrus and sulcus*).l,2129,Lateral frontobasal artery.l,17,17
+1700,Orbital gyri.l,2129,Lateral frontobasal artery.l,5,5
+1702,Orbital part of  inferior frontal gyrus.l,2129,Lateral frontobasal artery.l,12,12
+1705,Orbital sulci (Lateral Orbital sulcus*).l,2129,Lateral frontobasal artery.l,18,18
+1718,Paracentral sulcus.l,2129,Lateral frontobasal artery.l,38,38
+1726,Superior frontal gyrus.l,2129,Lateral frontobasal artery.l,11,11
+1730,Transverse frontopolar gyrus and sulcus*.l,2129,Lateral frontobasal artery.l,15,15
+1812,Superior temporal gyrus (Lateral part).l,2129,Lateral frontobasal artery.l,18,17
+1966,Aortic arch,1969,Posterior intercostal arteries.l,12,12
+1969,Posterior intercostal arteries.l,1970,Posterior intercostal arteries.r,7,7
+1969,Posterior intercostal arteries.l,1974,Thoracic aorta,89,89
+1969,Posterior intercostal arteries.l,2008,Abdominal aorta,19,19
+1969,Posterior intercostal arteries.l,2166,Internal thoracic artery.l,10,10
+1969,Posterior intercostal arteries.l,2196,Lateral thoracic artery.l,4,4
+1969,Posterior intercostal arteries.l,2319,Internal thoracic veins.l,25,25
+1969,Posterior intercostal arteries.l,2320,Musculophrenic veins.l,11,11
+1969,Posterior intercostal arteries.l,2326,Left superior intercostal vein,154,154
+1969,Posterior intercostal arteries.l,2825,Inferior lobe of left lung,201,201
+1969,Posterior intercostal arteries.l,2826,Superior lobe of left lung,137,137
+1970,Posterior intercostal arteries.r,2195,Lateral thoracic artery.r,7,9
+1970,Posterior intercostal arteries.r,2327,Right superior intercostal vein,847,835
+2110,Insular branches of middle cerebral artery (M2-segment).l,2129,Lateral frontobasal artery.l,14,14
+2129,Lateral frontobasal artery.l,2138,Middle cerebral artery (M1-segment).l,8,8
+2129,Lateral frontobasal artery.l,2863,Human skin,87,87
+2169,Internal thoracic artery.r,2186,Second posterior intercostal artery.r,14,14
+2169,Internal thoracic artery.r,2327,Right superior intercostal vein,58,58
+2170,Superior epigastric artery.r,2327,Right superior intercostal vein,6,6
+2171,Musculophrenic artery.r,2327,Right superior intercostal vein,8,8
+2184,First posterior intercostal artery.r,2186,Second posterior intercostal artery.r,8,8
+2184,First posterior intercostal artery.r,2327,Right superior intercostal vein,82,82
+2186,Second posterior intercostal artery.r,2507,Supreme intercostal artery.r,8,8
+2186,Second posterior intercostal artery.r,2829,Superior lobe of right lung,66,66
+2195,Lateral thoracic artery.r,2243,Axillary artery.r,14,14
+2195,Lateral thoracic artery.r,2381,Cephalic vein.r,10,10
+2195,Lateral thoracic artery.r,2408,Axillary vein.r,34,34
+2195,Lateral thoracic artery.r,2697,Infraclavicular nodes.r,7,7
+2195,Lateral thoracic artery.r,2885,Clavipectoral fascia.r,20,20
+2196,Lateral thoracic artery.l,2240,Axillary artery.l,14,14
+2196,Lateral thoracic artery.l,2382,Cephalic vein.l,10,10
+2196,Lateral thoracic artery.l,2412,Axillary vein.l,34,34
+2196,Lateral thoracic artery.l,2696,Infraclavicular nodes.l,7,7
+2196,Lateral thoracic artery.l,2884,Clavipectoral fascia.l,20,20
+2204,Dorsal metacarpal arteries.r,2212,Deep palmar arch.r,9,9
+2206,Dorsal metacarpal arteries.l,2213,Deep palmar arch.l,9,9
+2208,Dorsal carpal anastomosis.r,2212,Deep palmar arch.r,4,4
+2209,Dorsal carpal anastomosis.l,2213,Deep palmar arch.l,4,4
+2210,Palmar metacarpal arteries.r,2212,Deep palmar arch.r,28,27
+2210,Palmar metacarpal arteries.r,2229,Superficial palmar arch.r,12,12
+2211,Palmar metacarpal arteries.l,2213,Deep palmar arch.l,28,25
+2211,Palmar metacarpal arteries.l,2232,Superficial palmar arch.l,12,12
+2212,Deep palmar arch.r,2214,Radial artery.r,6,6
+2212,Deep palmar arch.r,2228,Ulnar artery.r,4,4
+2212,Deep palmar arch.r,2229,Superficial palmar arch.r,20,20
+2212,Deep palmar arch.r,2230,Dorsal carpal branch of ulnar artery.r,4,4
+2212,Deep palmar arch.r,2393,Superficial venous palmar arch.r,10,10
+2212,Deep palmar arch.r,2399,Deep venous palmar arch.r,9,10
+2212,Deep palmar arch.r,2863,Human skin,14,14
+2213,Deep palmar arch.l,2216,Radial artery.l,6,6
+2213,Deep palmar arch.l,2231,Ulnar artery.l,4,4
+2213,Deep palmar arch.l,2232,Superficial palmar arch.l,20,20
+2213,Deep palmar arch.l,2233,Dorsal carpal branch of ulnar artery.l,4,4
+2213,Deep palmar arch.l,2395,Superficial venous palmar arch.l,7,7
+2213,Deep palmar arch.l,2400,Deep venous palmar arch.l,9,9
+2213,Deep palmar arch.l,2863,Human skin,25,25
+2214,Radial artery.r,2229,Superficial palmar arch.r,14,14
+2215,Palmar carpal branch of radial artery.r,2229,Superficial palmar arch.r,2,2
+2216,Radial artery.l,2232,Superficial palmar arch.l,14,14
+2217,Palmar carpal branch of radial artery.l,2232,Superficial palmar arch.l,2,2
+2224,Common palmar digital arteries.r,2229,Superficial palmar arch.r,19,19
+2225,Proper palmar digital arteries.r,2229,Superficial palmar arch.r,5,5
+2226,Common palmar digital arteries.l,2232,Superficial palmar arch.l,19,19
+2227,Proper palmar digital arteries.l,2232,Superficial palmar arch.l,5,5
+2228,Ulnar artery.r,2229,Superficial palmar arch.r,22,22
+2229,Superficial palmar arch.r,2230,Dorsal carpal branch of ulnar artery.r,7,7
+2229,Superficial palmar arch.r,2388,Median antebrachial vein.r,3,3
+2229,Superficial palmar arch.r,2393,Superficial venous palmar arch.r,20,20
+2229,Superficial palmar arch.r,2401,Radial veins.r,10,10
+2231,Ulnar artery.l,2232,Superficial palmar arch.l,22,22
+2232,Superficial palmar arch.l,2233,Dorsal carpal branch of ulnar artery.l,7,7
+2232,Superficial palmar arch.l,2390,Median antebrachial vein.l,3,3
+2232,Superficial palmar arch.l,2395,Superficial venous palmar arch.l,19,19
+2232,Superficial palmar arch.l,2402,Radial veins.l,10,10
+2313,Azygos vein,2327,Right superior intercostal vein,124,123
+2321,Internal thoracic veins.r,2327,Right superior intercostal vein,29,29
+2323,Musculophrenic veins.r,2327,Right superior intercostal vein,11,11
+2327,Right superior intercostal vein,2740,Parasternal nodes.r,4,4
+2327,Right superior intercostal vein,2751,Oesophagus,11,11
+2327,Right superior intercostal vein,2798,Lateral basal segmental bronchus of right lung (BIX),9,9
+2327,Right superior intercostal vein,2827,Inferior lobe of right lung,297,297
+2327,Right superior intercostal vein,2828,Middle lobe of right lung,86,86
+2327,Right superior intercostal vein,2829,Superior lobe of right lung,236,236
