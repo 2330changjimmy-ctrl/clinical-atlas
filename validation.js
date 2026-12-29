@@ -1,3 +1,7 @@
+import registry from './registry.json'
+import demo from './region06.json'
+const regionModules=new Map([[demo.region,demo]])
+const opposite=new Map(registry.relations.filter(r=>r[3]==='名稱配對').map(([a,b])=>[a,b]))
 import * as T from 'three'
 import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js'
 import {loadLayers} from './layers'
@@ -47,15 +51,18 @@ const stages=['8.1','8.2','9','10','11']
 const systems=['頸部與胸廓出口','顱底、顳顎與深頸','肩胛至手指','胸腹、腰叢與骨盆','髖臀至踝足']
 const groups='骨骼 關節韌帶 肌肉肌腱 神經 心血管 淋巴 內臟 體表'.split(' ')
 const opts=a=>a.map((n,i)=>'<option value="'+i+'">'+n+'</option>').join('')
-let box
-export async function review(){
- if(box){box.showModal();return}
+let box,enter,wanted
+export async function review(local=false){
+ wanted=local
+ if(box){box.showModal();enter?.(local);return}
  box=document.createElement('dialog');box.id='inspect6';document.body.append(box)
  box.innerHTML='<p>正在讀取高細節模型…</p><button onclick="this.parentNode.close()">返回</button>';box.showModal()
  let data
  try{data=await loadLayers(true)}catch{box.innerHTML='<p>模型載入失敗，請重新整理後再試。</p><button onclick="this.parentNode.close()">返回</button>';return}
- box.innerHTML=`<div class="ihead"><b>結構驗證</b><span><span id="version6">原始圖譜</span></span><button id="quit6">返回索引 ×</button></div>
- <div class="ibody"><aside><strong>觀察區域</strong><div class="ir"><select id="area6">${opts(areas.map(a=>a[0]))}</select><select id="side6"><option value="1">左側</option><option value="-1">右側</option></select></div>
+ box.innerHTML=`<div class="ihead"><b id="title6">結構驗證</b><span><span id="version6">原始圖譜</span></span><button id="quit6">返回索引 ×</button></div>
+ <div class="ibody"><aside><div class="localOnly panel14">
+ <label for="region6">觀察區域</label><select id="region6">${registry.regions.map((name,i)=>'<option value="'+(i+1)+'" '+(regionModules.has(i+1)?'':'disabled')+'>'+String(i+1).padStart(2,'0')+' · '+name+(regionModules.has(i+1)?'':'（未開放）')+'</option>').join('')}</select>
+ <label for="model6">模型來源</label><select id="model6"><option value="0">原始圖譜 · 與整體同源</option><option value="4">V12 累積校正 · 待複核</option></select></div><strong class="advanced14">觀察區域</strong><div class="ir"><select id="area6">${opts(areas.map(a=>a[0]))}</select><select id="side6"><option value="1">左側</option><option value="-1">右側</option></select></div>
  <div class="ir" id="compare6"><button id="source6" class="sel">原版</button><button id="draft6">V7</button><button id="fine6">V8</button><button id="latest6">V11</button><button id="join6">V12</button></div>
  <a href="./branches.html" target="_blank" rel="noopener" style="display:block;color:#65e9df;padding:6px 0">V12.2 神經分支試版 ↗</a>
  <select id="site6" aria-label="V12 接續部位">${opts(['V12 神經與血管接續',...joined.review.filter(r=>r.side===1).map(r=>r.label)])}</select>
@@ -65,19 +72,27 @@ export async function review(){
  <select id="rel6" aria-label="分區比較"></select><p id="metric6"></p>
  <div id="chosen6"></div><div class="ir"><select id="group6"><option value="-1">全系統</option>${opts(groups)}</select><input id="search6" placeholder="名稱或 ID" aria-label="搜尋組織"></div><select id="found6" aria-label="組織"></select>
  <button id="add6">＋ 加入組織</button><p>共 2,902 個物件。可輸入英文名稱、編號或部分中文肌名。左右以人體為準。</p></aside>
- <section><div class="ir" id="tabs6"><button>3D</button><button>橫切</button><button>矢狀</button><button>冠狀</button></div>
+ <section><div class="localOnly topicbar14"><select id="topic6" aria-label="觀察主題"></select><span id="sideSlot6"></span></div><div class="ir" id="tabs6"><button>3D</button><button>橫切</button><button>矢狀</button><button>冠狀</button></div>
  <div id="plot6"><canvas id="slice6"></canvas><span id="dir6"></span></div>
  <div class="ir"><label id="read6" for="pos6"></label><input type="range" id="pos6" step=".001"><button id="center6">置中</button></div>
  <div class="ir"><label><input type="checkbox" id="dots6" checked>相交點</label><label><input type="checkbox" id="fade6" checked>半透明</label><span id="count6"></span></div>
+ <div class="localOnly guide14"><p id="guide6"></p><p id="risk6"></p><button id="audit6">查看驗收紀錄</button></div>
  <select id="pair6" aria-label="定位相交點"></select><small>每對網格取一個接觸樣點。點選清單定位，切面僅標出同平面附近樣點。接觸可能來自正常附著，未相交也無法保證走向正確。</small></section></div>`
  const $=s=>box.querySelector('#'+s+'6'),items=[],sel=new Set(),off=new Set()
- for(const layer of data)for(const m of layer)items[m.serial]=m
+ let regionalView=false
+ const topic=()=>regionModules.get(+$('region').value).topics[+$('topic').value]
+ const sideHome=$('side').parentElement
+ for(const el of [sideHome,$('compare'),box.querySelector('aside a'),$('site'),$('weld'),$('stage').parentElement,$('route'),$('note'),$('follow'),$('rel'),$('metric'),$('pair'),box.querySelector('section small')])el.classList.add('advanced14')
+ $('side').setAttribute('aria-label','人體側別')
+ $('region').value=demo.region
+ $('topic').innerHTML=opts(demo.topics.map(t=>t[0]))
+ for(const layer of data)for(const m of layer)items[m.serial]={...m}
  for(const [name,[v,f]] of Object.entries(fascia))items.push({name,id:2,v:Float32Array.from(v,x=>x/1000),f:Uint32Array.from(f)})
  for(const [j,m] of items.entries()){
   const s=m.name.replace(/\.[lr]$/,'').replace(/^(Left|Right) /,'')
   m.sys=m.id>=8?3:m.id
   m.side=/\.l$|^Left /.test(m.name)?1:/\.r$|^Right /.test(m.name)?-1:0
-  m.label=(m.side===1?'左 ':m.side?'右 ':'')+(cn[s]||s)
+  m.label=(m.side===1?'左 ':m.side?'右 ':'')+(registry.objects[j]?.alias||cn[s]||({'Serratus anterior muscle':'前鋸肌'}[s])||s.replace('Vertebra C','頸椎 C'))
   m.key=[j,m.name,m.label,...Object.keys(mapping).filter(k=>mapping[k].includes(s))].join(' ').toLowerCase()
   m.color=({2408:0x6caafa,2412:0x6caafa,740:0xff8b77,741:0xff8b77,742:0x49eddb,743:0x49eddb,744:0xc2a1ff,745:0xc2a1ff,2413:0x6caafa,2414:0x6caafa})[j]??[0xe3dbc9,0xbfa7ff,0xff8b77,0xffdf52,0xff4357,0x86df91,0xe89caa,0x81bbe4][m.sys]
  }
@@ -183,7 +198,7 @@ export async function review(){
   point=null;ruler=[];shown=[...sel].filter(i=>!off.has(i));pairs=hits.filter(([i,j])=>shown.includes(i)&&shown.includes(j))
   const all=pairs.length
   if(trial===4)pairs=pairs.filter(([a,b])=>!seamKeys.has([a,b].sort().join('-')))
-  $('count').textContent=pairs.length+' 對相交'+(all>pairs.length?' · '+(all-pairs.length)+' 接縫':'')
+  $('count').textContent=(regionalView?'相交不代表壓迫 · ':'')+pairs.length+' 對相交'+(all>pairs.length?' · '+(all-pairs.length)+' 接縫':'')
   $('metric').hidden=!$('rel').value||$('rel').value==='0'||shown.length!==2||!relations[+$('rel').value-1]?.slice(1,3).every(j=>shown.includes(j))
   $('pair').innerHTML=opts(['定位相交樣點…',...pairs.map(([i,j])=>items[i].label+' × '+items[j].label)])
   $('chosen').replaceChildren()
@@ -191,7 +206,12 @@ export async function review(){
    const line=document.createElement('label'),m=items[j];line.title=j+' '+m.name
    line.innerHTML='<input type="checkbox" '+(off.has(j)?'':'checked')+'><i style="background:#'+m.color.toString(16).padStart(6,'0')+'"></i>'
    line.append(m.label);line.firstChild.onchange=e=>{e.target.checked?off.delete(j):off.add(j);refresh()}
-   $('chosen').append(line)
+   if(regionalView){
+    const audit=document.createElement('button')
+    audit.dataset.v13=j;audit.textContent='驗收';audit.title=m.label+' · #'+j
+    audit.setAttribute('aria-label',m.label+' 驗收紀錄')
+    const row=document.createElement('div');row.className='row14';row.append(line,audit);$('chosen').append(row)
+   }else $('chosen').append(line)
   }
   rebuild();draw()
  }
@@ -303,6 +323,17 @@ export async function review(){
   focus();refresh();tab(mode)
  }
  function preset(){
+  if(regionalView){
+   const [, [x,y,z,d],ids,guide,risk]=topic(),side=+$('side').value
+   center=[x*side,y,z];size=d;sel.clear();off.clear()
+   for(const id of ids)sel.add(side===1||!items[id].side?id:opposite.get(id))
+   $('guide').textContent=guide;$('risk').textContent=risk
+   const target=[...sel][0]
+   $('audit').dataset.v13=target
+   $('audit').textContent=items[target].label+' · 驗收'
+   $('chosen').scrollTop=0
+   focus();refresh();tab(mode);return
+  }
   const i=+$('area').value,[name,x,y,z,d,re]=areas[i],s=+$('side').value
   center=[s*x,y,z];size=d;sel.clear();off.clear()
   items.forEach((m,j)=>{if((!m.side||m.side===s)&&re?.test(m.name))sel.add(j)})
@@ -316,17 +347,17 @@ export async function review(){
  function find(){
   const q=$('search').value.trim().toLowerCase(),g=+$('group').value
   $('found').replaceChildren()
-  items.forEach((m,j)=>{if((g<0||g===m.sys)&&m.key.includes(q))$('found').add(new Option(j+' '+m.label,j))})
+  items.forEach((m,j)=>{if((!regionalView||!m.side||m.side===+$('side').value)&&(g<0||g===m.sys)&&m.key.includes(q))$('found').add(new Option(j+' '+m.label,j))})
  }
  $('search').oninput=$('group').onchange=find
  $('add').onclick=()=>{if(!$('found').value)return;let j=+$('found').value;sel.add(j);off.delete(j);refresh()
  if(sel.size===1){const b=new T.Box3().setFromArray(items[j].v);center=b.getCenter(new T.Vector3()).toArray();size=Math.max(2,...b.getSize(new T.Vector3()).toArray())*1.2;focus();tab(mode)}}
  $('pair').onchange=()=>{point=pairs[+$('pair').value-1];if(!point){preset();return}center=point.slice(2);size=8;focus();tab(mode)}
  $('area').onchange=$('reset').onclick=preset
- $('side').onchange=()=>{if(site){loadSite(+$('site').value,trial);return}if(+$('stage').value){const k=$('stage').value;preset();$('stage').value=k;stage()}else preset()}
+ $('side').onchange=()=>{if(regionalView){find();preset();return}if(site){loadSite(+$('site').value,trial);return}if(+$('stage').value){const k=$('stage').value;preset();$('stage').value=k;stage()}else preset()}
  $('empty').onclick=()=>{leaveRoute();message();sel.clear();off.clear();refresh()}
  $('quit').onclick=()=>box.close()
- $('center').onclick=()=>{if(site){zoomSeam();return}if(active){locate();return}const [,x,y,z,d]=areas[+$('area').value];center=[x*+$('side').value,y,z];size=d;point=null;$('pair').value=0;focus();tab(mode)}
+ $('center').onclick=()=>{if(site){zoomSeam();return}if(active){locate();return}const [x,y,z,d]=regionalView?topic()[1]:areas[+$('area').value].slice(1);center=[x*+$('side').value,y,z];size=d;point=null;$('pair').value=0;focus();tab(mode)}
  $('dots').onchange=$('fade').onchange=()=>{rebuild();draw()}
  $('pos').oninput=()=>{ruler=[];draw()}
  Array.from($('tabs').children).forEach((b,i)=>b.onclick=()=>tab(i))
@@ -336,5 +367,21 @@ export async function review(){
  }
  canvas.onwheel=e=>{ruler=[];e.preventDefault();size=T.MathUtils.clamp(size*Math.exp(e.deltaY*.001),.8,225);draw()}
  new ResizeObserver(draw).observe(plot)
- find();preset()
+ $('topic').onchange=preset
+ $('region').onchange=()=>{$('topic').innerHTML=opts(regionModules.get(+$('region').value).topics.map(t=>t[0]));preset()}
+ $('model').onchange=()=>compare(+$('model').value)
+ enter=local=>{
+  if(local===regionalView&&center){draw();return}
+  regionalView=local
+  box.classList.toggle('local14',local)
+  $('title').textContent=local?'局部觀察 · V14.2':'結構驗證'
+  $('quit').textContent=local?'返回 ×':'返回索引 ×'
+  ;(local?$('sideSlot'):sideHome).append($('side'))
+  leaveRoute();$('follow').value=0;$('area').value=0;$('search').value='';$('group').value=-1
+  $('dots').checked=!local;$('fade').checked=true
+  mode=renderer?0:2
+  find();preset();compare(local?+$('model').value:0)
+  box.scrollTop=box.querySelector('aside').scrollTop=0
+ }
+ enter(wanted)
 }

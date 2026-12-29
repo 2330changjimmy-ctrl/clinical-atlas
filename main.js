@@ -107,6 +107,7 @@ $('main').insertAdjacentHTML('beforeend',`
  <label><input id="stack" type="checkbox">疊加顯示</label></div>
  <div id="options">
  <div id="modes"><button id="clinical">臨床定位</button><button id="anatomical">解剖觀察</button><button id="validation">結構驗證</button></div>
+ <div id="scope14" role="group" aria-label="解剖觀察範圍"><button id="whole14">整體觀察</button><button id="local14" aria-haspopup="dialog">局部觀察</button></div>
  <button id="open13" data-v13="1400">全身解剖驗收 · V13</button>
  <div class="sysGrid">${[0,1,2,3,4,6,5,7,8].map(i=>'<button style="--dot:'+(swatches[i]||'#8ab8de')+'" data-layer="'+i+'">'+(names[i]||'方位參考')+'</button>').join('')}</div>
  <section id="tuning" hidden>
@@ -126,7 +127,9 @@ $('main').insertAdjacentHTML('beforeend',`
  </div>
 </section>
 <div id="layerStatus" role="status" hidden></div>`)
-$("#validation").onclick=review
+$("#validation").onclick=()=>review()
+$("#whole14").onclick=()=>{if(!isAtlas())$("#anatomical").click()}
+$("#local14").onclick=()=>review(true)
 const sys=$('#systems'),stack=$('#stack'),statusEl=$('#layerStatus')
 let selected=[7],data,pending,version=0
 const compact=matchMedia('(max-width:1199px), (max-height:620px)')
@@ -171,6 +174,7 @@ function tune(){
  $('main').classList.toggle('atlas',atlas)
  $('#clinical').setAttribute('aria-pressed',!atlas)
  $('#anatomical').setAttribute('aria-pressed',atlas)
+ $('#whole14').setAttribute('aria-pressed',atlas)
  $('#tuning').hidden=!atlas
  $('#skinNote').hidden=!atlas||!selected.includes(7)
  $('#neural').hidden=!selected.includes(3)

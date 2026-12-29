@@ -289,3 +289,35 @@ main.atlas:before,.atlas #floor{display:none}
 #inspect6 #weld6{gap:8px}
 #inspect6 #seam6{min-width:0;flex:1}
 #inspect6 #weld6 label{white-space:nowrap;color:#7ef3dd}
+#scope14{display:flex;gap:6px;margin-top:9px}
+#scope14 button{flex:1;padding:8px 2px;border:1px solid #31516b;background:#10273c;border-radius:7px;font-size:14px}
+#scope14 button:hover,#scope14 [aria-pressed=true]{background:#16404b;color:#85fff1;border-color:#289e98}
+#inspect6:not(.local14) .localOnly,#inspect6.local14 .advanced14{display:none!important}
+#inspect6.local14 .panel14{display:grid;gap:7px;padding-bottom:12px;border-bottom:1px solid #29455d}
+#inspect6.local14 .panel14 label{font-size:12px;color:#a8c2d7}
+#inspect6.local14 .topicbar14{display:flex;gap:9px}
+#inspect6.local14 #topic6{flex:1;color:#83ffee;font-weight:600}
+#inspect6.local14 .guide14{border-left:3px solid #43d5bf;padding:4px 12px;display:grid;gap:4px;grid-template-columns:1fr auto;align-items:center}
+#inspect6.local14 #guide6{color:#e3ecfa}
+#inspect6.local14 #risk6{color:#ffd692}
+#inspect6.local14 #audit6{grid-column:2;grid-row:1/3;font-size:12px;color:#8ef7ef}
+#inspect6.local14 #chosen6{min-height:185px}
+@media(max-width:760px){
+#inspect6.local14 .ibody section{height:auto;overflow:visible}
+#inspect6.local14 #plot6{flex:none;height:40dvh}
+#inspect6.local14 .guide14{display:block}
+#inspect6.local14 #audit6{margin-top:6px}
+#inspect6.local14 #version6{display:none}
+#inspect6.local14 .ihead{position:sticky;top:0;background:#102338;z-index:4;padding:0 10px}
+#inspect6.local14 #chosen6{flex:none;max-height:280px}
+}
+#inspect6.local14 .row14{display:flex;align-items:center;gap:5px}
+#inspect6.local14 .row14 label{flex:1;min-width:0}
+#inspect6.local14 .row14 button{background:transparent;border:none;font-size:12px;color:#70dbd2;padding:4px}
+@media(max-width:760px){
+#inspect6.local14 #version6{display:inline;font-size:11px}
+#inspect6.local14 .ihead b{font-size:14px}
+#inspect6.local14 #count6{font-size:11px}
+#inspect6.local14 #count6:empty{display:none}
+#inspect6.local14 .ir label{flex-shrink:0}
+}
