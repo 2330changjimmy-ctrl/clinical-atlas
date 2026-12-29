@@ -1,3 +1,4 @@
+import outlet from './outlet143.json'
 import registry from './registry.json'
 import demo from './region06.json'
 const regionModules=new Map([[demo.region,demo]])
@@ -62,7 +63,10 @@ export async function review(local=false){
  box.innerHTML=`<div class="ihead"><b id="title6">結構驗證</b><span><span id="version6">原始圖譜</span></span><button id="quit6">返回索引 ×</button></div>
  <div class="ibody"><aside><div class="localOnly panel14">
  <label for="region6">觀察區域</label><select id="region6">${registry.regions.map((name,i)=>'<option value="'+(i+1)+'" '+(regionModules.has(i+1)?'':'disabled')+'>'+String(i+1).padStart(2,'0')+' · '+name+(regionModules.has(i+1)?'':'（未開放）')+'</option>').join('')}</select>
- <label for="model6">模型來源</label><select id="model6"><option value="0">原始圖譜 · 與整體同源</option><option value="4">V12 累積校正 · 待複核</option></select></div><strong class="advanced14">觀察區域</strong><div class="ir"><select id="area6">${opts(areas.map(a=>a[0]))}</select><select id="side6"><option value="1">左側</option><option value="-1">右側</option></select></div>
+ <label for="model6">模型來源</label><select id="model6"><option value="0">原始圖譜 · 與整體同源</option><option value="4">V12 累積校正 · 待複核</option><option value="5">V14.3 片段 7 · 推估試調</option></select>
+ <div id="track6"><label for="part6">臂叢網格片段（編號非神經節段）</label>
+ <select id="part6"><option value="0">全部片段</option>${['上幹鄰接','上幹鄰接','中幹鄰接','下幹鄰接','下幹鄰接','身分待查','身分待查'].map((t,i)=>'<option value="'+(i+1)+'">片段 '+(i+1)+' · '+t+'</option>').join('')}</select>
+ <p id="result6"></p><button id="target6">定位片段</button> <a href="./outlet143.csv" download>核對表 ↓</a> <a href="./sections143.csv" download>切面 ↓</a> <a href="https://teachmeanatomy.info/neck/muscles/scalene/" target="_blank" rel="noopener">解剖參照 ↗</a></div></div><strong class="advanced14">觀察區域</strong><div class="ir"><select id="area6">${opts(areas.map(a=>a[0]))}</select><select id="side6"><option value="1">左側</option><option value="-1">右側</option></select></div>
  <div class="ir" id="compare6"><button id="source6" class="sel">原版</button><button id="draft6">V7</button><button id="fine6">V8</button><button id="latest6">V11</button><button id="join6">V12</button></div>
  <a href="./branches.html" target="_blank" rel="noopener" style="display:block;color:#65e9df;padding:6px 0">V12.2 神經分支試版 ↗</a>
  <select id="site6" aria-label="V12 接續部位">${opts(['V12 神經與血管接續',...joined.review.filter(r=>r.side===1).map(r=>r.label)])}</select>
@@ -82,7 +86,7 @@ export async function review(local=false){
  let regionalView=false
  const topic=()=>regionModules.get(+$('region').value).topics[+$('topic').value]
  const sideHome=$('side').parentElement
- for(const el of [sideHome,$('compare'),box.querySelector('aside a'),$('site'),$('weld'),$('stage').parentElement,$('route'),$('note'),$('follow'),$('rel'),$('metric'),$('pair'),box.querySelector('section small')])el.classList.add('advanced14')
+ for(const el of [sideHome,$('compare'),box.querySelector('aside a[href*=branches]'),$('site'),$('weld'),$('stage').parentElement,$('route'),$('note'),$('follow'),$('rel'),$('metric'),$('pair'),box.querySelector('section small')])el.classList.add('advanced14')
  $('side').setAttribute('aria-label','人體側別')
  $('region').value=demo.region
  $('topic').innerHTML=opts(demo.topics.map(t=>t[0]))
@@ -92,9 +96,9 @@ export async function review(local=false){
   const s=m.name.replace(/\.[lr]$/,'').replace(/^(Left|Right) /,'')
   m.sys=m.id>=8?3:m.id
   m.side=/\.l$|^Left /.test(m.name)?1:/\.r$|^Right /.test(m.name)?-1:0
-  m.label=(m.side===1?'左 ':m.side?'右 ':'')+(registry.objects[j]?.alias||cn[s]||({'Serratus anterior muscle':'前鋸肌'}[s])||s.replace('Vertebra C','頸椎 C'))
+  m.label=(m.side===1?'左 ':m.side?'右 ':'')+(registry.objects[j]?.alias||cn[s]||({'Levator scapulae':'提肩胛肌','Second rib':'第二肋骨','Axis (C2)':'樞椎 C2','Vertebral vein':'椎靜脈','Spinal ganglion':'脊神經節','Anterior root of spinal nerve':'脊神經前根','Posterior root of spinal nerve':'脊神經後根','Serratus anterior muscle':'前鋸肌'}[s])||s.replace('Vertebra C','頸椎 C'))
   m.key=[j,m.name,m.label,...Object.keys(mapping).filter(k=>mapping[k].includes(s))].join(' ').toLowerCase()
-  m.color=({2408:0x6caafa,2412:0x6caafa,740:0xff8b77,741:0xff8b77,742:0x49eddb,743:0x49eddb,744:0xc2a1ff,745:0xc2a1ff,2413:0x6caafa,2414:0x6caafa})[j]??[0xe3dbc9,0xbfa7ff,0xff8b77,0xffdf52,0xff4357,0x86df91,0xe89caa,0x81bbe4][m.sys]
+  m.color=({2317:0x6caafa,2318:0x6caafa,2408:0x6caafa,2412:0x6caafa,740:0xff8b77,741:0xff8b77,742:0x49eddb,743:0x49eddb,744:0xc2a1ff,745:0xc2a1ff,2413:0x6caafa,2414:0x6caafa})[j]??[0xe3dbc9,0xbfa7ff,0xff8b77,0xffdf52,0xff4357,0x86df91,0xe89caa,0x81bbe4][m.sys]
  }
  let ruler=[],center,size,mode=0,point=null,shown=[],pairs=[],renderer,control
  const originals=items.slice(),drafts={}
@@ -106,6 +110,8 @@ export async function review(local=false){
  for(const [j,v] of Object.entries(latest.meshes))updated[j]={...(fine[j]||items[j]),v:new Float32Array(v)}
  const repaired={...updated}
  for(const [j,[v,f]] of Object.entries(joined.meshes))repaired[j]={...(updated[j]||items[j]),v:new Float32Array(v),f:new Uint32Array(f)}
+ const test143={...repaired}
+ for(const j of [1400,1401])test143[j]={...repaired[j],v:new Float32Array(outlet[5][j].v)}
  let site=null
  function seams(){
   if(trial!==4||!site||!$('rings').checked||!shown.includes(site.ids[0]))return []
@@ -195,9 +201,10 @@ export async function review(local=false){
   rebuild();draw()
  }
  function refresh(){
+  if(regionalView)segment()
   point=null;ruler=[];shown=[...sel].filter(i=>!off.has(i));pairs=hits.filter(([i,j])=>shown.includes(i)&&shown.includes(j))
   const all=pairs.length
-  if(trial===4)pairs=pairs.filter(([a,b])=>!seamKeys.has([a,b].sort().join('-')))
+  if(trial>=4)pairs=pairs.filter(([a,b])=>!seamKeys.has([a,b].sort().join('-')))
   $('count').textContent=(regionalView?'相交不代表壓迫 · ':'')+pairs.length+' 對相交'+(all>pairs.length?' · '+(all-pairs.length)+' 接縫':'')
   $('metric').hidden=!$('rel').value||$('rel').value==='0'||shown.length!==2||!relations[+$('rel').value-1]?.slice(1,3).every(j=>shown.includes(j))
   $('pair').innerHTML=opts(['定位相交樣點…',...pairs.map(([i,j])=>items[i].label+' × '+items[j].label)])
@@ -228,15 +235,46 @@ export async function review(local=false){
    trial===3?'V11 累積試版 · 含 V8.1 至 V11 調整。選擇分期檢查，定位 V8 樣點或最近點中點。尚待解剖複核。':
    trial===2?'教學試版 · V7 新增的 44 對相交中，33 對已分離，11 對保留。椎動脈與部分根片段仍相交，尚待解剖複核。':
    trial?'V7 教學試版 · 相較原版新增 44 對相交，含預期接續。':i?'選取配對比較四版的表面最短距離。':'切換矢狀面與 V11，觀察臂叢根和前、中斜角肌的關係。'
-  $('version').textContent=['原始圖譜','V7 · 待複核','V8 · 待複核','V11 · 待複核','V12 · 待複核'][trial]
+  $('version').textContent=['原始圖譜','V7 · 待複核','V8 · 待複核','V11 · 待複核','V12 · 待複核','V14.3 · 推估'][trial]
   for(const [index,name] of ['source','draft','fine','latest','join'].entries()){
    const on=trial===index
    $(name).classList.toggle('sel',on);$(name).setAttribute('aria-pressed',on)
   }
  }
+ function segment(){
+  const id=+$('side').value===1?1401:1400
+  const base=trial===5?test143:trial===4?repaired:originals
+  const rec=outlet[trial][id],n=+$('part').value,part=rec.parts[n-1]
+  const visible=+$('topic').value===0
+  $('track').hidden=!visible
+  for(const j of [1400,1401])items[j]=base[j]
+  let list=trial===0?originalHits:joinedHits
+  if(trial===5)for(const j of [1400,1401]){
+   const unique=new Map(outlet[5][j].hits.map(e=>[e[1],e]))
+   list=list.filter(([a,b])=>a!==j&&b!==j).concat([...unique.values()])
+  }
+  if(visible&&part){
+   items[id]={...base[id],f:new Uint32Array(part.f),label:base[id].label+' · '+n,color:0xffdf52}
+   list=list.filter(([a,b])=>a!==id&&b!==id).concat(part.hits)
+  }
+  hits=list
+  if(!visible)return
+  const sum=names=>names.reduce((s,key)=>rec.order[key].map((x,j)=>x+s[j]),[0,0,0]).join(' ／ ')
+  const names=Object.keys(rec.order)
+  $('target').disabled=!n
+  $('result').textContent=n>5?'與'+part.hits.map(e=>items[e[1]].label).join('、')+'相交。未與三幹直接相交。':
+    '順序符合 ／ 待查 ／ 邊界不足\n'+(n?'片段 '+n:'主段 1–5')+'　'+sum(n?[names[n-1]]:names.slice(0,5))+'\n動脈　'+sum([names[5]])+'\n靜脈　'+sum([names[6]])
+  if(n>5){
+   $('guide').textContent='片段 6、7 彼此相交，身分待查。以矢狀面觀察中斜角肌與 C4 附近。'
+   $('risk').textContent=trial===5?'僅試調片段 7 中段，仍與中斜角肌相交。左側與 C4 幾乎貼合，無法證明解剖正確。':'片段 7 與 C4 及提肩胛肌相交。切換 V14.3 查看推估變化。'
+  }else{
+   $('guide').textContent=topic()[3]
+   $('risk').textContent=topic()[4]+' 取樣數不代表整段或病人的檢查結果。'
+  }
+ }
  function compare(on){
-  trial=on;hits=[originalHits,newHits,fineHits,latestHits,joinedHits][on]
-  for(const j of Object.keys(repaired))items[j]=[originals,drafts,fine,updated,repaired][on][j]||originals[j]
+  trial=on;hits=[originalHits,newHits,fineHits,latestHits,joinedHits,joinedHits][on]
+  for(const j of Object.keys(repaired))items[j]=[originals,drafts,fine,updated,repaired,test143][on][j]||originals[j]
   message();refresh()
  }
  $('source').onclick=()=>compare(0)
@@ -327,6 +365,11 @@ export async function review(local=false){
    const [, [x,y,z,d],ids,guide,risk]=topic(),side=+$('side').value
    center=[x*side,y,z];size=d;sel.clear();off.clear()
    for(const id of ids)sel.add(side===1||!items[id].side?id:opposite.get(id))
+   if(+$('topic').value===0&&+$('part').value>5){
+    sel.clear()
+    for(const id of [1401,742,254,900,2318,1875])sel.add(side===1||!items[id].side?id:opposite.get(id))
+    center=[side*2.98,156.8,-1];size=5.2
+   }
    $('guide').textContent=guide;$('risk').textContent=risk
    const target=[...sel][0]
    $('audit').dataset.v13=target
@@ -357,7 +400,7 @@ export async function review(local=false){
  $('side').onchange=()=>{if(regionalView){find();preset();return}if(site){loadSite(+$('site').value,trial);return}if(+$('stage').value){const k=$('stage').value;preset();$('stage').value=k;stage()}else preset()}
  $('empty').onclick=()=>{leaveRoute();message();sel.clear();off.clear();refresh()}
  $('quit').onclick=()=>box.close()
- $('center').onclick=()=>{if(site){zoomSeam();return}if(active){locate();return}const [x,y,z,d]=regionalView?topic()[1]:areas[+$('area').value].slice(1);center=[x*+$('side').value,y,z];size=d;point=null;$('pair').value=0;focus();tab(mode)}
+ $('center').onclick=()=>{if(regionalView&&+$('topic').value===0&&+$('part').value){$('target').click();return}if(site){zoomSeam();return}if(active){locate();return}const [x,y,z,d]=regionalView?topic()[1]:areas[+$('area').value].slice(1);center=[x*+$('side').value,y,z];size=d;point=null;$('pair').value=0;focus();tab(mode)}
  $('dots').onchange=$('fade').onchange=()=>{rebuild();draw()}
  $('pos').oninput=()=>{ruler=[];draw()}
  Array.from($('tabs').children).forEach((b,i)=>b.onclick=()=>tab(i))
@@ -367,20 +410,29 @@ export async function review(local=false){
  }
  canvas.onwheel=e=>{ruler=[];e.preventDefault();size=T.MathUtils.clamp(size*Math.exp(e.deltaY*.001),.8,225);draw()}
  new ResizeObserver(draw).observe(plot)
- $('topic').onchange=preset
+ $('part').onchange=preset
+ $('target').onclick=()=>{
+  const i=+$('side').value===1?1401:1400
+  sel.add(i);off.delete(i);refresh()
+  const a=new T.Box3(),m=items[i],p=new T.Vector3()
+  for(const j of m.f)a.expandByPoint(p.fromArray(m.v,j*3))
+  center=a.getCenter(p).toArray();size=Math.max(...a.getSize(p).toArray())*1.75
+  focus();tab(mode)
+ }
+ $('topic').onchange=()=>{$('part').value=0;preset()}
  $('region').onchange=()=>{$('topic').innerHTML=opts(regionModules.get(+$('region').value).topics.map(t=>t[0]));preset()}
  $('model').onchange=()=>compare(+$('model').value)
  enter=local=>{
   if(local===regionalView&&center){draw();return}
   regionalView=local
   box.classList.toggle('local14',local)
-  $('title').textContent=local?'局部觀察 · V14.2':'結構驗證'
+  $('title').textContent=local?'局部觀察 · V14.3':'結構驗證'
   $('quit').textContent=local?'返回 ×':'返回索引 ×'
   ;(local?$('sideSlot'):sideHome).append($('side'))
   leaveRoute();$('follow').value=0;$('area').value=0;$('search').value='';$('group').value=-1
   $('dots').checked=!local;$('fade').checked=true
   mode=renderer?0:2
-  find();preset();compare(local?+$('model').value:0)
+  trial=local?+$('model').value:0;find();preset();compare(trial)
   box.scrollTop=box.querySelector('aside').scrollTop=0
  }
  enter(wanted)

@@ -1,0 +1,935 @@
+﻿版,側,結構或片段,對象ID,對象,相交,表面間距估計mm
+0,左,1,216,First rib.l,0,18.2514
+0,左,1,254,Vertebra C4,0,1.9325
+0,左,1,740,Scalenus anterior muscle.l,0,4.1872
+0,左,1,742,Scalenus medius muscle.l,1,0.0
+0,左,1,744,Scalenus posterior muscle.l,0,1.3276
+0,左,1,746,Platysma.l,1,0.0
+0,左,1,1374,Glossopharyngeal nerve (IX).l,1,0.0
+0,左,1,1387,Superior trunk of brachial plexus.l,1,0.0
+0,左,1,1393,Middle trunk of brachial plexus.l,0,14.7313
+0,左,1,1397,Inferior trunk of brachial plexus.l,0,15.3983
+0,左,1,1406,Dorsal scapular nerve.l,1,0.0
+0,左,1,1407,Long thoracic nerve.l,1,0.0
+0,左,1,1576,Posterior root of spinal nerve.l,1,0.0
+0,左,1,1577,Anterior root of spinal nerve.l,1,0.0
+0,左,1,1875,Spinal ganglion.l,1,0.0
+0,左,1,1968,Left subclavian artery,0,27.9603
+0,左,1,2164,Vertebral artery.l,1,0.0
+0,左,1,2318,Vertebral vein.l,1,0.0
+0,左,1,2413,Left subclavian vein,0,40.5995
+0,左,1,2864,Superficial investing cervical fascia.l,1,0.0
+0,左,2,216,First rib.l,0,17.9985
+0,左,2,254,Vertebra C4,0,16.3232
+0,左,2,740,Scalenus anterior muscle.l,0,5.777
+0,左,2,742,Scalenus medius muscle.l,1,0.0
+0,左,2,744,Scalenus posterior muscle.l,1,0.0
+0,左,2,746,Platysma.l,1,0.0
+0,左,2,1374,Glossopharyngeal nerve (IX).l,1,0.0
+0,左,2,1387,Superior trunk of brachial plexus.l,1,0.0
+0,左,2,1393,Middle trunk of brachial plexus.l,0,14.4633
+0,左,2,1397,Inferior trunk of brachial plexus.l,0,14.9343
+0,左,2,1576,Posterior root of spinal nerve.l,1,0.0
+0,左,2,1577,Anterior root of spinal nerve.l,1,0.0
+0,左,2,1875,Spinal ganglion.l,1,0.0
+0,左,2,1968,Left subclavian artery,0,27.7256
+0,左,2,2164,Vertebral artery.l,1,0.0
+0,左,2,2413,Left subclavian vein,0,40.4495
+0,左,2,2864,Superficial investing cervical fascia.l,1,0.0
+0,左,2,1401,片段 1,1,0.0
+0,左,3,216,First rib.l,0,2.5885
+0,左,3,254,Vertebra C4,0,29.2695
+0,左,3,740,Scalenus anterior muscle.l,0,10.9938
+0,左,3,742,Scalenus medius muscle.l,1,0.0
+0,左,3,744,Scalenus posterior muscle.l,1,0.0
+0,左,3,1387,Superior trunk of brachial plexus.l,0,11.5428
+0,左,3,1393,Middle trunk of brachial plexus.l,1,0.0
+0,左,3,1397,Inferior trunk of brachial plexus.l,0,11.858
+0,左,3,1576,Posterior root of spinal nerve.l,1,0.0
+0,左,3,1577,Anterior root of spinal nerve.l,1,0.0
+0,左,3,1875,Spinal ganglion.l,1,0.0
+0,左,3,1968,Left subclavian artery,0,27.5087
+0,左,3,2164,Vertebral artery.l,0,2.9849
+0,左,3,2413,Left subclavian vein,0,40.1593
+0,左,3,1401,片段 1,0,13.7272
+0,左,3,1401,片段 2,0,11.5021
+0,左,4,216,First rib.l,1,0.0
+0,左,4,254,Vertebra C4,0,37.67
+0,左,4,740,Scalenus anterior muscle.l,0,18.0253
+0,左,4,742,Scalenus medius muscle.l,0,1.6234
+0,左,4,744,Scalenus posterior muscle.l,0,7.6426
+0,左,4,1387,Superior trunk of brachial plexus.l,0,8.3509
+0,左,4,1393,Middle trunk of brachial plexus.l,0,9.7735
+0,左,4,1397,Inferior trunk of brachial plexus.l,1,0.0
+0,左,4,1576,Posterior root of spinal nerve.l,1,0.0
+0,左,4,1577,Anterior root of spinal nerve.l,1,0.0
+0,左,4,1875,Spinal ganglion.l,1,0.0
+0,左,4,1968,Left subclavian artery,0,13.8288
+0,左,4,2164,Vertebral artery.l,0,10.297
+0,左,4,2190,Deep cervical artery.l,1,0.0
+0,左,4,2413,Left subclavian vein,0,26.8077
+0,左,4,1401,片段 1,0,14.7965
+0,左,4,1401,片段 2,0,14.3826
+0,左,4,1401,片段 3,0,8.8105
+0,左,5,216,First rib.l,1,0.0
+0,左,5,254,Vertebra C4,0,49.7673
+0,左,5,740,Scalenus anterior muscle.l,0,18.5181
+0,左,5,742,Scalenus medius muscle.l,0,3.2308
+0,左,5,744,Scalenus posterior muscle.l,0,5.4835
+0,左,5,1387,Superior trunk of brachial plexus.l,0,8.3673
+0,左,5,1393,Middle trunk of brachial plexus.l,0,7.7287
+0,左,5,1397,Inferior trunk of brachial plexus.l,1,0.0
+0,左,5,1481,Intercostal nerves.l,1,0.0
+0,左,5,1576,Posterior root of spinal nerve.l,1,0.0
+0,左,5,1577,Anterior root of spinal nerve.l,1,0.0
+0,左,5,1875,Spinal ganglion.l,1,0.0
+0,左,5,1968,Left subclavian artery,0,13.7181
+0,左,5,2164,Vertebral artery.l,0,15.8113
+0,左,5,2413,Left subclavian vein,0,26.7306
+0,左,5,1401,片段 1,0,15.1636
+0,左,5,1401,片段 2,0,14.7097
+0,左,5,1401,片段 3,0,6.8971
+0,左,5,1401,片段 4,1,0.0
+0,左,6,216,First rib.l,0,50.7927
+0,左,6,254,Vertebra C4,0,1.7946
+0,左,6,740,Scalenus anterior muscle.l,0,4.7589
+0,左,6,742,Scalenus medius muscle.l,1,0.0
+0,左,6,744,Scalenus posterior muscle.l,0,17.216
+0,左,6,1387,Superior trunk of brachial plexus.l,0,42.7364
+0,左,6,1393,Middle trunk of brachial plexus.l,0,54.714
+0,左,6,1397,Inferior trunk of brachial plexus.l,0,58.2515
+0,左,6,1576,Posterior root of spinal nerve.l,1,0.0
+0,左,6,1577,Anterior root of spinal nerve.l,1,0.0
+0,左,6,1875,Spinal ganglion.l,1,0.0
+0,左,6,1968,Left subclavian artery,0,65.5692
+0,左,6,2164,Vertebral artery.l,0,0.1251
+0,左,6,2318,Vertebral vein.l,1,0.0
+0,左,6,2413,Left subclavian vein,0,76.6613
+0,左,6,1401,片段 1,0,12.1549
+0,左,6,1401,片段 2,0,26.2952
+0,左,6,1401,片段 3,0,40.8103
+0,左,6,1401,片段 4,0,52.0003
+0,左,6,1401,片段 5,0,57.2149
+0,左,7,216,First rib.l,0,36.2001
+0,左,7,254,Vertebra C4,1,0.0
+0,左,7,740,Scalenus anterior muscle.l,0,2.671
+0,左,7,742,Scalenus medius muscle.l,1,0.0
+0,左,7,744,Scalenus posterior muscle.l,0,2.6699
+0,左,7,900,Levator scapulae.l,1,0.0
+0,左,7,1387,Superior trunk of brachial plexus.l,0,32.4593
+0,左,7,1393,Middle trunk of brachial plexus.l,0,42.2387
+0,左,7,1397,Inferior trunk of brachial plexus.l,0,46.6288
+0,左,7,1968,Left subclavian artery,0,53.9458
+0,左,7,2164,Vertebral artery.l,0,6.7334
+0,左,7,2413,Left subclavian vein,0,65.468
+0,左,7,1401,片段 1,1,0.0
+0,左,7,1401,片段 2,0,12.39
+0,左,7,1401,片段 3,0,25.8498
+0,左,7,1401,片段 4,0,37.0692
+0,左,7,1401,片段 5,0,43.7046
+0,左,7,1401,片段 6,1,0.0
+0,左,Scalenus anterior muscle.l,216,First rib.l,1,0.0
+0,左,Scalenus medius muscle.l,216,First rib.l,1,0.0
+0,左,Scalenus posterior muscle.l,221,Second rib.l,1,0.0
+0,左,Left subclavian artery,740,Scalenus anterior muscle.l,1,0.0
+0,左,Left subclavian artery,742,Scalenus medius muscle.l,0,0.7404
+0,左,Left subclavian vein,740,Scalenus anterior muscle.l,0,0.0682
+0,左,Left subclavian artery,216,First rib.l,1,0.0
+0,左,Left subclavian vein,216,First rib.l,1,0.0
+0,左,Left subclavian artery,2413,Left subclavian vein,0,3.4952
+0,左,Scalenus anterior muscle.l,252,Axis (C2),0,24.363
+0,左,Scalenus anterior muscle.l,253,Vertebra C3,0,10.6918
+0,左,Scalenus anterior muscle.l,254,Vertebra C4,1,0.0
+0,左,Scalenus anterior muscle.l,255,Vertebra C5,1,0.0
+0,左,Scalenus anterior muscle.l,256,Vertebra C6,0,0.2258
+0,左,Scalenus anterior muscle.l,257,Vertebra C7,0,12.3381
+0,左,Scalenus medius muscle.l,252,Axis (C2),1,0.0
+0,左,Scalenus medius muscle.l,253,Vertebra C3,1,0.0
+0,左,Scalenus medius muscle.l,254,Vertebra C4,1,0.0
+0,左,Scalenus medius muscle.l,255,Vertebra C5,1,0.0
+0,左,Scalenus medius muscle.l,256,Vertebra C6,1,0.0
+0,左,Scalenus medius muscle.l,257,Vertebra C7,1,0.0
+0,左,Scalenus posterior muscle.l,252,Axis (C2),0,39.7671
+0,左,Scalenus posterior muscle.l,253,Vertebra C3,0,25.8688
+0,左,Scalenus posterior muscle.l,254,Vertebra C4,0,12.1631
+0,左,Scalenus posterior muscle.l,255,Vertebra C5,1,0.0
+0,左,Scalenus posterior muscle.l,256,Vertebra C6,1,0.0
+0,左,Scalenus posterior muscle.l,257,Vertebra C7,1,0.0
+0,右,1,217,First rib.r,0,18.2652
+0,右,1,254,Vertebra C4,0,1.9699
+0,右,1,741,Scalenus anterior muscle.r,0,4.1872
+0,右,1,743,Scalenus medius muscle.r,1,0.0
+0,右,1,745,Scalenus posterior muscle.r,0,1.3276
+0,右,1,747,Platysma.r,1,0.0
+0,右,1,1373,Glossopharyngeal nerve (IX).r,1,0.0
+0,右,1,1385,Superior trunk of brachial plexus.r,1,0.0
+0,右,1,1390,Middle trunk of brachial plexus.r,0,14.7385
+0,右,1,1396,Inferior trunk of brachial plexus.r,0,15.3983
+0,右,1,1402,Dorsal scapular nerve.r,1,0.0
+0,右,1,1403,Long thoracic nerve.r,1,0.0
+0,右,1,1553,Posterior root of spinal nerve.r,1,0.0
+0,右,1,1554,Anterior root of spinal nerve.r,1,0.0
+0,右,1,1876,Spinal ganglion.r,1,0.0
+0,右,1,1965,Right subclavian artery,0,31.2904
+0,右,1,2162,Vertebral artery.r,1,0.0
+0,右,1,2317,Vertebral vein.r,1,0.0
+0,右,1,2414,Right subclavian vein,0,41.1777
+0,右,1,2865,Superficial investing cervical fascia.r,1,0.0
+0,右,2,217,First rib.r,0,17.9985
+0,右,2,254,Vertebra C4,0,16.4103
+0,右,2,741,Scalenus anterior muscle.r,0,5.777
+0,右,2,743,Scalenus medius muscle.r,1,0.0
+0,右,2,745,Scalenus posterior muscle.r,1,0.0
+0,右,2,747,Platysma.r,1,0.0
+0,右,2,1373,Glossopharyngeal nerve (IX).r,1,0.0
+0,右,2,1385,Superior trunk of brachial plexus.r,1,0.0
+0,右,2,1390,Middle trunk of brachial plexus.r,0,14.4633
+0,右,2,1396,Inferior trunk of brachial plexus.r,0,14.9343
+0,右,2,1553,Posterior root of spinal nerve.r,1,0.0
+0,右,2,1554,Anterior root of spinal nerve.r,1,0.0
+0,右,2,1876,Spinal ganglion.r,1,0.0
+0,右,2,1965,Right subclavian artery,0,31.0538
+0,右,2,2162,Vertebral artery.r,1,0.0
+0,右,2,2414,Right subclavian vein,0,41.0134
+0,右,2,2865,Superficial investing cervical fascia.r,1,0.0
+0,右,2,1400,片段 1,1,0.0
+0,右,3,217,First rib.r,0,2.5885
+0,右,3,254,Vertebra C4,0,29.2993
+0,右,3,741,Scalenus anterior muscle.r,0,10.9938
+0,右,3,743,Scalenus medius muscle.r,1,0.0
+0,右,3,745,Scalenus posterior muscle.r,1,0.0
+0,右,3,1385,Superior trunk of brachial plexus.r,0,11.5428
+0,右,3,1390,Middle trunk of brachial plexus.r,1,0.0
+0,右,3,1396,Inferior trunk of brachial plexus.r,0,11.858
+0,右,3,1553,Posterior root of spinal nerve.r,1,0.0
+0,右,3,1554,Anterior root of spinal nerve.r,1,0.0
+0,右,3,1876,Spinal ganglion.r,1,0.0
+0,右,3,1965,Right subclavian artery,0,28.8349
+0,右,3,2162,Vertebral artery.r,0,2.9849
+0,右,3,2414,Right subclavian vein,0,40.65
+0,右,3,1400,片段 1,0,13.7466
+0,右,3,1400,片段 2,0,11.5021
+0,右,4,217,First rib.r,1,0.0
+0,右,4,254,Vertebra C4,0,37.7069
+0,右,4,741,Scalenus anterior muscle.r,0,18.0253
+0,右,4,743,Scalenus medius muscle.r,0,1.6249
+0,右,4,745,Scalenus posterior muscle.r,0,7.6426
+0,右,4,1385,Superior trunk of brachial plexus.r,0,8.3509
+0,右,4,1390,Middle trunk of brachial plexus.r,0,9.7735
+0,右,4,1396,Inferior trunk of brachial plexus.r,1,0.0
+0,右,4,1553,Posterior root of spinal nerve.r,1,0.0
+0,右,4,1554,Anterior root of spinal nerve.r,1,0.0
+0,右,4,1876,Spinal ganglion.r,1,0.0
+0,右,4,1965,Right subclavian artery,0,16.0167
+0,右,4,2162,Vertebral artery.r,0,10.297
+0,右,4,2189,Deep cervical artery.r,1,0.0
+0,右,4,2414,Right subclavian vein,0,27.0948
+0,右,4,1400,片段 1,0,14.7965
+0,右,4,1400,片段 2,0,14.3826
+0,右,4,1400,片段 3,0,8.8105
+0,右,5,217,First rib.r,1,0.0
+0,右,5,254,Vertebra C4,0,49.8027
+0,右,5,741,Scalenus anterior muscle.r,0,18.5181
+0,右,5,743,Scalenus medius muscle.r,0,3.2308
+0,右,5,745,Scalenus posterior muscle.r,0,5.4835
+0,右,5,1385,Superior trunk of brachial plexus.r,0,8.3673
+0,右,5,1390,Middle trunk of brachial plexus.r,0,7.7287
+0,右,5,1396,Inferior trunk of brachial plexus.r,1,0.0
+0,右,5,1480,Intercostal nerves.r,1,0.0
+0,右,5,1553,Posterior root of spinal nerve.r,1,0.0
+0,右,5,1554,Anterior root of spinal nerve.r,1,0.0
+0,右,5,1876,Spinal ganglion.r,1,0.0
+0,右,5,1965,Right subclavian artery,0,15.9307
+0,右,5,2162,Vertebral artery.r,0,15.8113
+0,右,5,2414,Right subclavian vein,0,26.9816
+0,右,5,1400,片段 1,0,15.1636
+0,右,5,1400,片段 2,0,14.7097
+0,右,5,1400,片段 3,0,6.8971
+0,右,5,1400,片段 4,1,0.0
+0,右,6,217,First rib.r,0,50.7927
+0,右,6,254,Vertebra C4,0,1.8841
+0,右,6,741,Scalenus anterior muscle.r,0,4.7589
+0,右,6,743,Scalenus medius muscle.r,1,0.0
+0,右,6,745,Scalenus posterior muscle.r,0,17.216
+0,右,6,1385,Superior trunk of brachial plexus.r,0,42.7364
+0,右,6,1390,Middle trunk of brachial plexus.r,0,54.714
+0,右,6,1396,Inferior trunk of brachial plexus.r,0,58.2515
+0,右,6,1553,Posterior root of spinal nerve.r,1,0.0
+0,右,6,1554,Anterior root of spinal nerve.r,1,0.0
+0,右,6,1876,Spinal ganglion.r,1,0.0
+0,右,6,1965,Right subclavian artery,0,68.671
+0,右,6,2162,Vertebral artery.r,0,0.1251
+0,右,6,2317,Vertebral vein.r,1,0.0
+0,右,6,2414,Right subclavian vein,0,78.7602
+0,右,6,1400,片段 1,0,12.1549
+0,右,6,1400,片段 2,0,26.2952
+0,右,6,1400,片段 3,0,40.8103
+0,右,6,1400,片段 4,0,52.0003
+0,右,6,1400,片段 5,0,57.2149
+0,右,7,217,First rib.r,0,36.2001
+0,右,7,254,Vertebra C4,1,0.0
+0,右,7,741,Scalenus anterior muscle.r,0,2.671
+0,右,7,743,Scalenus medius muscle.r,1,0.0
+0,右,7,745,Scalenus posterior muscle.r,0,2.6699
+0,右,7,901,Levator scapulae.r,1,0.0
+0,右,7,1385,Superior trunk of brachial plexus.r,0,32.4593
+0,右,7,1390,Middle trunk of brachial plexus.r,0,42.2387
+0,右,7,1396,Inferior trunk of brachial plexus.r,0,46.6288
+0,右,7,1965,Right subclavian artery,0,56.3001
+0,右,7,2162,Vertebral artery.r,0,6.7334
+0,右,7,2414,Right subclavian vein,0,67.8536
+0,右,7,1400,片段 1,1,0.0
+0,右,7,1400,片段 2,0,12.39
+0,右,7,1400,片段 3,0,25.8498
+0,右,7,1400,片段 4,0,37.0692
+0,右,7,1400,片段 5,0,43.7046
+0,右,7,1400,片段 6,1,0.0
+0,右,Scalenus anterior muscle.r,217,First rib.r,1,0.0
+0,右,Scalenus medius muscle.r,217,First rib.r,1,0.0
+0,右,Scalenus posterior muscle.r,220,Second rib.r,1,0.0
+0,右,Right subclavian artery,741,Scalenus anterior muscle.r,0,1.7916
+0,右,Right subclavian artery,743,Scalenus medius muscle.r,1,0.0
+0,右,Right subclavian vein,741,Scalenus anterior muscle.r,0,0.6803
+0,右,Right subclavian artery,217,First rib.r,1,0.0
+0,右,Right subclavian vein,217,First rib.r,1,0.0
+0,右,Right subclavian artery,2414,Right subclavian vein,0,1.8746
+0,右,Scalenus anterior muscle.r,252,Axis (C2),0,24.3595
+0,右,Scalenus anterior muscle.r,253,Vertebra C3,0,10.6918
+0,右,Scalenus anterior muscle.r,254,Vertebra C4,1,0.0
+0,右,Scalenus anterior muscle.r,255,Vertebra C5,1,0.0
+0,右,Scalenus anterior muscle.r,256,Vertebra C6,0,0.2258
+0,右,Scalenus anterior muscle.r,257,Vertebra C7,0,12.3381
+0,右,Scalenus medius muscle.r,252,Axis (C2),1,0.0
+0,右,Scalenus medius muscle.r,253,Vertebra C3,1,0.0
+0,右,Scalenus medius muscle.r,254,Vertebra C4,1,0.0
+0,右,Scalenus medius muscle.r,255,Vertebra C5,1,0.0
+0,右,Scalenus medius muscle.r,256,Vertebra C6,1,0.0
+0,右,Scalenus medius muscle.r,257,Vertebra C7,1,0.0
+0,右,Scalenus posterior muscle.r,252,Axis (C2),0,39.7725
+0,右,Scalenus posterior muscle.r,253,Vertebra C3,0,25.8688
+0,右,Scalenus posterior muscle.r,254,Vertebra C4,0,12.1673
+0,右,Scalenus posterior muscle.r,255,Vertebra C5,1,0.0
+0,右,Scalenus posterior muscle.r,256,Vertebra C6,1,0.0
+0,右,Scalenus posterior muscle.r,257,Vertebra C7,1,0.0
+4,左,1,216,First rib.l,0,23.9108
+4,左,1,254,Vertebra C4,0,2.002
+4,左,1,740,Scalenus anterior muscle.l,0,0.5978
+4,左,1,742,Scalenus medius muscle.l,0,0.1847
+4,左,1,744,Scalenus posterior muscle.l,0,2.7573
+4,左,1,746,Platysma.l,1,0.0
+4,左,1,1387,Superior trunk of brachial plexus.l,1,0.0
+4,左,1,1393,Middle trunk of brachial plexus.l,0,9.6071
+4,左,1,1397,Inferior trunk of brachial plexus.l,0,16.9628
+4,左,1,1406,Dorsal scapular nerve.l,1,0.0
+4,左,1,1407,Long thoracic nerve.l,1,0.0
+4,左,1,1576,Posterior root of spinal nerve.l,1,0.0
+4,左,1,1577,Anterior root of spinal nerve.l,1,0.0
+4,左,1,1875,Spinal ganglion.l,1,0.0
+4,左,1,1968,Left subclavian artery,0,24.0109
+4,左,1,2164,Vertebral artery.l,0,0.3808
+4,左,1,2318,Vertebral vein.l,1,0.0
+4,左,1,2413,Left subclavian vein,0,34.6164
+4,左,1,2864,Superficial investing cervical fascia.l,1,0.0
+4,左,2,216,First rib.l,0,23.2205
+4,左,2,254,Vertebra C4,0,16.0595
+4,左,2,740,Scalenus anterior muscle.l,0,0.7729
+4,左,2,742,Scalenus medius muscle.l,0,0.825
+4,左,2,744,Scalenus posterior muscle.l,0,4.8409
+4,左,2,746,Platysma.l,1,0.0
+4,左,2,1387,Superior trunk of brachial plexus.l,1,0.0
+4,左,2,1393,Middle trunk of brachial plexus.l,0,9.2352
+4,左,2,1397,Inferior trunk of brachial plexus.l,0,16.4838
+4,左,2,1576,Posterior root of spinal nerve.l,1,0.0
+4,左,2,1577,Anterior root of spinal nerve.l,1,0.0
+4,左,2,1875,Spinal ganglion.l,1,0.0
+4,左,2,1968,Left subclavian artery,0,23.7573
+4,左,2,2164,Vertebral artery.l,0,0.0663
+4,左,2,2413,Left subclavian vein,0,34.3719
+4,左,2,2864,Superficial investing cervical fascia.l,1,0.0
+4,左,2,1401,片段 1,1,0.0
+4,左,3,216,First rib.l,0,11.9473
+4,左,3,254,Vertebra C4,0,29.2695
+4,左,3,740,Scalenus anterior muscle.l,0,0.5286
+4,左,3,742,Scalenus medius muscle.l,0,1.3155
+4,左,3,744,Scalenus posterior muscle.l,0,6.2342
+4,左,3,1387,Superior trunk of brachial plexus.l,0,6.2152
+4,左,3,1393,Middle trunk of brachial plexus.l,1,0.0
+4,左,3,1397,Inferior trunk of brachial plexus.l,0,6.3315
+4,左,3,1576,Posterior root of spinal nerve.l,1,0.0
+4,左,3,1577,Anterior root of spinal nerve.l,1,0.0
+4,左,3,1875,Spinal ganglion.l,1,0.0
+4,左,3,1968,Left subclavian artery,0,12.2698
+4,左,3,2164,Vertebral artery.l,0,1.8321
+4,左,3,2173,Inferior thyroid artery.l,1,0.0
+4,左,3,2413,Left subclavian vein,0,24.3309
+4,左,3,1401,片段 1,0,8.7843
+4,左,3,1401,片段 2,0,5.7989
+4,左,4,216,First rib.l,0,3.0004
+4,左,4,254,Vertebra C4,0,37.67
+4,左,4,740,Scalenus anterior muscle.l,0,1.1586
+4,左,4,742,Scalenus medius muscle.l,0,1.9656
+4,左,4,744,Scalenus posterior muscle.l,0,10.4341
+4,左,4,1387,Superior trunk of brachial plexus.l,0,9.5262
+4,左,4,1393,Middle trunk of brachial plexus.l,0,3.0563
+4,左,4,1397,Inferior trunk of brachial plexus.l,1,0.0
+4,左,4,1576,Posterior root of spinal nerve.l,1,0.0
+4,左,4,1577,Anterior root of spinal nerve.l,1,0.0
+4,左,4,1875,Spinal ganglion.l,1,0.0
+4,左,4,1968,Left subclavian artery,0,6.0256
+4,左,4,2164,Vertebral artery.l,0,1.7639
+4,左,4,2173,Inferior thyroid artery.l,1,0.0
+4,左,4,2413,Left subclavian vein,0,18.9144
+4,左,4,1401,片段 1,0,14.6654
+4,左,4,1401,片段 2,0,13.9846
+4,左,4,1401,片段 3,0,2.8574
+4,左,5,216,First rib.l,0,2.0229
+4,左,5,254,Vertebra C4,0,49.7673
+4,左,5,740,Scalenus anterior muscle.l,0,1.6483
+4,左,5,742,Scalenus medius muscle.l,0,1.0749
+4,左,5,744,Scalenus posterior muscle.l,0,15.8163
+4,左,5,1387,Superior trunk of brachial plexus.l,0,8.7164
+4,左,5,1393,Middle trunk of brachial plexus.l,0,2.7635
+4,左,5,1397,Inferior trunk of brachial plexus.l,1,0.0
+4,左,5,1481,Intercostal nerves.l,1,0.0
+4,左,5,1576,Posterior root of spinal nerve.l,1,0.0
+4,左,5,1577,Anterior root of spinal nerve.l,1,0.0
+4,左,5,1875,Spinal ganglion.l,1,0.0
+4,左,5,1968,Left subclavian artery,0,5.7123
+4,左,5,2164,Vertebral artery.l,0,1.9386
+4,左,5,2173,Inferior thyroid artery.l,1,0.0
+4,左,5,2413,Left subclavian vein,0,17.4866
+4,左,5,1401,片段 1,0,15.1313
+4,左,5,1401,片段 2,0,14.7251
+4,左,5,1401,片段 3,0,3.4321
+4,左,5,1401,片段 4,1,0.0
+4,左,6,216,First rib.l,0,50.7927
+4,左,6,254,Vertebra C4,0,1.7946
+4,左,6,740,Scalenus anterior muscle.l,0,4.7589
+4,左,6,742,Scalenus medius muscle.l,1,0.0
+4,左,6,744,Scalenus posterior muscle.l,0,17.216
+4,左,6,1387,Superior trunk of brachial plexus.l,0,42.2405
+4,左,6,1393,Middle trunk of brachial plexus.l,0,51.2997
+4,左,6,1397,Inferior trunk of brachial plexus.l,0,59.3659
+4,左,6,1576,Posterior root of spinal nerve.l,1,0.0
+4,左,6,1577,Anterior root of spinal nerve.l,1,0.0
+4,左,6,1875,Spinal ganglion.l,1,0.0
+4,左,6,1968,Left subclavian artery,0,64.3647
+4,左,6,2164,Vertebral artery.l,0,0.1251
+4,左,6,2318,Vertebral vein.l,1,0.0
+4,左,6,2413,Left subclavian vein,0,74.9385
+4,左,6,1401,片段 1,0,12.1985
+4,左,6,1401,片段 2,0,26.338
+4,左,6,1401,片段 3,0,40.0948
+4,左,6,1401,片段 4,0,49.782
+4,左,6,1401,片段 5,0,53.9878
+4,左,7,216,First rib.l,0,36.2001
+4,左,7,254,Vertebra C4,1,0.0
+4,左,7,740,Scalenus anterior muscle.l,0,2.671
+4,左,7,742,Scalenus medius muscle.l,1,0.0
+4,左,7,744,Scalenus posterior muscle.l,0,2.6699
+4,左,7,900,Levator scapulae.l,1,0.0
+4,左,7,1387,Superior trunk of brachial plexus.l,0,33.0433
+4,左,7,1393,Middle trunk of brachial plexus.l,0,40.4072
+4,左,7,1397,Inferior trunk of brachial plexus.l,0,48.5872
+4,左,7,1968,Left subclavian artery,0,52.7097
+4,左,7,2164,Vertebral artery.l,0,6.7335
+4,左,7,2413,Left subclavian vein,0,64.5762
+4,左,7,1401,片段 1,0,3.8683
+4,左,7,1401,片段 2,0,13.0907
+4,左,7,1401,片段 3,0,25.5183
+4,左,7,1401,片段 4,0,35.606
+4,左,7,1401,片段 5,0,40.0761
+4,左,7,1401,片段 6,1,0.0
+4,左,Scalenus anterior muscle.l,216,First rib.l,1,0.0
+4,左,Scalenus medius muscle.l,216,First rib.l,1,0.0
+4,左,Scalenus posterior muscle.l,221,Second rib.l,1,0.0
+4,左,Left subclavian artery,740,Scalenus anterior muscle.l,0,0.0249
+4,左,Left subclavian artery,742,Scalenus medius muscle.l,0,0.4873
+4,左,Left subclavian vein,740,Scalenus anterior muscle.l,0,2.809
+4,左,Left subclavian artery,216,First rib.l,0,1.6394
+4,左,Left subclavian vein,216,First rib.l,0,0.7803
+4,左,Left subclavian artery,2413,Left subclavian vein,0,4.5381
+4,左,Scalenus anterior muscle.l,252,Axis (C2),0,24.363
+4,左,Scalenus anterior muscle.l,253,Vertebra C3,0,10.6918
+4,左,Scalenus anterior muscle.l,254,Vertebra C4,1,0.0
+4,左,Scalenus anterior muscle.l,255,Vertebra C5,1,0.0
+4,左,Scalenus anterior muscle.l,256,Vertebra C6,0,0.2258
+4,左,Scalenus anterior muscle.l,257,Vertebra C7,0,12.3381
+4,左,Scalenus medius muscle.l,252,Axis (C2),1,0.0
+4,左,Scalenus medius muscle.l,253,Vertebra C3,1,0.0
+4,左,Scalenus medius muscle.l,254,Vertebra C4,1,0.0
+4,左,Scalenus medius muscle.l,255,Vertebra C5,1,0.0
+4,左,Scalenus medius muscle.l,256,Vertebra C6,1,0.0
+4,左,Scalenus medius muscle.l,257,Vertebra C7,1,0.0
+4,左,Scalenus posterior muscle.l,252,Axis (C2),0,39.7671
+4,左,Scalenus posterior muscle.l,253,Vertebra C3,0,25.8688
+4,左,Scalenus posterior muscle.l,254,Vertebra C4,0,12.1631
+4,左,Scalenus posterior muscle.l,255,Vertebra C5,1,0.0
+4,左,Scalenus posterior muscle.l,256,Vertebra C6,1,0.0
+4,左,Scalenus posterior muscle.l,257,Vertebra C7,1,0.0
+4,右,1,217,First rib.r,0,23.9286
+4,右,1,254,Vertebra C4,0,2.0327
+4,右,1,741,Scalenus anterior muscle.r,0,0.5978
+4,右,1,743,Scalenus medius muscle.r,0,0.1847
+4,右,1,745,Scalenus posterior muscle.r,0,2.7573
+4,右,1,747,Platysma.r,1,0.0
+4,右,1,1385,Superior trunk of brachial plexus.r,1,0.0
+4,右,1,1390,Middle trunk of brachial plexus.r,0,9.6071
+4,右,1,1396,Inferior trunk of brachial plexus.r,0,16.9628
+4,右,1,1402,Dorsal scapular nerve.r,1,0.0
+4,右,1,1403,Long thoracic nerve.r,1,0.0
+4,右,1,1553,Posterior root of spinal nerve.r,1,0.0
+4,右,1,1554,Anterior root of spinal nerve.r,1,0.0
+4,右,1,1876,Spinal ganglion.r,1,0.0
+4,右,1,1965,Right subclavian artery,0,27.483
+4,右,1,2162,Vertebral artery.r,0,0.3808
+4,右,1,2317,Vertebral vein.r,1,0.0
+4,右,1,2414,Right subclavian vein,0,35.3571
+4,右,1,2865,Superficial investing cervical fascia.r,1,0.0
+4,右,2,217,First rib.r,0,23.2205
+4,右,2,254,Vertebra C4,0,16.1448
+4,右,2,741,Scalenus anterior muscle.r,0,0.7729
+4,右,2,743,Scalenus medius muscle.r,0,0.825
+4,右,2,745,Scalenus posterior muscle.r,0,4.8409
+4,右,2,747,Platysma.r,1,0.0
+4,右,2,1385,Superior trunk of brachial plexus.r,1,0.0
+4,右,2,1390,Middle trunk of brachial plexus.r,0,9.2352
+4,右,2,1396,Inferior trunk of brachial plexus.r,0,16.4838
+4,右,2,1553,Posterior root of spinal nerve.r,1,0.0
+4,右,2,1554,Anterior root of spinal nerve.r,1,0.0
+4,右,2,1876,Spinal ganglion.r,1,0.0
+4,右,2,1965,Right subclavian artery,0,27.2437
+4,右,2,2162,Vertebral artery.r,0,0.0663
+4,右,2,2414,Right subclavian vein,0,35.0963
+4,右,2,2865,Superficial investing cervical fascia.r,1,0.0
+4,右,2,1400,片段 1,1,0.0
+4,右,3,217,First rib.r,0,11.9473
+4,右,3,254,Vertebra C4,0,29.2993
+4,右,3,741,Scalenus anterior muscle.r,0,0.5286
+4,右,3,743,Scalenus medius muscle.r,0,1.3155
+4,右,3,745,Scalenus posterior muscle.r,0,6.2342
+4,右,3,1385,Superior trunk of brachial plexus.r,0,6.2152
+4,右,3,1390,Middle trunk of brachial plexus.r,1,0.0
+4,右,3,1396,Inferior trunk of brachial plexus.r,0,6.3315
+4,右,3,1553,Posterior root of spinal nerve.r,1,0.0
+4,右,3,1554,Anterior root of spinal nerve.r,1,0.0
+4,右,3,1876,Spinal ganglion.r,1,0.0
+4,右,3,1965,Right subclavian artery,0,15.7747
+4,右,3,2162,Vertebral artery.r,0,1.8321
+4,右,3,2172,Inferior thyroid artery.r,1,0.0
+4,右,3,2414,Right subclavian vein,0,25.2205
+4,右,3,1400,片段 1,0,8.7843
+4,右,3,1400,片段 2,0,5.7989
+4,右,4,217,First rib.r,0,3.0004
+4,右,4,254,Vertebra C4,0,37.7069
+4,右,4,741,Scalenus anterior muscle.r,0,1.1586
+4,右,4,743,Scalenus medius muscle.r,0,1.9656
+4,右,4,745,Scalenus posterior muscle.r,0,10.4341
+4,右,4,1385,Superior trunk of brachial plexus.r,0,9.5262
+4,右,4,1390,Middle trunk of brachial plexus.r,0,3.0563
+4,右,4,1396,Inferior trunk of brachial plexus.r,1,0.0
+4,右,4,1553,Posterior root of spinal nerve.r,1,0.0
+4,右,4,1554,Anterior root of spinal nerve.r,1,0.0
+4,右,4,1876,Spinal ganglion.r,1,0.0
+4,右,4,1965,Right subclavian artery,0,9.4427
+4,右,4,2162,Vertebral artery.r,0,1.7639
+4,右,4,2172,Inferior thyroid artery.r,1,0.0
+4,右,4,2414,Right subclavian vein,0,19.3582
+4,右,4,1400,片段 1,0,14.6654
+4,右,4,1400,片段 2,0,13.9846
+4,右,4,1400,片段 3,0,2.8574
+4,右,5,217,First rib.r,0,2.0408
+4,右,5,254,Vertebra C4,0,49.8027
+4,右,5,741,Scalenus anterior muscle.r,0,1.6483
+4,右,5,743,Scalenus medius muscle.r,0,1.0749
+4,右,5,745,Scalenus posterior muscle.r,0,15.8163
+4,右,5,1385,Superior trunk of brachial plexus.r,0,8.7164
+4,右,5,1390,Middle trunk of brachial plexus.r,0,2.7635
+4,右,5,1396,Inferior trunk of brachial plexus.r,1,0.0
+4,右,5,1480,Intercostal nerves.r,1,0.0
+4,右,5,1553,Posterior root of spinal nerve.r,1,0.0
+4,右,5,1554,Anterior root of spinal nerve.r,1,0.0
+4,右,5,1876,Spinal ganglion.r,1,0.0
+4,右,5,1965,Right subclavian artery,0,8.9972
+4,右,5,2162,Vertebral artery.r,0,1.9386
+4,右,5,2172,Inferior thyroid artery.r,1,0.0
+4,右,5,2414,Right subclavian vein,0,18.7803
+4,右,5,1400,片段 1,0,15.1313
+4,右,5,1400,片段 2,0,14.7251
+4,右,5,1400,片段 3,0,3.4321
+4,右,5,1400,片段 4,1,0.0
+4,右,6,217,First rib.r,0,50.7927
+4,右,6,254,Vertebra C4,0,1.8841
+4,右,6,741,Scalenus anterior muscle.r,0,4.7589
+4,右,6,743,Scalenus medius muscle.r,1,0.0
+4,右,6,745,Scalenus posterior muscle.r,0,17.216
+4,右,6,1385,Superior trunk of brachial plexus.r,0,42.2405
+4,右,6,1390,Middle trunk of brachial plexus.r,0,51.2997
+4,右,6,1396,Inferior trunk of brachial plexus.r,0,59.3659
+4,右,6,1553,Posterior root of spinal nerve.r,1,0.0
+4,右,6,1554,Anterior root of spinal nerve.r,1,0.0
+4,右,6,1876,Spinal ganglion.r,1,0.0
+4,右,6,1965,Right subclavian artery,0,67.0472
+4,右,6,2162,Vertebral artery.r,0,0.1251
+4,右,6,2317,Vertebral vein.r,1,0.0
+4,右,6,2414,Right subclavian vein,0,76.2321
+4,右,6,1400,片段 1,0,12.1985
+4,右,6,1400,片段 2,0,26.338
+4,右,6,1400,片段 3,0,40.0948
+4,右,6,1400,片段 4,0,49.782
+4,右,6,1400,片段 5,0,53.9878
+4,右,7,217,First rib.r,0,36.2001
+4,右,7,254,Vertebra C4,1,0.0
+4,右,7,741,Scalenus anterior muscle.r,0,2.671
+4,右,7,743,Scalenus medius muscle.r,1,0.0
+4,右,7,745,Scalenus posterior muscle.r,0,2.6699
+4,右,7,901,Levator scapulae.r,1,0.0
+4,右,7,1385,Superior trunk of brachial plexus.r,0,33.0433
+4,右,7,1390,Middle trunk of brachial plexus.r,0,40.4072
+4,右,7,1396,Inferior trunk of brachial plexus.r,0,48.5872
+4,右,7,1965,Right subclavian artery,0,55.0978
+4,右,7,2162,Vertebral artery.r,0,6.7335
+4,右,7,2414,Right subclavian vein,0,66.0241
+4,右,7,1400,片段 1,0,3.8683
+4,右,7,1400,片段 2,0,13.0907
+4,右,7,1400,片段 3,0,25.5183
+4,右,7,1400,片段 4,0,35.606
+4,右,7,1400,片段 5,0,40.0761
+4,右,7,1400,片段 6,1,0.0
+4,右,Scalenus anterior muscle.r,217,First rib.r,1,0.0
+4,右,Scalenus medius muscle.r,217,First rib.r,1,0.0
+4,右,Scalenus posterior muscle.r,220,Second rib.r,1,0.0
+4,右,Right subclavian artery,741,Scalenus anterior muscle.r,0,0.57
+4,右,Right subclavian artery,743,Scalenus medius muscle.r,0,0.5692
+4,右,Right subclavian vein,741,Scalenus anterior muscle.r,0,3.5511
+4,右,Right subclavian artery,217,First rib.r,0,0.5195
+4,右,Right subclavian vein,217,First rib.r,0,0.5848
+4,右,Right subclavian artery,2414,Right subclavian vein,0,3.1713
+4,右,Scalenus anterior muscle.r,252,Axis (C2),0,24.3595
+4,右,Scalenus anterior muscle.r,253,Vertebra C3,0,10.6918
+4,右,Scalenus anterior muscle.r,254,Vertebra C4,1,0.0
+4,右,Scalenus anterior muscle.r,255,Vertebra C5,1,0.0
+4,右,Scalenus anterior muscle.r,256,Vertebra C6,0,0.2258
+4,右,Scalenus anterior muscle.r,257,Vertebra C7,0,12.3381
+4,右,Scalenus medius muscle.r,252,Axis (C2),1,0.0
+4,右,Scalenus medius muscle.r,253,Vertebra C3,1,0.0
+4,右,Scalenus medius muscle.r,254,Vertebra C4,1,0.0
+4,右,Scalenus medius muscle.r,255,Vertebra C5,1,0.0
+4,右,Scalenus medius muscle.r,256,Vertebra C6,1,0.0
+4,右,Scalenus medius muscle.r,257,Vertebra C7,1,0.0
+4,右,Scalenus posterior muscle.r,252,Axis (C2),0,39.7725
+4,右,Scalenus posterior muscle.r,253,Vertebra C3,0,25.8688
+4,右,Scalenus posterior muscle.r,254,Vertebra C4,0,12.1673
+4,右,Scalenus posterior muscle.r,255,Vertebra C5,1,0.0
+4,右,Scalenus posterior muscle.r,256,Vertebra C6,1,0.0
+4,右,Scalenus posterior muscle.r,257,Vertebra C7,1,0.0
+5,左,1,216,First rib.l,0,23.9108
+5,左,1,254,Vertebra C4,0,2.002
+5,左,1,740,Scalenus anterior muscle.l,0,0.5978
+5,左,1,742,Scalenus medius muscle.l,0,0.1847
+5,左,1,744,Scalenus posterior muscle.l,0,2.7573
+5,左,1,746,Platysma.l,1,0.0
+5,左,1,1387,Superior trunk of brachial plexus.l,1,0.0
+5,左,1,1393,Middle trunk of brachial plexus.l,0,9.6071
+5,左,1,1397,Inferior trunk of brachial plexus.l,0,16.9628
+5,左,1,1406,Dorsal scapular nerve.l,1,0.0
+5,左,1,1407,Long thoracic nerve.l,1,0.0
+5,左,1,1576,Posterior root of spinal nerve.l,1,0.0
+5,左,1,1577,Anterior root of spinal nerve.l,1,0.0
+5,左,1,1875,Spinal ganglion.l,1,0.0
+5,左,1,1968,Left subclavian artery,0,24.0109
+5,左,1,2164,Vertebral artery.l,0,0.3808
+5,左,1,2318,Vertebral vein.l,1,0.0
+5,左,1,2413,Left subclavian vein,0,34.6164
+5,左,1,2864,Superficial investing cervical fascia.l,1,0.0
+5,左,2,216,First rib.l,0,23.2205
+5,左,2,254,Vertebra C4,0,16.0595
+5,左,2,740,Scalenus anterior muscle.l,0,0.7729
+5,左,2,742,Scalenus medius muscle.l,0,0.825
+5,左,2,744,Scalenus posterior muscle.l,0,4.8409
+5,左,2,746,Platysma.l,1,0.0
+5,左,2,1387,Superior trunk of brachial plexus.l,1,0.0
+5,左,2,1393,Middle trunk of brachial plexus.l,0,9.2352
+5,左,2,1397,Inferior trunk of brachial plexus.l,0,16.4838
+5,左,2,1576,Posterior root of spinal nerve.l,1,0.0
+5,左,2,1577,Anterior root of spinal nerve.l,1,0.0
+5,左,2,1875,Spinal ganglion.l,1,0.0
+5,左,2,1968,Left subclavian artery,0,23.7573
+5,左,2,2164,Vertebral artery.l,0,0.0663
+5,左,2,2413,Left subclavian vein,0,34.3719
+5,左,2,2864,Superficial investing cervical fascia.l,1,0.0
+5,左,2,1401,片段 1,1,0.0
+5,左,3,216,First rib.l,0,11.9473
+5,左,3,254,Vertebra C4,0,29.2695
+5,左,3,740,Scalenus anterior muscle.l,0,0.5286
+5,左,3,742,Scalenus medius muscle.l,0,1.3155
+5,左,3,744,Scalenus posterior muscle.l,0,6.2342
+5,左,3,1387,Superior trunk of brachial plexus.l,0,6.2152
+5,左,3,1393,Middle trunk of brachial plexus.l,1,0.0
+5,左,3,1397,Inferior trunk of brachial plexus.l,0,6.3315
+5,左,3,1576,Posterior root of spinal nerve.l,1,0.0
+5,左,3,1577,Anterior root of spinal nerve.l,1,0.0
+5,左,3,1875,Spinal ganglion.l,1,0.0
+5,左,3,1968,Left subclavian artery,0,12.2698
+5,左,3,2164,Vertebral artery.l,0,1.8321
+5,左,3,2173,Inferior thyroid artery.l,1,0.0
+5,左,3,2413,Left subclavian vein,0,24.3309
+5,左,3,1401,片段 1,0,8.7843
+5,左,3,1401,片段 2,0,5.7989
+5,左,4,216,First rib.l,0,3.0004
+5,左,4,254,Vertebra C4,0,37.67
+5,左,4,740,Scalenus anterior muscle.l,0,1.1586
+5,左,4,742,Scalenus medius muscle.l,0,1.9656
+5,左,4,744,Scalenus posterior muscle.l,0,10.4341
+5,左,4,1387,Superior trunk of brachial plexus.l,0,9.5262
+5,左,4,1393,Middle trunk of brachial plexus.l,0,3.0563
+5,左,4,1397,Inferior trunk of brachial plexus.l,1,0.0
+5,左,4,1576,Posterior root of spinal nerve.l,1,0.0
+5,左,4,1577,Anterior root of spinal nerve.l,1,0.0
+5,左,4,1875,Spinal ganglion.l,1,0.0
+5,左,4,1968,Left subclavian artery,0,6.0256
+5,左,4,2164,Vertebral artery.l,0,1.7639
+5,左,4,2173,Inferior thyroid artery.l,1,0.0
+5,左,4,2413,Left subclavian vein,0,18.9144
+5,左,4,1401,片段 1,0,14.6654
+5,左,4,1401,片段 2,0,13.9846
+5,左,4,1401,片段 3,0,2.8574
+5,左,5,216,First rib.l,0,2.0229
+5,左,5,254,Vertebra C4,0,49.7673
+5,左,5,740,Scalenus anterior muscle.l,0,1.6483
+5,左,5,742,Scalenus medius muscle.l,0,1.0749
+5,左,5,744,Scalenus posterior muscle.l,0,15.8163
+5,左,5,1387,Superior trunk of brachial plexus.l,0,8.7164
+5,左,5,1393,Middle trunk of brachial plexus.l,0,2.7635
+5,左,5,1397,Inferior trunk of brachial plexus.l,1,0.0
+5,左,5,1481,Intercostal nerves.l,1,0.0
+5,左,5,1576,Posterior root of spinal nerve.l,1,0.0
+5,左,5,1577,Anterior root of spinal nerve.l,1,0.0
+5,左,5,1875,Spinal ganglion.l,1,0.0
+5,左,5,1968,Left subclavian artery,0,5.7123
+5,左,5,2164,Vertebral artery.l,0,1.9386
+5,左,5,2173,Inferior thyroid artery.l,1,0.0
+5,左,5,2413,Left subclavian vein,0,17.4866
+5,左,5,1401,片段 1,0,15.1313
+5,左,5,1401,片段 2,0,14.7251
+5,左,5,1401,片段 3,0,3.4321
+5,左,5,1401,片段 4,1,0.0
+5,左,6,216,First rib.l,0,50.7927
+5,左,6,254,Vertebra C4,0,1.7946
+5,左,6,740,Scalenus anterior muscle.l,0,4.7589
+5,左,6,742,Scalenus medius muscle.l,1,0.0
+5,左,6,744,Scalenus posterior muscle.l,0,17.216
+5,左,6,1387,Superior trunk of brachial plexus.l,0,42.2405
+5,左,6,1393,Middle trunk of brachial plexus.l,0,51.2997
+5,左,6,1397,Inferior trunk of brachial plexus.l,0,59.3659
+5,左,6,1576,Posterior root of spinal nerve.l,1,0.0
+5,左,6,1577,Anterior root of spinal nerve.l,1,0.0
+5,左,6,1875,Spinal ganglion.l,1,0.0
+5,左,6,1968,Left subclavian artery,0,64.3647
+5,左,6,2164,Vertebral artery.l,0,0.1251
+5,左,6,2318,Vertebral vein.l,1,0.0
+5,左,6,2413,Left subclavian vein,0,74.9385
+5,左,6,1401,片段 1,0,12.1985
+5,左,6,1401,片段 2,0,26.338
+5,左,6,1401,片段 3,0,40.0948
+5,左,6,1401,片段 4,0,49.782
+5,左,6,1401,片段 5,0,53.9878
+5,左,7,216,First rib.l,0,36.2001
+5,左,7,254,Vertebra C4,0,0.0057
+5,左,7,740,Scalenus anterior muscle.l,0,2.4462
+5,左,7,742,Scalenus medius muscle.l,1,0.0
+5,左,7,744,Scalenus posterior muscle.l,0,2.6699
+5,左,7,1387,Superior trunk of brachial plexus.l,0,33.0433
+5,左,7,1393,Middle trunk of brachial plexus.l,0,40.4072
+5,左,7,1397,Inferior trunk of brachial plexus.l,0,48.5872
+5,左,7,1968,Left subclavian artery,0,52.7097
+5,左,7,2164,Vertebral artery.l,0,6.7335
+5,左,7,2413,Left subclavian vein,0,64.5762
+5,左,7,1401,片段 1,0,3.8681
+5,左,7,1401,片段 2,0,13.0907
+5,左,7,1401,片段 3,0,25.5183
+5,左,7,1401,片段 4,0,35.606
+5,左,7,1401,片段 5,0,40.0761
+5,左,7,1401,片段 6,1,0.0
+5,左,Scalenus anterior muscle.l,216,First rib.l,1,0.0
+5,左,Scalenus medius muscle.l,216,First rib.l,1,0.0
+5,左,Scalenus posterior muscle.l,221,Second rib.l,1,0.0
+5,左,Left subclavian artery,740,Scalenus anterior muscle.l,0,0.0249
+5,左,Left subclavian artery,742,Scalenus medius muscle.l,0,0.4873
+5,左,Left subclavian vein,740,Scalenus anterior muscle.l,0,2.809
+5,左,Left subclavian artery,216,First rib.l,0,1.6394
+5,左,Left subclavian vein,216,First rib.l,0,0.7803
+5,左,Left subclavian artery,2413,Left subclavian vein,0,4.5381
+5,左,Scalenus anterior muscle.l,252,Axis (C2),0,24.363
+5,左,Scalenus anterior muscle.l,253,Vertebra C3,0,10.6918
+5,左,Scalenus anterior muscle.l,254,Vertebra C4,1,0.0
+5,左,Scalenus anterior muscle.l,255,Vertebra C5,1,0.0
+5,左,Scalenus anterior muscle.l,256,Vertebra C6,0,0.2258
+5,左,Scalenus anterior muscle.l,257,Vertebra C7,0,12.3381
+5,左,Scalenus medius muscle.l,252,Axis (C2),1,0.0
+5,左,Scalenus medius muscle.l,253,Vertebra C3,1,0.0
+5,左,Scalenus medius muscle.l,254,Vertebra C4,1,0.0
+5,左,Scalenus medius muscle.l,255,Vertebra C5,1,0.0
+5,左,Scalenus medius muscle.l,256,Vertebra C6,1,0.0
+5,左,Scalenus medius muscle.l,257,Vertebra C7,1,0.0
+5,左,Scalenus posterior muscle.l,252,Axis (C2),0,39.7671
+5,左,Scalenus posterior muscle.l,253,Vertebra C3,0,25.8688
+5,左,Scalenus posterior muscle.l,254,Vertebra C4,0,12.1631
+5,左,Scalenus posterior muscle.l,255,Vertebra C5,1,0.0
+5,左,Scalenus posterior muscle.l,256,Vertebra C6,1,0.0
+5,左,Scalenus posterior muscle.l,257,Vertebra C7,1,0.0
+5,右,1,217,First rib.r,0,23.9286
+5,右,1,254,Vertebra C4,0,2.0327
+5,右,1,741,Scalenus anterior muscle.r,0,0.5978
+5,右,1,743,Scalenus medius muscle.r,0,0.1847
+5,右,1,745,Scalenus posterior muscle.r,0,2.7573
+5,右,1,747,Platysma.r,1,0.0
+5,右,1,1385,Superior trunk of brachial plexus.r,1,0.0
+5,右,1,1390,Middle trunk of brachial plexus.r,0,9.6071
+5,右,1,1396,Inferior trunk of brachial plexus.r,0,16.9628
+5,右,1,1402,Dorsal scapular nerve.r,1,0.0
+5,右,1,1403,Long thoracic nerve.r,1,0.0
+5,右,1,1553,Posterior root of spinal nerve.r,1,0.0
+5,右,1,1554,Anterior root of spinal nerve.r,1,0.0
+5,右,1,1876,Spinal ganglion.r,1,0.0
+5,右,1,1965,Right subclavian artery,0,27.483
+5,右,1,2162,Vertebral artery.r,0,0.3808
+5,右,1,2317,Vertebral vein.r,1,0.0
+5,右,1,2414,Right subclavian vein,0,35.3571
+5,右,1,2865,Superficial investing cervical fascia.r,1,0.0
+5,右,2,217,First rib.r,0,23.2205
+5,右,2,254,Vertebra C4,0,16.1448
+5,右,2,741,Scalenus anterior muscle.r,0,0.7729
+5,右,2,743,Scalenus medius muscle.r,0,0.825
+5,右,2,745,Scalenus posterior muscle.r,0,4.8409
+5,右,2,747,Platysma.r,1,0.0
+5,右,2,1385,Superior trunk of brachial plexus.r,1,0.0
+5,右,2,1390,Middle trunk of brachial plexus.r,0,9.2352
+5,右,2,1396,Inferior trunk of brachial plexus.r,0,16.4838
+5,右,2,1553,Posterior root of spinal nerve.r,1,0.0
+5,右,2,1554,Anterior root of spinal nerve.r,1,0.0
+5,右,2,1876,Spinal ganglion.r,1,0.0
+5,右,2,1965,Right subclavian artery,0,27.2437
+5,右,2,2162,Vertebral artery.r,0,0.0663
+5,右,2,2414,Right subclavian vein,0,35.0963
+5,右,2,2865,Superficial investing cervical fascia.r,1,0.0
+5,右,2,1400,片段 1,1,0.0
+5,右,3,217,First rib.r,0,11.9473
+5,右,3,254,Vertebra C4,0,29.2993
+5,右,3,741,Scalenus anterior muscle.r,0,0.5286
+5,右,3,743,Scalenus medius muscle.r,0,1.3155
+5,右,3,745,Scalenus posterior muscle.r,0,6.2342
+5,右,3,1385,Superior trunk of brachial plexus.r,0,6.2152
+5,右,3,1390,Middle trunk of brachial plexus.r,1,0.0
+5,右,3,1396,Inferior trunk of brachial plexus.r,0,6.3315
+5,右,3,1553,Posterior root of spinal nerve.r,1,0.0
+5,右,3,1554,Anterior root of spinal nerve.r,1,0.0
+5,右,3,1876,Spinal ganglion.r,1,0.0
+5,右,3,1965,Right subclavian artery,0,15.7747
+5,右,3,2162,Vertebral artery.r,0,1.8321
+5,右,3,2172,Inferior thyroid artery.r,1,0.0
+5,右,3,2414,Right subclavian vein,0,25.2205
+5,右,3,1400,片段 1,0,8.7843
+5,右,3,1400,片段 2,0,5.7989
+5,右,4,217,First rib.r,0,3.0004
+5,右,4,254,Vertebra C4,0,37.7069
+5,右,4,741,Scalenus anterior muscle.r,0,1.1586
+5,右,4,743,Scalenus medius muscle.r,0,1.9656
+5,右,4,745,Scalenus posterior muscle.r,0,10.4341
+5,右,4,1385,Superior trunk of brachial plexus.r,0,9.5262
+5,右,4,1390,Middle trunk of brachial plexus.r,0,3.0563
+5,右,4,1396,Inferior trunk of brachial plexus.r,1,0.0
+5,右,4,1553,Posterior root of spinal nerve.r,1,0.0
+5,右,4,1554,Anterior root of spinal nerve.r,1,0.0
+5,右,4,1876,Spinal ganglion.r,1,0.0
+5,右,4,1965,Right subclavian artery,0,9.4427
+5,右,4,2162,Vertebral artery.r,0,1.7639
+5,右,4,2172,Inferior thyroid artery.r,1,0.0
+5,右,4,2414,Right subclavian vein,0,19.3582
+5,右,4,1400,片段 1,0,14.6654
+5,右,4,1400,片段 2,0,13.9846
+5,右,4,1400,片段 3,0,2.8574
+5,右,5,217,First rib.r,0,2.0408
+5,右,5,254,Vertebra C4,0,49.8027
+5,右,5,741,Scalenus anterior muscle.r,0,1.6483
+5,右,5,743,Scalenus medius muscle.r,0,1.0749
+5,右,5,745,Scalenus posterior muscle.r,0,15.8163
+5,右,5,1385,Superior trunk of brachial plexus.r,0,8.7164
+5,右,5,1390,Middle trunk of brachial plexus.r,0,2.7635
+5,右,5,1396,Inferior trunk of brachial plexus.r,1,0.0
+5,右,5,1480,Intercostal nerves.r,1,0.0
+5,右,5,1553,Posterior root of spinal nerve.r,1,0.0
+5,右,5,1554,Anterior root of spinal nerve.r,1,0.0
+5,右,5,1876,Spinal ganglion.r,1,0.0
+5,右,5,1965,Right subclavian artery,0,8.9972
+5,右,5,2162,Vertebral artery.r,0,1.9386
+5,右,5,2172,Inferior thyroid artery.r,1,0.0
+5,右,5,2414,Right subclavian vein,0,18.7803
+5,右,5,1400,片段 1,0,15.1313
+5,右,5,1400,片段 2,0,14.7251
+5,右,5,1400,片段 3,0,3.4321
+5,右,5,1400,片段 4,1,0.0
+5,右,6,217,First rib.r,0,50.7927
+5,右,6,254,Vertebra C4,0,1.8841
+5,右,6,741,Scalenus anterior muscle.r,0,4.7589
+5,右,6,743,Scalenus medius muscle.r,1,0.0
+5,右,6,745,Scalenus posterior muscle.r,0,17.216
+5,右,6,1385,Superior trunk of brachial plexus.r,0,42.2405
+5,右,6,1390,Middle trunk of brachial plexus.r,0,51.2997
+5,右,6,1396,Inferior trunk of brachial plexus.r,0,59.3659
+5,右,6,1553,Posterior root of spinal nerve.r,1,0.0
+5,右,6,1554,Anterior root of spinal nerve.r,1,0.0
+5,右,6,1876,Spinal ganglion.r,1,0.0
+5,右,6,1965,Right subclavian artery,0,67.0472
+5,右,6,2162,Vertebral artery.r,0,0.1251
+5,右,6,2317,Vertebral vein.r,1,0.0
+5,右,6,2414,Right subclavian vein,0,76.2321
+5,右,6,1400,片段 1,0,12.1985
+5,右,6,1400,片段 2,0,26.338
+5,右,6,1400,片段 3,0,40.0948
+5,右,6,1400,片段 4,0,49.782
+5,右,6,1400,片段 5,0,53.9878
+5,右,7,217,First rib.r,0,36.2001
+5,右,7,254,Vertebra C4,0,0.1108
+5,右,7,741,Scalenus anterior muscle.r,0,2.4462
+5,右,7,743,Scalenus medius muscle.r,1,0.0
+5,右,7,745,Scalenus posterior muscle.r,0,2.6699
+5,右,7,1385,Superior trunk of brachial plexus.r,0,33.0433
+5,右,7,1390,Middle trunk of brachial plexus.r,0,40.4072
+5,右,7,1396,Inferior trunk of brachial plexus.r,0,48.5872
+5,右,7,1965,Right subclavian artery,0,55.0978
+5,右,7,2162,Vertebral artery.r,0,6.7335
+5,右,7,2414,Right subclavian vein,0,66.0241
+5,右,7,1400,片段 1,0,3.8681
+5,右,7,1400,片段 2,0,13.0907
+5,右,7,1400,片段 3,0,25.5183
+5,右,7,1400,片段 4,0,35.606
+5,右,7,1400,片段 5,0,40.0761
+5,右,7,1400,片段 6,1,0.0
+5,右,Scalenus anterior muscle.r,217,First rib.r,1,0.0
+5,右,Scalenus medius muscle.r,217,First rib.r,1,0.0
+5,右,Scalenus posterior muscle.r,220,Second rib.r,1,0.0
+5,右,Right subclavian artery,741,Scalenus anterior muscle.r,0,0.57
+5,右,Right subclavian artery,743,Scalenus medius muscle.r,0,0.5692
+5,右,Right subclavian vein,741,Scalenus anterior muscle.r,0,3.5511
+5,右,Right subclavian artery,217,First rib.r,0,0.5195
+5,右,Right subclavian vein,217,First rib.r,0,0.5848
+5,右,Right subclavian artery,2414,Right subclavian vein,0,3.1713
+5,右,Scalenus anterior muscle.r,252,Axis (C2),0,24.3595
+5,右,Scalenus anterior muscle.r,253,Vertebra C3,0,10.6918
+5,右,Scalenus anterior muscle.r,254,Vertebra C4,1,0.0
+5,右,Scalenus anterior muscle.r,255,Vertebra C5,1,0.0
+5,右,Scalenus anterior muscle.r,256,Vertebra C6,0,0.2258
+5,右,Scalenus anterior muscle.r,257,Vertebra C7,0,12.3381
+5,右,Scalenus medius muscle.r,252,Axis (C2),1,0.0
+5,右,Scalenus medius muscle.r,253,Vertebra C3,1,0.0
+5,右,Scalenus medius muscle.r,254,Vertebra C4,1,0.0
+5,右,Scalenus medius muscle.r,255,Vertebra C5,1,0.0
+5,右,Scalenus medius muscle.r,256,Vertebra C6,1,0.0
+5,右,Scalenus medius muscle.r,257,Vertebra C7,1,0.0
+5,右,Scalenus posterior muscle.r,252,Axis (C2),0,39.7725
+5,右,Scalenus posterior muscle.r,253,Vertebra C3,0,25.8688
+5,右,Scalenus posterior muscle.r,254,Vertebra C4,0,12.1673
+5,右,Scalenus posterior muscle.r,255,Vertebra C5,1,0.0
+5,右,Scalenus posterior muscle.r,256,Vertebra C6,1,0.0
+5,右,Scalenus posterior muscle.r,257,Vertebra C7,1,0.0
