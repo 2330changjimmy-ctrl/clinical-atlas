@@ -1,3 +1,4 @@
+import {setup13} from './atlas13'
 import {review} from "./validation"
 import {active as usingChains,setupChains,setChains,routeLinks} from './chains'
 import {createIcons, ListTree,CircleHelp, Search, Mic, Plus, Minus,Move,Scan,Rotate3d,ZoomIn, MousePointer2,ChevronRight,ChevronLeft,X,ArrowLeft,BookOpen} from 'lucide'
@@ -68,16 +69,17 @@ const terms={
  'Superior lateral brachial cutaneous nerve':'上外側臂皮神經','Inferior lateral brachial cutaneous nerve':'下外側臂皮神經','Medial brachial cutaneous nerve':'臂內側皮神經','Thyroid cartilage':'甲狀軟骨','Cricoid cartilage':'環狀軟骨','Arytenoid cartilage':'杓狀軟骨','Posterior cord of brachial plexus':'臂神經叢後束','Lateral cord of brachial plexus':'臂神經叢外側束','Medial cord of brachial plexus':'臂神經叢內側束','Musculocutaneous nerve':'肌皮神經','Long thoracic nerve':'長胸神經','Suprascapular nerve':'肩胛上神經','Dorsal scapular nerve':'肩胛背神經','Phrenic nerve':'膈神經','Biceps brachii':'肱二頭肌','Triceps brachii':'肱三頭肌','Trapezius muscle':'斜方肌','Latissimus dorsi muscle':'闊背肌','Deltoid muscle':'三角肌','Hip bone':'髖骨','Sacral plexus':'薦神經叢','Left kidney':'左腎','Right kidney':'右腎',
  'Spinal dura':'脊髓硬膜','White matter of spinal cord':'脊髓白質','White matter of telencephalon':'大腦白質','Median nerve':'正中神經','Radial nerve':'橈神經','Ulnar nerve':'尺神經','Sciatic nerve':'坐骨神經','Common fibular nerve':'腓總神經','Tibial nerve':'脛神經','Axillary nerve':'腋神經','Femoral nerve':'股神經','Roots of brachial plexus':'臂神經叢','Intercostal nerves':'肋間神經','Vagus nerve':'迷走神經','Spinal ganglion':'脊神經節','Anterior root of spinal nerve':'脊神經前根','Posterior root of spinal nerve':'脊神經後根','Scapula':'肩胛骨','Clavicle':'鎖骨','Sternum':'胸骨','Humerus':'肱骨','Radius':'橈骨','Ulna':'尺骨','Patella':'髕骨','Tibia':'脛骨','Fibula':'腓骨','Femur':'股骨','Sacrum':'薦骨','Calcaneus':'跟骨','Talus':'距骨','Mandible':'下顎骨','Medial meniscus':'內側半月板','Lateral meniscus':'外側半月板','Piriformis muscle':'梨狀肌','Pectoralis minor muscle':'胸小肌','Pectoralis major muscle':'胸大肌','Anterior scalene muscle':'前斜角肌','Middle scalene muscle':'中斜角肌','Posterior scalene muscle':'後斜角肌','Supraspinatus muscle':'棘上肌','Infraspinatus muscle':'棘下肌','Spleen':'脾臟','Liver':'肝臟','Stomach':'胃','Human skin':'體表'
 }
+setup13(terms,all,detail)
 const safe=str=>str.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 function inspect(hits,item){
  let html='<p class="note">依視線由近至遠排列，每個結構列出一次。名稱沿用圖譜，方位依體表推估。</p>'
  if(item)html+='<h3>點擊位置</h3>'+itemRow(item)
  html+='<h3>視線穿過的結構</h3>'
- for(const {mesh:{name,id}} of hits){
+ for(const {mesh:{name,id,serial}} of hits){
   const key=name.replace(/\.[lr]$/,''),term=terms[key]||(/deltoid muscle/i.test(key)?'三角肌':'')
   const side=name.endsWith('.l')?'左側':name.endsWith('.r')?'右側':''
   const related=term&&term.length>1?all.filter(p=>Object.values(p.rows).some(r=>r.includes(term))):[]
-  html+='<details class="structure"><summary><small>'+side+' '+(names[id]||partNames[id])+'</small> '+term+' '+safe(key)+'</summary>'+(related.length?'<p>清單中提及「'+term+'」的方位</p>'+related.map(itemRow).join(''):'<p>未找到對應的中文清單條目，可依點擊位置查詢。</p>')+'</details>'
+  html+='<details class="structure"><summary><small>'+side+' '+(names[id]||partNames[id])+'</small> '+term+' '+safe(key)+'</summary>'+(Number.isInteger(serial)?'<button data-v13="'+serial+'">在驗收人體上查看</button>':'')+(related.length?'<p>清單中提及「'+term+'」的方位</p>'+related.map(itemRow).join(''):'<p>未找到對應的中文清單條目，可依點擊位置查詢。</p>')+'</details>'
  }
  panel('結構辨識',html,false)
 }
@@ -105,6 +107,7 @@ $('main').insertAdjacentHTML('beforeend',`
  <label><input id="stack" type="checkbox">疊加顯示</label></div>
  <div id="options">
  <div id="modes"><button id="clinical">臨床定位</button><button id="anatomical">解剖觀察</button><button id="validation">結構驗證</button></div>
+ <button id="open13" data-v13="1400">全身解剖驗收 · V13</button>
  <div class="sysGrid">${[0,1,2,3,4,6,5,7,8].map(i=>'<button style="--dot:'+(swatches[i]||'#8ab8de')+'" data-layer="'+i+'">'+(names[i]||'方位參考')+'</button>').join('')}</div>
  <section id="tuning" hidden>
  <div class="tuneTitle"><strong>不透明度</strong><button id="resetLayers">還原預設</button></div>
@@ -294,6 +297,7 @@ function detail(id){
    if(nums.includes(+key.slice(0,2)))s+='<div class="line"><strong>'+key+'</strong><span>'+value.split('·').map(v=>v.trim()).join('<i>·</i>')+'</span></div>'
   }
  }
+ s+='<div class="tags"><button data-hyp13="'+id+'">在 3D 人體查看相關結構與待查項目</button></div>'
  s+=routeLinks(p)
  if(p.rel.length)s+='<div class="tags"><small>相關位置</small>'+p.rel.map(r=>'<button data-page="'+r+'">'+r+' '+pages[r].title+'</button>').join('')+'</div>'
  const prev=all[all.indexOf(p)-1],next=all[all.indexOf(p)+1]

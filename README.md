@@ -2,6 +2,8 @@
 
 [開啟 3D 人體臨床假設索引](https://2330changjimmy-ctrl.github.io/clinical-atlas/)
 互動式 3D 人體定位，支援繁體中文搜尋、語音辨識與原始 PDF 對照。位置僅供建立臨床假設，無法單獨確認或排除病因。瀏覽器可能將語音交給外部服務處理，請勿提供個人資料。
+[V13 全身解剖驗收與更新說明](V13.md)
+
 [V12.2 神經分支試版](https://2330changjimmy-ctrl.github.io/clinical-atlas/branches.html) · [檢查與限制](V122.md)
 
 [V12 神經與血管接續試版及複驗報告](V12.md) · 在「結構驗證」選擇 V12。
