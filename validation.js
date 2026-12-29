@@ -1,3 +1,4 @@
+import update149 from './trial149.json'
 import merged from './merged148.json'
 import neuro from './neuro147.json'
 import shoulder from './local146.json'
@@ -75,8 +76,11 @@ export async function review(local=false,to=null){
  <label for="model6">模型來源</label><select id="model6"><option value="0">原始圖譜 · 與整體同源</option><option value="4">V12 累積校正 · 待複核</option><option value="5">V14.3 片段 7 · 推估試調</option></select>
  <div id="bundle6" hidden><button id="swap6">試看 V14.7</button> <button id="cross6">分支切面</button><p id="desc6"></p><a href="./contacts147.csv" download>接觸對照 ↓</a></div>
  <div id="unified6">
+ <button id="new1496">試看 V14.9</button> <a href="./audit149.csv" download>55 組複核 ↓</a>
+ <p id="warn1496" hidden>局部推估，尚未驗收。胸骨旁血管維持舊版，試調會碰到右肺。</p>
+ <a href="./sections149.csv" download>雙側取樣 ↓</a>　<a href="./after149.csv" download>試調後切面 ↓</a>　<a href="./changes149.csv" download>相交變化 ↓</a><br>
  <button id="merge6">試看 V14.8</button> <a href="./triage148.csv" download>1,241 組分類 ↓</a>
- <select id="spot6" aria-label="穿骨重點切面"><option value="">穿骨重點切面…</option><option>隱神經與脛骨</option><option>脛後動脈與距骨</option><option>脛後動脈與脛骨</option><option>胸廓內動靜脈與胸骨</option><option>肋間神經與胸骨</option><option>肋間神經與第六肋骨</option></select>
+ <select id="spot6" aria-label="穿骨重點切面"><option value="">穿骨重點切面…</option><option>隱神經與脛骨</option><option>脛後動脈與距骨</option><option>脛後動脈與脛骨</option><option>胸廓內動靜脈與胸骨</option><option>肋間神經與胸骨</option><option>肋間神經與第六肋骨</option><option>迷走神經與頸動脈</option><option>尺神經淺支與支持帶</option><option>股神經與股血管</option></select>
  <a href="./slices148.csv" download>130 組相鄰切面篩查 ↓</a><br>
  <a href="./compare148.csv" download>18 個物件的相交變化 ↓</a>
  </div>
@@ -142,6 +146,10 @@ export async function review(local=false,to=null){
  for(const j of Object.keys(neuro.meshes))full[j]=neural[j]
  for(const [j,[v,f]] of Object.entries(merged.meshes))full[j]={...items[j],v:new Float32Array(v),f:new Uint32Array(f)}
  const hits148=joinedHits.filter(([a,b])=>![a,b].some(j=>j in neuro.meshes||j in shoulder.meshes)).concat(merged.hits)
+ const ninth={...full}
+ for(const [j,[v,f]] of Object.entries(update149.meshes))ninth[j]={...items[j],v:new Float32Array(v),f:new Uint32Array(f)}
+ const hits149=hits148.filter(([a,b])=>!(a in update149.meshes||b in update149.meshes)).concat(update149.hits)
+
 
  const plan147=()=>({
   '5-0':[[1376,1967,2359,740,728],154.3,2.6,.4,5,'迷走神經與總頸動脈表面已分離。部分路段偏內，鞘內位置待核。'],
@@ -273,7 +281,7 @@ export async function review(local=false,to=null){
    trial===3?'V11 累積試版 · 含 V8.1 至 V11 調整。選擇分期檢查，定位 V8 樣點或最近點中點。尚待解剖複核。':
    trial===2?'教學試版 · V7 新增的 44 對相交中，33 對已分離，11 對保留。椎動脈與部分根片段仍相交，尚待解剖複核。':
    trial?'V7 教學試版 · 相較原版新增 44 對相交，含預期接續。':i?'選取配對比較四版的表面最短距離。':'切換矢狀面與 V11，觀察臂叢根和前、中斜角肌的關係。'
-  $('version').textContent=['原始圖譜','V7 · 待複核','V8 · 待複核','V11 · 待複核','V12 · 待複核','V14.3 · 推估','V14.6 · 血管試調','V14.7 · 神經試調','V14.8 · 整合試調'][trial]
+  $('version').textContent=['原始圖譜','V7 · 待複核','V8 · 待複核','V11 · 待複核','V12 · 待複核','V14.3 · 推估','V14.6 · 血管試調','V14.7 · 神經試調','V14.8 · 整合試調','V14.9 · 待複核'][trial]
   for(const [index,name] of ['source','draft','fine','latest','join'].entries()){
    const on=trial===index
    $(name).classList.toggle('sel',on);$(name).setAttribute('aria-pressed',on)
@@ -286,17 +294,17 @@ export async function review(local=false,to=null){
   const visible=+$('region').value===6&&+$('topic').value===0
   $('track').hidden=!visible
   for(const j of [1400,1401])items[j]=base[j]
-  let list=trial===8?hits148:trial===0?originalHits:trial===6?hits146:trial===7?hits147:joinedHits
+  let list=trial===9?hits149:trial===8?hits148:trial===0?originalHits:trial===6?hits146:trial===7?hits147:joinedHits
   const config=plan147()
   $('bundle').hidden=!config
   if(config){
-   $('swap').textContent=[8,7].includes(trial)?'對照 V12':'試看 V14.7'
-   $('desc').textContent=[8,7].includes(trial)?'推估試調 · '+config[5]:'使用同一切面比較 V12 與試調模型。'
+   $('swap').textContent=[9,8,7].includes(trial)?'對照 V12':'試看 V14.7'
+   $('desc').textContent=[9,8,7].includes(trial)?'推估試調 · '+config[5]:'使用同一切面比較 V12 與試調模型。'
   }
   $('shoulder').hidden=!use146()
   if(use146()){
-   $('switch').textContent=[8,6].includes(trial)?'對照 V12':'試看 V14.6'
-   $('status').textContent=[8,6].includes(trial)?'推估位置 · 兩條血管與骨面已分離，仍須核對分支與孔內走向。':'原始與 V12 的旋肱後動、靜脈均與肱骨相交。'
+   $('switch').textContent=[9,8,6].includes(trial)?'對照 V12':'試看 V14.6'
+   $('status').textContent=[9,8,6].includes(trial)?'推估位置 · 兩條血管與骨面已分離，仍須核對分支與孔內走向。':'原始與 V12 的旋肱後動、靜脈均與肱骨相交。'
   }
   if(trial===5)for(const j of [1400,1401]){
    const unique=new Map(outlet[5][j].hits.map(e=>[e[1],e]))
@@ -322,9 +330,11 @@ export async function review(local=false,to=null){
   }
  }
  function compare(on){
+  $('new149').textContent=on===9?'對照 V14.8':'試看 V14.9'
+  $('warn149').hidden=on!==9
   $('merge').textContent=on===8?'對照 V12':'試看 V14.8'
-  trial=on;hits=[originalHits,newHits,fineHits,latestHits,joinedHits,joinedHits,hits146,hits147,hits148][on]
-  for(const j of Object.keys({...variant,...neural}))items[j]=[originals,drafts,fine,updated,repaired,test143,variant,neural,full][on][j]||originals[j]
+  trial=on;hits=[originalHits,newHits,fineHits,latestHits,joinedHits,joinedHits,hits146,hits147,hits148,hits149][on]
+  for(const j of Object.keys(ninth))items[j]=[originals,drafts,fine,updated,repaired,test143,variant,neural,full,ninth][on][j]||originals[j]
   message();refresh()
  }
  $('source').onclick=()=>compare(0)
@@ -436,8 +446,8 @@ export async function review(local=false,to=null){
  }
  checkBtn.onclick=()=>{
   const rr=relevant(study.results),paths=relevant(study.routes)
-  const series=use146()?[[ '肱骨與旋肱後動、靜脈',+$('side').value===1?[90,2245,2410,1412]:[91,2242,2406,opposite.get(1412)],0,17,[8,6].includes(trial)?'試調 · 骨面相交已移除':'骨面相交 · 待查',0],...reviews[reviewKey()]]:reviews[reviewKey()]||[]
-  const intro=(trial===8?'<p>V14.8 肩部與神經整合試調。下列歷史分段及初篩沿用 V12。</p>':[8,7].includes(trial)?'<p>以下為 V12 基準紀錄。試調後的相交變化請看接觸對照。</p>':[8,6].includes(trial)?'<p>血管試調僅更新肱骨切面及相交紀錄。其餘分段及初篩列出 V12 基準資料。</p>':'')+(series.length?'<h3>分段複核 · V14.5</h3><p>'+notes[reviewKey().split('-').slice(0,2).join('-')]+' 數字為圖譜座標或取樣次數。點選查看相關組織。</p>'+series.map(([label,ids,a,x,result],i)=>'<button data-step145="'+i+'"><b>'+label+'</b><small>'+result+'</small></button>').join('')+'<a href="./review145.csv" download>下載分段紀錄 ↓</a><hr><h3>V14.4 初篩紀錄</h3><p>舊參照面與單片測試保留供比較。待查不代表斷裂或錯位。</p>':'')
+  const series=use146()?[[ '肱骨與旋肱後動、靜脈',+$('side').value===1?[90,2245,2410,1412]:[91,2242,2406,opposite.get(1412)],0,17,[9,8,6].includes(trial)?'試調 · 骨面相交已移除':'骨面相交 · 待查',0],...reviews[reviewKey()]]:reviews[reviewKey()]||[]
+  const intro=(trial===9?'<p>V14.9 局部試調。歷史分段及初篩沿用 V12。</p>':trial===8?'<p>V14.8 肩部與神經整合試調。下列歷史分段及初篩沿用 V12。</p>':[9,8,7].includes(trial)?'<p>以下為 V12 基準紀錄。試調後的相交變化請看接觸對照。</p>':[9,8,6].includes(trial)?'<p>血管試調僅更新肱骨切面及相交紀錄。其餘分段及初篩列出 V12 基準資料。</p>':'')+(series.length?'<h3>分段複核 · V14.5</h3><p>'+notes[reviewKey().split('-').slice(0,2).join('-')]+' 數字為圖譜座標或取樣次數。點選查看相關組織。</p>'+series.map(([label,ids,a,x,result],i)=>'<button data-step145="'+i+'"><b>'+label+'</b><small>'+result+'</small></button>').join('')+'<a href="./review145.csv" download>下載分段紀錄 ↓</a><hr><h3>V14.4 初篩紀錄</h3><p>舊參照面與單片測試保留供比較。待查不代表斷裂或錯位。</p>':'')
   checks.innerHTML='<header><b>'+topic()[0]+' · '+(+$('region').value===16?'全腹':$('side').selectedOptions[0].text)+' </b><button id="back144">關閉 ×</button></header><p>'+ $('version').textContent+' · 按一項回到模型。按「還原」恢復主題。</p>'+intro+'<h3>典型關係與單一切面</h3>'+
    rr.map((q,i)=>'<button data-cut144="'+i+'">'+q[8]+'<small>'+['矢狀','橫切','冠狀'][q[4]]+' · '+q[9]+'</small></button>').join('')+
    '<p>比較截面中心的方向，腕部另在相同位置比較深淺。缺少邊界、彎曲或多分支可能影響結果。仍需核對完整通道。</p>'+
@@ -471,21 +481,24 @@ export async function review(local=false,to=null){
  }
  const spots=[
   [22,4.8059,43.2882,-4.1794,[1493,66],[1487,67]],
-  [23,6.5529,7.0088,-5.5147,[2289,58],[2287,59]],
-  [23,7.1294,9.6647,-5.5882,[2289,66],[2287,67]],
-  [14,1.5676,132.4529,10.5059,[2166,2319,228],[2169,2321,228]],
+  [23,6.5529,7.0088,-5.5147,[2289,58,1538,2465,1299],[2287,59,1531,2462,1300]],
+  [23,7.1294,9.6647,-5.5882,[2289,66,1538,2465],[2287,67,1531,2462]],
+  [14,2.3,133.01,10.5059,[2166,2319,228,2566],[2169,2321,228,2828]],
   [14,1.3529,134.3412,9.9824,[1481,228],[1480,228]],
-  [14,10.7941,127.4853,8.8618,[1481,224],[1480,225]]
+  [14,10.7941,127.4853,8.8618,[1481,224,1969,2326],[1480,225,1970,2327]],
+  [5,2.3,152.5,.6,[1376,1967,2359,740],[1375,1964,2358,741]],
+  [12,25.6,90.8,2.8,[1455,1475,1325,1461],[1453,1469,1326,1457]],
+  [20,7,86.4,4.5,[1502,1499,1493,1494,2307,2481],[1500,1498,1487,1488,2305,2478]]
  ]
  function showSpot(){
   const n=$('spot').selectedIndex,s=+$('side').value
   const [,x,y,z,left,right]=spots[n-1],ids=s===1?left:right
   center=[s*x,y,z];size=8;sel.clear();off.clear()
   ids.forEach(i=>sel.add(i))
-  $('guide').textContent=$('spot').value+' · 在相同切面切換 V12 與 V14.8。'
-  $('risk').textContent=n===1?'試調後未再檢出脛骨相交。仍需核對周圍軟組織。':'兩版均有骨內訊號。請連續查看相鄰切面，排除正常孔道與網格誤差。'
+  $('guide').textContent=$('spot').value+' · 使用上方 V14.9 按鈕在同一切面對照 V14.8。'
+  $('risk').textContent=['','兩版均已試調隱神經。','V14.9 避開距骨。同步調整脛神經與足底分支，仍待複核。','V14.9 避開脛骨。仍須核對內踝後方各肌腱。','胸骨相交仍在。試調新增右肺相交，兩版均保留原路徑。','此處未調整，仍有骨內訊號。','從上至下觀察靜脈、動脈與神經。後外側仍與肋骨相交。','比較動靜脈後方的迷走神經，鞘內位置未確認。','淺支往掌側試移，支持帶深淺仍待查。','神經應偏股動脈外側，另有遠端相交。'][n]
   $('audit').dataset.v13=ids[0];$('audit').textContent=items[ids[0]].label+' · 驗收'
-  focus();refresh();tab(1);box.scrollTop=0
+  focus();refresh();tab(n===6?2:1);box.scrollTop=0
  }
  function preset(){
   if(regionalView&&$('spot').selectedIndex>0)return showSpot()
@@ -552,16 +565,18 @@ export async function review(local=false,to=null){
  $('model').add(new Option('V14.6 旋肱後血管 · 推估','6'))
  $('model').add(new Option('V14.7 神經與分支 · 推估','7'))
  $('model').add(new Option('V14.8 整合試調','8'))
+ $('model').add(new Option('V14.9 局部試調 · 待複核','9'))
+ $('new149').onclick=()=>{$('model').value=trial===9?8:9;compare(+$('model').value)}
  $('merge').onclick=()=>{$('model').value=trial===8?4:8;compare(+$('model').value)}
  $('spot').onchange=()=>{
   const n=$('spot').selectedIndex
   if(!n){preset();return}
-  $('region').value=spots[n-1][0];$('model').value=8
+  $('region').value=spots[n-1][0];$('model').value=9
   $('region').onchange(0);$('spot').selectedIndex=n;showSpot()
  }
- $('swap').onclick=()=>{$('model').value=[8,7].includes(trial)?4:7;$('model').onchange()}
+ $('swap').onclick=()=>{$('model').value=[9,8,7].includes(trial)?4:7;$('model').onchange()}
  $('cross').onclick=()=>{
-  const [ids,y,x,z,d]=plan147(),sign=+$('side').value
+  $('spot').selectedIndex=0;const [ids,y,x,z,d]=plan147(),sign=+$('side').value
   preset();off.clear()
   const keep=ids.map(i=>sign===1?i:opposite.get(i))
   for(const id of sel)if(!keep.includes(id))off.add(id)
@@ -573,7 +588,7 @@ export async function review(local=false,to=null){
   $('model').options[3].disabled=!use146()
   if(!use146()&&+$('model').value===6){$('model').value=4;compare(4)}
  }
- $('switch').onclick=()=>{$('model').value=[8,6].includes(trial)?4:6;$('model').onchange()}
+ $('switch').onclick=()=>{$('model').value=[9,8,6].includes(trial)?4:6;$('model').onchange()}
  $('bonecut').onclick=()=>{checkBtn.click();checks.querySelector('[data-step145]').click()}
  $('topic').onchange=()=>{$('spot').selectedIndex=0;sync146();$('part').value=0;preset()}
  $('region').onchange=(t=0)=>{
@@ -591,7 +606,7 @@ export async function review(local=false,to=null){
   if(local===regionalView&&center&&!destination){draw();return}
   regionalView=local
   box.classList.toggle('local14',local)
-  $('title').textContent=local?'局部觀察 · V14.8':'結構驗證'
+  $('title').textContent=local?'局部觀察 · V14.9':'結構驗證'
   $('quit').textContent=local?'返回 ×':'返回索引 ×'
   ;(local?$('sideSlot'):sideHome).append($('side'))
   leaveRoute();$('follow').value=0;$('area').value=0;$('search').value='';$('group').value=-1

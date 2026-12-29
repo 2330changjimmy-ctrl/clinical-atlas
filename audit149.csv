@@ -1,0 +1,56 @@
+﻿通道,骨ID,骨,組織ID,組織,X,Y,Z,斜向六射線原點在骨內,X五層,Y五層,Z五層,骨內頂點,最大連片,表面相交
+肋溝與肋下緣,225,Sixth rib.r,1480,Intercostal nerves.r,-10.7941,127.4853,8.8618,1,5,5,5,98,65,1
+肋溝與肋下緣,224,Sixth rib.l,1481,Intercostal nerves.l,10.7941,127.4853,8.8618,1,5,5,5,98,65,1
+肋溝與肋下緣,220,Second rib.r,2327,Right superior intercostal vein,-6.0147,142.6824,5.6618,1,5,3,5,182,92,1
+肋溝與肋下緣,219,Fourth rib.r,1480,Intercostal nerves.r,-9.3059,135.2147,7.8029,1,5,4,5,59,58,1
+肋溝與肋下緣,218,Fourth rib.l,1481,Intercostal nerves.l,9.3059,135.2147,7.8029,1,5,4,5,59,58,1
+肋溝與肋下緣,213,Tenth rib.r,1480,Intercostal nerves.r,-12.3765,118.0206,-3.9735,1,5,5,5,49,41,1
+肋溝與肋下緣,212,Tenth rib.l,1481,Intercostal nerves.l,12.3765,118.0206,-3.9735,1,5,5,5,49,41,1
+肋溝與肋下緣,211,Ninth rib.r,1480,Intercostal nerves.r,-13.0824,116.8618,2.6294,1,4,5,5,100,100,1
+肋溝與肋下緣,210,Ninth rib.l,1481,Intercostal nerves.l,13.0824,116.8618,2.6294,1,4,5,5,100,100,1
+肋溝與肋下緣,205,Eighth rib.r,1480,Intercostal nerves.r,-12.5882,119.9235,5.7588,1,5,5,5,134,115,1
+肋溝與肋下緣,204,Eighth rib.l,1481,Intercostal nerves.l,12.5882,119.9235,5.7588,1,5,5,5,134,115,1
+掌弓與腕掌骨,87,Fourth metacarpal bone.r,2393,Superficial venous palmar arch.r,-26.9235,86.5824,2.2912,1,5,4,3,16,16,1
+掌弓與腕掌骨,86,Fourth metacarpal bone.l,2395,Superficial venous palmar arch.l,26.9235,86.5824,2.2912,1,5,4,3,16,16,1
+內踝後方,59,Talus.r,2287,Posterior tibial artery.r,-6.5529,7.0088,-5.5147,1,5,5,2,16,16,1
+內踝後方,58,Talus.l,2289,Posterior tibial artery.l,6.5529,7.0088,-5.5147,1,5,5,2,16,16,1
+顱腔及骨板,155,Parietal bone.r,2101,Pericallosal artery.r,-2.9324,178.5177,-1.4029,1,5,4,1,31,31,1
+顱腔及骨板,154,Parietal bone.l,2102,Pericallosal artery.l,2.9324,178.5177,-1.4029,1,5,4,1,31,31,1
+掌弓與腕掌骨,87,Fourth metacarpal bone.r,2399,Deep venous palmar arch.r,-27.0588,87.2176,2.5059,1,5,4,0,17,17,1
+掌弓與腕掌骨,86,Fourth metacarpal bone.l,2400,Deep venous palmar arch.l,27.0588,87.2176,2.5059,1,5,4,0,17,17,1
+肋溝與肋下緣,215,Fifth rib.r,1480,Intercostal nerves.r,-8.9471,131.0118,10.0294,1,5,2,4,54,44,1
+肋溝與肋下緣,214,Fifth rib.l,1481,Intercostal nerves.l,8.9471,131.0118,10.0294,1,5,2,4,54,44,1
+肋溝與肋下緣,223,Seventh rib.r,1480,Intercostal nerves.r,-11.5147,123.7529,7.8853,1,3,2,3,115,92,1
+肋溝與肋下緣,222,Seventh rib.l,1481,Intercostal nerves.l,11.5147,123.7529,7.8853,1,3,2,3,115,92,1
+掌弓與腕掌骨,121,Third metacarpal bone.r,2393,Superficial venous palmar arch.r,-28.3206,85.3118,2.4676,1,4,3,1,8,8,1
+掌弓與腕掌骨,120,Third metacarpal bone.l,2395,Superficial venous palmar arch.l,28.3206,85.3118,2.4676,1,4,3,1,8,8,1
+肋溝與肋下緣,227,Third rib.r,1480,Intercostal nerves.r,-6.1176,138.3412,7.3147,1,5,1,5,131,78,1
+肋溝與肋下緣,226,Third rib.l,1481,Intercostal nerves.l,6.1176,138.3412,7.3147,1,5,1,5,131,78,1
+肋溝與肋下緣,220,Second rib.r,2186,Second posterior intercostal artery.r,-5.2471,142.0735,6.2706,1,5,1,5,27,27,1
+肋溝與肋下緣,212,Tenth rib.l,2326,Left superior intercostal vein,3.8794,127.1,-6.8882,1,4,2,4,73,64,1
+肋溝與肋下緣,207,Eleventh rib.r,2327,Right superior intercostal vein,-2.5765,124.6118,-4.4824,1,4,2,5,106,97,1
+掌弓與腕掌骨,83,Fifth metacarpal bone.r,2399,Deep venous palmar arch.r,-26.0882,87.4088,2.6147,1,5,2,1,31,31,1
+掌弓與腕掌骨,82,Fifth metacarpal bone.l,2400,Deep venous palmar arch.l,26.0882,87.4088,2.6147,1,5,2,1,31,31,1
+掌弓與腕掌骨,121,Third metacarpal bone.r,2399,Deep venous palmar arch.r,-28.2676,86.8412,2.2588,1,5,1,1,17,17,1
+掌弓與腕掌骨,120,Third metacarpal bone.l,2400,Deep venous palmar arch.l,28.2676,86.8412,2.2588,1,5,1,1,17,17,1
+足背及足底,7,Fifth metatarsal bone.r,2469,Intercapitular veins of foot.r,-11.5971,3.0147,1.5618,1,3,2,5,27,27,1
+足背及足底,6,Fifth metatarsal bone.l,2471,Intercapitular veins of foot.l,11.5971,3.0147,1.5618,1,3,2,5,27,27,1
+肋溝與肋下緣,213,Tenth rib.r,2327,Right superior intercostal vein,-3.9176,127.0647,-6.9412,1,3,2,5,68,62,1
+顱腔及骨板,154,Parietal bone.l,2129,Lateral frontobasal artery.l,5.6265,170.5206,3.6441,1,2,1,4,35,35,1
+顱腔及骨板,155,Parietal bone.r,2121,Prefrontal artery.r,-6.2412,171.8676,3.3,1,1,4,5,34,34,1
+顱腔及骨板,154,Parietal bone.l,2128,Prefrontal artery.l,6.2412,171.8676,3.3,1,1,5,4,35,35,1
+肋溝與肋下緣,223,Seventh rib.r,2195,Lateral thoracic artery.r,-13.6676,125.9441,5.5206,1,1,5,1,24,16,1
+肋溝與肋下緣,222,Seventh rib.l,2196,Lateral thoracic artery.l,13.6676,125.9441,5.5206,1,1,5,1,24,16,1
+掌弓與腕掌骨,89,Hamate bone.r,2212,Deep palmar arch.r,-26.4412,88.2941,2.6853,1,2,5,0,14,14,1
+掌弓與腕掌骨,88,Hamate bone.l,2213,Deep palmar arch.l,26.4412,88.2941,2.6853,1,2,5,0,14,14,1
+掌弓與腕掌骨,71,Capitate bone.r,2393,Superficial venous palmar arch.r,-27.6147,89.0706,2.2529,1,0,4,2,17,17,1
+掌弓與腕掌骨,70,Capitate bone.l,2395,Superficial venous palmar arch.l,27.6147,89.0706,2.2529,1,0,4,2,17,17,1
+內踝後方,67,Tibia.r,2287,Posterior tibial artery.r,-7.1294,9.6647,-5.5882,1,0,5,1,10,10,1
+內踝後方,66,Tibia.l,2289,Posterior tibial artery.l,7.1294,9.6647,-5.5882,1,0,5,1,10,10,1
+腓骨旁,63,Fibula.r,1517,Superficial fibular nerve.r,-10.9235,14.1176,-4.5088,1,0,3,1,21,21,1
+腓骨旁,62,Fibula.l,1521,Superficial fibular nerve.l,10.9235,14.1176,-4.5088,1,0,3,1,21,21,1
+胸骨旁深層,228,Body of sternum,2169,Internal thoracic artery.r,-1.5676,132.4529,10.5059,1,0,5,2,45,45,1
+胸骨旁深層,228,Body of sternum,2166,Internal thoracic artery.l,1.5676,132.4529,10.5059,1,0,5,2,45,45,1
+掌弓與腕掌骨,119,Second metacarpal bone.r,2393,Superficial venous palmar arch.r,-29.0794,87.4088,3.0735,1,0,5,0,9,9,1
+掌弓與腕掌骨,118,Second metacarpal bone.l,2395,Superficial venous palmar arch.l,29.0794,87.4088,3.0735,1,0,5,0,9,9,1
+肋溝與肋下緣,221,Second rib.l,2326,Left superior intercostal vein,3.8206,149.9912,-3.8324,1,0,0,4,24,13,1
