@@ -1,3 +1,4 @@
+import shoulder from './local146.json'
 import reviews from './review145.json'
 import outlet from './outlet143.json'
 import registry from './registry.json'
@@ -5,7 +6,7 @@ import study from './regional144.json'
 import {pages} from './locations'
 const regionModules=new Map(Object.entries(study.regions).map(([r,topics])=>[+r,{topics}]))
 export const localLinks=id=>Object.entries(study.links).flatMap(([r,entries])=>entries.flatMap((s,t)=>s.split(' ').includes(id)?['<button data-local144="'+r+'-'+t+'">局部觀察 · '+study.regions[r][t][0]+'</button>']:[])).join('')
-const localNames={8:'第一蹠骨',62:'腓骨',64:'髕骨',66:'脛骨',78:'食指遠節指骨',88:'鉤骨',98:'食指中節指骨',102:'豌豆骨',111:'食指近節指骨',115:'橈骨',117:'舟狀骨',128:'尺骨',151:'枕骨',156:'蝶骨',158:'顳骨',164:'下顎骨',222:'第七肋',251:'寰椎 C1',264:'薦骨',445:'薦棘韌帶',447:'薦結節韌帶',591:'肩胛上橫韌帶',691:'腹股溝韌帶',770:'下直肌',788:'咬肌深部',790:'翼外肌下頭',796:'翼外肌上頭',798:'顳肌',986:'脛前肌',994:'縫匠肌',1006:'梨狀肌',1012:'髂肌',1014:'腰大肌',1038:'足拇外展肌',1064:'屈趾長肌',1066:'屈拇長肌',1070:'脛後肌',1140:'喙肱肌',1142:'指深屈肌',1144:'拇長屈肌',1148:'旋前圓肌深頭',1152:'尺側腕屈肌肱頭',1154:'指淺屈肌肱尺頭',1160:'旋前圓肌淺頭',1162:'尺側腕屈肌尺頭',1190:'肱三頭肌長頭',1220:'三角肌肩峰部',1226:'棘下肌',1230:'棘上肌',1232:'小圓肌',1234:'大圓肌',1272:'橫膈膜',1299:'踝屈肌支持帶',1311:'足底腱膜',1325:'腕屈肌支持帶',1339:'視神經',1455:'尺神經淺支',1461:'尺神經深支',1467:'正中神經掌側指固有支',1474:'正中神經掌側指總支',1481:'肋間神經',1507:'閉孔神經',1529:'腓深神經',1541:'足底外側神經',1542:'足底內側神經',1574:'陰部神經',1671:'視交叉',1969:'後肋間動脈',1974:'胸主動脈',2008:'腹主動脈',2227:'掌側指固有動脈',2245:'旋肱後動脈',2266:'脛前動脈',2289:'脛後動脈',2298:'膕動脈',2307:'股動脈',2440:'下腔靜脈胸段',2441:'下腔靜脈腹段',2465:'脛後靜脈',2476:'膕靜脈',2481:'股靜脈',2751:'食道',2769:'胃',2771:'肝'}
+const localNames={2410:"旋肱後靜脈",8:'第一蹠骨',62:'腓骨',64:'髕骨',66:'脛骨',78:'食指遠節指骨',88:'鉤骨',98:'食指中節指骨',102:'豌豆骨',111:'食指近節指骨',115:'橈骨',117:'舟狀骨',128:'尺骨',151:'枕骨',156:'蝶骨',158:'顳骨',164:'下顎骨',222:'第七肋',251:'寰椎 C1',264:'薦骨',445:'薦棘韌帶',447:'薦結節韌帶',591:'肩胛上橫韌帶',691:'腹股溝韌帶',770:'下直肌',788:'咬肌深部',790:'翼外肌下頭',796:'翼外肌上頭',798:'顳肌',986:'脛前肌',994:'縫匠肌',1006:'梨狀肌',1012:'髂肌',1014:'腰大肌',1038:'足拇外展肌',1064:'屈趾長肌',1066:'屈拇長肌',1070:'脛後肌',1140:'喙肱肌',1142:'指深屈肌',1144:'拇長屈肌',1148:'旋前圓肌深頭',1152:'尺側腕屈肌肱頭',1154:'指淺屈肌肱尺頭',1160:'旋前圓肌淺頭',1162:'尺側腕屈肌尺頭',1190:'肱三頭肌長頭',1220:'三角肌肩峰部',1226:'棘下肌',1230:'棘上肌',1232:'小圓肌',1234:'大圓肌',1272:'橫膈膜',1299:'踝屈肌支持帶',1311:'足底腱膜',1325:'腕屈肌支持帶',1339:'視神經',1455:'尺神經淺支',1461:'尺神經深支',1467:'正中神經掌側指固有支',1474:'正中神經掌側指總支',1481:'肋間神經',1507:'閉孔神經',1529:'腓深神經',1541:'足底外側神經',1542:'足底內側神經',1574:'陰部神經',1671:'視交叉',1969:'後肋間動脈',1974:'胸主動脈',2008:'腹主動脈',2227:'掌側指固有動脈',2245:'旋肱後動脈',2266:'脛前動脈',2289:'脛後動脈',2298:'膕動脈',2307:'股動脈',2440:'下腔靜脈胸段',2441:'下腔靜脈腹段',2465:'脛後靜脈',2476:'膕靜脈',2481:'股靜脈',2751:'食道',2769:'胃',2771:'肝'}
 
 const opposite=new Map(registry.relations.filter(r=>r[3]==='名稱配對').map(([a,b])=>[a,b]))
 import * as T from 'three'
@@ -70,6 +71,7 @@ export async function review(local=false,to=null){
  <div class="ibody"><aside><div class="localOnly panel14">
  <select id="region6">${registry.regions.map((name,i)=>'<option value="'+(i+1)+'" '+(regionModules.has(i+1)?'':'disabled')+'>'+String(i+1).padStart(2,'0')+' · '+name+(regionModules.has(i+1)?'':'（未開放）')+'</option>').join('')}</select>
  <label for="model6">模型來源</label><select id="model6"><option value="0">原始圖譜 · 與整體同源</option><option value="4">V12 累積校正 · 待複核</option><option value="5">V14.3 片段 7 · 推估試調</option></select>
+ <div hidden id="shoulder6"><button id="switch6">試看 V14.6</button> <button id="bonecut6">肱骨切面</button><p id="status6"></p><a href="./local146.csv" download>下載切面紀錄 ↓</a></div>
  <div id="track6"><label for="part6">臂叢網格片段（編號非神經節段）</label>
  <select id="part6"><option value="0">全部片段</option>${['上幹鄰接','上幹鄰接','中幹鄰接','下幹鄰接','下幹鄰接','身分待查','身分待查'].map((t,i)=>'<option value="'+(i+1)+'">片段 '+(i+1)+' · '+t+'</option>').join('')}</select>
  <p id="result6"></p><button id="target6">定位片段</button> <a href="./outlet143.csv" download>核對表 ↓</a> <a href="./sections143.csv" download>切面 ↓</a> <a href="https://teachmeanatomy.info/neck/muscles/scalene/" target="_blank" rel="noopener">解剖參照 ↗</a></div></div><strong class="advanced14">觀察區域</strong><div class="ir"><select id="area6">${opts(areas.map(a=>a[0]))}</select><select id="side6"><option value="1">左側</option><option value="-1">右側</option></select></div>
@@ -119,6 +121,10 @@ export async function review(local=false,to=null){
  for(const [j,v] of Object.entries(latest.meshes))updated[j]={...(fine[j]||items[j]),v:new Float32Array(v)}
  const repaired={...updated}
  for(const [j,[v,f]] of Object.entries(joined.meshes))repaired[j]={...(updated[j]||items[j]),v:new Float32Array(v),f:new Uint32Array(f)}
+ const variant={...repaired}
+ for(const [id,[v,f]] of Object.entries(shoulder.meshes))variant[id]={...items[id],v:new Float32Array(v),f:new Uint32Array(f)}
+ const hits146=joinedHits.filter(([i,j])=>!(i in shoulder.meshes||j in shoulder.meshes)).concat(shoulder.hits)
+ const use146=()=>regionalView&&+$('region').value===8&&+$('topic').value===1
  const test143={...repaired}
  for(const j of [1400,1401])test143[j]={...repaired[j],v:new Float32Array(outlet[5][j].v)}
  let site=null
@@ -244,7 +250,7 @@ export async function review(local=false,to=null){
    trial===3?'V11 累積試版 · 含 V8.1 至 V11 調整。選擇分期檢查，定位 V8 樣點或最近點中點。尚待解剖複核。':
    trial===2?'教學試版 · V7 新增的 44 對相交中，33 對已分離，11 對保留。椎動脈與部分根片段仍相交，尚待解剖複核。':
    trial?'V7 教學試版 · 相較原版新增 44 對相交，含預期接續。':i?'選取配對比較四版的表面最短距離。':'切換矢狀面與 V11，觀察臂叢根和前、中斜角肌的關係。'
-  $('version').textContent=['原始圖譜','V7 · 待複核','V8 · 待複核','V11 · 待複核','V12 · 待複核','V14.3 · 推估'][trial]
+  $('version').textContent=['原始圖譜','V7 · 待複核','V8 · 待複核','V11 · 待複核','V12 · 待複核','V14.3 · 推估','V14.6 · 血管試調'][trial]
   for(const [index,name] of ['source','draft','fine','latest','join'].entries()){
    const on=trial===index
    $(name).classList.toggle('sel',on);$(name).setAttribute('aria-pressed',on)
@@ -252,12 +258,17 @@ export async function review(local=false,to=null){
  }
  function segment(){
   const id=+$('side').value===1?1401:1400
-  const base=trial===5?test143:trial===4?repaired:originals
-  const rec=outlet[trial][id],n=+$('part').value,part=rec.parts[n-1]
+  const base=trial===5?test143:trial>=4?repaired:originals
+  const rec=outlet[trial===6?4:trial][id],n=+$('part').value,part=rec.parts[n-1]
   const visible=+$('region').value===6&&+$('topic').value===0
   $('track').hidden=!visible
   for(const j of [1400,1401])items[j]=base[j]
-  let list=trial===0?originalHits:joinedHits
+  let list=trial===0?originalHits:trial===6?hits146:joinedHits
+  $('shoulder').hidden=!use146()
+  if(use146()){
+   $('switch').textContent=trial===6?'對照 V12':'試看 V14.6'
+   $('status').textContent=trial===6?'推估位置 · 兩條血管與骨面已分離，仍須核對分支與孔內走向。':'原始與 V12 的旋肱後動、靜脈均與肱骨相交。'
+  }
   if(trial===5)for(const j of [1400,1401]){
    const unique=new Map(outlet[5][j].hits.map(e=>[e[1],e]))
    list=list.filter(([a,b])=>a!==j&&b!==j).concat([...unique.values()])
@@ -282,8 +293,8 @@ export async function review(local=false,to=null){
   }
  }
  function compare(on){
-  trial=on;hits=[originalHits,newHits,fineHits,latestHits,joinedHits,joinedHits][on]
-  for(const j of Object.keys(repaired))items[j]=[originals,drafts,fine,updated,repaired,test143][on][j]||originals[j]
+  trial=on;hits=[originalHits,newHits,fineHits,latestHits,joinedHits,joinedHits,hits146][on]
+  for(const j of Object.keys(variant))items[j]=[originals,drafts,fine,updated,repaired,test143,variant][on][j]||originals[j]
   message();refresh()
  }
  $('source').onclick=()=>compare(0)
@@ -395,8 +406,8 @@ export async function review(local=false,to=null){
  }
  checkBtn.onclick=()=>{
   const rr=relevant(study.results),paths=relevant(study.routes)
-  const series=reviews[reviewKey()]||[]
-  const intro=series.length?'<h3>分段複核 · V14.5</h3><p>'+notes[reviewKey().split('-').slice(0,2).join('-')]+' 數字為圖譜座標或取樣次數。點選查看相關組織。</p>'+series.map(([label,ids,a,x,result],i)=>'<button data-step145="'+i+'"><b>'+label+'</b><small>'+result+'</small></button>').join('')+'<a href="./review145.csv" download>下載分段紀錄 ↓</a><hr><h3>V14.4 初篩紀錄</h3><p>舊參照面與單片測試保留供比較。待查不代表斷裂或錯位。</p>':''
+  const series=use146()?[[ '肱骨與旋肱後動、靜脈',+$('side').value===1?[90,2245,2410,1412]:[91,2242,2406,opposite.get(1412)],0,17,trial===6?'試調 · 骨面相交已移除':'骨面相交 · 待查',0],...reviews[reviewKey()]]:reviews[reviewKey()]||[]
+  const intro=(trial===6?'<p>血管試調僅更新肱骨切面及相交紀錄。其餘分段及初篩列出 V12 基準資料。</p>':'')+(series.length?'<h3>分段複核 · V14.5</h3><p>'+notes[reviewKey().split('-').slice(0,2).join('-')]+' 數字為圖譜座標或取樣次數。點選查看相關組織。</p>'+series.map(([label,ids,a,x,result],i)=>'<button data-step145="'+i+'"><b>'+label+'</b><small>'+result+'</small></button>').join('')+'<a href="./review145.csv" download>下載分段紀錄 ↓</a><hr><h3>V14.4 初篩紀錄</h3><p>舊參照面與單片測試保留供比較。待查不代表斷裂或錯位。</p>':'')
   checks.innerHTML='<header><b>'+topic()[0]+' · '+(+$('region').value===16?'全腹':$('side').selectedOptions[0].text)+' </b><button id="back144">關閉 ×</button></header><p>'+ $('version').textContent+' · 按一項回到模型。按「還原」恢復主題。</p>'+intro+'<h3>典型關係與單一切面</h3>'+
    rr.map((q,i)=>'<button data-cut144="'+i+'">'+q[8]+'<small>'+['矢狀','橫切','冠狀'][q[4]]+' · '+q[9]+'</small></button>').join('')+
    '<p>比較截面中心的方向，腕部另在相同位置比較深淺。缺少邊界、彎曲或多分支可能影響結果。仍需核對完整通道。</p>'+
@@ -411,7 +422,7 @@ export async function review(local=false,to=null){
     $('part').value=n;preset();off.clear()
     for(const j of sel)if(!ids.includes(j))off.add(j)
     const key=reviewKey().split('-').slice(0,2).join('-')
-    const [x,y,z,d]={'6-0':[4,[153,155,154,153,152,151][n],0,9],'6-1':[6,149,1,10],'5-0':[3,p,1,7],'7-0':[p,146,-5,9],'8-1':[p,144,-2,12],'20-0':[6,p,4,9],'12-1':[26,p,3,7]}[key]
+    const [x,y,z,d]={'6-0':[4,[153,155,154,153,152,151][n],0,9],'6-1':[6,149,1,10],'5-0':[3,p,1,7],'7-0':[p,146,-5,9],'8-1':[p,144,-3,10],'20-0':[6,p,4,9],'12-1':[26,p,3,7]}[key]
     center=[Math.abs(x)*+$('side').value,y,z];size=d;focus()
     refresh();tab([2,1,3][a]);$('pos').value=p;draw()
     $('guide').textContent='指定切面 '+ 'XYZ'[a]+' = '+p+' · '+label+' ｜ '+result
@@ -433,6 +444,7 @@ export async function review(local=false,to=null){
    const [, [x,y,z,d],ids,guide,risk]=topic(),side=+$('side').value
    center=[x*side,y,z];size=d;sel.clear();off.clear()
    for(const id of ids)sel.add(side===1||!items[id].side?id:opposite.get(id))
+   if(use146())sel.add(side===1?2410:2406)
    if(+$('region').value===6&&+$('topic').value===0&&+$('part').value>5){
     sel.clear()
     for(const id of [1401,742,254,900,2318,1875])sel.add(side===1||!items[id].side?id:opposite.get(id))
@@ -487,13 +499,20 @@ export async function review(local=false,to=null){
   center=a.getCenter(p).toArray();size=Math.max(...a.getSize(p).toArray())*1.75
   focus();tab(mode)
  }
- $('topic').onchange=()=>{$('part').value=0;preset()}
+ $('model').add(new Option('V14.6 旋肱後血管 · 推估','6'))
+ const sync146=()=>{
+  $('model').options[3].disabled=!use146()
+  if(!use146()&&+$('model').value===6){$('model').value=4;compare(4)}
+ }
+ $('switch').onclick=()=>{$('model').value=trial===6?4:6;$('model').onchange()}
+ $('bonecut').onclick=()=>{checkBtn.click();checks.querySelector('[data-step145]').click()}
+ $('topic').onchange=()=>{sync146();$('part').value=0;preset()}
  $('region').onchange=(t=0)=>{
   const r=+$('region').value
   $('part').value=0
   $('topic').innerHTML=opts(regionModules.get(r).topics.map(t=>t[0]))
   $('topic').value=typeof t==='number'?t:0
-  $('model').options[2].disabled=r!==6
+  sync146();$('model').options[2].disabled=r!==6
   if(r!==6&&trial===5){$('model').value=4;trial=4}
   preset();compare(+$('model').value)
  }
@@ -502,13 +521,13 @@ export async function review(local=false,to=null){
   if(local===regionalView&&center&&!destination){draw();return}
   regionalView=local
   box.classList.toggle('local14',local)
-  $('title').textContent=local?'局部觀察 · V14.5':'結構驗證'
+  $('title').textContent=local?'局部觀察 · V14.6':'結構驗證'
   $('quit').textContent=local?'返回 ×':'返回索引 ×'
   ;(local?$('sideSlot'):sideHome).append($('side'))
   leaveRoute();$('follow').value=0;$('area').value=0;$('search').value='';$('group').value=-1
   $('dots').checked=!local;$('fade').checked=true
   mode=renderer?0:2
-  trial=local?+$('model').value:0;find();preset();compare(trial)
+  sync146();trial=local?+$('model').value:0;find();preset();compare(trial)
   if(local&&destination){const [r,t]=destination.split('-');$('region').value=r;$('region').onchange(+t);destination=null}
   box.scrollTop=box.querySelector('aside').scrollTop=0
  }

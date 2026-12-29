@@ -345,3 +345,4 @@ main.atlas:before,.atlas #floor{display:none}
 #report144 button[data-step145]{display:grid;gap:5px;line-height:1.5}
 #report144 button[data-step145] small{font-size:13px;white-space:normal}
 #report144 hr{border:0;border-top:1px solid #385574;margin:20px 0}
+#shoulder6{padding:10px;background:#0a2033;border:1px solid #297b83;border-radius:8px;font-size:13px;line-height:1.5}#shoulder6 a{color:#76ebe1}#shoulder6 p{margin:7px 0}
