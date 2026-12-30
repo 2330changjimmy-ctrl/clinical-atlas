@@ -81,6 +81,10 @@ export async function review(local=false,to=null){
  <label for="model6">模型來源</label><select id="model6"><option value="0">原始圖譜 · 與整體同源</option><option value="4">V12 累積校正 · 待複核</option><option value="5">V14.3 片段 7 · 推估試調</option></select>
  <div id="bundle6" hidden><button id="swap6">試看 V14.7</button> <button id="cross6">分支切面</button><p id="desc6"></p><a href="./contacts147.csv" download>接觸對照 ↓</a></div>
  <div id="unified6">
+ <strong>V14.15 ｜ 相對位置複核</strong>
+ <p>沿用 V14.14 模型。選單末段可逐區查看疑點，切換左右側對照。</p>
+ <select id="spot6" aria-label="穿骨重點切面"><option value="">選擇切面 · 含 V14.15 複核…</option><option>隱神經與脛骨</option><option>脛後動脈與距骨</option><option>脛後動脈與脛骨</option><option>胸廓內動靜脈與胸骨</option><option>肋間神經與胸骨</option><option>肋間神經與第六肋骨</option><option>迷走神經與頸動脈</option><option>尺神經淺支與支持帶</option><option>股神經與股血管</option><option>第六肋後外側 · 靜脈、動脈、神經</option><option>深掌弓 · 鉤骨與屈肌腱</option></select>
+ <a href="./audit1415.csv" download>五區取樣紀錄 ↓</a><br>
  <button id="try146">試看 V14.14</button> <a href="./ribs1414.csv" download>肋間肌層 ↓</a>
  <details><summary>V14.14 複核資料</summary>
  <a href="./arches1414.csv" download>四種掌弓 ↓</a>　<a href="./sternum1414.csv" download>胸骨後緣 ↓</a><br>
@@ -97,7 +101,7 @@ export async function review(local=false,to=null){
  <p id="warn1496" hidden>V14.9 保留原胸骨旁血管路徑。V14.10 僅試調左側胸廓內靜脈。</p>
  <a href="./sections149.csv" download>雙側取樣 ↓</a>　<a href="./after149.csv" download>試調後切面 ↓</a>　<a href="./changes149.csv" download>相交變化 ↓</a><br>
  <button id="merge6">試看 V14.8</button> <a href="./triage148.csv" download>1,241 組分類 ↓</a>
- <select id="spot6" aria-label="穿骨重點切面"><option value="">穿骨重點切面…</option><option>隱神經與脛骨</option><option>脛後動脈與距骨</option><option>脛後動脈與脛骨</option><option>胸廓內動靜脈與胸骨</option><option>肋間神經與胸骨</option><option>肋間神經與第六肋骨</option><option>迷走神經與頸動脈</option><option>尺神經淺支與支持帶</option><option>股神經與股血管</option><option>第六肋後外側 · 靜脈、動脈、神經</option><option>深掌弓 · 鉤骨與屈肌腱</option></select>
+
  <a href="./slices148.csv" download>130 組相鄰切面篩查 ↓</a><br>
  <a href="./compare148.csv" download>18 個物件的相交變化 ↓</a>
  </div>
@@ -564,6 +568,22 @@ export async function review(local=false,to=null){
  ['股神經與隱神經',20,7,90.67,4.35,[1502,1493,1499,1012,1014,2307],[1500,1487,1498,1013,1015,2305],'隱神經與主幹表面有接觸。仍需核對分支走向。']
  ]
  for(const [name,...entry] of extra14){spots.push(entry);$('spot').add(new Option(name))}
+ const checks15=[
+ ['肋間主束候選',14,13.6,133.37,-3.05,[1481,1969,2326,224,222,1277,1275],[1480,1970,2327,225,223,1278,1276],'第六肋下緣附近。觀察神經與內、最內肋間肌的界面。',3],
+ ['第十肋間 · 側支待辨',14,12.77,116.3,-3.05,[1481,1969,2326,212,206,1277,1275],[1480,1970,2327,213,207,1278,1276],'靠近第十一肋上緣。未見獨立分叉證據，保留主束偏移的可能。',3],
+ ['淺掌弓 · 屈肌腱',13,25.925,86.04,3.2,[2232,2395,1142,1154,1158,82],[2229,2393,1143,1155,1159,83],'典型淺掌動脈弓在屈肌腱掌側。核對此處是否偏深。',2],
+ ['深掌弓 · 掌側韌帶',13,27.225,87.853,2.73,[2213,2400,553,505,1142,1154,1158,86],[2212,2399,554,506,1143,1155,1159,87],'此處深掌動脈弓中心位於指屈肌深面、掌側腕掌韌帶淺面。滑動切面核對兩端。',2],
+ ['胸橫肌 · 肋軟骨附著區',14,3.2,135,9.5,[1295,228,241,249,237,233,245,243],[1296,228,242,250,238,234,246,244],'第 2 至 6 肋軟骨與肌肉有面交。請旋轉觀察，面交無法證明附著正確。',0],
+ ['胸骨後 · 動靜脈通道',14,1.68,133.513,10.06,[2166,2319,228,1295],[2169,2321,228,1296],'胸骨後緣與胸橫肌前緣過近，動脈截面前後跨度超出間隙。',1],
+ ['額骨內板 · 前額動脈',1,6.08,172.457,3.93,[2128,141,154,1702],[2121,141,155,1701],'三向射線均發現骨板範圍內的頂點。請連續查看額骨、頂骨交界。',1],
+ ['尺神經 · 主幹標記終點',12,24.9,92.94,2,[1463,1455,1461,1152],[1459,1453,1457,1153],'主幹與淺支的標記交界較近端。比較下一個切面。',1],
+ ['尺神經 · 深淺支交會',12,26.19,89.39,3.38,[1455,1461,525,88,1152],[1453,1457,526,89,1153],'深支在此附近接觸標為淺支的網格。近端共幹的標記仍待核。',1],
+ ['迷走神經 · 偏內段',5,2.3,154.513,0.4,[1376,1967,2359,740],[1375,1964,2358,741],'神經截面中心在兩血管中心的內側。請與下一切面對照。',1],
+ ['迷走神經 · 血管後方',5,2.3,152.513,0.4,[1376,1967,2359,740],[1375,1964,2358,741],'神經中心位在動靜脈中心之間且偏後，不能據此確認全段都在鞘內。',1],
+ ['股神經 · 股三角',20,5.7,91.013,4.5,[1502,2307,2481,1012,1014,1493,1499],[1500,2305,2478,1013,1015,1487,1498],'由外向內比較神經、動脈、靜脈。中心順序符合仍須檢查分支與肌肉。',1]
+ ]
+ const first15=spots.length+1
+ for(const [name,...entry] of checks15){spots.push(entry);$('spot').add(new Option('V14.15 · '+name))}
  function showSpot(){
   const n=$('spot').selectedIndex,s=+$('side').value
   const [,x,y,z,left,right]=spots[n-1],ids=s===1?left:right
@@ -579,7 +599,11 @@ export async function review(local=false,to=null){
   }
   if(n>=20)$('risk').textContent=spots[n-1][6]
   $('audit').dataset.v13=ids[0];$('audit').textContent=items[ids[0]].label+' · 驗收'
-  focus();refresh();tab(r?3:n===6?2:1);box.scrollTop=0
+  if(n>=first15){
+   size=[5,5,4,4,15,5,5,4,4,6,6,9][n-first15]
+   $('guide').textContent=$('spot').value+' ｜ 說明依 V14.14 幾何取樣，尚待解剖複核。'
+  }
+  focus();refresh();tab(n>=first15?spots[n-1][7]:r?3:n===6?2:1);box.scrollTop=0
  }
  function preset(){
   clear10()
