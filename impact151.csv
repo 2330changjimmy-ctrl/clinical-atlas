@@ -1,0 +1,480 @@
+﻿區域,A,名稱,B,名稱,共用相交面數,候選相交面數,配對變化
+6-0,130,Clavicle.l,2413,Left subclavian vein,8,0,解除
+6-0,131,Clavicle.r,2414,Right subclavian vein,11,0,解除
+6-0,216,First rib.l,1401,Roots of brachial plexus.l,55,0,解除
+6-0,216,First rib.l,1968,Left subclavian artery,6,0,解除
+6-0,216,First rib.l,2413,Left subclavian vein,26,0,解除
+6-0,217,First rib.r,1400,Roots of brachial plexus.r,55,0,解除
+6-0,217,First rib.r,1965,Right subclavian artery,13,0,解除
+6-0,217,First rib.r,2414,Right subclavian vein,22,0,解除
+6-0,254,Vertebra C4,1400,Roots of brachial plexus.r,7,35,保留
+6-0,254,Vertebra C4,1401,Roots of brachial plexus.l,9,44,保留
+6-0,705,Omohyoid muscle.l,1387,Superior trunk of brachial plexus.l,23,23,保留
+6-0,705,Omohyoid muscle.l,1393,Middle trunk of brachial plexus.l,31,41,保留
+6-0,705,Omohyoid muscle.l,1397,Inferior trunk of brachial plexus.l,64,109,保留
+6-0,705,Omohyoid muscle.l,1968,Left subclavian artery,6,71,保留
+6-0,706,Omohyoid muscle.r,1385,Superior trunk of brachial plexus.r,23,23,保留
+6-0,706,Omohyoid muscle.r,1390,Middle trunk of brachial plexus.r,31,41,保留
+6-0,706,Omohyoid muscle.r,1396,Inferior trunk of brachial plexus.r,64,109,保留
+6-0,710,Sternothyroid muscle.r,1965,Right subclavian artery,3,7,保留
+6-0,710,Sternothyroid muscle.r,2414,Right subclavian vein,4,12,保留
+6-0,740,Scalenus anterior muscle.l,1968,Left subclavian artery,7,0,解除
+6-0,742,Scalenus medius muscle.l,1401,Roots of brachial plexus.l,66,186,保留
+6-0,743,Scalenus medius muscle.r,1400,Roots of brachial plexus.r,66,179,保留
+6-0,743,Scalenus medius muscle.r,1965,Right subclavian artery,4,0,解除
+6-0,744,Scalenus posterior muscle.l,1393,Middle trunk of brachial plexus.l,26,0,解除
+6-0,744,Scalenus posterior muscle.l,1401,Roots of brachial plexus.l,33,0,解除
+6-0,745,Scalenus posterior muscle.r,1390,Middle trunk of brachial plexus.r,26,0,解除
+6-0,745,Scalenus posterior muscle.r,1400,Roots of brachial plexus.r,33,0,解除
+6-0,746,Platysma.l,1387,Superior trunk of brachial plexus.l,73,49,保留
+6-0,746,Platysma.l,1401,Roots of brachial plexus.l,24,802,保留
+6-0,747,Platysma.r,1385,Superior trunk of brachial plexus.r,73,49,保留
+6-0,747,Platysma.r,1400,Roots of brachial plexus.r,24,783,保留
+6-0,900,Levator scapulae.l,1401,Roots of brachial plexus.l,8,51,保留
+6-0,901,Levator scapulae.r,1400,Roots of brachial plexus.r,8,50,保留
+6-0,910,Ascending part of trapezius muscle.l,1387,Superior trunk of brachial plexus.l,63,53,保留
+6-0,910,Ascending part of trapezius muscle.l,1393,Middle trunk of brachial plexus.l,42,56,保留
+6-0,910,Ascending part of trapezius muscle.l,1397,Inferior trunk of brachial plexus.l,103,67,保留
+6-0,911,Ascending part of trapezius muscle.r,1385,Superior trunk of brachial plexus.r,63,53,保留
+6-0,911,Ascending part of trapezius muscle.r,1390,Middle trunk of brachial plexus.r,42,56,保留
+6-0,911,Ascending part of trapezius muscle.r,1396,Inferior trunk of brachial plexus.r,103,67,保留
+6-0,1273,External intercostal muscles.l,1968,Left subclavian artery,11,57,保留
+6-0,1273,External intercostal muscles.l,2413,Left subclavian vein,15,336,保留
+6-0,1274,External intercostal muscles.r,1965,Right subclavian artery,7,46,保留
+6-0,1274,External intercostal muscles.r,2414,Right subclavian vein,11,239,保留
+6-0,1291,Serratus anterior muscle.l,1387,Superior trunk of brachial plexus.l,9,9,保留
+6-0,1291,Serratus anterior muscle.l,1393,Middle trunk of brachial plexus.l,21,15,保留
+6-0,1291,Serratus anterior muscle.l,1397,Inferior trunk of brachial plexus.l,34,33,保留
+6-0,1291,Serratus anterior muscle.l,1968,Left subclavian artery,16,169,保留
+6-0,1291,Serratus anterior muscle.l,2413,Left subclavian vein,20,251,保留
+6-0,1292,Serratus anterior muscle.r,1385,Superior trunk of brachial plexus.r,9,9,保留
+6-0,1292,Serratus anterior muscle.r,1390,Middle trunk of brachial plexus.r,21,15,保留
+6-0,1292,Serratus anterior muscle.r,1396,Inferior trunk of brachial plexus.r,34,33,保留
+6-0,1292,Serratus anterior muscle.r,1965,Right subclavian artery,11,153,保留
+6-0,1292,Serratus anterior muscle.r,2414,Right subclavian vein,17,236,保留
+6-0,1293,Subclavius muscle.l,2413,Left subclavian vein,21,230,保留
+6-0,1294,Subclavius muscle.r,2414,Right subclavian vein,15,107,保留
+6-0,1373,Glossopharyngeal nerve (IX).r,1400,Roots of brachial plexus.r,15,0,解除
+6-0,1374,Glossopharyngeal nerve (IX).l,1401,Roots of brachial plexus.l,15,0,解除
+6-0,1385,Superior trunk of brachial plexus.r,1400,Roots of brachial plexus.r,15,15,保留
+6-0,1385,Superior trunk of brachial plexus.r,1404,Suprascapular nerve.r,12,0,解除
+6-0,1385,Superior trunk of brachial plexus.r,1405,Subclavian nerve.r,3,0,解除
+6-0,1385,Superior trunk of brachial plexus.r,1555,Anterior division of superior trunk of brachial plexus.r,6,6,保留
+6-0,1385,Superior trunk of brachial plexus.r,2176,(Deep branch of transverse cervical artery).r,21,0,解除
+6-0,1385,Superior trunk of brachial plexus.r,2177,Transverse cervical artery.r,0,16,新增
+6-0,1385,Superior trunk of brachial plexus.r,2865,Superficial investing cervical fascia.r,49,28,保留
+6-0,1387,Superior trunk of brachial plexus.l,1389,Anterior division of superior trunk of brachial plexus.l,6,6,保留
+6-0,1387,Superior trunk of brachial plexus.l,1401,Roots of brachial plexus.l,15,15,保留
+6-0,1387,Superior trunk of brachial plexus.l,1408,Suprascapular nerve.l,12,0,解除
+6-0,1387,Superior trunk of brachial plexus.l,1409,Subclavian nerve.l,3,0,解除
+6-0,1387,Superior trunk of brachial plexus.l,2178,(Deep branch of transverse cervical artery).l,21,0,解除
+6-0,1387,Superior trunk of brachial plexus.l,2179,Transverse cervical artery.l,0,16,新增
+6-0,1387,Superior trunk of brachial plexus.l,2864,Superficial investing cervical fascia.l,49,28,保留
+6-0,1390,Middle trunk of brachial plexus.r,1391,Anterior division of middle trunk of brachial plexus.r,8,8,保留
+6-0,1390,Middle trunk of brachial plexus.r,1392,Posterior division of middle trunk of brachial plexus.r,4,4,保留
+6-0,1390,Middle trunk of brachial plexus.r,1400,Roots of brachial plexus.r,3,2,保留
+6-0,1390,Middle trunk of brachial plexus.r,1404,Suprascapular nerve.r,13,0,解除
+6-0,1390,Middle trunk of brachial plexus.r,1405,Subclavian nerve.r,0,12,新增
+6-0,1390,Middle trunk of brachial plexus.r,2176,(Deep branch of transverse cervical artery).r,0,12,新增
+6-0,1393,Middle trunk of brachial plexus.l,1394,Anterior division of middle trunk of brachial plexus.l,8,8,保留
+6-0,1393,Middle trunk of brachial plexus.l,1395,Posterior division of middle trunk of brachial plexus.l,4,4,保留
+6-0,1393,Middle trunk of brachial plexus.l,1401,Roots of brachial plexus.l,3,2,保留
+6-0,1393,Middle trunk of brachial plexus.l,1408,Suprascapular nerve.l,13,0,解除
+6-0,1393,Middle trunk of brachial plexus.l,1409,Subclavian nerve.l,0,12,新增
+6-0,1393,Middle trunk of brachial plexus.l,2178,(Deep branch of transverse cervical artery).l,0,12,新增
+6-0,1396,Inferior trunk of brachial plexus.r,1400,Roots of brachial plexus.r,14,5,保留
+6-0,1396,Inferior trunk of brachial plexus.r,1556,Anterior division of inferior trunk of brachial plexus.r,8,8,保留
+6-0,1396,Inferior trunk of brachial plexus.r,1557,Posterior division of inferior trunk of brachial plexus.r,5,5,保留
+6-0,1396,Inferior trunk of brachial plexus.r,1558,Medial pectoral nerve.r,14,31,保留
+6-0,1397,Inferior trunk of brachial plexus.l,1398,Anterior division of inferior trunk of brachial plexus.l,8,8,保留
+6-0,1397,Inferior trunk of brachial plexus.l,1399,Posterior division of inferior trunk of brachial plexus.l,5,5,保留
+6-0,1397,Inferior trunk of brachial plexus.l,1401,Roots of brachial plexus.l,14,5,保留
+6-0,1397,Inferior trunk of brachial plexus.l,1559,Medial pectoral nerve.l,14,31,保留
+6-0,1400,Roots of brachial plexus.r,1402,Dorsal scapular nerve.r,6,37,保留
+6-0,1400,Roots of brachial plexus.r,1403,Long thoracic nerve.r,13,0,解除
+6-0,1400,Roots of brachial plexus.r,1480,Intercostal nerves.r,55,37,保留
+6-0,1400,Roots of brachial plexus.r,1553,Posterior root of spinal nerve.r,17,29,保留
+6-0,1400,Roots of brachial plexus.r,1554,Anterior root of spinal nerve.r,22,33,保留
+6-0,1400,Roots of brachial plexus.r,1876,Spinal ganglion.r,104,244,保留
+6-0,1400,Roots of brachial plexus.r,2162,Vertebral artery.r,37,0,解除
+6-0,1400,Roots of brachial plexus.r,2172,Inferior thyroid artery.r,0,156,新增
+6-0,1400,Roots of brachial plexus.r,2189,Deep cervical artery.r,14,0,解除
+6-0,1400,Roots of brachial plexus.r,2317,Vertebral vein.r,38,94,保留
+6-0,1400,Roots of brachial plexus.r,2373,External jugular vein.r,0,230,新增
+6-0,1400,Roots of brachial plexus.r,2865,Superficial investing cervical fascia.r,21,395,保留
+6-0,1401,Roots of brachial plexus.l,1406,Dorsal scapular nerve.l,6,37,保留
+6-0,1401,Roots of brachial plexus.l,1407,Long thoracic nerve.l,13,0,解除
+6-0,1401,Roots of brachial plexus.l,1481,Intercostal nerves.l,55,34,保留
+6-0,1401,Roots of brachial plexus.l,1576,Posterior root of spinal nerve.l,17,30,保留
+6-0,1401,Roots of brachial plexus.l,1577,Anterior root of spinal nerve.l,22,34,保留
+6-0,1401,Roots of brachial plexus.l,1875,Spinal ganglion.l,104,243,保留
+6-0,1401,Roots of brachial plexus.l,2164,Vertebral artery.l,37,0,解除
+6-0,1401,Roots of brachial plexus.l,2173,Inferior thyroid artery.l,0,159,新增
+6-0,1401,Roots of brachial plexus.l,2190,Deep cervical artery.l,14,0,解除
+6-0,1401,Roots of brachial plexus.l,2318,Vertebral vein.l,38,96,保留
+6-0,1401,Roots of brachial plexus.l,2375,External jugular vein.l,0,236,新增
+6-0,1401,Roots of brachial plexus.l,2864,Superficial investing cervical fascia.l,21,392,保留
+6-0,1403,Long thoracic nerve.r,1965,Right subclavian artery,4,40,保留
+6-0,1403,Long thoracic nerve.r,2414,Right subclavian vein,2,8,保留
+6-0,1405,Subclavian nerve.r,1965,Right subclavian artery,5,19,保留
+6-0,1405,Subclavian nerve.r,2414,Right subclavian vein,7,0,解除
+6-0,1407,Long thoracic nerve.l,1968,Left subclavian artery,5,16,保留
+6-0,1407,Long thoracic nerve.l,2413,Left subclavian vein,4,20,保留
+6-0,1409,Subclavian nerve.l,1968,Left subclavian artery,6,0,解除
+6-0,1409,Subclavian nerve.l,2413,Left subclavian vein,8,0,解除
+6-0,1480,Intercostal nerves.r,2414,Right subclavian vein,2,0,解除
+6-0,1558,Medial pectoral nerve.r,1965,Right subclavian artery,7,72,保留
+6-0,1558,Medial pectoral nerve.r,2414,Right subclavian vein,4,33,保留
+6-0,1559,Medial pectoral nerve.l,1968,Left subclavian artery,6,36,保留
+6-0,1559,Medial pectoral nerve.l,2413,Left subclavian vein,6,58,保留
+6-0,1927,Apical segmental artery of left lung,1968,Left subclavian artery,9,43,保留
+6-0,1963,Brachiocephalic trunk,1965,Right subclavian artery,7,24,保留
+6-0,1964,Right common carotid artery,1965,Right subclavian artery,10,36,保留
+6-0,1965,Right subclavian artery,2162,Vertebral artery.r,3,26,保留
+6-0,1965,Right subclavian artery,2169,Internal thoracic artery.r,2,25,保留
+6-0,1965,Right subclavian artery,2181,Thyrocervical trunk.r,4,48,保留
+6-0,1965,Right subclavian artery,2188,Costocervical trunk.r,5,35,保留
+6-0,1965,Right subclavian artery,2243,Axillary artery.r,3,13,保留
+6-0,1965,Right subclavian artery,2829,Superior lobe of right lung,22,112,保留
+6-0,1966,Aortic arch,1968,Left subclavian artery,18,40,保留
+6-0,1968,Left subclavian artery,2164,Vertebral artery.l,4,7,保留
+6-0,1968,Left subclavian artery,2166,Internal thoracic artery.l,3,25,保留
+6-0,1968,Left subclavian artery,2182,Thyrocervical trunk.l,13,47,保留
+6-0,1968,Left subclavian artery,2240,Axillary artery.l,4,9,保留
+6-0,1968,Left subclavian artery,2826,Superior lobe of left lung,35,102,保留
+6-0,2166,Internal thoracic artery.l,2413,Left subclavian vein,4,20,保留
+6-0,2169,Internal thoracic artery.r,2414,Right subclavian vein,7,57,保留
+6-0,2191,Thoraco-acromial artery.l,2413,Left subclavian vein,3,21,保留
+6-0,2194,Thoraco-acromial artery.r,2414,Right subclavian vein,2,3,保留
+6-0,2317,Vertebral vein.r,2414,Right subclavian vein,2,13,保留
+6-0,2318,Vertebral vein.l,2413,Left subclavian vein,6,14,保留
+6-0,2325,Right brachiocephalic vein,2414,Right subclavian vein,19,112,保留
+6-0,2328,Left brachiocephalic vein,2413,Left subclavian vein,11,32,保留
+6-0,2359,Internal jugular vein.l,2413,Left subclavian vein,11,46,保留
+6-0,2370,Anterior jugular vein.l,2413,Left subclavian vein,2,6,保留
+6-0,2372,Suprascapular vein.r,2414,Right subclavian vein,3,74,保留
+6-0,2373,External jugular vein.r,2414,Right subclavian vein,8,57,保留
+6-0,2374,Suprascapular vein.l,2413,Left subclavian vein,2,71,保留
+6-0,2375,External jugular vein.l,2413,Left subclavian vein,15,91,保留
+6-0,2408,Axillary vein.r,2414,Right subclavian vein,2,2,保留
+6-0,2412,Axillary vein.l,2413,Left subclavian vein,3,1,保留
+6-0,2413,Left subclavian vein,2678,Supraclavicular nodes.l,12,44,保留
+6-0,2413,Left subclavian vein,2696,Infraclavicular nodes.l,2,44,保留
+6-0,2413,Left subclavian vein,2826,Superior lobe of left lung,20,120,保留
+6-0,2413,Left subclavian vein,2884,Clavipectoral fascia.l,12,185,保留
+6-0,2414,Right subclavian vein,2679,Supraclavicular nodes.r,4,24,保留
+6-0,2414,Right subclavian vein,2829,Superior lobe of right lung,19,144,保留
+6-0,2414,Right subclavian vein,2885,Clavipectoral fascia.r,10,115,保留
+5-0,151,Occipital bone,1375,Vagus nerve (X).r,21,21,保留
+5-0,151,Occipital bone,1376,Vagus nerve (X).l,21,21,保留
+5-0,272,Vertebra T5,1375,Vagus nerve (X).r,39,39,保留
+5-0,272,Vertebra T5,1376,Vagus nerve (X).l,21,21,保留
+5-0,273,Vertebra T6,1375,Vagus nerve (X).r,40,40,保留
+5-0,274,Vertebra T7,1375,Vagus nerve (X).r,38,38,保留
+5-0,633,Intervertebral disc T5-T6,1375,Vagus nerve (X).r,31,31,保留
+5-0,634,Intervertebral disc T6-T7,1375,Vagus nerve (X).r,31,31,保留
+5-0,662,Anterior longitudinal ligament,1375,Vagus nerve (X).r,42,42,保留
+5-0,662,Anterior longitudinal ligament,1376,Vagus nerve (X).l,21,21,保留
+5-0,738,Superior pharyngeal constrictor.l,1376,Vagus nerve (X).l,34,34,保留
+5-0,739,Superior pharyngeal constrictor.r,1375,Vagus nerve (X).r,30,30,保留
+5-0,1272,Diaphragm,1375,Vagus nerve (X).r,177,177,保留
+5-0,1373,Glossopharyngeal nerve (IX).r,1375,Vagus nerve (X).r,29,29,保留
+5-0,1374,Glossopharyngeal nerve (IX).l,1376,Vagus nerve (X).l,29,29,保留
+5-0,1375,Vagus nerve (X).r,1377,Accessory nerve (XI).r,15,15,保留
+5-0,1375,Vagus nerve (X).r,1379,Hypoglossal nerve (XII).r,22,22,保留
+5-0,1375,Vagus nerve (X).r,1586,Medulla oblongata.r,59,59,保留
+5-0,1375,Vagus nerve (X).r,1587,Olive.r,9,9,保留
+5-0,1375,Vagus nerve (X).r,1594,Nucleus ambiguus.r,42,42,保留
+5-0,1375,Vagus nerve (X).r,1598,Nucleus of solitary tract.r,13,13,保留
+5-0,1375,Vagus nerve (X).r,1602,Posterior nucleus of vagus nerve.r,21,21,保留
+5-0,1375,Vagus nerve (X).r,1964,Right common carotid artery,61,0,解除
+5-0,1375,Vagus nerve (X).r,1974,Thoracic aorta,41,41,保留
+5-0,1375,Vagus nerve (X).r,1980,Splenic artery,99,99,保留
+5-0,1375,Vagus nerve (X).r,1981,Anterior inferior pancreaticoduodenal artery,36,36,保留
+5-0,1375,Vagus nerve (X).r,2008,Abdominal aorta,67,67,保留
+5-0,1375,Vagus nerve (X).r,2139,Internal carotid artery.r,13,0,解除
+5-0,1375,Vagus nerve (X).r,2162,Vertebral artery.r,24,24,保留
+5-0,1375,Vagus nerve (X).r,2163,Posterior inferior cerebellar artery.r,68,68,保留
+5-0,1375,Vagus nerve (X).r,2313,Azygos vein,49,49,保留
+5-0,1375,Vagus nerve (X).r,2441,Inferior vena cava (abdominal part),42,42,保留
+5-0,1375,Vagus nerve (X).r,2488,Left gastro-omental vein,30,30,保留
+5-0,1375,Vagus nerve (X).r,2490,Splenic vein,121,121,保留
+5-0,1375,Vagus nerve (X).r,2491,Inferior mesenteric vein,87,87,保留
+5-0,1375,Vagus nerve (X).r,2732,Node of arch of azygos vein,22,22,保留
+5-0,1375,Vagus nerve (X).r,2758,Mesocolon,14,14,保留
+5-0,1375,Vagus nerve (X).r,2769,Stomach,250,250,保留
+5-0,1375,Vagus nerve (X).r,2770,Mucosa of stomach,212,212,保留
+5-0,1375,Vagus nerve (X).r,2771,Liver,88,88,保留
+5-0,1375,Vagus nerve (X).r,2776,Left posterior lateral segment of liver (II),67,67,保留
+5-0,1375,Vagus nerve (X).r,2790,Tongue,19,19,保留
+5-0,1375,Vagus nerve (X).r,2792,Pancreas,93,93,保留
+5-0,1375,Vagus nerve (X).r,2815,Right main bronchus,33,33,保留
+5-0,1375,Vagus nerve (X).r,2823,Oropharynx,33,33,保留
+5-0,1375,Vagus nerve (X).r,2825,Inferior lobe of left lung,35,35,保留
+5-0,1375,Vagus nerve (X).r,2829,Superior lobe of right lung,47,47,保留
+5-0,1375,Vagus nerve (X).r,2849,Thyroid gland,28,0,解除
+5-0,1375,Vagus nerve (X).r,2866,Diaphragmatic fascia,113,113,保留
+5-0,1376,Vagus nerve (X).l,1378,Accessory nerve (XI).l,15,15,保留
+5-0,1376,Vagus nerve (X).l,1380,Hypoglossal nerve (XII).l,23,23,保留
+5-0,1376,Vagus nerve (X).l,1583,Medulla oblongata.l,66,66,保留
+5-0,1376,Vagus nerve (X).l,1584,Olive.l,9,9,保留
+5-0,1376,Vagus nerve (X).l,1593,Nucleus ambiguus.l,46,46,保留
+5-0,1376,Vagus nerve (X).l,1597,Nucleus of solitary tract.l,14,14,保留
+5-0,1376,Vagus nerve (X).l,1601,Posterior nucleus of vagus nerve.l,21,21,保留
+5-0,1376,Vagus nerve (X).l,1966,Aortic arch,44,44,保留
+5-0,1376,Vagus nerve (X).l,1967,Left common carotid artery,92,0,解除
+5-0,1376,Vagus nerve (X).l,1974,Thoracic aorta,15,15,保留
+5-0,1376,Vagus nerve (X).l,2140,Internal carotid artery.l,13,0,解除
+5-0,1376,Vagus nerve (X).l,2164,Vertebral artery.l,24,24,保留
+5-0,1376,Vagus nerve (X).l,2165,Posterior inferior cerebellar artery.l,76,76,保留
+5-0,1376,Vagus nerve (X).l,2790,Tongue,22,22,保留
+5-0,1376,Vagus nerve (X).l,2810,Left main bronchus,34,34,保留
+5-0,1376,Vagus nerve (X).l,2823,Oropharynx,28,28,保留
+5-0,1376,Vagus nerve (X).l,2826,Superior lobe of left lung,10,11,保留
+5-0,1376,Vagus nerve (X).l,2849,Thyroid gland,35,6,保留
+12-1,579,Ulnocapitate ligament.l,1455,Superficial branch of ulnar nerve.l,3,0,解除
+12-1,1142,Flexor digitorum profundus.l,1475,(Communicating branch of median nerve with ulnar nerve).l,80,78,保留
+12-1,1143,Flexor digitorum profundus.r,1469,(Communicating branch of median nerve with ulnar nerve).r,80,79,保留
+12-1,1152,Humeral head of flexor carpi ulnaris.l,1455,Superficial branch of ulnar nerve.l,57,36,保留
+12-1,1153,Humeral head of flexor carpi ulnaris.r,1453,Superficial branch of ulnar nerve.r,57,35,保留
+12-1,1248,Common flexor tendon sheath.l,1475,(Communicating branch of median nerve with ulnar nerve).l,30,30,保留
+12-1,1249,Common flexor tendon sheath.r,1469,(Communicating branch of median nerve with ulnar nerve).r,28,30,保留
+12-1,1447,Dorsal branch of ulnar nerve.r,1453,Superficial branch of ulnar nerve.r,10,14,保留
+12-1,1449,Dorsal branch of ulnar nerve.l,1455,Superficial branch of ulnar nerve.l,10,16,保留
+12-1,1450,Proper palmar digital branches of ulnar nerve.r,1453,Superficial branch of ulnar nerve.r,4,3,保留
+12-1,1451,Proper palmar digital branches of ulnar nerve.l,1455,Superficial branch of ulnar nerve.l,4,2,保留
+12-1,1452,Common palmar digital branches of ulnar nerve.r,1453,Superficial branch of ulnar nerve.r,5,2,保留
+12-1,1453,Superficial branch of ulnar nerve.r,1457,Deep branch of ulnar nerve.r,16,4,保留
+12-1,1453,Superficial branch of ulnar nerve.r,1459,Ulnar nerve.r,4,5,保留
+12-1,1453,Superficial branch of ulnar nerve.r,1469,(Communicating branch of median nerve with ulnar nerve).r,17,9,保留
+12-1,1453,Superficial branch of ulnar nerve.r,2889,Antebrachial fascia.r,8,12,保留
+12-1,1454,Common palmar digital branches of ulnar nerve.l,1455,Superficial branch of ulnar nerve.l,5,2,保留
+12-1,1455,Superficial branch of ulnar nerve.l,1461,Deep branch of ulnar nerve.l,16,4,保留
+12-1,1455,Superficial branch of ulnar nerve.l,1463,Ulnar nerve.l,4,6,保留
+12-1,1455,Superficial branch of ulnar nerve.l,1475,(Communicating branch of median nerve with ulnar nerve).l,17,9,保留
+12-1,1455,Superficial branch of ulnar nerve.l,2888,Antebrachial fascia.l,8,13,保留
+12-1,1469,(Communicating branch of median nerve with ulnar nerve).r,1470,Median nerve.r,32,5,保留
+12-1,1469,(Communicating branch of median nerve with ulnar nerve).r,2212,Deep palmar arch.r,16,2,保留
+12-1,1469,(Communicating branch of median nerve with ulnar nerve).r,2393,Superficial venous palmar arch.r,17,0,解除
+12-1,1469,(Communicating branch of median nerve with ulnar nerve).r,2399,Deep venous palmar arch.r,6,22,保留
+12-1,1475,(Communicating branch of median nerve with ulnar nerve).l,1476,Median nerve.l,32,5,保留
+12-1,1475,(Communicating branch of median nerve with ulnar nerve).l,2213,Deep palmar arch.l,16,4,保留
+12-1,1475,(Communicating branch of median nerve with ulnar nerve).l,2395,Superficial venous palmar arch.l,17,0,解除
+12-1,1475,(Communicating branch of median nerve with ulnar nerve).l,2400,Deep venous palmar arch.l,6,21,保留
+20-0,60,Femur.l,1493,Saphenous nerve.l,3,3,保留
+20-0,61,Femur.r,1487,Saphenous nerve.r,3,3,保留
+20-0,66,Tibia.l,1493,Saphenous nerve.l,96,0,解除
+20-0,67,Tibia.r,1487,Saphenous nerve.r,96,0,解除
+20-0,401,Articular capsule of knee joint.l,1493,Saphenous nerve.l,12,0,解除
+20-0,402,Articular capsule of knee joint.r,1487,Saphenous nerve.r,12,0,解除
+20-0,403,Deep part of tibial collateral ligament.l,1493,Saphenous nerve.l,27,18,保留
+20-0,404,Deep part of tibial collateral ligament.r,1487,Saphenous nerve.r,27,19,保留
+20-0,411,Medial meniscus.l,1493,Saphenous nerve.l,8,0,解除
+20-0,412,Medial meniscus.r,1487,Saphenous nerve.r,8,0,解除
+20-0,425,Superficial part of tibial collateral ligament.l,1493,Saphenous nerve.l,19,23,保留
+20-0,426,Superficial part of tibial collateral ligament.r,1487,Saphenous nerve.r,17,19,保留
+20-0,916,Ventral parts of lateral intertransversarii lumborum muscles.l,1502,Femoral nerve.l,42,42,保留
+20-0,917,Ventral parts of lateral intertransversarii lumborum muscles.r,1500,Femoral nerve.r,42,42,保留
+20-0,990,Medial patellar retinaculum.l,1493,Saphenous nerve.l,12,12,保留
+20-0,991,Medial patellar retinaculum.r,1487,Saphenous nerve.r,12,12,保留
+20-0,994,Sartorius muscle.l,1493,Saphenous nerve.l,52,52,保留
+20-0,994,Sartorius muscle.l,1499,Anterior cutaneous branches of femoral nerve.l,41,41,保留
+20-0,994,Sartorius muscle.l,1502,Femoral nerve.l,24,24,保留
+20-0,995,Sartorius muscle.r,1487,Saphenous nerve.r,52,52,保留
+20-0,995,Sartorius muscle.r,1498,Anterior cutaneous branches of femoral nerve.r,41,41,保留
+20-0,995,Sartorius muscle.r,1500,Femoral nerve.r,24,24,保留
+20-0,1000,Vastus medialis muscle.l,1499,Anterior cutaneous branches of femoral nerve.l,36,36,保留
+20-0,1000,Vastus medialis muscle.l,1502,Femoral nerve.l,5,5,保留
+20-0,1001,Vastus medialis muscle.r,1498,Anterior cutaneous branches of femoral nerve.r,36,36,保留
+20-0,1001,Vastus medialis muscle.r,1500,Femoral nerve.r,5,5,保留
+20-0,1012,Iliacus muscle.l,1502,Femoral nerve.l,21,21,保留
+20-0,1013,Iliacus muscle.r,1500,Femoral nerve.r,21,21,保留
+20-0,1014,Psoas major.l,1502,Femoral nerve.l,71,72,保留
+20-0,1015,Psoas major.r,1500,Femoral nerve.r,71,71,保留
+20-0,1022,Adductor longus.l,1494,Medial crural cutaneous branches of saphenous nerve.l,48,48,保留
+20-0,1023,Adductor longus.r,1488,Medial crural cutaneous branches of saphenous nerve.r,48,48,保留
+20-0,1028,Gracilis muscle.l,1493,Saphenous nerve.l,10,13,保留
+20-0,1029,Gracilis muscle.r,1487,Saphenous nerve.r,10,12,保留
+20-0,1032,Pectineus muscle.l,1493,Saphenous nerve.l,8,0,解除
+20-0,1032,Pectineus muscle.l,1499,Anterior cutaneous branches of femoral nerve.l,24,80,保留
+20-0,1032,Pectineus muscle.l,1502,Femoral nerve.l,31,32,保留
+20-0,1033,Pectineus muscle.r,1487,Saphenous nerve.r,8,0,解除
+20-0,1033,Pectineus muscle.r,1498,Anterior cutaneous branches of femoral nerve.r,24,80,保留
+20-0,1033,Pectineus muscle.r,1500,Femoral nerve.r,31,32,保留
+20-0,1064,Flexor digitorum longus.l,1493,Saphenous nerve.l,8,0,解除
+20-0,1065,Flexor digitorum longus.r,1487,Saphenous nerve.r,8,0,解除
+20-0,1076,Medial head of gastrocnemius.l,1493,Saphenous nerve.l,41,49,保留
+20-0,1077,Medial head of gastrocnemius.r,1487,Saphenous nerve.r,41,51,保留
+20-0,1080,Soleus muscle.l,1493,Saphenous nerve.l,31,0,解除
+20-0,1081,Soleus muscle.r,1487,Saphenous nerve.r,31,0,解除
+20-0,1084,Semimembranosus muscle.l,1493,Saphenous nerve.l,31,53,保留
+20-0,1085,Semimembranosus muscle.r,1487,Saphenous nerve.r,31,53,保留
+20-0,1086,Semitendinosus muscle.l,1493,Saphenous nerve.l,25,0,解除
+20-0,1087,Semitendinosus muscle.r,1487,Saphenous nerve.r,25,0,解除
+20-0,1309,Medial femoral intermuscular septum.l,1493,Saphenous nerve.l,28,28,保留
+20-0,1309,Medial femoral intermuscular septum.l,1499,Anterior cutaneous branches of femoral nerve.l,19,19,保留
+20-0,1309,Medial femoral intermuscular septum.l,1502,Femoral nerve.l,15,15,保留
+20-0,1310,Medial femoral intermuscular septum.r,1487,Saphenous nerve.r,28,28,保留
+20-0,1310,Medial femoral intermuscular septum.r,1498,Anterior cutaneous branches of femoral nerve.r,19,19,保留
+20-0,1310,Medial femoral intermuscular septum.r,1500,Femoral nerve.r,15,15,保留
+20-0,1321,Transverse intermuscular septum of leg.l,1493,Saphenous nerve.l,12,20,保留
+20-0,1322,Transverse intermuscular septum of leg.r,1487,Saphenous nerve.r,12,21,保留
+20-0,1482,Iliohypogastric nerve.r,1500,Femoral nerve.r,6,6,保留
+20-0,1483,Iliohypogastric nerve.l,1502,Femoral nerve.l,6,6,保留
+20-0,1486,Infrapatellar branch of saphenous nerve.r,1487,Saphenous nerve.r,6,6,保留
+20-0,1487,Saphenous nerve.r,1488,Medial crural cutaneous branches of saphenous nerve.r,9,10,保留
+20-0,1487,Saphenous nerve.r,1498,Anterior cutaneous branches of femoral nerve.r,10,12,保留
+20-0,1487,Saphenous nerve.r,1500,Femoral nerve.r,16,9,保留
+20-0,1487,Saphenous nerve.r,2253,Deep femoral artery.r,15,0,解除
+20-0,1487,Saphenous nerve.r,2305,Femoral artery.r,69,41,保留
+20-0,1487,Saphenous nerve.r,2445,Great saphenous vein.r,63,88,保留
+20-0,1487,Saphenous nerve.r,2478,Femoral vein.r,28,0,解除
+20-0,1487,Saphenous nerve.r,2863,Human skin,27,27,保留
+20-0,1487,Saphenous nerve.r,2877,Crural fascia.r,113,190,保留
+20-0,1488,Medial crural cutaneous branches of saphenous nerve.r,1498,Anterior cutaneous branches of femoral nerve.r,14,14,保留
+20-0,1488,Medial crural cutaneous branches of saphenous nerve.r,1500,Femoral nerve.r,24,11,保留
+20-0,1488,Medial crural cutaneous branches of saphenous nerve.r,2253,Deep femoral artery.r,48,0,解除
+20-0,1488,Medial crural cutaneous branches of saphenous nerve.r,2305,Femoral artery.r,48,0,解除
+20-0,1488,Medial crural cutaneous branches of saphenous nerve.r,2445,Great saphenous vein.r,50,50,保留
+20-0,1488,Medial crural cutaneous branches of saphenous nerve.r,2478,Femoral vein.r,48,0,解除
+20-0,1488,Medial crural cutaneous branches of saphenous nerve.r,2879,Fascia lata.r,52,62,保留
+20-0,1492,Infrapatellar branch of saphenous nerve.l,1493,Saphenous nerve.l,6,6,保留
+20-0,1493,Saphenous nerve.l,1494,Medial crural cutaneous branches of saphenous nerve.l,9,10,保留
+20-0,1493,Saphenous nerve.l,1499,Anterior cutaneous branches of femoral nerve.l,10,12,保留
+20-0,1493,Saphenous nerve.l,1502,Femoral nerve.l,16,9,保留
+20-0,1493,Saphenous nerve.l,2254,Deep femoral artery.l,15,0,解除
+20-0,1493,Saphenous nerve.l,2307,Femoral artery.l,69,41,保留
+20-0,1493,Saphenous nerve.l,2447,Great saphenous vein.l,63,90,保留
+20-0,1493,Saphenous nerve.l,2481,Femoral vein.l,28,0,解除
+20-0,1493,Saphenous nerve.l,2863,Human skin,28,28,保留
+20-0,1493,Saphenous nerve.l,2876,Crural fascia.l,113,190,保留
+20-0,1494,Medial crural cutaneous branches of saphenous nerve.l,1499,Anterior cutaneous branches of femoral nerve.l,14,14,保留
+20-0,1494,Medial crural cutaneous branches of saphenous nerve.l,1502,Femoral nerve.l,24,11,保留
+20-0,1494,Medial crural cutaneous branches of saphenous nerve.l,2254,Deep femoral artery.l,48,0,解除
+20-0,1494,Medial crural cutaneous branches of saphenous nerve.l,2307,Femoral artery.l,48,0,解除
+20-0,1494,Medial crural cutaneous branches of saphenous nerve.l,2447,Great saphenous vein.l,50,50,保留
+20-0,1494,Medial crural cutaneous branches of saphenous nerve.l,2481,Femoral vein.l,48,0,解除
+20-0,1494,Medial crural cutaneous branches of saphenous nerve.l,2878,Fascia lata.l,52,62,保留
+20-0,1498,Anterior cutaneous branches of femoral nerve.r,1500,Femoral nerve.r,22,27,保留
+20-0,1498,Anterior cutaneous branches of femoral nerve.r,2253,Deep femoral artery.r,17,0,解除
+20-0,1498,Anterior cutaneous branches of femoral nerve.r,2305,Femoral artery.r,36,180,保留
+20-0,1498,Anterior cutaneous branches of femoral nerve.r,2478,Femoral vein.r,33,97,保留
+20-0,1498,Anterior cutaneous branches of femoral nerve.r,2879,Fascia lata.r,58,58,保留
+20-0,1499,Anterior cutaneous branches of femoral nerve.l,1502,Femoral nerve.l,22,27,保留
+20-0,1499,Anterior cutaneous branches of femoral nerve.l,2254,Deep femoral artery.l,17,0,解除
+20-0,1499,Anterior cutaneous branches of femoral nerve.l,2307,Femoral artery.l,36,180,保留
+20-0,1499,Anterior cutaneous branches of femoral nerve.l,2481,Femoral vein.l,33,96,保留
+20-0,1499,Anterior cutaneous branches of femoral nerve.l,2878,Fascia lata.l,58,58,保留
+20-0,1500,Femoral nerve.r,1501,Lateral femoral cutaneous nerve.r,8,8,保留
+20-0,1500,Femoral nerve.r,1504,Obturator nerve.r,19,19,保留
+20-0,1500,Femoral nerve.r,1510,Genitofemoral nerve.r,12,12,保留
+20-0,1500,Femoral nerve.r,1553,Posterior root of spinal nerve.r,7,7,保留
+20-0,1500,Femoral nerve.r,1554,Anterior root of spinal nerve.r,3,3,保留
+20-0,1500,Femoral nerve.r,1876,Spinal ganglion.r,23,23,保留
+20-0,1500,Femoral nerve.r,2002,Right testicular artery.r,6,4,保留
+20-0,1500,Femoral nerve.r,2253,Deep femoral artery.r,11,0,解除
+20-0,1500,Femoral nerve.r,2305,Femoral artery.r,53,64,保留
+20-0,1500,Femoral nerve.r,2420,Right testicular vein,5,3,保留
+20-0,1500,Femoral nerve.r,2443,Lumbar veins.r,7,0,解除
+20-0,1500,Femoral nerve.r,2478,Femoral vein.r,28,44,保留
+20-0,1500,Femoral nerve.r,2525,Deep external pudendal artery.r,4,0,解除
+20-0,1500,Femoral nerve.r,2760,Ascending colon,60,60,保留
+20-0,1500,Femoral nerve.r,2763,Free taenia,18,18,保留
+20-0,1500,Femoral nerve.r,2767,Vermiform appendix,28,28,保留
+20-0,1500,Femoral nerve.r,2862,Right kidney,28,28,保留
+20-0,1500,Femoral nerve.r,2868,Iliopsoas fascia.r,92,92,保留
+20-0,1500,Femoral nerve.r,2879,Fascia lata.r,3,3,保留
+20-0,1502,Femoral nerve.l,1503,Lateral femoral cutaneous nerve.l,8,8,保留
+20-0,1502,Femoral nerve.l,1507,Obturator nerve.l,19,19,保留
+20-0,1502,Femoral nerve.l,1513,Genitofemoral nerve.l,12,12,保留
+20-0,1502,Femoral nerve.l,1576,Posterior root of spinal nerve.l,7,7,保留
+20-0,1502,Femoral nerve.l,1577,Anterior root of spinal nerve.l,3,3,保留
+20-0,1502,Femoral nerve.l,1875,Spinal ganglion.l,23,23,保留
+20-0,1502,Femoral nerve.l,2254,Deep femoral artery.l,11,0,解除
+20-0,1502,Femoral nerve.l,2307,Femoral artery.l,53,64,保留
+20-0,1502,Femoral nerve.l,2442,Lumbar veins.l,8,0,解除
+20-0,1502,Femoral nerve.l,2481,Femoral vein.l,28,42,保留
+20-0,1502,Femoral nerve.l,2505,Left testicular artery,6,4,保留
+20-0,1502,Femoral nerve.l,2506,Left testicular vein,5,4,保留
+20-0,1502,Femoral nerve.l,2527,Deep external pudendal artery.l,4,0,解除
+20-0,1502,Femoral nerve.l,2761,Descending colon,62,62,保留
+20-0,1502,Femoral nerve.l,2763,Free taenia,10,10,保留
+20-0,1502,Femoral nerve.l,2861,Left kidney,26,26,保留
+20-0,1502,Femoral nerve.l,2867,Iliopsoas fascia.l,53,53,保留
+20-0,1502,Femoral nerve.l,2878,Fascia lata.l,3,3,保留
+23-0,58,Talus.l,1538,Tibial nerve.l,3,0,解除
+23-0,59,Talus.r,1531,Tibial nerve.r,3,0,解除
+23-0,369,Posterior talocalcaneal ligament.l,1538,Tibial nerve.l,9,7,保留
+23-0,369,Posterior talocalcaneal ligament.l,1541,Lateral plantar nerve.l,10,21,保留
+23-0,369,Posterior talocalcaneal ligament.l,1542,Medial plantar nerve.l,5,14,保留
+23-0,370,Posterior talocalcaneal ligament.r,1531,Tibial nerve.r,9,7,保留
+23-0,370,Posterior talocalcaneal ligament.r,1534,Lateral plantar nerve.r,10,19,保留
+23-0,370,Posterior talocalcaneal ligament.r,1535,Medial plantar nerve.r,5,14,保留
+23-0,1038,Abductor hallucis.l,1541,Lateral plantar nerve.l,63,60,保留
+23-0,1039,Abductor hallucis.r,1534,Lateral plantar nerve.r,63,60,保留
+23-0,1052,Flexor digitorum brevis.l,1541,Lateral plantar nerve.l,31,33,保留
+23-0,1053,Flexor digitorum brevis.r,1534,Lateral plantar nerve.r,31,37,保留
+23-0,1058,Lumbrical muscles of foot.l,1542,Medial plantar nerve.l,14,14,保留
+23-0,1059,Lumbrical muscles of foot.r,1535,Medial plantar nerve.r,14,14,保留
+23-0,1062,Quadratus plantae muscle.l,1541,Lateral plantar nerve.l,33,28,保留
+23-0,1063,Quadratus plantae muscle.r,1534,Lateral plantar nerve.r,33,29,保留
+23-0,1064,Flexor digitorum longus.l,1541,Lateral plantar nerve.l,20,20,保留
+23-0,1065,Flexor digitorum longus.r,1534,Lateral plantar nerve.r,20,20,保留
+23-0,1066,Flexor hallucis longus.l,1541,Lateral plantar nerve.l,25,30,保留
+23-0,1066,Flexor hallucis longus.l,1542,Medial plantar nerve.l,66,70,保留
+23-0,1067,Flexor hallucis longus.r,1534,Lateral plantar nerve.r,25,30,保留
+23-0,1067,Flexor hallucis longus.r,1535,Medial plantar nerve.r,66,70,保留
+23-0,1068,Popliteus muscle.l,1538,Tibial nerve.l,12,12,保留
+23-0,1069,Popliteus muscle.r,1531,Tibial nerve.r,12,12,保留
+23-0,1070,Tibialis posterior muscle.l,1538,Tibial nerve.l,16,16,保留
+23-0,1071,Tibialis posterior muscle.r,1531,Tibial nerve.r,16,16,保留
+23-0,1078,Plantaris muscle.l,1538,Tibial nerve.l,31,30,保留
+23-0,1079,Plantaris muscle.r,1531,Tibial nerve.r,31,31,保留
+23-0,1080,Soleus muscle.l,1538,Tibial nerve.l,21,21,保留
+23-0,1081,Soleus muscle.r,1531,Tibial nerve.r,21,21,保留
+23-0,1110,Tendon sheath of flexor digitorum longus.l,1538,Tibial nerve.l,28,0,解除
+23-0,1110,Tendon sheath of flexor digitorum longus.l,1541,Lateral plantar nerve.l,33,33,保留
+23-0,1111,Tendon sheath of flexor digitorum longus.r,1531,Tibial nerve.r,28,0,解除
+23-0,1111,Tendon sheath of flexor digitorum longus.r,1534,Lateral plantar nerve.r,33,33,保留
+23-0,1112,Tendon sheath of flexor hallucis longus.l,1541,Lateral plantar nerve.l,27,33,保留
+23-0,1112,Tendon sheath of flexor hallucis longus.l,1542,Medial plantar nerve.l,5,5,保留
+23-0,1113,Tendon sheath of flexor hallucis longus.r,1534,Lateral plantar nerve.r,27,33,保留
+23-0,1113,Tendon sheath of flexor hallucis longus.r,1535,Medial plantar nerve.r,5,5,保留
+23-0,1321,Transverse intermuscular septum of leg.l,1538,Tibial nerve.l,56,56,保留
+23-0,1322,Transverse intermuscular septum of leg.r,1531,Tibial nerve.r,56,56,保留
+23-0,1491,Medial sural cutaneous nerve.r,1531,Tibial nerve.r,5,5,保留
+23-0,1497,Medial sural cutaneous nerve.l,1538,Tibial nerve.l,5,5,保留
+23-0,1530,Sciatic nerve.r,1531,Tibial nerve.r,7,0,解除
+23-0,1531,Tibial nerve.r,1534,Lateral plantar nerve.r,2,3,保留
+23-0,1531,Tibial nerve.r,1535,Medial plantar nerve.r,3,3,保留
+23-0,1531,Tibial nerve.r,1536,Common fibular nerve.r,3,7,保留
+23-0,1531,Tibial nerve.r,2287,Posterior tibial artery.r,0,43,新增
+23-0,1531,Tibial nerve.r,2294,Inferior lateral genicular artery.r,4,0,解除
+23-0,1531,Tibial nerve.r,2462,Posterior tibial veins.r,6,0,解除
+23-0,1531,Tibial nerve.r,2463,Fibular veins.r,14,14,保留
+23-0,1531,Tibial nerve.r,2474,Popliteal vein.r,18,14,保留
+23-0,1531,Tibial nerve.r,2475,Genicular veins.r,16,16,保留
+23-0,1533,Common plantar digital branches of lateral plantar nerve.r,1534,Lateral plantar nerve.r,8,8,保留
+23-0,1534,Lateral plantar nerve.r,1535,Medial plantar nerve.r,8,10,保留
+23-0,1534,Lateral plantar nerve.r,2460,Lateral plantar veins.r,14,0,解除
+23-0,1535,Medial plantar nerve.r,1546,Common plantar digital branches of medial plantar nerve,9,8,保留
+23-0,1535,Medial plantar nerve.r,2272,Medial plantar artery.r,18,0,解除
+23-0,1535,Medial plantar nerve.r,2283,Plantar arch.r,6,0,解除
+23-0,1535,Medial plantar nerve.r,2458,Plantar venous arch.r,15,11,保留
+23-0,1537,Sciatic nerve.l,1538,Tibial nerve.l,7,0,解除
+23-0,1538,Tibial nerve.l,1541,Lateral plantar nerve.l,2,3,保留
+23-0,1538,Tibial nerve.l,1542,Medial plantar nerve.l,3,3,保留
+23-0,1538,Tibial nerve.l,1543,Common fibular nerve.l,3,8,保留
+23-0,1538,Tibial nerve.l,2289,Posterior tibial artery.l,0,45,新增
+23-0,1538,Tibial nerve.l,2301,Inferior lateral genicular artery.l,4,0,解除
+23-0,1538,Tibial nerve.l,2465,Posterior tibial veins.l,6,0,解除
+23-0,1538,Tibial nerve.l,2466,Fibular veins.l,14,14,保留
+23-0,1538,Tibial nerve.l,2476,Popliteal vein.l,18,28,保留
+23-0,1538,Tibial nerve.l,2477,Genicular veins.l,16,16,保留
+23-0,1540,Common plantar digital branches of lateral plantar nerve.l,1541,Lateral plantar nerve.l,8,8,保留
+23-0,1541,Lateral plantar nerve.l,1542,Medial plantar nerve.l,8,11,保留
+23-0,1541,Lateral plantar nerve.l,2461,Lateral plantar veins.l,14,0,解除
+23-0,1542,Medial plantar nerve.l,1547,Common plantar digital branches of medial plantar nerve.l,9,8,保留
+23-0,1542,Medial plantar nerve.l,2274,Medial plantar artery.l,18,0,解除
+23-0,1542,Medial plantar nerve.l,2284,Plantar arch.l,6,0,解除
+23-0,1542,Medial plantar nerve.l,2459,Plantar venous arch.l,15,11,保留

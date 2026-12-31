@@ -1,3 +1,4 @@
+import records151 from './channels151.json'
 import twenty from './update1420.json'
 import fourteen from './update1414.json'
 import thirteen from './update1413.json'
@@ -131,7 +132,7 @@ export async function review(local=false,to=null,side=null){
  <div id="plot6"><canvas id="slice6"></canvas><span id="dir6"></span></div>
  <div class="ir"><label id="read6" for="pos6"></label><input type="range" id="pos6" step=".001"><button id="center6">置中</button></div>
  <div class="ir"><label><input type="checkbox" id="dots6" checked>相交點</label><label><input type="checkbox" id="fade6" checked>半透明</label><span id="count6"></span></div>
- <div class="localOnly" id="actions144"><button id="checks144">方向與路徑</button><span id="cases144"></span></div>
+ <div class="localOnly" id="actions144"><button id="live1516" hidden>V15.1 通道複核</button><button id="checks144">方向與路徑</button><span id="cases144"></span></div>
  <div class="localOnly guide14"><p id="guide6"></p><p id="risk6"></p><button id="audit6">查看驗收紀錄</button></div>
  <select id="pair6" aria-label="定位相交點"></select><small>每對網格取一個接觸樣點。點選清單定位，切面僅標出同平面附近樣點。接觸可能來自正常附著，未相交也無法保證走向正確。</small></section></div>`
  const $=s=>box.querySelector('#'+s+'6'),items=[],sel=new Set(),off=new Set()
@@ -152,7 +153,7 @@ export async function review(local=false,to=null,side=null){
   m.side=/\.l$|^Left /.test(m.name)?1:/\.r$|^Right /.test(m.name)?-1:0
   m.label=(m.side===1?'左 ':m.side?'右 ':'')+(registry.objects[j]?.alias||localNames[j]||localNames[opposite.get(j)]||cn[s]||({'Levator scapulae':'提肩胛肌','Second rib':'第二肋骨','Axis (C2)':'樞椎 C2','Vertebral vein':'椎靜脈','Spinal ganglion':'脊神經節','Anterior root of spinal nerve':'脊神經前根','Posterior root of spinal nerve':'脊神經後根','Serratus anterior muscle':'前鋸肌'}[s])||s.replace('Vertebra C','頸椎 C').replace('Vertebra L','腰椎 L').replace('Vertebra T','胸椎 T'))
   m.key=[j,m.name,m.label,...Object.keys(mapping).filter(k=>mapping[k].includes(s))].join(' ').toLowerCase()
-  m.color=({2317:0x6caafa,2318:0x6caafa,2465:0x6caafa,2464:0x6caafa,2440:0x6caafa,2441:0x6caafa,2408:0x6caafa,2412:0x6caafa,740:0xff8b77,741:0xff8b77,742:0x49eddb,743:0x49eddb,744:0xc2a1ff,745:0xc2a1ff,2413:0x6caafa,2414:0x6caafa})[j]??(/vein/i.test(m.name)?0x6caafa:null)??[0xe3dbc9,0xbfa7ff,0xff8b77,0xffdf52,0xff4357,0x86df91,0xe89caa,0x81bbe4][m.sys]
+  m.color=({2317:0x6caafa,2318:0x6caafa,2462:0x6caafa,2465:0x6caafa,2464:0x6caafa,2440:0x6caafa,2441:0x6caafa,2408:0x6caafa,2412:0x6caafa,740:0xff8b77,741:0xff8b77,742:0x49eddb,743:0x49eddb,744:0xc2a1ff,745:0xc2a1ff,2413:0x6caafa,2414:0x6caafa})[j]??(/vein/i.test(m.name)?0x6caafa:null)??[0xe3dbc9,0xbfa7ff,0xff8b77,0xffdf52,0xff4357,0x86df91,0xe89caa,0x81bbe4][m.sys]
  }
  let ruler=[],center,size,mode=0,point=null,shown=[],pairs=[],renderer,control
  const originals=items.slice(),drafts={}
@@ -523,7 +524,37 @@ export async function review(local=false,to=null,side=null){
   '20-0':'腹股溝韌帶下方典型順序為神經、動脈、靜脈。往遠端須另辨分支。',
   '12-1':'以淺支截面中心的橫向位置對照屈肌支持帶。掌背以圖譜前後軸近似，須考慮手掌旋轉及支持帶分片。'
  }
+ const key151=()=>[$('region').value,$('topic').value].join('-')
+ const live151=()=>records151[key151()+'_'+$('side').value]
+ const hints151={
+  '6-0':'主段 1–3 仍與中斜角肌相交。1–5 接觸上、上、中、下、下幹，接觸無法確認節段身分。6、7 未見與三幹直接相交。',
+  '5-0':'分開核對內外與前後。靠近血管分叉時單一中心可能失真，模型沒有獨立的頸動脈鞘。',
+  '12-1':'淺支和主幹、深支均有表面相交。支持帶掌側關係未通過初篩，管頂與鉤骨鉤未獨立分段。',
+  '20-0':'韌帶覆蓋處與下方排列分開判讀。遠端神經分支會散開，勿把遠端排列變化直接視為錯位。',
+  '23-0':'沿屈肌支持帶的局部方向比較前後。動脈與神經次序待查。靜脈合併建模，未逐支辨識。'
+ }
+ $('live151').onclick=()=>{
+  const key=key151(),list=live151()
+  if(!list||trial!==16)return
+  checks.innerHTML='<header><b>V15.1　'+topic()[0]+' · '+$('side').selectedOptions[0].text+'</b><button id="back144">關閉 ×</button></header><p>'+hints151[key]+'</p><p>左至右為符合、待查、缺界的取樣數。點選一列查看代表切面，優先顯示待查處。取樣只檢查所列方向，無法證實通道完整或判斷壓迫。</p>'+
+   list.map(([name,,,,,,counts],i)=>'<button data-slice151="'+i+'">'+name+'<small>'+counts.join(' ／ ')+'</small></button>').join('')+
+   '<a href="./sections151.csv" download>逐切面 ↓</a>　<a href="./summary151.csv" download>試調比較 ↓</a>　<a href="./impact151.csv" download>周圍相交 ↓</a>'
+  checks.onclick=e=>{
+   const b=e.target.closest('button');if(!b)return
+   checks.close();if(!b.hasAttribute('data-slice151'))return
+   const [name,ids,a,p,state,n]=list[b.dataset.slice151]
+   $('spot').selectedIndex=0;$('part').value=n;preset()
+   for(const id of ids)sel.add(id)
+   off.clear();for(const j of sel)if(!ids.includes(j))off.add(j)
+   const [x,y,z,d]={'6-0':[4,[152,155,154,153,152,151,157,157][n],0,12],'5-0':[2.6,p,1,7],'12-1':[26,p,3,6],'20-0':[7,p,4,11],'23-0':[6,p,-6,7]}[key]
+   center=[x*+$('side').value,y,z];center[a]=p;size=d;focus();refresh();tab([2,1,3][a]);$('pos').value=p;draw()
+   $('guide').textContent='V15.1 · '+name+' ｜ '+state+' · '+'XYZ'[a]+' = '+p
+   $('risk').textContent=hints151[key];box.scrollTop=0
+  }
+  checks.showModal();checks.scrollTop=0
+ }
  function summary144(){
+  $('live151').hidden=trial!==16||!live151()||$('spot').selectedIndex>0||!!pair10.value
   const rr=relevant(study.results),paths=relevant(study.routes)
   const warn=rr.some(q=>q[9]!=='方向符合')||paths.some(q=>!q[8])
   checkBtn.textContent=(warn?'待查 · ':'')+'方向與路徑 '+(rr.length+paths.length)
@@ -643,6 +674,7 @@ export async function review(local=false,to=null,side=null){
    const [, [x,y,z,d],ids,guide,risk]=topic(),side=+$('side').value
    center=[x*side,y,z];size=d;sel.clear();off.clear()
    for(const id of ids)sel.add(side===1||!items[id].side?id:opposite.get(id))
+   if(key151()==='12-1')sel.add(side===1?2231:2228)
    if(plan147())for(const id of plan147()[0])sel.add(side===1?id:opposite.get(id))
    if(use146())sel.add(side===1?2410:2406)
    if(+$('region').value===6&&+$('topic').value===0&&+$('part').value>5){
