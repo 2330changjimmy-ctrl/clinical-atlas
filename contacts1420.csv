@@ -1,0 +1,214 @@
+﻿甲,名稱,乙,名稱,舊相交面取樣,新相交面取樣
+92,Lunate bone.l,2232,Superficial palmar arch.l,5,5
+93,Lunate bone.r,2229,Superficial palmar arch.r,6,6
+115,Radius.l,2232,Superficial palmar arch.l,9,9
+116,Radius.r,2229,Superficial palmar arch.r,10,10
+141,Frontal bone,2121,Prefrontal artery.r,126,124
+141,Frontal bone,2122,Lateral frontobasal artery.r,58,49
+141,Frontal bone,2128,Prefrontal artery.l,127,125
+141,Frontal bone,2129,Lateral frontobasal artery.l,55,31
+151,Occipital bone,1375,Vagus nerve (X).r,21,21
+151,Occipital bone,1376,Vagus nerve (X).l,21,21
+154,Parietal bone.l,2128,Prefrontal artery.l,37,37
+154,Parietal bone.l,2129,Lateral frontobasal artery.l,35,35
+155,Parietal bone.r,2121,Prefrontal artery.r,39,39
+155,Parietal bone.r,2122,Lateral frontobasal artery.r,13,4
+156,Sphenoid bone,2122,Lateral frontobasal artery.r,2,2
+214,Fifth rib.l,1295,Transversus thoracis muscle.l,3,3
+215,Fifth rib.r,1296,Transversus thoracis muscle.r,3,3
+220,Second rib.r,1296,Transversus thoracis muscle.r,6,6
+221,Second rib.l,1295,Transversus thoracis muscle.l,6,6
+226,Third rib.l,1295,Transversus thoracis muscle.l,4,4
+227,Third rib.r,1296,Transversus thoracis muscle.r,4,4
+228,Body of sternum,1295,Transversus thoracis muscle.l,104,15
+228,Body of sternum,1296,Transversus thoracis muscle.r,104,25
+230,Xiphoid process,1295,Transversus thoracis muscle.l,5,4
+230,Xiphoid process,1296,Transversus thoracis muscle.r,5,4
+233,Costal cartilage of fifth rib.l,1295,Transversus thoracis muscle.l,8,8
+234,Costal cartilage of fifth rib.r,1296,Transversus thoracis muscle.r,8,8
+237,Costal cartilage of fourth rib.l,1295,Transversus thoracis muscle.l,8,6
+238,Costal cartilage of fourth rib.r,1296,Transversus thoracis muscle.r,8,6
+241,Costal cartilage of second rib.l,1295,Transversus thoracis muscle.l,3,3
+242,Costal cartilage of second rib.r,1296,Transversus thoracis muscle.r,3,3
+245,Costal cartilage of sixth rib.l,1295,Transversus thoracis muscle.l,5,5
+246,Costal cartilage of sixth rib.r,1296,Transversus thoracis muscle.r,5,5
+249,Costal cartilage of third rib.l,1295,Transversus thoracis muscle.l,5,5
+250,Costal cartilage of third rib.r,1296,Transversus thoracis muscle.r,5,5
+272,Vertebra T5,1375,Vagus nerve (X).r,39,39
+272,Vertebra T5,1376,Vagus nerve (X).l,21,21
+273,Vertebra T6,1375,Vagus nerve (X).r,40,40
+274,Vertebra T7,1375,Vagus nerve (X).r,38,38
+505,Palmar carpometacarpal ligaments.l,2232,Superficial palmar arch.l,1,1
+506,Palmar carpometacarpal ligaments.r,2229,Superficial palmar arch.r,1,1
+521,Palmar scaphotriquetral ligament.l,2232,Superficial palmar arch.l,6,6
+522,Palmar scaphotriquetral ligament.r,2229,Superficial palmar arch.r,6,6
+569,Articular capsule of radiocarpal joint.l,2232,Superficial palmar arch.l,63,63
+570,Articular capsule of radiocarpal joint.r,2229,Superficial palmar arch.r,65,65
+574,Radioscaphocapitate ligament.l,2232,Superficial palmar arch.l,3,3
+575,Radioscaphocapitate ligament.r,2229,Superficial palmar arch.r,4,4
+576,Radiocapitate ligament.l,2232,Superficial palmar arch.l,10,10
+577,Radiocapitate ligament.r,2229,Superficial palmar arch.r,10,10
+580,Ulnocapitate ligament.r,2229,Superficial palmar arch.r,12,12
+633,Intervertebral disc T5-T6,1375,Vagus nerve (X).r,31,31
+634,Intervertebral disc T6-T7,1375,Vagus nerve (X).r,31,31
+662,Anterior longitudinal ligament,1375,Vagus nerve (X).r,42,42
+662,Anterior longitudinal ligament,1376,Vagus nerve (X).l,21,21
+696,Linea alba,1295,Transversus thoracis muscle.l,3,3
+696,Linea alba,1296,Transversus thoracis muscle.r,3,3
+703,Transversus abdominis muscle.l,1295,Transversus thoracis muscle.l,5,5
+704,Transversus abdominis muscle.r,1296,Transversus thoracis muscle.r,5,5
+738,Superior pharyngeal constrictor.l,1376,Vagus nerve (X).l,34,34
+739,Superior pharyngeal constrictor.r,1375,Vagus nerve (X).r,30,30
+799,Temporalis muscle.r,2122,Lateral frontobasal artery.r,12,12
+1142,Flexor digitorum profundus.l,2232,Superficial palmar arch.l,71,71
+1143,Flexor digitorum profundus.r,2229,Superficial palmar arch.r,71,71
+1144,Flexor pollicis longus.l,2232,Superficial palmar arch.l,9,9
+1145,Flexor pollicis longus.r,2229,Superficial palmar arch.r,9,9
+1146,Pronator quadratus.l,2232,Superficial palmar arch.l,8,8
+1147,Pronator quadratus.r,2229,Superficial palmar arch.r,10,10
+1150,Flexor carpi radialis.l,2232,Superficial palmar arch.l,17,17
+1151,Flexor carpi radialis.r,2229,Superficial palmar arch.r,17,17
+1154,Humero-ulnar head of flexor digitorum superficialis.l,2232,Superficial palmar arch.l,10,10
+1155,Humero-ulnar head of flexor digitorum superficialis.r,2229,Superficial palmar arch.r,10,10
+1174,Lumbrical muscles of hand.l,2232,Superficial palmar arch.l,48,40
+1175,Lumbrical muscles of hand.r,2229,Superficial palmar arch.r,48,40
+1176,Oblique head of adductor pollicis.l,2232,Superficial palmar arch.l,30,30
+1177,Oblique head of adductor pollicis.r,2229,Superficial palmar arch.r,30,30
+1180,Opponens pollicis muscle.l,2232,Superficial palmar arch.l,20,20
+1181,Opponens pollicis muscle.r,2229,Superficial palmar arch.r,20,20
+1182,Palmar interossei muscles.l,2232,Superficial palmar arch.l,16,16
+1183,Palmar interossei muscles.r,2229,Superficial palmar arch.r,16,16
+1248,Common flexor tendon sheath.l,2232,Superficial palmar arch.l,64,60
+1249,Common flexor tendon sheath.r,2229,Superficial palmar arch.r,68,65
+1252,Tendon sheath of flexor pollicis longus.l,2232,Superficial palmar arch.l,32,32
+1253,Tendon sheath of flexor pollicis longus.r,2229,Superficial palmar arch.r,32,32
+1272,Diaphragm,1295,Transversus thoracis muscle.l,7,7
+1272,Diaphragm,1296,Transversus thoracis muscle.r,15,15
+1272,Diaphragm,1375,Vagus nerve (X).r,177,177
+1275,Innermost intercostal muscles.l,1295,Transversus thoracis muscle.l,8,8
+1276,Innermost intercostal muscles.r,1296,Transversus thoracis muscle.r,8,8
+1295,Transversus thoracis muscle.l,1481,Intercostal nerves.l,19,15
+1295,Transversus thoracis muscle.l,1969,Posterior intercostal arteries.l,22,19
+1295,Transversus thoracis muscle.l,2166,Internal thoracic artery.l,8,8
+1295,Transversus thoracis muscle.l,2185,Second posterior intercostal artery.l,6,6
+1295,Transversus thoracis muscle.l,2320,Musculophrenic veins.l,8,8
+1295,Transversus thoracis muscle.l,2326,Left superior intercostal vein,30,27
+1295,Transversus thoracis muscle.l,2739,Parasternal nodes.l,14,5
+1295,Transversus thoracis muscle.l,2825,Inferior lobe of left lung,3,3
+1295,Transversus thoracis muscle.l,2826,Superior lobe of left lung,54,54
+1296,Transversus thoracis muscle.r,1480,Intercostal nerves.r,19,15
+1296,Transversus thoracis muscle.r,1970,Posterior intercostal arteries.r,22,20
+1296,Transversus thoracis muscle.r,2169,Internal thoracic artery.r,8,3
+1296,Transversus thoracis muscle.r,2323,Musculophrenic veins.r,8,8
+1296,Transversus thoracis muscle.r,2327,Right superior intercostal vein,4,2
+1296,Transversus thoracis muscle.r,2740,Parasternal nodes.r,14,5
+1296,Transversus thoracis muscle.r,2828,Middle lobe of right lung,99,94
+1296,Transversus thoracis muscle.r,2829,Superior lobe of right lung,41,41
+1373,Glossopharyngeal nerve (IX).r,1375,Vagus nerve (X).r,15,15
+1374,Glossopharyngeal nerve (IX).l,1376,Vagus nerve (X).l,22,22
+1375,Vagus nerve (X).r,1377,Accessory nerve (XI).r,15,15
+1375,Vagus nerve (X).r,1379,Hypoglossal nerve (XII).r,22,22
+1375,Vagus nerve (X).r,1586,Medulla oblongata.r,59,59
+1375,Vagus nerve (X).r,1587,Olive.r,9,9
+1375,Vagus nerve (X).r,1594,Nucleus ambiguus.r,42,42
+1375,Vagus nerve (X).r,1598,Nucleus of solitary tract.r,13,13
+1375,Vagus nerve (X).r,1602,Posterior nucleus of vagus nerve.r,21,21
+1375,Vagus nerve (X).r,1974,Thoracic aorta,41,41
+1375,Vagus nerve (X).r,1980,Splenic artery,99,99
+1375,Vagus nerve (X).r,1981,Anterior inferior pancreaticoduodenal artery,36,36
+1375,Vagus nerve (X).r,2008,Abdominal aorta,67,67
+1375,Vagus nerve (X).r,2162,Vertebral artery.r,24,24
+1375,Vagus nerve (X).r,2163,Posterior inferior cerebellar artery.r,68,68
+1375,Vagus nerve (X).r,2313,Azygos vein,49,49
+1375,Vagus nerve (X).r,2441,Inferior vena cava (abdominal part),42,42
+1375,Vagus nerve (X).r,2488,Left gastro-omental vein,30,30
+1375,Vagus nerve (X).r,2490,Splenic vein,121,121
+1375,Vagus nerve (X).r,2491,Inferior mesenteric vein,87,87
+1375,Vagus nerve (X).r,2732,Node of arch of azygos vein,22,22
+1375,Vagus nerve (X).r,2758,Mesocolon,14,14
+1375,Vagus nerve (X).r,2769,Stomach,250,250
+1375,Vagus nerve (X).r,2770,Mucosa of stomach,212,212
+1375,Vagus nerve (X).r,2771,Liver,88,88
+1375,Vagus nerve (X).r,2776,Left posterior lateral segment of liver (II),67,67
+1375,Vagus nerve (X).r,2790,Tongue,19,19
+1375,Vagus nerve (X).r,2792,Pancreas,93,93
+1375,Vagus nerve (X).r,2815,Right main bronchus,33,33
+1375,Vagus nerve (X).r,2823,Oropharynx,33,33
+1375,Vagus nerve (X).r,2825,Inferior lobe of left lung,35,35
+1375,Vagus nerve (X).r,2829,Superior lobe of right lung,47,47
+1375,Vagus nerve (X).r,2849,Thyroid gland,51,0
+1375,Vagus nerve (X).r,2866,Diaphragmatic fascia,113,113
+1376,Vagus nerve (X).l,1378,Accessory nerve (XI).l,15,15
+1376,Vagus nerve (X).l,1380,Hypoglossal nerve (XII).l,23,23
+1376,Vagus nerve (X).l,1583,Medulla oblongata.l,66,66
+1376,Vagus nerve (X).l,1584,Olive.l,9,9
+1376,Vagus nerve (X).l,1593,Nucleus ambiguus.l,46,46
+1376,Vagus nerve (X).l,1597,Nucleus of solitary tract.l,14,14
+1376,Vagus nerve (X).l,1601,Posterior nucleus of vagus nerve.l,21,21
+1376,Vagus nerve (X).l,1966,Aortic arch,44,44
+1376,Vagus nerve (X).l,1974,Thoracic aorta,15,15
+1376,Vagus nerve (X).l,2164,Vertebral artery.l,24,24
+1376,Vagus nerve (X).l,2165,Posterior inferior cerebellar artery.l,76,76
+1376,Vagus nerve (X).l,2790,Tongue,22,22
+1376,Vagus nerve (X).l,2810,Left main bronchus,34,34
+1376,Vagus nerve (X).l,2823,Oropharynx,28,28
+1376,Vagus nerve (X).l,2826,Superior lobe of left lung,11,11
+1376,Vagus nerve (X).l,2849,Thyroid gland,52,6
+1457,Deep branch of ulnar nerve.r,2229,Superficial palmar arch.r,6,6
+1461,Deep branch of ulnar nerve.l,2232,Superficial palmar arch.l,6,6
+1696,Middle frontal gyrus.l,2128,Prefrontal artery.l,14,14
+1696,Middle frontal gyrus.l,2129,Lateral frontobasal artery.l,99,79
+1697,Middle frontal gyrus.r,2121,Prefrontal artery.r,14,14
+1697,Middle frontal gyrus.r,2122,Lateral frontobasal artery.r,99,92
+1698,Orbital gyri (Frontomarginal gyrus and sulcus*).l,2129,Lateral frontobasal artery.l,17,17
+1699,Orbital gyri (Frontomarginal gyrus and sulcus*).r,2122,Lateral frontobasal artery.r,17,17
+1700,Orbital gyri.l,2129,Lateral frontobasal artery.l,5,5
+1701,Orbital gyri.r,2122,Lateral frontobasal artery.r,5,5
+1702,Orbital part of  inferior frontal gyrus.l,2129,Lateral frontobasal artery.l,12,12
+1705,Orbital sulci (Lateral Orbital sulcus*).l,2129,Lateral frontobasal artery.l,18,18
+1706,Orbital sulci (Lateral Orbital sulcus*).r,2122,Lateral frontobasal artery.r,18,18
+1711,Inferior frontal sulcus.l,2128,Prefrontal artery.l,10,10
+1712,Inferior frontal sulcus.r,2121,Prefrontal artery.r,10,10
+1713,Orbital part of  inferior frontal gyrus.r,2122,Lateral frontobasal artery.r,16,16
+1716,Opercular part of inferior frontal gyrus.l,2128,Prefrontal artery.l,21,21
+1717,Opercular part of inferior frontal gyrus.r,2121,Prefrontal artery.r,28,28
+1718,Paracentral sulcus.l,2129,Lateral frontobasal artery.l,38,38
+1719,Paracentral sulcus.r,2122,Lateral frontobasal artery.r,38,38
+1726,Superior frontal gyrus.l,2129,Lateral frontobasal artery.l,11,11
+1727,Superior frontal gyrus.r,2122,Lateral frontobasal artery.r,11,11
+1730,Transverse frontopolar gyrus and sulcus*.l,2129,Lateral frontobasal artery.l,15,15
+1731,Transverse frontopolar gyrus and sulcus*.r,2122,Lateral frontobasal artery.r,15,15
+1732,Triangular part of inferior frontal gyrus.l,2128,Prefrontal artery.l,32,32
+1733,Triangular part of inferior frontal gyrus.r,2121,Prefrontal artery.r,36,36
+1812,Superior temporal gyrus (Lateral part).l,2129,Lateral frontobasal artery.l,17,17
+1813,Superior temporal gyrus (Lateral part).r,2122,Lateral frontobasal artery.r,25,25
+2109,Insular branches of middle cerebral artery (M2).r,2122,Lateral frontobasal artery.r,14,14
+2110,Insular branches of middle cerebral artery (M2-segment).l,2129,Lateral frontobasal artery.l,14,14
+2121,Prefrontal artery.r,2125,Artery of precentral sulcus.r,24,24
+2122,Lateral frontobasal artery.r,2136,Middle cerebral artery (M1-segment).r,8,8
+2122,Lateral frontobasal artery.r,2863,Human skin,28,18
+2128,Prefrontal artery.l,2132,Artery of precentral sulcus.l,24,24
+2129,Lateral frontobasal artery.l,2138,Middle cerebral artery (M1-segment).l,8,8
+2129,Lateral frontobasal artery.l,2863,Human skin,87,55
+2210,Palmar metacarpal arteries.r,2229,Superficial palmar arch.r,12,12
+2211,Palmar metacarpal arteries.l,2232,Superficial palmar arch.l,12,12
+2212,Deep palmar arch.r,2229,Superficial palmar arch.r,14,14
+2213,Deep palmar arch.l,2232,Superficial palmar arch.l,13,13
+2214,Radial artery.r,2229,Superficial palmar arch.r,14,14
+2215,Palmar carpal branch of radial artery.r,2229,Superficial palmar arch.r,2,2
+2216,Radial artery.l,2232,Superficial palmar arch.l,14,14
+2217,Palmar carpal branch of radial artery.l,2232,Superficial palmar arch.l,2,2
+2224,Common palmar digital arteries.r,2229,Superficial palmar arch.r,19,18
+2225,Proper palmar digital arteries.r,2229,Superficial palmar arch.r,4,4
+2226,Common palmar digital arteries.l,2232,Superficial palmar arch.l,19,18
+2227,Proper palmar digital arteries.l,2232,Superficial palmar arch.l,4,4
+2228,Ulnar artery.r,2229,Superficial palmar arch.r,22,22
+2229,Superficial palmar arch.r,2230,Dorsal carpal branch of ulnar artery.r,7,7
+2229,Superficial palmar arch.r,2388,Median antebrachial vein.r,3,3
+2229,Superficial palmar arch.r,2393,Superficial venous palmar arch.r,20,20
+2229,Superficial palmar arch.r,2401,Radial veins.r,10,10
+2231,Ulnar artery.l,2232,Superficial palmar arch.l,6,6
+2232,Superficial palmar arch.l,2233,Dorsal carpal branch of ulnar artery.l,5,5
+2232,Superficial palmar arch.l,2390,Median antebrachial vein.l,3,3
+2232,Superficial palmar arch.l,2395,Superficial venous palmar arch.l,19,19
+2232,Superficial palmar arch.l,2402,Radial veins.l,10,10
