@@ -1,6 +1,6 @@
 import {filterLayers,paths} from './chains'
 import {createGPU,trace} from './renderer'
-import {loadLayers} from './layers'
+import {sourceLabel} from './layers'
 import mesh from './mesh.json'
 export const joints=mesh.j
 const v=Float32Array.from(mesh.v,x=>x/1000), n=Float32Array.from(mesh.n,x=>x/1000)
@@ -51,17 +51,11 @@ export function init(canvas,overlay,onClick,onHover,onChange){
   return [center[0]+cA*u+sA*l,center[1]+cB*t+sB*d,center[2]-sA*u+cA*l]
  }
  let systems=[],anatomy,internal=false,touched,used=0,layerDepth,layerPixels
- let gpu,base,fine,requested=false,active=[],settings,visible=[],head,fragments
+ let gpu,base,active=[],settings,visible=[],head,fragments
  function prepare(fast){
-  const detailed=zoom>=1.65&&!fast
-  if(detailed&&!requested){
-   requested=true
-   loadLayers(true).then(result=>{fine=result;if(systems.length)redraw()}).catch(()=>{document.querySelector('#quality').textContent='高細節載入失敗，使用標準版'})
-  }
-  anatomy=detailed&&fine?fine:base
+  anatomy=base
   active=settings.filter(([,a])=>a>0)
-  const output=document.querySelector('#quality')
-  if(!output.textContent.includes('失敗'))output.textContent=anatomy===fine?'高細節':detailed?'細節載入中…':'標準細節'
+  document.querySelector('#quality').textContent=sourceLabel()
   ;[anatomy,active]=filterLayers(anatomy,active)
   active=active.filter(([,a])=>a>0)
   if(gpu===undefined){

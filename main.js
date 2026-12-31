@@ -79,7 +79,7 @@ function inspect(hits,item){
   const key=name.replace(/\.[lr]$/,''),term=terms[key]||(/deltoid muscle/i.test(key)?'三角肌':'')
   const side=name.endsWith('.l')?'左側':name.endsWith('.r')?'右側':''
   const related=term&&term.length>1?all.filter(p=>Object.values(p.rows).some(r=>r.includes(term))):[]
-  html+='<details class="structure"><summary><small>'+side+' '+(names[id]||partNames[id])+'</small> '+term+' '+safe(key)+'</summary>'+(Number.isInteger(serial)?'<button data-v13="'+serial+'">在驗收人體上查看</button>':'')+(related.length?'<p>清單中提及「'+term+'」的方位</p>'+related.map(itemRow).join(''):'<p>未找到對應的中文清單條目，可依點擊位置查詢。</p>')+'</details>'
+  html+='<details class="structure"><summary><small>'+side+' '+(names[id]||partNames[id])+'</small> '+term+' '+safe(key)+'</summary>'+(Number.isInteger(serial)?'<p>'+label15(serial)+'</p><button data-v13="'+serial+'">在驗收人體上查看</button>':'')+(related.length?'<p>清單中提及「'+term+'」的方位</p>'+related.map(itemRow).join(''):'<p>未找到對應的中文清單條目，可依點擊位置查詢。</p>')+'</details>'
  }
  panel('結構辨識',html,false)
 }
@@ -98,7 +98,8 @@ labels.addEventListener('wheel',e=>{
  $('canvas').dispatchEvent(new WheelEvent('wheel',{clientX:e.clientX,clientY:e.clientY,deltaY:e.deltaY,deltaMode:e.deltaMode}))
 },{passive:false})
 $('#views').onclick=e=>{if(e.target.dataset.view){hide();model.view(+e.target.dataset.view*Math.PI/2)}}
-import {loadLayers} from './layers'
+import {reason15} from './reason15'
+import {loadLayers,currentLayers,setSource15,label15} from './layers'
 const names=['骨骼系統','關節與韌帶','肌肉與肌腱','神經系統','心血管系統','淋巴系統','內臟與器官','體表區域']
 const swatches=['#e3d2af','#c8b1ef','#f48c76','#ffd15c','#f17c7b','#9cdd94','#e8a0ab','#5fe1df']
 $('main').insertAdjacentHTML('beforeend',`
@@ -108,6 +109,8 @@ $('main').insertAdjacentHTML('beforeend',`
  <div id="options">
  <div id="modes"><button id="clinical">臨床定位</button><button id="anatomical">解剖觀察</button><button id="validation">結構驗證</button></div>
  <div id="scope14" role="group" aria-label="解剖觀察範圍"><button id="whole14">整體觀察</button><button id="local14" aria-haspopup="dialog">局部觀察</button></div>
+ <label class="src15">模型 <select id="source15"><option value="shared">V15 共用版 · 10 件初篩</option><option value="raw">原始圖譜</option></select></label>
+ <small class="note15">位置待專業複核 · <a href="./adoption15.csv" download>採用清單 ↓</a></small>
  <button id="open13" data-v13="1400">全身解剖驗收 · V13</button>
  <div class="sysGrid">${[0,1,2,3,4,6,5,7,8].map(i=>'<button style="--dot:'+(swatches[i]||'#8ab8de')+'" data-layer="'+i+'">'+(names[i]||'方位參考')+'</button>').join('')}</div>
  <section id="tuning" hidden>
@@ -129,6 +132,7 @@ $('main').insertAdjacentHTML('beforeend',`
 <div id="layerStatus" role="status" hidden></div>`)
 $("#validation").onclick=()=>review()
 $("#whole14").onclick=()=>{if(!isAtlas())$("#anatomical").click()}
+$('#source15').onchange=e=>{setSource15(e.target.value);apply()}
 $("#local14").onclick=()=>review(true)
 const sys=$('#systems'),stack=$('#stack'),statusEl=$('#layerStatus')
 let selected=[7],data,pending,version=0
@@ -154,7 +158,7 @@ setupChains({model,apply,all,closeMenu:()=>expand(false),
  muscle:async()=>{stack.checked=true;expand(!compact.matches);await selectLayers([0,2])}
 })
 function apply(){
- setChains(selected.includes(2),data)
+ setChains(selected.includes(2),currentLayers(data))
  if(!isAtlas()||!data)return
  const slider=$('[data-alpha="2"]')
  if(slider){slider.value=level(2);slider.nextElementSibling.value=level(2)+'%'}
@@ -166,10 +170,10 @@ function apply(){
   }
  }
  options.sort((a,b)=>a[0]-b[0])
- model.layers(selected,data,options)
+ model.layers(selected,currentLayers(data),options)
 }
 function tune(){
- setChains(selected.includes(2),data)
+ setChains(selected.includes(2),currentLayers(data))
  const atlas=isAtlas()
  $('main').classList.toggle('atlas',atlas)
  $('#clinical').setAttribute('aria-pressed',!atlas)
@@ -295,6 +299,7 @@ function pdfUrl(i){
 function detail(id){
  const p=pages[id],g=id.includes('-')?id.slice(0,2):id[0]
  let s='<article><div class="meta"><code>'+id+'</code>'+p.group+' · '+p.n+' 項假設<a target="_blank" rel="noopener" href="'+pdfUrl(p.file)+'#page='+p.page+'">PDF 第 '+p.page+' 頁 ↗</a></div><h2>'+p.title+'</h2><p class="sub">'+p.sub+'</p><p class="note">位置僅供建立假設，無法單獨確認或排除病因。順序不代表機率。</p>'
+ s+=reason15(p)
  for(let [title,nums] of [['可能的局部與轉移來源',[1,2,3,4,5,6]],['重要疾病與損傷｜部分較少見',[10]],['可能影響症狀的因素',[7,8,9]]]){
   s+='<h3 class="'+(nums[0]===10?'warn':'')+'">'+title+'</h3>'
   for(let [key,value] of Object.entries(p.rows)){
@@ -310,6 +315,15 @@ function detail(id){
  panel('臨床假設<button class="revise" data-area="'+g+'">更換方位</button>',s,false,'<button data-close>'+icon('arrow-left')+'人體索引</button> ／ ')
 }
 document.addEventListener('click',e=>{
+ const route=e.target.closest('[data-reason15]')
+ if(route){
+  const side=$('#side15').value
+  if(!side){$('#side15').reportValidity();return}
+  dlg.close()
+  review(true,route.dataset.reason15,side)
+  $('#inspect6').addEventListener('close',()=>{if(!dlg.open)dlg.showModal()},{once:true})
+  return
+ }
  const b=e.target.closest('[data-case144],[data-local144]')
  if(!b)return
  if(b.dataset.case144){$('#inspect6').close();detail(b.dataset.case144)}

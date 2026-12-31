@@ -1,14 +1,10 @@
 import * as T from 'three'
 import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js'
-import {loadLayers} from './layers'
+import {loadLayers,currentLayers,extra,label15,sourceLabel,release} from './layers'
 import {cn} from './validation'
 import {mapping} from './muscles.json'
 import db from './registry.json'
-import v8 from './candidate8.json'
-import v11 from './candidate11.json'
-import v12 from './candidate12.json'
 import v122 from './patch13.json'
-import fascia from './fascia.json'
 
 const status='專業複核 幾何校正 尚待確認 疑似錯位 確認錯誤 缺失待核'.split(' '),colors=['#64de9c','#69b3ff','#f5d776','#ff9953','#ff697c','#edf2ff']
 const objects=db.objects,esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
@@ -105,7 +101,7 @@ export function setup13(terms,all,detail){
   const cards=arr=>arr.map(i=>'<div class="duo13">'+button(i)+link(i)+'</div>').join('')
   const notes=drafts[current]
   $('right').innerHTML=`<small>${db.systems[o.sys]} · #${current} · ${o.method}</small><h2>${esc(o.label)}</h2><small>${esc(o.name)}</small>
-  <div class="status13">${tag(state(o))} ${notes?'· 本機草稿':''}</div>
+  <p>${sourceLabel()} · ${label15(current)}<br>歷次試調或分段　${release.history[current]?.join("、")||"無"}</p><div class="status13">歷史驗收　${tag(state(o))} ${notes?'· 本機草稿':''}</div>
   <small>${o.verts?o.verts+' 點 · '+o.faces+' 面 · '+o.pieces+' 連通片':'無獨立網格'} · ${current<db.base?'原始高細節統計':o.verts?'V12.2 分段':'查缺'}</small>
   ${o.flags.map(([t,m])=>'<p class="warn13">'+t+' · '+esc(m)+'</p>').join('')}
   <div class="tw13">${o.regions.map(x=>'<button data-area13="'+x+'">'+db.regions[x-1]+'</button>').join('')}</div>
@@ -130,7 +126,7 @@ export function setup13(terms,all,detail){
   $('save').onclick=()=>update(false);$('undo').onclick=()=>update(true)
   $('export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({revision:db.version,drafts},null,2)],{type:'application/json'}));a.download='atlas13-drafts.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
  }
- let gl,controls,cam,root,scene,models=[],boneLayer,loading=false
+ let base15,gl,controls,cam,root,scene,models=[],boneLayer,loading=false
  const palette=[0xefe4cc,0xc2a4fe,0xf88168,0xffda62,0xf85b60,0xa2de71,0xff93aa,0x7bbfe9,0x98bcfe]
  const draw=()=>{if(gl&&popup.open)gl.render(scene,cam)}
  function resize(){if(!gl||!popup.open)return;const w=$('view').clientWidth,h=$('view').clientHeight;cam.aspect=w/h;cam.updateProjectionMatrix();gl.setSize(w,h);draw()}
@@ -146,14 +142,9 @@ export function setup13(terms,all,detail){
   if(loading||ready)return
   loading=true
   try{
-   const layers=await loadLayers(true)
-   for(const m of layers.flat())models[m.serial]=m
-   let j=db.base-Object.keys(fascia).length
-   for(const [v,f] of Object.values(fascia))models[j++]={v:Float32Array.from(v,x=>x/1000),f:Uint32Array.from(f)}
-   for(const src of [v8.meshes,v11.meshes,v12.meshes,v122])for(const [i,val] of Object.entries(src)){
-    const [v,f]=src===v11.meshes?[val,models[i].f]:val
-    models[i]={v:new Float32Array(v),f:new Uint32Array(f)}
-   }
+   base15=await loadLayers()
+   for(const m of [...currentLayers(base15).flat(),...extra])models[m.serial]=m
+   for(const [i,[v,f]] of Object.entries(v122))models[i]={v:new Float32Array(v),f:new Uint32Array(f)}
    gl=new T.WebGLRenderer({antialias:true,alpha:true});gl.setPixelRatio(Math.min(devicePixelRatio,1.6));$('view').append(gl.domElement)
    scene=new T.Scene();cam=new T.PerspectiveCamera(34,1,.01,1800);controls=new OrbitControls(cam,gl.domElement)
    controls.addEventListener('change',draw);root=new T.Group();boneLayer=new T.Group()
@@ -175,6 +166,7 @@ export function setup13(terms,all,detail){
  }
  function show(m='rel',fit=true,other=null){
   mode=m;if(!ready)return
+  for(const part of currentLayers(base15).flat())models[part.serial]=part
   for(const a of root.children){a.geometry.dispose();a.material.dispose()}root.clear()
   const o=objects[current],route=path(o)
   const others=m==='pair'?[other??shown.find(i=>i!==current)]:m==='trace'?route:m==='solo'?[]:picked
@@ -194,7 +186,7 @@ export function setup13(terms,all,detail){
    cam.position.copy(focus).add(new T.Vector3(o.side==='右'?-.22:.22,.05,1).normalize().multiplyScalar(Math.max(size.x/cam.aspect,size.y,size.z,1.5)*2.05))
    controls.target.copy(focus);controls.update()
   }
-  $('msg').textContent=(models[current]?branched?'含 V12.2 推估片段': 'V12 全身候選':'缺獨立模型，僅供區域參考')+' · '+shown.length+' 個物件'+(m==='trace'?' · 分支示意，非全程連通':'')+(!$('tone').checked&&models[current]?' · 青綠為所選':'')
+  $('msg').textContent=(models[current]?branched?'含 V12.2 推估片段': sourceLabel():'缺獨立模型，僅供區域參考')+' · '+shown.length+' 個物件'+(m==='trace'?' · 分支示意，非全程連通':'')+(!$('tone').checked&&models[current]?' · 青綠為所選':'')
   draw()
  }
  function select(i,r){

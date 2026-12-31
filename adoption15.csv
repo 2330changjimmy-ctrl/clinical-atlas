@@ -1,0 +1,2934 @@
+﻿ID,名稱,歷次試調或分段,共用版採用,複核
+0,Incus.l,,原圖,待專業複核
+1,Incus.r,,原圖,待專業複核
+2,Malleus.l,,原圖,待專業複核
+3,Malleus.r,,原圖,待專業複核
+4,Stapes.l,,原圖,待專業複核
+5,Stapes.r,,原圖,待專業複核
+6,Fifth metatarsal bone.l,,原圖,待專業複核
+7,Fifth metatarsal bone.r,,原圖,待專業複核
+8,First metatarsal bone.l,,原圖,待專業複核
+9,First metatarsal bone.r,,原圖,待專業複核
+10,Fourth metatarsal bone.l,,原圖,待專業複核
+11,Fourth metatarsal bone.r,,原圖,待專業複核
+12,Second metatarsal bone.r,,原圖,待專業複核
+13,Second metatarsal bone.l,,原圖,待專業複核
+14,Third metatarsal bone.l,,原圖,待專業複核
+15,Third metatarsal bone.r,,原圖,待專業複核
+16,Sesamoid bones of foot.r,,原圖,待專業複核
+17,Distal phalanx of fifth finger of foot.l,,原圖,待專業複核
+18,Distal phalanx of fifth finger of foot.r,,原圖,待專業複核
+19,Distal phalanx of first finger of foot.l,,原圖,待專業複核
+20,Distal phalanx of first finger of foot.r,,原圖,待專業複核
+21,Distal phalanx of fourth finger of foot.l,,原圖,待專業複核
+22,Distal phalanx of fourth finger of foot.r,,原圖,待專業複核
+23,Distal phalanx of second finger of foot.l,,原圖,待專業複核
+24,Distal phalanx of second finger of foot.r,,原圖,待專業複核
+25,Distal phalanx of third finger of foot.l,,原圖,待專業複核
+26,Distal phalanx of third finger of foot.r,,原圖,待專業複核
+27,Middle phalanx of fifth finger of foot.l,,原圖,待專業複核
+28,Middle phalanx of fifth finger of foot.r,,原圖,待專業複核
+29,Middle phalanx of fourth finger of foot.l,,原圖,待專業複核
+30,Middle phalanx of fourth finger of foot.r,,原圖,待專業複核
+31,Middle phalanx of second finger of foot.l,,原圖,待專業複核
+32,Middle phalanx of second finger of foot.r,,原圖,待專業複核
+33,Middle phalanx of third finger of foot.l,,原圖,待專業複核
+34,Middle phalanx of third finger of foot.r,,原圖,待專業複核
+35,Proximal phalanx of fifth finger of foot.l,,原圖,待專業複核
+36,Proximal phalanx of fifth finger of foot.r,,原圖,待專業複核
+37,Proximal phalanx of first finger of foot.l,,原圖,待專業複核
+38,Proximal phalanx of first finger of foot.r,,原圖,待專業複核
+39,Proximal phalanx of fourth finger of foot.l,,原圖,待專業複核
+40,Proximal phalanx of fourth finger of foot.r,,原圖,待專業複核
+41,Proximal phalanx of second finger of foot.l,,原圖,待專業複核
+42,Proximal phalanx of second finger of foot.r,,原圖,待專業複核
+43,Proximal phalanx of third finger of foot.l,,原圖,待專業複核
+44,Proximal phalanx of third finger of foot.r,,原圖,待專業複核
+45,Sesamoid bones of foot.l,,原圖,待專業複核
+46,Calcaneus.l,,原圖,待專業複核
+47,Calcaneus.r,,原圖,待專業複核
+48,Cuboid bone.l,,原圖,待專業複核
+49,Cuboid bone.r,,原圖,待專業複核
+50,Intermediate cuneiform bone.l,,原圖,待專業複核
+51,Intermediate cuneiform bone.r,,原圖,待專業複核
+52,Lateral cuneiform bone.l,,原圖,待專業複核
+53,Lateral cuneiform bone.r,,原圖,待專業複核
+54,Medial cuneiform bone.l,,原圖,待專業複核
+55,Medial cuneiform bone.r,,原圖,待專業複核
+56,Navicular bone.l,,原圖,待專業複核
+57,Navicular bone.r,,原圖,待專業複核
+58,Talus.l,,原圖,待專業複核
+59,Talus.r,,原圖,待專業複核
+60,Femur.l,,原圖,待專業複核
+61,Femur.r,,原圖,待專業複核
+62,Fibula.l,,原圖,待專業複核
+63,Fibula.r,,原圖,待專業複核
+64,Patella.l,,原圖,待專業複核
+65,Patella.r,,原圖,待專業複核
+66,Tibia.l,,原圖,待專業複核
+67,Tibia.r,,原圖,待專業複核
+68,Hip bone.l,,原圖,待專業複核
+69,Hip bone.r,,原圖,待專業複核
+70,Capitate bone.l,,原圖,待專業複核
+71,Capitate bone.r,,原圖,待專業複核
+72,Distal phalanx of fifth finger of hand.l,,原圖,待專業複核
+73,Distal phalanx of fifth finger of hand.r,,原圖,待專業複核
+74,Distal phalanx of first finger of hand.l,,原圖,待專業複核
+75,Distal phalanx of first finger of hand.r,,原圖,待專業複核
+76,Distal phalanx of fourth finger of hand.l,,原圖,待專業複核
+77,Distal phalanx of fourth finger of hand.r,,原圖,待專業複核
+78,Distal phalanx of second finger of hand.l,,原圖,待專業複核
+79,Distal phalanx of second finger of hand.r,,原圖,待專業複核
+80,Distal phalanx of third finger of hand.l,,原圖,待專業複核
+81,Distal phalanx of third finger of hand.r,,原圖,待專業複核
+82,Fifth metacarpal bone.l,,原圖,待專業複核
+83,Fifth metacarpal bone.r,,原圖,待專業複核
+84,First metacarpal bone.l,,原圖,待專業複核
+85,First metacarpal bone.r,,原圖,待專業複核
+86,Fourth metacarpal bone.l,,原圖,待專業複核
+87,Fourth metacarpal bone.r,,原圖,待專業複核
+88,Hamate bone.l,,原圖,待專業複核
+89,Hamate bone.r,,原圖,待專業複核
+90,Humerus.l,,原圖,待專業複核
+91,Humerus.r,,原圖,待專業複核
+92,Lunate bone.l,,原圖,待專業複核
+93,Lunate bone.r,,原圖,待專業複核
+94,Middle phalanx of fifth finger of hand.l,,原圖,待專業複核
+95,Middle phalanx of fifth finger of hand.r,,原圖,待專業複核
+96,Middle phalanx of fourth finger of hand.l,,原圖,待專業複核
+97,Middle phalanx of fourth finger of hand.r,,原圖,待專業複核
+98,Middle phalanx of second finger of hand.l,,原圖,待專業複核
+99,Middle phalanx of second finger of hand.r,,原圖,待專業複核
+100,Middle phalanx of third finger of hand.l,,原圖,待專業複核
+101,Middle phalanx of third finger of hand.r,,原圖,待專業複核
+102,Pisiform bone.l,,原圖,待專業複核
+103,Pisiform bone.r,,原圖,待專業複核
+104,Scaphoid bone.r,,原圖,待專業複核
+105,Proximal phalanx of fifth finger of hand.l,,原圖,待專業複核
+106,Proximal phalanx of fifth finger of hand.r,,原圖,待專業複核
+107,Proximal phalanx of first finger of hand.l,,原圖,待專業複核
+108,Proximal phalanx of first finger of hand.r,,原圖,待專業複核
+109,Proximal phalanx of fourth finger of hand.l,,原圖,待專業複核
+110,Proximal phalanx of fourth finger of hand.r,,原圖,待專業複核
+111,Proximal phalanx of second finger of hand.l,,原圖,待專業複核
+112,Proximal phalanx of second finger of hand.r,,原圖,待專業複核
+113,Proximal phalanx of third finger of hand.l,,原圖,待專業複核
+114,Proximal phalanx of third finger of hand.r,,原圖,待專業複核
+115,Radius.l,,原圖,待專業複核
+116,Radius.r,,原圖,待專業複核
+117,Scaphoid bone.l,,原圖,待專業複核
+118,Second metacarpal bone.l,,原圖,待專業複核
+119,Second metacarpal bone.r,,原圖,待專業複核
+120,Third metacarpal bone.l,,原圖,待專業複核
+121,Third metacarpal bone.r,,原圖,待專業複核
+122,Trapezium bone.l,,原圖,待專業複核
+123,Trapezium bone.r,,原圖,待專業複核
+124,Trapezoid bone.l,,原圖,待專業複核
+125,Trapezoid bone.r,,原圖,待專業複核
+126,Triquetrum bone.l,,原圖,待專業複核
+127,Triquetrum bone.r,,原圖,待專業複核
+128,Ulna.l,,原圖,待專業複核
+129,Ulna.r,,原圖,待專業複核
+130,Clavicle.l,,原圖,待專業複核
+131,Clavicle.r,,原圖,待專業複核
+132,Scapula.l,,原圖,待專業複核
+133,Scapula.r,,原圖,待專業複核
+134,Ethmoid bone,,原圖,待專業複核
+135,Anterior cells of ethmoid bone.l,,原圖,待專業複核
+136,Anterior cells of ethmoid bone.r,,原圖,待專業複核
+137,Middle cells of ethmoid bone.l,,原圖,待專業複核
+138,Middle cells of ethmoid bone.r,,原圖,待專業複核
+139,Posterior cells of ethmoid bone.l,,原圖,待專業複核
+140,Posterior cells of ethmoid bone.r,,原圖,待專業複核
+141,Frontal bone,,原圖,待專業複核
+142,Sinus of frontal bone,,原圖,待專業複核
+143,Inferior nasal concha bone.l,,原圖,待專業複核
+144,Inferior nasal concha bone.r,,原圖,待專業複核
+145,Lacrimal bone.l,,原圖,待專業複核
+146,Lacrimal bone.r,,原圖,待專業複核
+147,Maxilla.l,,原圖,待專業複核
+148,Maxilla.r,,原圖,待專業複核
+149,Nasal bone.l,,原圖,待專業複核
+150,Nasal bone.r,,原圖,待專業複核
+151,Occipital bone,,原圖,待專業複核
+152,Palatine bone.l,,原圖,待專業複核
+153,Palatine bone.r,,原圖,待專業複核
+154,Parietal bone.l,,原圖,待專業複核
+155,Parietal bone.r,,原圖,待專業複核
+156,Sphenoid bone,,原圖,待專業複核
+157,Sinus of sphenoid bone,,原圖,待專業複核
+158,Temporal bone.l,,原圖,待專業複核
+159,Temporal bone.r,,原圖,待專業複核
+160,Vomer,,原圖,待專業複核
+161,Zygomatic bone.l,,原圖,待專業複核
+162,Zygomatic bone.r,,原圖,待專業複核
+163,Hyoid bone,,原圖,待專業複核
+164,Mandible,,原圖,待專業複核
+165,Arytenoid cartilage.r,,原圖,待專業複核
+166,Arytenoid cartilage.l,,原圖,待專業複核
+167,Corniculate cartilage.r,,原圖,待專業複核
+168,Corniculate cartilage.l,,原圖,待專業複核
+169,Cricoid cartilage,,原圖,待專業複核
+170,Thyroid cartilage,,原圖,待專業複核
+171,Lateral process of nasal septal cartilage.l,,原圖,待專業複核
+172,Lateral process of nasal septal cartilage.r,,原圖,待專業複核
+173,Major alar cartilage.l,,原圖,待專業複核
+174,Major alar cartilage.r,,原圖,待專業複核
+175,Nasal septal cartilage,,原圖,待專業複核
+176,Lower canine.l,,原圖,待專業複核
+177,Lower canine.r,,原圖,待專業複核
+178,Lower lateral incisor.l,,原圖,待專業複核
+179,Lower lateral incisor.r,,原圖,待專業複核
+180,Lower medial incisor.r,,原圖,待專業複核
+181,Lower medial incisor.l,,原圖,待專業複核
+182,Upper canine.l,,原圖,待專業複核
+183,Upper canine.r,,原圖,待專業複核
+184,Upper lateral incisor.l,,原圖,待專業複核
+185,Upper lateral incisor.r,,原圖,待專業複核
+186,Upper medial incisor.l,,原圖,待專業複核
+187,Upper medial incisor.r,,原圖,待專業複核
+188,Lower first molar tooth.l,,原圖,待專業複核
+189,Lower first molar tooth.r,,原圖,待專業複核
+190,Lower first premolar.l,,原圖,待專業複核
+191,Lower first premolar.r,,原圖,待專業複核
+192,Lower second molar tooth.l,,原圖,待專業複核
+193,Lower second molar tooth.r,,原圖,待專業複核
+194,Lower second premolar.l,,原圖,待專業複核
+195,Lower second premolar.r,,原圖,待專業複核
+196,Upper first molar tooth.l,,原圖,待專業複核
+197,Upper first molar tooth.r,,原圖,待專業複核
+198,Upper first premolar.l,,原圖,待專業複核
+199,Upper first premolar.r,,原圖,待專業複核
+200,Upper second molar tooth.l,,原圖,待專業複核
+201,Upper second molar tooth.r,,原圖,待專業複核
+202,Upper second premolar.l,,原圖,待專業複核
+203,Upper second premolar.r,,原圖,待專業複核
+204,Eighth rib.l,,原圖,待專業複核
+205,Eighth rib.r,,原圖,待專業複核
+206,Eleventh rib.l,,原圖,待專業複核
+207,Eleventh rib.r,,原圖,待專業複核
+208,Twelfth rib.l,,原圖,待專業複核
+209,Twelfth rib.r,,原圖,待專業複核
+210,Ninth rib.l,,原圖,待專業複核
+211,Ninth rib.r,,原圖,待專業複核
+212,Tenth rib.l,,原圖,待專業複核
+213,Tenth rib.r,,原圖,待專業複核
+214,Fifth rib.l,,原圖,待專業複核
+215,Fifth rib.r,,原圖,待專業複核
+216,First rib.l,,原圖,待專業複核
+217,First rib.r,,原圖,待專業複核
+218,Fourth rib.l,,原圖,待專業複核
+219,Fourth rib.r,,原圖,待專業複核
+220,Second rib.r,,原圖,待專業複核
+221,Second rib.l,,原圖,待專業複核
+222,Seventh rib.l,,原圖,待專業複核
+223,Seventh rib.r,,原圖,待專業複核
+224,Sixth rib.l,,原圖,待專業複核
+225,Sixth rib.r,,原圖,待專業複核
+226,Third rib.l,,原圖,待專業複核
+227,Third rib.r,,原圖,待專業複核
+228,Body of sternum,,原圖,待專業複核
+229,Manubrium of sternum,,原圖,待專業複核
+230,Xiphoid process,,原圖,待專業複核
+231,Costal cartilage of eighth rib.l,,原圖,待專業複核
+232,Costal cartilage of eighth rib.r,,原圖,待專業複核
+233,Costal cartilage of fifth rib.l,,原圖,待專業複核
+234,Costal cartilage of fifth rib.r,,原圖,待專業複核
+235,Costal cartilage of first rib.l,,原圖,待專業複核
+236,Costal cartilage of first rib.r,,原圖,待專業複核
+237,Costal cartilage of fourth rib.l,,原圖,待專業複核
+238,Costal cartilage of fourth rib.r,,原圖,待專業複核
+239,Costal cartilage of ninth rib.l,,原圖,待專業複核
+240,Costal cartilage of ninth rib.r,,原圖,待專業複核
+241,Costal cartilage of second rib.l,,原圖,待專業複核
+242,Costal cartilage of second rib.r,,原圖,待專業複核
+243,Costal cartilage of seventh rib.l,,原圖,待專業複核
+244,Costal cartilage of seventh rib.r,,原圖,待專業複核
+245,Costal cartilage of sixth rib.l,,原圖,待專業複核
+246,Costal cartilage of sixth rib.r,,原圖,待專業複核
+247,Costal cartilage of tenth rib.l,,原圖,待專業複核
+248,Costal cartilage of tenth rib.r,,原圖,待專業複核
+249,Costal cartilage of third rib.l,,原圖,待專業複核
+250,Costal cartilage of third rib.r,,原圖,待專業複核
+251,Atlas (C1),,原圖,待專業複核
+252,Axis (C2),,原圖,待專業複核
+253,Vertebra C3,,原圖,待專業複核
+254,Vertebra C4,,原圖,待專業複核
+255,Vertebra C5,,原圖,待專業複核
+256,Vertebra C6,,原圖,待專業複核
+257,Vertebra C7,,原圖,待專業複核
+258,Coccyx,,原圖,待專業複核
+259,Vertebra L1,,原圖,待專業複核
+260,Vertebra L2,,原圖,待專業複核
+261,Vertebra L3,,原圖,待專業複核
+262,Vertebra L4,,原圖,待專業複核
+263,Vertebra L5,,原圖,待專業複核
+264,Sacrum,,原圖,待專業複核
+265,Vertebra T1,,原圖,待專業複核
+266,Vertebra T10,,原圖,待專業複核
+267,Vertebra T11,,原圖,待專業複核
+268,Vertebra T12,,原圖,待專業複核
+269,Vertebra T2,,原圖,待專業複核
+270,Vertebra T3,,原圖,待專業複核
+271,Vertebra T4,,原圖,待專業複核
+272,Vertebra T5,,原圖,待專業複核
+273,Vertebra T6,,原圖,待專業複核
+274,Vertebra T7,,原圖,待專業複核
+275,Vertebra T8,,原圖,待專業複核
+276,Vertebra T9,,原圖,待專業複核
+277,Interosseous membrane of leg.l,,原圖,待專業複核
+278,Interosseous membrane of leg.r,,原圖,待專業複核
+279,Anterior tibiofibular ligament.l,,原圖,待專業複核
+280,Anterior tibiofibular ligament.r,,原圖,待專業複核
+281,Posterior tibiofibular ligament.l,,原圖,待專業複核
+282,Posterior tibiofibular ligament.r,,原圖,待專業複核
+283,Transverse tibiofibular ligament.l,,原圖,待專業複核
+284,Transverse tibiofibular ligament.r,,原圖,待專業複核
+285,Anterior talofibular ligament.l,,原圖,待專業複核
+286,Anterior talofibular ligament.r,,原圖,待專業複核
+287,Calcaneofibular ligament.l,,原圖,待專業複核
+288,Calcaneofibular ligament.r,,原圖,待專業複核
+289,Posterior talofibular ligament.l,,原圖,待專業複核
+290,Posterior talofibular ligament.r,,原圖,待專業複核
+291,Posterior tibiotalar ligament.l,,原圖,待專業複核
+292,Posterior tibiotalar ligament.r,,原圖,待專業複核
+293,Tibiocalcaneal ligament.l,,原圖,待專業複核
+294,Tibiocalcaneal ligament.r,,原圖,待專業複核
+295,Tibionavicular ligament.l,,原圖,待專業複核
+296,Tibionavicular ligament.r,,原圖,待專業複核
+297,Acetabular labrum.l,,原圖,待專業複核
+298,Acetabular labrum.r,,原圖,待專業複核
+299,Articular capsule of hip joint.l,,原圖,待專業複核
+300,Articular capsule of hip joint.r,,原圖,待專業複核
+301,Descending part of iliofemoral ligament.l,,原圖,待專業複核
+302,Descending part of iliofemoral ligament.r,,原圖,待專業複核
+303,Frenula capsulae.l,,原圖,待專業複核
+304,Frenula capsulae.r,,原圖,待專業複核
+305,Ischiofemoral ligament.l,,原圖,待專業複核
+306,Ischiofemoral ligament.r,,原圖,待專業複核
+307,Ligament of head of femur.l,,原圖,待專業複核
+308,Ligament of head of femur.r,,原圖,待專業複核
+309,Pubofemoral ligament.l,,原圖,待專業複核
+310,Pubofemoral ligament.r,,原圖,待專業複核
+311,Transverse acetabular ligament.l,,原圖,待專業複核
+312,Transverse acetabular ligament.r,,原圖,待專業複核
+313,Transverse part of iliofemoral ligament.l,,原圖,待專業複核
+314,Transverse part of iliofemoral ligament.r,,原圖,待專業複核
+315,Zona orbicularis.l,,原圖,待專業複核
+316,Zona orbicularis.r,,原圖,待專業複核
+317,Dorsal metatarsal ligaments.l,,原圖,待專業複核
+318,Dorsal metatarsal ligaments.r,,原圖,待專業複核
+319,Intersesamoid ligament.l,,原圖,待專業複核
+320,Intersesamoid ligament.r,,原圖,待專業複核
+321,Metatarsal interosseous ligaments.l,,原圖,待專業複核
+322,Metatarsal interosseous ligaments.r,,原圖,待專業複核
+323,Plantar metatarsal ligaments.l,,原圖,待專業複核
+324,Plantar metatarsal ligaments.r,,原圖,待專業複核
+325,Articular capsule of interphalangeal joint of great toe.l,,原圖,待專業複核
+326,Articular capsule of interphalangeal joint of great toe.r,,原圖,待專業複核
+327,Articular capsules of distal interphalangeal joints of foot.l,,原圖,待專業複核
+328,Articular capsules of distal interphalangeal joints of foot.r,,原圖,待專業複核
+329,Articular capsules of proximal interphalangeal joints of foot.l,,原圖,待專業複核
+330,Articular capsules of proximal interphalangeal joints of foot.r,,原圖,待專業複核
+331,Collateral interphalangeal ligaments of foot.l,,原圖,待專業複核
+332,Collateral interphalangeal ligaments of foot.r,,原圖,待專業複核
+333,Plantar interphalangeal ligaments.l,,原圖,待專業複核
+334,Plantar interphalangeal ligaments.r,,原圖,待專業複核
+335,Anterior talocalcaneal ligament.l,,原圖,待專業複核
+336,Anterior talocalcaneal ligament.r,,原圖,待專業複核
+337,Calcaneocuboid ligament.l,,原圖,待專業複核
+338,Calcaneocuboid ligament.r,,原圖,待專業複核
+339,Calcaneonavicular ligament.l,,原圖,待專業複核
+340,Calcaneonavicular ligament.r,,原圖,待專業複核
+341,Cuneocuboid interosseous ligament.l,,原圖,待專業複核
+342,Cuneocuboid interosseous ligament.r,,原圖,待專業複核
+343,Dorsal calcaneocuboid ligament.l,,原圖,待專業複核
+344,Dorsal calcaneocuboid ligament.r,,原圖,待專業複核
+345,Dorsal cuboideonavicular ligament.l,,原圖,待專業複核
+346,Dorsal cuboideonavicular ligament.r,,原圖,待專業複核
+347,Dorsal cuneocuboid ligament.l,,原圖,待專業複核
+348,Dorsal cuneocuboid ligament.r,,原圖,待專業複核
+349,Dorsal cuneonavicular ligaments.l,,原圖,待專業複核
+350,Dorsal cuneonavicular ligaments.r,,原圖,待專業複核
+351,Dorsal intercuneiform ligaments.l,,原圖,待專業複核
+352,Dorsal intercuneiform ligaments.r,,原圖,待專業複核
+353,Intercuneiform interosseous ligaments.l,,原圖,待專業複核
+354,Intercuneiform interosseous ligaments.r,,原圖,待專業複核
+355,Lateral talocalcaneal ligament.l,,原圖,待專業複核
+356,Lateral talocalcaneal ligament.r,,原圖,待專業複核
+357,Long plantar ligament.l,,原圖,待專業複核
+358,Long plantar ligament.r,,原圖,待專業複核
+359,Medial talocalcaneal ligament.l,,原圖,待專業複核
+360,Medial talocalcaneal ligament.r,,原圖,待專業複核
+361,Plantar calcaneocuboid ligament.l,,原圖,待專業複核
+362,Plantar calcaneocuboid ligament.r,,原圖,待專業複核
+363,Plantar cuneocuboid ligament.l,,原圖,待專業複核
+364,Plantar cuneocuboid ligament.r,,原圖,待專業複核
+365,Plantar cuneonavicular ligaments.l,,原圖,待專業複核
+366,Plantar cuneonavicular ligaments.r,,原圖,待專業複核
+367,Plantar intercuneiform ligaments.l,,原圖,待專業複核
+368,Plantar intercuneiform ligaments.r,,原圖,待專業複核
+369,Posterior talocalcaneal ligament.l,,原圖,待專業複核
+370,Posterior talocalcaneal ligament.r,,原圖,待專業複核
+371,Plantar calcaneonavicular ligament.l,,原圖,待專業複核
+372,Plantar calcaneonavicular ligament.r,,原圖,待專業複核
+373,Plantar cuboideonavicular ligament.l,,原圖,待專業複核
+374,Plantar cuboideonavicular ligament.r,,原圖,待專業複核
+375,Talocalcaneal interosseous ligament.l,,原圖,待專業複核
+376,Talocalcaneal interosseous ligament.r,,原圖,待專業複核
+377,Talonavicular ligament.l,,原圖,待專業複核
+378,Talonavicular ligament.r,,原圖,待專業複核
+379,Articular capsules of metatarsophalangeal joints.l,,原圖,待專業複核
+380,Articular capsules of metatarsophalangeal joints.r,,原圖,待專業複核
+381,Collateral metatarsophalangeal ligaments.l,,原圖,待專業複核
+382,Collateral metatarsophalangeal ligaments.r,,原圖,待專業複核
+383,Deep transverse metatarsal ligament.l,,原圖,待專業複核
+384,Deep transverse metatarsal ligament.r,,原圖,待專業複核
+385,Plantar metatarsophalangeal ligaments.l,,原圖,待專業複核
+386,Plantar metatarsophalangeal ligaments.r,,原圖,待專業複核
+387,Cuneometatarsal interosseous ligaments.l,,原圖,待專業複核
+388,Cuneometatarsal interosseous ligaments.r,,原圖,待專業複核
+389,Dorsal tarsometatarsal ligaments.l,,原圖,待專業複核
+390,Dorsal tarsometatarsal ligaments.r,,原圖,待專業複核
+391,Plantar tarsometatarsal ligaments.l,,原圖,待專業複核
+392,Plantar tarsometatarsal ligaments.r,,原圖,待專業複核
+393,Anterior cruciate ligament.l,,原圖,待專業複核
+394,Anterior cruciate ligament.r,,原圖,待專業複核
+395,Anterior meniscotibial ligament (Lateral meniscus).l,,原圖,待專業複核
+396,Anterior meniscotibial ligament (Lateral meniscus).r,,原圖,待專業複核
+397,Anterior meniscotibial ligament (Medial meniscus).l,,原圖,待專業複核
+398,Anterior meniscotibial ligament (Medial meniscus).r,,原圖,待專業複核
+399,Arcuate popliteal ligament.l,,原圖,待專業複核
+400,Arcuate popliteal ligament.r,,原圖,待專業複核
+401,Articular capsule of knee joint.l,,原圖,待專業複核
+402,Articular capsule of knee joint.r,,原圖,待專業複核
+403,Deep part of tibial collateral ligament.l,,原圖,待專業複核
+404,Deep part of tibial collateral ligament.r,,原圖,待專業複核
+405,Fibular collateral ligament.l,,原圖,待專業複核
+406,Fibular collateral ligament.r,,原圖,待專業複核
+407,Infrapatellar fat pad.l,,原圖,待專業複核
+408,Infrapatellar fat pad.r,,原圖,待專業複核
+409,Lateral meniscus.l,,原圖,待專業複核
+410,Lateral meniscus.r,,原圖,待專業複核
+411,Medial meniscus.l,,原圖,待專業複核
+412,Medial meniscus.r,,原圖,待專業複核
+413,Meniscopatellar ligament.l,,原圖,待專業複核
+414,Meniscopatellar ligament.r,,原圖,待專業複核
+415,Oblique popliteal ligament.l,,原圖,待專業複核
+416,Oblique popliteal ligament.r,,原圖,待專業複核
+417,Popliteofibular ligament.l,,原圖,待專業複核
+418,Popliteofibular ligament.r,,原圖,待專業複核
+419,Posterior cruciate ligament.l,,原圖,待專業複核
+420,Posterior cruciate ligament.r,,原圖,待專業複核
+421,Posterior meniscotibial ligament (Lateral meniscus).l,,原圖,待專業複核
+422,Posterior meniscotibial ligament (Lateral meniscus).r,,原圖,待專業複核
+423,Posterior meniscotibial ligament (Medial meniscus).l,,原圖,待專業複核
+424,Posterior meniscotibial ligament (Medial meniscus).r,,原圖,待專業複核
+425,Superficial part of tibial collateral ligament.l,,原圖,待專業複核
+426,Superficial part of tibial collateral ligament.r,,原圖,待專業複核
+427,Transverse ligament of knee.l,,原圖,待專業複核
+428,Transverse ligament of knee.r,,原圖,待專業複核
+429,Anterior ligament of fibular head.l,,原圖,待專業複核
+430,Anterior ligament of fibular head.r,,原圖,待專業複核
+431,Articular capsule of superior tibiofibular joint.l,,原圖,待專業複核
+432,Articular capsule of superior tibiofibular joint.r,,原圖,待專業複核
+433,Posterior ligament of fibular head.l,,原圖,待專業複核
+434,Posterior ligament of fibular head.r,,原圖,待專業複核
+435,Pubic symphysis,,原圖,待專業複核
+436,Inferior pubic ligament,,原圖,待專業複核
+437,Interpubic disc,,原圖,待專業複核
+438,Superior pubic ligament,,原圖,待專業複核
+439,Triradiate cartilage.l,,原圖,待專業複核
+440,Triradiate cartilage.r,,原圖,待專業複核
+441,Iliolumbar ligament.l,,原圖,待專業複核
+442,Iliolumbar ligament.r,,原圖,待專業複核
+443,Obturator membrane.l,,原圖,待專業複核
+444,Obturator membrane.r,,原圖,待專業複核
+445,Sacrospinous ligament.l,,原圖,待專業複核
+446,Sacrospinous ligament.r,,原圖,待專業複核
+447,Sacrotuberous ligament.l,,原圖,待專業複核
+448,Sacrotuberous ligament.r,,原圖,待專業複核
+449,Anterior sacro-iliac ligament.l,,原圖,待專業複核
+450,Anterior sacro-iliac ligament.r,,原圖,待專業複核
+451,Interosseous sacro-iliac ligament.l,,原圖,待專業複核
+452,Interosseous sacro-iliac ligament.r,,原圖,待專業複核
+453,Posterior sacro-iliac ligament.l,,原圖,待專業複核
+454,Posterior sacro-iliac ligament.r,,原圖,待專業複核
+455,Pterygospinous ligament.l,,原圖,待專業複核
+456,Pterygospinous ligament.r,,原圖,待專業複核
+457,Sphenomandibular ligament.l,,原圖,待專業複核
+458,Sphenomandibular ligament.r,,原圖,待專業複核
+459,Stylohyoid ligament.l,,原圖,待專業複核
+460,Stylohyoid ligament.r,,原圖,待專業複核
+461,Stylomandibular ligament.l,,原圖,待專業複核
+462,Stylomandibular ligament.r,,原圖,待專業複核
+463,Articular capsule of temporomandibular joint.l,,原圖,待專業複核
+464,Articular capsule of temporomandibular joint.r,,原圖,待專業複核
+465,Articular disc of temporomandibular joint.l,,原圖,待專業複核
+466,Articular disc of temporomandibular joint.r,,原圖,待專業複核
+467,Lateral temporomandibular ligament.l,,原圖,待專業複核
+468,Lateral temporomandibular ligament.r,,原圖,待專業複核
+469,Interosseous membrane of forearm.l,,原圖,待專業複核
+470,Interosseous membrane of forearm.r,,原圖,待專業複核
+471,Oblique cord.l,,原圖,待專業複核
+472,Oblique cord.r,,原圖,待專業複核
+473,Articular disc of distal radio-ulnar joint.l,,原圖,待專業複核
+474,Articular disc of distal radio-ulnar joint.r,,原圖,待專業複核
+475,Dorsal radio-ulnar ligament.l,,原圖,待專業複核
+476,Dorsal radio-ulnar ligament.r,,原圖,待專業複核
+477,Palmar radio-ulnar ligament.l,,原圖,待專業複核
+478,Palmar radio-ulnar ligament.r,,原圖,待專業複核
+479,Annular ligament of radius.l,,原圖,待專業複核
+480,Annular ligament of radius.r,,原圖,待專業複核
+481,Articular capsule of elbow joint.l,,原圖,待專業複核
+482,Articular capsule of elbow joint.r,,原圖,待專業複核
+483,Quadrate ligament.l,,原圖,待專業複核
+484,Quadrate ligament.r,,原圖,待專業複核
+485,Radial collateral ligament.l,,原圖,待專業複核
+486,Radial collateral ligament.r,,原圖,待專業複核
+487,Ulnar collateral ligament.l,,原圖,待專業複核
+488,Ulnar collateral ligament.r,,原圖,待專業複核
+489,Articular capsule of glenohumeral joint.l,,原圖,待專業複核
+490,Articular capsule of glenohumeral joint.r,,原圖,待專業複核
+491,Coracohumeral ligament.l,,原圖,待專業複核
+492,Coracohumeral ligament.r,,原圖,待專業複核
+493,Glenoid labrum.l,,原圖,待專業複核
+494,Glenoid labrum.r,,原圖,待專業複核
+495,Inferior glenohumeral ligament.l,,原圖,待專業複核
+496,Inferior glenohumeral ligament.r,,原圖,待專業複核
+497,Middle glenohumeral ligament.l,,原圖,待專業複核
+498,Middle glenohumeral ligament.r,,原圖,待專業複核
+499,Superior glenohumeral ligament.l,,原圖,待專業複核
+500,Superior glenohumeral ligament.r,,原圖,待專業複核
+501,Transverse humeral ligament.l,,原圖,待專業複核
+502,Transverse humeral ligament.r,,原圖,待專業複核
+503,Dorsal carpometacarpal ligaments.l,,原圖,待專業複核
+504,Dorsal carpometacarpal ligaments.r,,原圖,待專業複核
+505,Palmar carpometacarpal ligaments.l,,原圖,待專業複核
+506,Palmar carpometacarpal ligaments.r,,原圖,待專業複核
+507,Capitohamate interosseous ligament.l,,原圖,待專業複核
+508,Capitohamate interosseous ligament.r,,原圖,待專業複核
+509,Dorsal intercarpal ligaments.l,,原圖,待專業複核
+510,Dorsal scaphotriquetral ligament.l,,原圖,待專業複核
+511,Dorsal intercarpal ligaments.r,,原圖,待專業複核
+512,Dorsal scaphotriquetral ligament.r,,原圖,待專業複核
+513,Dorsal ulnocarpal ligament.l,,原圖,待專業複核
+514,Dorsal ulnocarpal ligament.r,,原圖,待專業複核
+515,Lunotriquetral interosseous ligament.l,,原圖,待專業複核
+516,Lunotriquetral interosseous ligament.r,,原圖,待專業複核
+517,Palmar capitohamate ligament.l,,原圖,待專業複核
+518,Palmar capitohamate ligament.r,,原圖,待專業複核
+519,Palmar lunotriquetral ligament.l,,原圖,待專業複核
+520,Palmar lunotriquetral ligament.r,,原圖,待專業複核
+521,Palmar scaphotriquetral ligament.l,,原圖,待專業複核
+522,Palmar scaphotriquetral ligament.r,,原圖,待專業複核
+523,Palmar trapezoideocapitate ligament.l,,原圖,待專業複核
+524,Palmar trapezoideocapitate ligament.r,,原圖,待專業複核
+525,Pisohamate ligament.l,,原圖,待專業複核
+526,Pisohamate ligament.r,,原圖,待專業複核
+527,Pisometacarpal ligament.l,,原圖,待專業複核
+528,Pisometacarpal ligament.r,,原圖,待專業複核
+529,Pisotriquetral ligament.l,,原圖,待專業複核
+530,Pisotriquetral ligament.r,,原圖,待專業複核
+531,Radial collateral ligament of wrist joint.r,,原圖,待專業複核
+532,Radiate carpal ligament.l,,原圖,待專業複核
+533,Radiate carpal ligament.r,,原圖,待專業複核
+534,Scaphocapitate ligament.l,,原圖,待專業複核
+535,Scaphocapitate ligament.r,,原圖,待專業複核
+536,Scaphotrapeziotrapezoidal ligament.l,,原圖,待專業複核
+537,Scaphotrapeziotrapezoidal ligament.r,,原圖,待專業複核
+538,Scapholunate interosseous ligament.l,,原圖,待專業複核
+539,Scapholunate interosseous ligament.r,,原圖,待專業複核
+540,Trapeziotrapezoidal interosseous ligament.l,,原圖,待專業複核
+541,Trapeziotrapezoidal interosseous ligament.r,,原圖,待專業複核
+542,Trapezoideocapitate interosseous ligament.l,,原圖,待專業複核
+543,Trapezoideocapitate interosseous ligament.r,,原圖,待專業複核
+544,Triquetrocapitate ligament.l,,原圖,待專業複核
+545,Triquetrocapitate ligament.r,,原圖,待專業複核
+546,Triquetrohamate ligament.l,,原圖,待專業複核
+547,Triquetrohamate ligament.r,,原圖,待專業複核
+548,Ulnar collateral ligament of wrist joint.r,,原圖,待專業複核
+549,Dorsal metacarpal ligaments.l,,原圖,待專業複核
+550,Dorsal metacarpal ligaments.r,,原圖,待專業複核
+551,Interosseous metacarpal ligaments.l,,原圖,待專業複核
+552,Interosseous metacarpal ligaments.r,,原圖,待專業複核
+553,Palmar metacarpal ligaments.l,,原圖,待專業複核
+554,Palmar metacarpal ligaments.r,,原圖,待專業複核
+555,Articular capsules of distal interphalangeal joints.l,,原圖,待專業複核
+556,Articular capsules of distal interphalangeal joints.r,,原圖,待專業複核
+557,Articular capsules of proximal interphalangeal joints.l,,原圖,待專業複核
+558,Articular capsules of proximal interphalangeal joints.r,,原圖,待專業複核
+559,Collateral interphalangeal ligaments of hand.l,,原圖,待專業複核
+560,Collateral interphalangeal ligaments of hand.r,,原圖,待專業複核
+561,Palmar interphalangeal ligaments.l,,原圖,待專業複核
+562,Palmar interphalangeal ligaments.r,,原圖,待專業複核
+563,Articular capsules of metacarpophalangeal joints.l,,原圖,待專業複核
+564,Articular capsules of metacarpophalangeal joints.r,,原圖,待專業複核
+565,Collateral metacarpophalangeal ligaments.l,,原圖,待專業複核
+566,Collateral metacarpophalangeal ligaments.r,,原圖,待專業複核
+567,Deep transverse metacarpal ligament.l,,原圖,待專業複核
+568,Deep transverse metacarpal ligament.r,,原圖,待專業複核
+569,Articular capsule of radiocarpal joint.l,,原圖,待專業複核
+570,Articular capsule of radiocarpal joint.r,,原圖,待專業複核
+571,Dorsal radiocarpal ligament.l,,原圖,待專業複核
+572,Dorsal radiocarpal ligament.r,,原圖,待專業複核
+573,Radial collateral ligament of wrist joint.l,,原圖,待專業複核
+574,Radioscaphocapitate ligament.l,,原圖,待專業複核
+575,Radioscaphocapitate ligament.r,,原圖,待專業複核
+576,Radiocapitate ligament.l,,原圖,待專業複核
+577,Radiocapitate ligament.r,,原圖,待專業複核
+578,Ulnar collateral ligament of wrist joint.l,,原圖,待專業複核
+579,Ulnocapitate ligament.l,,原圖,待專業複核
+580,Ulnocapitate ligament.r,,原圖,待專業複核
+581,Ulnolunate ligament.l,,原圖,待專業複核
+582,Ulnolunate ligament.r,,原圖,待專業複核
+583,Ulnopisiform ligament,,原圖,待專業複核
+584,Ulnopisiform ligament.l,,原圖,待專業複核
+585,Ulnotriquetral ligament.l,,原圖,待專業複核
+586,Ulnotriquetral ligament.r,,原圖,待專業複核
+587,Coraco-acromial ligament.l,,原圖,待專業複核
+588,Coraco-acromial ligament.r,,原圖,待專業複核
+589,Inferior transverse scapular ligament.l,,原圖,待專業複核
+590,Inferior transverse scapular ligament.r,,原圖,待專業複核
+591,Superior transverse scapular ligament.l,,原圖,待專業複核
+592,Superior transverse scapular ligament.r,,原圖,待專業複核
+593,Acromioclavicular ligament.l,,原圖,待專業複核
+594,Acromioclavicular ligament.r,,原圖,待專業複核
+595,Articular capsule of acromioclavicular joint.l,,原圖,待專業複核
+596,Articular capsule of acromioclavicular joint.r,,原圖,待專業複核
+597,Articular disc of acromioclavicular joint.l,,原圖,待專業複核
+598,Articular disc of acromioclavicular joint.r,,原圖,待專業複核
+599,Conoid ligament.l,,原圖,待專業複核
+600,Conoid ligament.r,,原圖,待專業複核
+601,Trapezoid ligament.l,,原圖,待專業複核
+602,Trapezoid ligament.r,,原圖,待專業複核
+603,Anterior sternoclavicular ligament.l,,原圖,待專業複核
+604,Anterior sternoclavicular ligament.r,,原圖,待專業複核
+605,Articular capsule of sternoclavicular joint.l,,原圖,待專業複核
+606,Articular capsule of sternoclavicular joint.r,,原圖,待專業複核
+607,Articular disc of sternoclavicular joint.l,,原圖,待專業複核
+608,Articular disc of sternoclavicular joint.r,,原圖,待專業複核
+609,Costoclavicular ligament.l,,原圖,待專業複核
+610,Costoclavicular ligament.r,,原圖,待專業複核
+611,Interclavicular ligament.l,,原圖,待專業複核
+612,Interclavicular ligament.r,,原圖,待專業複核
+613,Posterior sternoclavicular ligament.l,,原圖,待專業複核
+614,Posterior sternoclavicular ligament.r,,原圖,待專業複核
+615,Intervertebral disc C2-C3,,原圖,待專業複核
+616,Intervertebral disc C3-C4,,原圖,待專業複核
+617,Intervertebral disc C4-C5,,原圖,待專業複核
+618,Intervertebral disc C5-C6,,原圖,待專業複核
+619,Intervertebral disc C6-C7,,原圖,待專業複核
+620,Intervertebral disc C7-T1,,原圖,待專業複核
+621,Intervertebral disc L1-L2,,原圖,待專業複核
+622,Intervertebral disc L2-L3,,原圖,待專業複核
+623,Intervertebral disc L3-L4,,原圖,待專業複核
+624,Intervertebral disc L4-L5,,原圖,待專業複核
+625,Intervertebral disc L5-S1,,原圖,待專業複核
+626,Intervertebral disc T1-T2,,原圖,待專業複核
+627,Intervertebral disc T10-T11,,原圖,待專業複核
+628,Intervertebral disc T11-T12,,原圖,待專業複核
+629,Intervertebral disc T12-L1,,原圖,待專業複核
+630,Intervertebral disc T2-T3,,原圖,待專業複核
+631,Intervertebral disc T3-T4,,原圖,待專業複核
+632,Intervertebral disc T4-T5,,原圖,待專業複核
+633,Intervertebral disc T5-T6,,原圖,待專業複核
+634,Intervertebral disc T6-T7,,原圖,待專業複核
+635,Intervertebral disc T7-T8,,原圖,待專業複核
+636,Intervertebral disc T8-T9,,原圖,待專業複核
+637,Intervertebral disc T9-T10,,原圖,待專業複核
+638,Nucleus pulposus C2-C3,,原圖,待專業複核
+639,Nucleus pulposus C3-C4,,原圖,待專業複核
+640,Nucleus pulposus C4-C5,,原圖,待專業複核
+641,Nucleus pulposus C5-C6,,原圖,待專業複核
+642,Nucleus pulposus C6-C7,,原圖,待專業複核
+643,Nucleus pulposus C7-T1,,原圖,待專業複核
+644,Nucleus pulposus L1-L2,,原圖,待專業複核
+645,Nucleus pulposus L2-L3,,原圖,待專業複核
+646,Nucleus pulposus L3-L4,,原圖,待專業複核
+647,Nucleus pulposus L4-L5,,原圖,待專業複核
+648,Nucleus pulposus L5-S1,,原圖,待專業複核
+649,Nucleus pulposus T1-T2,,原圖,待專業複核
+650,Nucleus pulposus T10-T11,,原圖,待專業複核
+651,Nucleus pulposus T11-T12,,原圖,待專業複核
+652,Nucleus pulposus T12-L1,,原圖,待專業複核
+653,Nucleus pulposus T2-T3,,原圖,待專業複核
+654,Nucleus pulposus T3-T4,,原圖,待專業複核
+655,Nucleus pulposus T4-T5,,原圖,待專業複核
+656,Nucleus pulposus T5-T6,,原圖,待專業複核
+657,Nucleus pulposus T6-T7,,原圖,待專業複核
+658,Nucleus pulposus T7-T8,,原圖,待專業複核
+659,Nucleus pulposus T8-T9,,原圖,待專業複核
+660,Nucleus pulposus T9-T10,,原圖,待專業複核
+661,Sacrococcygeal symphysis,,原圖,待專業複核
+662,Anterior longitudinal ligament,,原圖,待專業複核
+663,Intercornual ligament.l,,原圖,待專業複核
+664,Intercornual ligament.r,,原圖,待專業複核
+665,Interspinous ligaments,,原圖,待專業複核
+666,Intertransverse ligaments.l,,原圖,待專業複核
+667,Intertransverse ligaments.r,,原圖,待專業複核
+668,Ligamenta flava,,原圖,待專業複核
+669,Nuchal ligament,,原圖,待專業複核
+670,Posterior longitudinal ligament,,原圖,待專業複核
+671,Supraspinous ligament,,原圖,待專業複核
+672,Quadrangular membrane.l,,原圖,待專業複核
+673,Quadrangular membrane.r,,原圖,待專業複核
+674,Median cricothyroid ligament,,原圖,待專業複核
+675,Lateral thyrohyoid ligament.l,,原圖,待專業複核
+676,Lateral thyrohyoid ligament.r,,原圖,待專業複核
+677,Median thyrohyoid ligament,,原圖,待專業複核
+678,Cricopharyngeal ligament.l,,原圖,待專業複核
+679,Cricopharyngeal ligament.r,,原圖,待專業複核
+680,External intercostal membrane.l,,原圖,待專業複核
+681,External intercostal membrane.r,,原圖,待專業複核
+682,Internal intercostal membrane.l,,原圖,待專業複核
+683,Internal intercostal membrane.r,,原圖,待專業複核
+684,Costotransverse ligament.l,,原圖,待專業複核
+685,Costotransverse ligament.r,,原圖,待專業複核
+686,Intra-articular ligament of head of rib,,原圖,待專業複核
+687,Intra-articular ligament of head of rib.r,,原圖,待專業複核
+688,Radiate ligament of head of rib.l,,原圖,待專業複核
+689,Radiate ligament of head of rib.r,,原圖,待專業複核
+690,External abdominal oblique muscle.l,,原圖,待專業複核
+691,Inguinal ligament.l,,原圖,待專業複核
+692,External abdominal oblique muscle.r,,原圖,待專業複核
+693,Inguinal ligament.r,,原圖,待專業複核
+694,Internal abdominal oblique muscle.l,,原圖,待專業複核
+695,Internal abdominal oblique muscle.r,,原圖,待專業複核
+696,Linea alba,,原圖,待專業複核
+697,Pyramidalis muscle.l,,原圖,待專業複核
+698,Pyramidalis muscle.r,,原圖,待專業複核
+699,Quadratus lumborum muscle.l,,原圖,待專業複核
+700,Quadratus lumborum muscle.r,,原圖,待專業複核
+701,Rectus abdominis muscle.l,,原圖,待專業複核
+702,Rectus abdominis muscle.r,,原圖,待專業複核
+703,Transversus abdominis muscle.l,,原圖,待專業複核
+704,Transversus abdominis muscle.r,,原圖,待專業複核
+705,Omohyoid muscle.l,,原圖,待專業複核
+706,Omohyoid muscle.r,,原圖,待專業複核
+707,Sternohyoid muscle.l,,原圖,待專業複核
+708,Sternohyoid muscle.r,,原圖,待專業複核
+709,Sternothyroid muscle.l,,原圖,待專業複核
+710,Sternothyroid muscle.r,,原圖,待專業複核
+711,Thyrohyoid muscle.l,,原圖,待專業複核
+712,Thyrohyoid muscle.r,,原圖,待專業複核
+713,Ary-epiglottic part of oblique arytenoid muscle.l,,原圖,待專業複核
+714,Ary-epiglottic part of oblique arytenoid muscle.r,,原圖,待專業複核
+715,Lateral crico-arytenoid muscle.l,,原圖,待專業複核
+716,Lateral crico-arytenoid muscle.r,,原圖,待專業複核
+717,Posterior crico-arytenoid muscle.l,,原圖,待專業複核
+718,Posterior crico-arytenoid muscle.r,,原圖,待專業複核
+719,External part of thyro-arytenoid muscle.l,,原圖,待專業複核
+720,External part of thyro-arytenoid muscle.r,,原圖,待專業複核
+721,Oblique part of cricothyroid muscle.l,,原圖,待專業複核
+722,Oblique part of cricothyroid muscle.r,,原圖,待專業複核
+723,Straight part of cricothyroid muscle.l,,原圖,待專業複核
+724,Straight part of cricothyroid muscle.r,,原圖,待專業複核
+725,Thyro-epiglottic part of thyro-arytenoid muscle.l,,原圖,待專業複核
+726,Thyro-epiglottic part of thyro-arytenoid muscle.r,,原圖,待專業複核
+727,Transverse arytenoid muscle,,原圖,待專業複核
+728,Longus capitis muscle.l,,原圖,待專業複核
+729,Longus capitis muscle.r,,原圖,待專業複核
+730,Longus colli muscle.l,,原圖,待專業複核
+731,Longus colli muscle.r,,原圖,待專業複核
+732,Inferior pharyngeal constrictor.l,,原圖,待專業複核
+733,Inferior pharyngeal constrictor.r,,原圖,待專業複核
+734,Middle pharyngeal constrictor.l,,原圖,待專業複核
+735,Middle pharyngeal constrictor.r,,原圖,待專業複核
+736,Stylopharyngeus muscle.l,,原圖,待專業複核
+737,Stylopharyngeus muscle.r,,原圖,待專業複核
+738,Superior pharyngeal constrictor.l,,原圖,待專業複核
+739,Superior pharyngeal constrictor.r,,原圖,待專業複核
+740,Scalenus anterior muscle.l,,原圖,待專業複核
+741,Scalenus anterior muscle.r,,原圖,待專業複核
+742,Scalenus medius muscle.l,,原圖,待專業複核
+743,Scalenus medius muscle.r,,原圖,待專業複核
+744,Scalenus posterior muscle.l,,原圖,待專業複核
+745,Scalenus posterior muscle.r,,原圖,待專業複核
+746,Platysma.l,,原圖,待專業複核
+747,Platysma.r,,原圖,待專業複核
+748,Rectus anterior capitis muscle.l,,原圖,待專業複核
+749,Rectus anterior capitis muscle.r,,原圖,待專業複核
+750,Rectus lateralis capitis muscle.l,,原圖,待專業複核
+751,Rectus lateralis capitis muscle.r,,原圖,待專業複核
+752,Sternocleidomastoid muscle.l,,原圖,待專業複核
+753,Sternocleidomastoid muscle.r,,原圖,待專業複核
+754,Anterior belly of digastric muscle.l,,原圖,待專業複核
+755,Anterior belly of digastric muscle.r,,原圖,待專業複核
+756,Intermediate tendon of digastric muscle.l,,原圖,待專業複核
+757,Intermediate tendon of digastric muscle.r,,原圖,待專業複核
+758,Posterior belly of digastric muscle.l,,原圖,待專業複核
+759,Posterior belly of digastric muscle.r,,原圖,待專業複核
+760,Geniohyoid muscle.l,,原圖,待專業複核
+761,Geniohyoid muscle.r,,原圖,待專業複核
+762,Mylohyoid muscle.l,,原圖,待專業複核
+763,Mylohyoid muscle.r,,原圖,待專業複核
+764,Stylohyoid muscle.l,,原圖,待專業複核
+765,Stylohyoid muscle.r,,原圖,待專業複核
+766,Common tendinous ring.l,,原圖,待專業複核
+767,Common tendinous ring.r,,原圖,待專業複核
+768,Inferior oblique muscle.l,,原圖,待專業複核
+769,Inferior oblique muscle.r,,原圖,待專業複核
+770,Inferior rectus muscle.l,,原圖,待專業複核
+771,Inferior rectus muscle.r,,原圖,待專業複核
+772,Inferior tarsus.l,,原圖,待專業複核
+773,Inferior tarsus.r,,原圖,待專業複核
+774,Lateral rectus muscle.l,,原圖,待專業複核
+775,Lateral rectus muscle.r,,原圖,待專業複核
+776,Levator palpebrae superioris.l,,原圖,待專業複核
+777,Levator palpebrae superioris.r,,原圖,待專業複核
+778,Medial rectus muscle.l,,原圖,待專業複核
+779,Medial rectus muscle.r,,原圖,待專業複核
+780,Superior oblique muscle.l,,原圖,待專業複核
+781,Superior oblique muscle.r,,原圖,待專業複核
+782,Superior rectus muscle.l,,原圖,待專業複核
+783,Superior rectus muscle.r,,原圖,待專業複核
+784,Superior tarsus.l,,原圖,待專業複核
+785,Superior tarsus.r,,原圖,待專業複核
+786,Trochlea of superior oblique muscle.l,,原圖,待專業複核
+787,Trochlea of superior oblique muscle.r,,原圖,待專業複核
+788,Deep part of masseter.l,,原圖,待專業複核
+789,Deep part of masseter.r,,原圖,待專業複核
+790,Inferior head of lateral pterygoid muscle.l,,原圖,待專業複核
+791,Inferior head of lateral pterygoid muscle.r,,原圖,待專業複核
+792,Medial pterygoid muscle.l,,原圖,待專業複核
+793,Medial pterygoid muscle.r,,原圖,待專業複核
+794,Superficial part of masseter.l,,原圖,待專業複核
+795,Superficial part of masseter.r,,原圖,待專業複核
+796,Superior head of lateral pterygoid muscle.l,,原圖,待專業複核
+797,Superior head of lateral pterygoid muscle.r,,原圖,待專業複核
+798,Temporalis muscle.l,,原圖,待專業複核
+799,Temporalis muscle.r,,原圖,待專業複核
+800,Palatopharyngeus muscle.l,,原圖,待專業複核
+801,Palatopharyngeus muscle.r,,原圖,待專業複核
+802,Genioglossus muscle.l,,原圖,待專業複核
+803,Genioglossus muscle.r,,原圖,待專業複核
+804,Hyoglossus muscle.l,,原圖,待專業複核
+805,Hyoglossus muscle.r,,原圖,待專業複核
+806,Epicranial aponeurosis.l,,原圖,待專業複核
+807,Epicranial aponeurosis.r,,原圖,待專業複核
+808,Frontalis muscle.l,,原圖,待專業複核
+809,Frontalis muscle.r,,原圖,待專業複核
+810,Occipitalis muscle.l,,原圖,待專業複核
+811,Occipitalis muscle.r,,原圖,待專業複核
+812,Temporoparietalis muscle.l,,原圖,待專業複核
+813,Temporoparietalis muscle.r,,原圖,待專業複核
+814,Bucinator.l,,原圖,待專業複核
+815,Bucinator.r,,原圖,待專業複核
+816,Corrugator supercilii.l,,原圖,待專業複核
+817,Corrugator supercilii.r,,原圖,待專業複核
+818,Depressor anguli oris.l,,原圖,待專業複核
+819,Depressor anguli oris.r,,原圖,待專業複核
+820,Depressor labii inferioris.l,,原圖,待專業複核
+821,Depressor labii inferioris.r,,原圖,待專業複核
+822,Depressor septi nasi.l,,原圖,待專業複核
+823,Depressor septi nasi.r,,原圖,待專業複核
+824,Levator anguli oris.l,,原圖,待專業複核
+825,Levator anguli oris.r,,原圖,待專業複核
+826,Levator labii superioris.l,,原圖,待專業複核
+827,Levator labii superioris.r,,原圖,待專業複核
+828,Levator nasolabialis.l,,原圖,待專業複核
+829,Levator nasolabialis.r,,原圖,待專業複核
+830,Mentalis muscle.l,,原圖,待專業複核
+831,Mentalis muscle.r,,原圖,待專業複核
+832,Nasalis muscle.l,,原圖,待專業複核
+833,Nasalis muscle.r,,原圖,待專業複核
+834,Orbicularis oris muscle.l,,原圖,待專業複核
+835,Orbicularis oris muscle.r,,原圖,待專業複核
+836,Procerus muscle.l,,原圖,待專業複核
+837,Procerus muscle.r,,原圖,待專業複核
+838,Risorius muscle.l,,原圖,待專業複核
+839,Risorius muscle.r,,原圖,待專業複核
+840,Orbital part of orbicularis oculi.l,,原圖,待專業複核
+841,Orbital part of orbicularis oculi.r,,原圖,待專業複核
+842,Palpebral part of orbicularis oculi.l,,原圖,待專業複核
+843,Palpebral part of orbicularis oculi.r,,原圖,待專業複核
+844,Zygomaticus major muscle.l,,原圖,待專業複核
+845,Zygomaticus major muscle.r,,原圖,待專業複核
+846,Zygomaticus minor muscle.l,,原圖,待專業複核
+847,Zygomaticus minor muscle.r,,原圖,待專業複核
+848,Iliocostalis colli muscle,,原圖,待專業複核
+849,Iliocostalis colli muscle.r,,原圖,待專業複核
+850,Iliocostalis lumborum muscle.l,,原圖,待專業複核
+851,Iliocostalis lumborum muscle.r,,原圖,待專業複核
+852,Iliocostalis thoracis muscle.l,,原圖,待專業複核
+853,Iliocostalis thoracis muscle.r,,原圖,待專業複核
+854,Longissimus capitis muscle.l,,原圖,待專業複核
+855,Longissimus capitis muscle.r,,原圖,待專業複核
+856,Longissimus colli muscle.l,,原圖,待專業複核
+857,Longissimus colli muscle.r,,原圖,待專業複核
+858,Longissimus thoracis muscle.l,,原圖,待專業複核
+859,Longissimus thoracis muscle.r,,原圖,待專業複核
+860,Spinalis capitis muscle.l,,原圖,待專業複核
+861,Spinalis capitis muscle.r,,原圖,待專業複核
+862,Spinalis colli muscle.l,,原圖,待專業複核
+863,Spinalis colli muscle.r,,原圖,待專業複核
+864,Spinalis thoracis muscle.l,,原圖,待專業複核
+865,Spinalis thoracis muscle.r,,原圖,待專業複核
+866,Interspinales colli muscles.l,,原圖,待專業複核
+867,Interspinales colli muscles.r,,原圖,待專業複核
+868,Interspinales lumborum muscles.l,,原圖,待專業複核
+869,Interspinales lumborum muscles.r,,原圖,待專業複核
+870,Interspinales thoracis muscles.l,,原圖,待專業複核
+871,Interspinales thoracis muscles.r,,原圖,待專業複核
+872,Splenius capitis muscle.l,,原圖,待專業複核
+873,Splenius capitis muscle.r,,原圖,待專業複核
+874,Splenius colli muscle.l,,原圖,待專業複核
+875,Splenius colli muscle.r,,原圖,待專業複核
+876,Obliquus inferior capitis muscle.l,,原圖,待專業複核
+877,Obliquus inferior capitis muscle.r,,原圖,待專業複核
+878,Obliquus superior capitis muscle.l,,原圖,待專業複核
+879,Obliquus superior capitis muscle.r,,原圖,待專業複核
+880,Rectus posterior major capitis muscle.l,,原圖,待專業複核
+881,Rectus posterior major capitis muscle.r,,原圖,待專業複核
+882,Rectus posterior minor capitis muscle.l,,原圖,待專業複核
+883,Rectus posterior minor capitis muscle.r,,原圖,待專業複核
+884,Multifidus colli muscle.l,,原圖,待專業複核
+885,Multifidus colli muscle.r,,原圖,待專業複核
+886,Multifidus lumborum muscle.l,,原圖,待專業複核
+887,Multifidus lumborum muscle.r,,原圖,待專業複核
+888,Multifidus thoracis muscle.l,,原圖,待專業複核
+889,Multifidus thoracis muscle.r,,原圖,待專業複核
+890,Rotatores.l,,原圖,待專業複核
+891,Rotatores.r,,原圖,待專業複核
+892,Semispinalis colli muscle.l,,原圖,待專業複核
+893,Semispinalis colli muscle.r,,原圖,待專業複核
+894,Semispinalis thoracis muscle.r,,原圖,待專業複核
+895,Semispinalis thoracis muscle.l,,原圖,待專業複核
+896,Dorsal parts of lateral intertransversarii lumborum muscles.l,,原圖,待專業複核
+897,Dorsal parts of lateral intertransversarii lumborum muscles.r,,原圖,待專業複核
+898,Latissimus dorsi muscle.l,,原圖,待專業複核
+899,Latissimus dorsi muscle.r,,原圖,待專業複核
+900,Levator scapulae.l,,原圖,待專業複核
+901,Levator scapulae.r,,原圖,待專業複核
+902,Rhomboid major muscle.l,,原圖,待專業複核
+903,Rhomboid major muscle.r,,原圖,待專業複核
+904,Rhomboid minor muscle.l,,原圖,待專業複核
+905,Rhomboid minor muscle.r,,原圖,待專業複核
+906,Serratus posterior inferior muscle.l,,原圖,待專業複核
+907,Serratus posterior inferior muscle.r,,原圖,待專業複核
+908,Serratus posterior superior muscle.l,,原圖,待專業複核
+909,Serratus posterior superior muscle.r,,原圖,待專業複核
+910,Ascending part of trapezius muscle.l,,原圖,待專業複核
+911,Ascending part of trapezius muscle.r,,原圖,待專業複核
+912,Descending part of trapezius muscle.l,,原圖,待專業複核
+913,Descending part of trapezius muscle.r,,原圖,待專業複核
+914,Transverse part of trapezius muscle.l,,原圖,待專業複核
+915,Transverse part of trapezius muscle.r,,原圖,待專業複核
+916,Ventral parts of lateral intertransversarii lumborum muscles.l,,原圖,待專業複核
+917,Ventral parts of lateral intertransversarii lumborum muscles.r,,原圖,待專業複核
+918,(Iliopectineal bursa).l,,原圖,待專業複核
+919,(Iliopectineal bursa).r,,原圖,待專業複核
+920,Anserine bursa.l,,原圖,待專業複核
+921,Anserine bursa.r,,原圖,待專業複核
+922,Bursa of piriformis muscle.l,,原圖,待專業複核
+923,Bursa of piriformis muscle.r,,原圖,待專業複核
+924,Deep infrapatellar bursa.l,,原圖,待專業複核
+925,Deep infrapatellar bursa.r,,原圖,待專業複核
+926,Inferior subtendinous bursa of biceps femoris muscle.l,,原圖,待專業複核
+927,Inferior subtendinous bursa of biceps femoris muscle.r,,原圖,待專業複核
+928,Intermuscular gluteal bursae.l,,原圖,待專業複核
+929,Intermuscular gluteal bursae.r,,原圖,待專業複核
+930,Lateral subtendinous bursa of gastrocnemius muscle.l,,原圖,待專業複核
+931,Lateral subtendinous bursa of gastrocnemius muscle.r,,原圖,待專業複核
+932,Medial subtendinous bursa of gastrocnemius muscle.l,,原圖,待專業複核
+933,Medial subtendinous bursa of gastrocnemius muscle.r,,原圖,待專業複核
+934,Sciatic bursa of gluteus maximus muscle.l,,原圖,待專業複核
+935,Sciatic bursa of gluteus maximus muscle.r,,原圖,待專業複核
+936,Sciatic bursa of obturator internus.l,,原圖,待專業複核
+937,Sciatic bursa of obturator internus.r,,原圖,待專業複核
+938,Semimembranosus bursa.l,,原圖,待專業複核
+939,Semimembranosus bursa.r,,原圖,待專業複核
+940,Subcutaneous bursa of lateral malleolus.l,,原圖,待專業複核
+941,Subcutaneous bursa of lateral malleolus.r,,原圖,待專業複核
+942,Subcutaneous bursa of medial malleolus.l,,原圖,待專業複核
+943,Subcutaneous bursa of medial malleolus.r,,原圖,待專業複核
+944,Subcutaneous bursa of tuberosity of tibia.l,,原圖,待專業複核
+945,Subcutaneous bursa of tuberosity of tibia.r,,原圖,待專業複核
+946,Subcutaneous calcaneal bursa.l,,原圖,待專業複核
+947,Subcutaneous calcaneal bursa.r,,原圖,待專業複核
+948,Subcutaneous infrapatellar bursa.l,,原圖,待專業複核
+949,Subcutaneous infrapatellar bursa.r,,原圖,待專業複核
+950,Subcutaneous prepatellar bursa.l,,原圖,待專業複核
+951,Subcutaneous prepatellar bursa.r,,原圖,待專業複核
+952,Subcutaneous trochanteric bursa.l,,原圖,待專業複核
+953,Subcutaneous trochanteric bursa.r,,原圖,待專業複核
+954,Subfacial prepatellar bursa.l,,原圖,待專業複核
+955,Subfacial prepatellar bursa.r,,原圖,待專業複核
+956,Subtendinous bursa of iliacus muscle.l,,原圖,待專業複核
+957,Subtendinous bursa of iliacus muscle.r,,原圖,待專業複核
+958,Subtendinous bursa of obturator internus.l,,原圖,待專業複核
+959,Subtendinous bursa of obturator internus.r,,原圖,待專業複核
+960,Subtendinous bursa of sartorius muscle.l,,原圖,待專業複核
+961,Subtendinous bursa of sartorius muscle.r,,原圖,待專業複核
+962,Subtendinous bursa of tibialis anterior.l,,原圖,待專業複核
+963,Subtendinous bursa of tibialis anterior.r,,原圖,待專業複核
+964,Subtendinous calcaneal bursa.l,,原圖,待專業複核
+965,Subtendinous calcaneal bursa.r,,原圖,待專業複核
+966,Subtendinous prepatellar bursa.l,,原圖,待專業複核
+967,Subtendinous prepatellar bursa.r,,原圖,待專業複核
+968,Superior bursa of biceps femoris muscle.l,,原圖,待專業複核
+969,Superior bursa of biceps femoris muscle.r,,原圖,待專業複核
+970,Suprapatellar bursa.l,,原圖,待專業複核
+971,Suprapatellar bursa.r,,原圖,待專業複核
+972,Trochanteric bursa of gluteus maximus muscle.l,,原圖,待專業複核
+973,Trochanteric bursa of gluteus maximus muscle.r,,原圖,待專業複核
+974,Trochanteric bursa of gluteus medius muscle.l,,原圖,待專業複核
+975,Trochanteric bursa of gluteus medius muscle.r,,原圖,待專業複核
+976,Trochanteric bursa of gluteus minimus muscle.l,,原圖,待專業複核
+977,Trochanteric bursa of gluteus minimus muscle.r,,原圖,待專業複核
+978,Extensor digitorum longus.l,,原圖,待專業複核
+979,Tendon of extensor digitorum longus.l,,原圖,待專業複核
+980,Extensor digitorum longus.r,,原圖,待專業複核
+981,Tendon of extensor digitorum longus.r,,原圖,待專業複核
+982,Extensor hallucis longus.l,,原圖,待專業複核
+983,Extensor hallucis longus.r,,原圖,待專業複核
+984,Fibularis tertius muscle.l,,原圖,待專業複核
+985,Fibularis tertius muscle.r,,原圖,待專業複核
+986,Tibialis anterior muscle.l,,原圖,待專業複核
+987,Tibialis anterior muscle.r,,原圖,待專業複核
+988,Lateral patellar retinaculum.l,,原圖,待專業複核
+989,Lateral patellar retinaculum.r,,原圖,待專業複核
+990,Medial patellar retinaculum.l,,原圖,待專業複核
+991,Medial patellar retinaculum.r,,原圖,待專業複核
+992,Rectus femoris muscle.l,,原圖,待專業複核
+993,Rectus femoris muscle.r,,原圖,待專業複核
+994,Sartorius muscle.l,,原圖,待專業複核
+995,Sartorius muscle.r,,原圖,待專業複核
+996,Vastus intermedius muscle.l,,原圖,待專業複核
+997,Vastus intermedius muscle.r,,原圖,待專業複核
+998,Vastus lateralis muscle.l,,原圖,待專業複核
+999,Vastus lateralis muscle.r,,原圖,待專業複核
+1000,Vastus medialis muscle.l,,原圖,待專業複核
+1001,Vastus medialis muscle.r,,原圖,待專業複核
+1002,Inferior gemellus muscle.l,,原圖,待專業複核
+1003,Inferior gemellus muscle.r,,原圖,待專業複核
+1004,Obturator internus.l,,原圖,待專業複核
+1005,Obturator internus.r,,原圖,待專業複核
+1006,Piriformis muscle.l,,原圖,待專業複核
+1007,Piriformis muscle.r,,原圖,待專業複核
+1008,Quadratus femoris muscle.l,,原圖,待專業複核
+1009,Quadratus femoris muscle.r,,原圖,待專業複核
+1010,Superior gemellus muscle.l,,原圖,待專業複核
+1011,Superior gemellus muscle.r,,原圖,待專業複核
+1012,Iliacus muscle.l,,原圖,待專業複核
+1013,Iliacus muscle.r,,原圖,待專業複核
+1014,Psoas major.l,,原圖,待專業複核
+1015,Psoas major.r,,原圖,待專業複核
+1016,Fibularis brevis muscle.l,,原圖,待專業複核
+1017,Fibularis brevis muscle.r,,原圖,待專業複核
+1018,Fibularis longus muscle.l,,原圖,待專業複核
+1019,Fibularis longus muscle.r,,原圖,待專業複核
+1020,Adductor brevis.l,,原圖,待專業複核
+1021,Adductor brevis.r,,原圖,待專業複核
+1022,Adductor longus.l,,原圖,待專業複核
+1023,Adductor longus.r,,原圖,待專業複核
+1024,Adductor magnus.l,,原圖,待專業複核
+1025,(Adductor minimus).l,,原圖,待專業複核
+1026,Adductor magnus.r,,原圖,待專業複核
+1027,(Adductor minimus).r,,原圖,待專業複核
+1028,Gracilis muscle.l,,原圖,待專業複核
+1029,Gracilis muscle.r,,原圖,待專業複核
+1030,Obturator externus.l,,原圖,待專業複核
+1031,Obturator externus.r,,原圖,待專業複核
+1032,Pectineus muscle.l,,原圖,待專業複核
+1033,Pectineus muscle.r,,原圖,待專業複核
+1034,(Opponens digiti minimi muscle of foot).l,,原圖,待專業複核
+1035,(Opponens digiti minimi muscle of foot).r,,原圖,待專業複核
+1036,Abductor digiti minimi of foot.l,,原圖,待專業複核
+1037,Abductor digiti minimi of foot.r,,原圖,待專業複核
+1038,Abductor hallucis.l,,原圖,待專業複核
+1039,Abductor hallucis.r,,原圖,待專業複核
+1040,Oblique head of adductor hallucis.l,,原圖,待專業複核
+1041,Oblique head of adductor hallucis.r,,原圖,待專業複核
+1042,Transverse head of adductor hallucis.l,,原圖,待專業複核
+1043,Transverse head of adductor hallucis.r,,原圖,待專業複核
+1044,Dorsal interossei muscles of foot.l,,原圖,待專業複核
+1045,Dorsal interossei muscles of foot.r,,原圖,待專業複核
+1046,Extensor digitorum brevis.l,,原圖,待專業複核
+1047,Extensor digitorum brevis.r,,原圖,待專業複核
+1048,Extensor hallucis brevis.l,,原圖,待專業複核
+1049,Extensor hallucis brevis.r,,原圖,待專業複核
+1050,Flexor digiti minimi of foot.l,,原圖,待專業複核
+1051,Flexor digiti minimi of foot.r,,原圖,待專業複核
+1052,Flexor digitorum brevis.l,,原圖,待專業複核
+1053,Flexor digitorum brevis.r,,原圖,待專業複核
+1054,Lateral head of flexor hallucis brevis.l,,原圖,待專業複核
+1055,Lateral head of flexor hallucis brevis.r,,原圖,待專業複核
+1056,Medial head of flexor hallucis brevis.l,,原圖,待專業複核
+1057,Medial head of flexor hallucis brevis.r,,原圖,待專業複核
+1058,Lumbrical muscles of foot.l,,原圖,待專業複核
+1059,Lumbrical muscles of foot.r,,原圖,待專業複核
+1060,Plantar interossei muscles.l,,原圖,待專業複核
+1061,Plantar interossei muscles.r,,原圖,待專業複核
+1062,Quadratus plantae muscle.l,,原圖,待專業複核
+1063,Quadratus plantae muscle.r,,原圖,待專業複核
+1064,Flexor digitorum longus.l,,原圖,待專業複核
+1065,Flexor digitorum longus.r,,原圖,待專業複核
+1066,Flexor hallucis longus.l,,原圖,待專業複核
+1067,Flexor hallucis longus.r,,原圖,待專業複核
+1068,Popliteus muscle.l,,原圖,待專業複核
+1069,Popliteus muscle.r,,原圖,待專業複核
+1070,Tibialis posterior muscle.l,,原圖,待專業複核
+1071,Tibialis posterior muscle.r,,原圖,待專業複核
+1072,Calcaneal tendon.l,,原圖,待專業複核
+1073,Calcaneal tendon.r,,原圖,待專業複核
+1074,Lateral head of gastrocnemius.l,,原圖,待專業複核
+1075,Lateral head of gastrocnemius.r,,原圖,待專業複核
+1076,Medial head of gastrocnemius.l,,原圖,待專業複核
+1077,Medial head of gastrocnemius.r,,原圖,待專業複核
+1078,Plantaris muscle.l,,原圖,待專業複核
+1079,Plantaris muscle.r,,原圖,待專業複核
+1080,Soleus muscle.l,,原圖,待專業複核
+1081,Soleus muscle.r,,原圖,待專業複核
+1082,Long head of biceps femoris.l,,原圖,待專業複核
+1083,Long head of biceps femoris.r,,原圖,待專業複核
+1084,Semimembranosus muscle.l,,原圖,待專業複核
+1085,Semimembranosus muscle.r,,原圖,待專業複核
+1086,Semitendinosus muscle.l,,原圖,待專業複核
+1087,Semitendinosus muscle.r,,原圖,待專業複核
+1088,Short head of biceps femoris.l,,原圖,待專業複核
+1089,Short head of biceps femoris.r,,原圖,待專業複核
+1090,Gluteus maximus muscle.l,,原圖,待專業複核
+1091,Gluteus maximus muscle.r,,原圖,待專業複核
+1092,Gluteus medius muscle.l,,原圖,待專業複核
+1093,Gluteus medius muscle.r,,原圖,待專業複核
+1094,Gluteus minimus muscle.l,,原圖,待專業複核
+1095,Gluteus minimus muscle.r,,原圖,待專業複核
+1096,Tensor fasciae latae.l,,原圖,待專業複核
+1097,Iliotibial tract.l,,原圖,待專業複核
+1098,Tensor fasciae latae.r,,原圖,待專業複核
+1099,Iliotibial tract.r,,原圖,待專業複核
+1100,Tendon sheath of extensor digitorum longus.l,,原圖,待專業複核
+1101,Tendon sheath of extensor digitorum longus.r,,原圖,待專業複核
+1102,Tendon sheath of extensor hallucis longus.l,,原圖,待專業複核
+1103,Tendon sheath of extensor hallucis longus.r,,原圖,待專業複核
+1104,Tendon sheath of tibialis anterior.l,,原圖,待專業複核
+1105,Tendon sheath of tibialis anterior.r,,原圖,待專業複核
+1106,Common tendon sheath of fibularis muscles.l,,原圖,待專業複核
+1107,Common tendon sheath of fibularis muscles.r,,原圖,待專業複核
+1108,Plantar tendon sheath of fibularis longus muscle.l,,原圖,待專業複核
+1109,Plantar tendon sheath of fibularis longus muscle.r,,原圖,待專業複核
+1110,Tendon sheath of flexor digitorum longus.l,,原圖,待專業複核
+1111,Tendon sheath of flexor digitorum longus.r,,原圖,待專業複核
+1112,Tendon sheath of flexor hallucis longus.l,,原圖,待專業複核
+1113,Tendon sheath of flexor hallucis longus.r,,原圖,待專業複核
+1114,Tendon sheath of tibialis posterior muscle.l,,原圖,待專業複核
+1115,Tendon sheath of tibialis posterior muscle.r,,原圖,待專業複核
+1116,Bicipitoradial bursa.l,,原圖,待專業複核
+1117,Bicipitoradial bursa.r,,原圖,待專業複核
+1118,Coracobrachial bursa.l,,原圖,待專業複核
+1119,Coracobrachial bursa.r,,原圖,待專業複核
+1120,Subacromial bursa.l,,原圖,待專業複核
+1121,Subacromial bursa.r,,原圖,待專業複核
+1122,Subcutaneous acromial bursa.l,,原圖,待專業複核
+1123,Subcutaneous acromial bursa.r,,原圖,待專業複核
+1124,Subdeltoid bursa.l,,原圖,待專業複核
+1125,Subdeltoid bursa.r,,原圖,待專業複核
+1126,Subtendinous bursa of infraspinatus muscle.l,,原圖,待專業複核
+1127,Subtendinous bursa of infraspinatus muscle.r,,原圖,待專業複核
+1128,Subtendinous bursa of teres major muscle.l,,原圖,待專業複核
+1129,Subtendinous bursa of teres major muscle.r,,原圖,待專業複核
+1130,Subtendinous bursa of trapezius muscle.l,,原圖,待專業複核
+1131,Subtendinous bursa of trapezius muscle.r,,原圖,待專業複核
+1132,Subtendinous bursa of triceps brachii muscle.l,,原圖,待專業複核
+1133,Subtendinous bursa of triceps brachii muscle.r,,原圖,待專業複核
+1134,Long head of biceps brachii.l,,原圖,待專業複核
+1135,Long head of biceps brachii.r,,原圖,待專業複核
+1136,Short head of biceps brachii.l,,原圖,待專業複核
+1137,Short head of biceps brachii.r,,原圖,待專業複核
+1138,Brachialis muscle.l,,原圖,待專業複核
+1139,Brachialis muscle.r,,原圖,待專業複核
+1140,Coracobrachialis muscle.l,,原圖,待專業複核
+1141,Coracobrachialis muscle.r,,原圖,待專業複核
+1142,Flexor digitorum profundus.l,,原圖,待專業複核
+1143,Flexor digitorum profundus.r,,原圖,待專業複核
+1144,Flexor pollicis longus.l,,原圖,待專業複核
+1145,Flexor pollicis longus.r,,原圖,待專業複核
+1146,Pronator quadratus.l,,原圖,待專業複核
+1147,Pronator quadratus.r,,原圖,待專業複核
+1148,Deep head of pronator teres.l,,原圖,待專業複核
+1149,Deep head of pronator teres.r,,原圖,待專業複核
+1150,Flexor carpi radialis.l,,原圖,待專業複核
+1151,Flexor carpi radialis.r,,原圖,待專業複核
+1152,Humeral head of flexor carpi ulnaris.l,,原圖,待專業複核
+1153,Humeral head of flexor carpi ulnaris.r,,原圖,待專業複核
+1154,Humero-ulnar head of flexor digitorum superficialis.l,,原圖,待專業複核
+1155,Humero-ulnar head of flexor digitorum superficialis.r,,原圖,待專業複核
+1156,Palmaris longus muscle.l,,原圖,待專業複核
+1157,Palmaris longus muscle.r,,原圖,待專業複核
+1158,Radial head of flexor digitorum superficialis.l,,原圖,待專業複核
+1159,Radial head of flexor digitorum superficialis.r,,原圖,待專業複核
+1160,Superficial head of pronator teres.l,,原圖,待專業複核
+1161,Superficial head of pronator teres.r,,原圖,待專業複核
+1162,Ulnar head of flexor carpi ulnaris.l,,原圖,待專業複核
+1163,Ulnar head of flexor carpi ulnaris.r,,原圖,待專業複核
+1164,Abductor digiti minimi of hand.l,,原圖,待專業複核
+1165,Abductor digiti minimi of hand.r,,原圖,待專業複核
+1166,Abductor pollicis brevis.l,,原圖,待專業複核
+1167,Abductor pollicis brevis.r,,原圖,待專業複核
+1168,Deep head of flexor pollicis brevis.l,,原圖,待專業複核
+1169,Deep head of flexor pollicis brevis.r,,原圖,待專業複核
+1170,Dorsal interossei muscles of hand.l,,原圖,待專業複核
+1171,Dorsal interossei muscles of hand.r,,原圖,待專業複核
+1172,Flexor digiti minimi of hand.l,,原圖,待專業複核
+1173,Flexor digiti minimi of hand.r,,原圖,待專業複核
+1174,Lumbrical muscles of hand.l,,原圖,待專業複核
+1175,Lumbrical muscles of hand.r,,原圖,待專業複核
+1176,Oblique head of adductor pollicis.l,,原圖,待專業複核
+1177,Oblique head of adductor pollicis.r,,原圖,待專業複核
+1178,Opponens digiti minimi muscle of hand.l,,原圖,待專業複核
+1179,Opponens digiti minimi muscle of hand.r,,原圖,待專業複核
+1180,Opponens pollicis muscle.l,,原圖,待專業複核
+1181,Opponens pollicis muscle.r,,原圖,待專業複核
+1182,Palmar interossei muscles.l,,原圖,待專業複核
+1183,Palmar interossei muscles.r,,原圖,待專業複核
+1184,Superficial head of flexor pollicis brevis.l,,原圖,待專業複核
+1185,Superficial head of flexor pollicis brevis.r,,原圖,待專業複核
+1186,Transverse head of adductor pollicis.l,,原圖,待專業複核
+1187,Transverse head of adductor pollicis.r,,原圖,待專業複核
+1188,Lateral head of triceps brachii.l,,原圖,待專業複核
+1189,Lateral head of triceps brachii.r,,原圖,待專業複核
+1190,Long head of triceps brachii.l,,原圖,待專業複核
+1191,Long head of triceps brachii.r,,原圖,待專業複核
+1192,Medial head of triceps brachii.l,,原圖,待專業複核
+1193,Medial head of triceps brachii.r,,原圖,待專業複核
+1194,Abductor pollicis longus.l,,原圖,待專業複核
+1195,Abductor pollicis longus.r,,原圖,待專業複核
+1196,Extensor indicis.l,,原圖,待專業複核
+1197,Extensor indicis.r,,原圖,待專業複核
+1198,Extensor pollicis brevis.l,,原圖,待專業複核
+1199,Extensor pollicis brevis.r,,原圖,待專業複核
+1200,Extensor pollicis longus.l,,原圖,待專業複核
+1201,Extensor pollicis longus.r,,原圖,待專業複核
+1202,Supinator.l,,原圖,待專業複核
+1203,Supinator.r,,原圖,待專業複核
+1204,Anconeus muscle.l,,原圖,待專業複核
+1205,Anconeus muscle.r,,原圖,待專業複核
+1206,Brachioradialis muscle.l,,原圖,待專業複核
+1207,Brachioradialis muscle.r,,原圖,待專業複核
+1208,Extensor carpi radialis brevis.l,,原圖,待專業複核
+1209,Extensor carpi radialis brevis.r,,原圖,待專業複核
+1210,Extensor carpi radialis longus.l,,原圖,待專業複核
+1211,Extensor carpi radialis longus.r,,原圖,待專業複核
+1212,Extensor digiti minimi.l,,原圖,待專業複核
+1213,Extensor digiti minimi.r,,原圖,待專業複核
+1214,Extensor digitorum.l,,原圖,待專業複核
+1215,Extensor digitorum.r,,原圖,待專業複核
+1216,Humeral head of extensor carpi ulnaris.l,,原圖,待專業複核
+1217,Humeral head of extensor carpi ulnaris.r,,原圖,待專業複核
+1218,Ulnar head of extensor carpi ulnaris.l,,原圖,待專業複核
+1219,Ulnar head of extensor carpi ulnaris.r,,原圖,待專業複核
+1220,Acromial part of deltoid muscle.l,,原圖,待專業複核
+1221,Acromial part of deltoid muscle.r,,原圖,待專業複核
+1222,Clavicular part of deltoid muscle.l,,原圖,待專業複核
+1223,Clavicular part of deltoid muscle.r,,原圖,待專業複核
+1224,Scapular spinal part of deltoid muscle.l,,原圖,待專業複核
+1225,Scapular spinal part of deltoid muscle.r,,原圖,待專業複核
+1226,Infraspinatus muscle.l,,原圖,待專業複核
+1227,Infraspinatus muscle.r,,原圖,待專業複核
+1228,Subscapularis muscle.l,,原圖,待專業複核
+1229,Subscapularis muscle.r,,原圖,待專業複核
+1230,Supraspinatus muscle.l,,原圖,待專業複核
+1231,Supraspinatus muscle.r,,原圖,待專業複核
+1232,Teres minor muscle.l,,原圖,待專業複核
+1233,Teres minor muscle.r,,原圖,待專業複核
+1234,Teres major muscle.l,,原圖,待專業複核
+1235,Teres major muscle.r,,原圖,待專業複核
+1236,Tendon sheath - abd. pollicis longus - ext. pollicis brevis.l,,原圖,待專業複核
+1237,Tendon sheath - abd. pollicis longus - ext. pollicis brevis.r,,原圖,待專業複核
+1238,Tendon sheath of extensor carpi ulnaris.l,,原圖,待專業複核
+1239,Tendon sheath of extensor carpi ulnaris.r,,原圖,待專業複核
+1240,Tendon sheath of extensor digiti minimi manus.l,,原圖,待專業複核
+1241,Tendon sheath of extensor digiti minimi manus.r,,原圖,待專業複核
+1242,Tendon sheath of extensor digitorum and extensor indicis.l,,原圖,待專業複核
+1243,Tendon sheath of extensor digitorum and extensor indicis.r,,原圖,待專業複核
+1244,Tendon sheath of extensor pollicis longus.l,,原圖,待專業複核
+1245,Tendon sheath of extensor pollicis longus.r,,原圖,待專業複核
+1246,Tendon sheath of extensors carpi radialis.l,,原圖,待專業複核
+1247,Tendon sheath of extensors carpi radialis.r,,原圖,待專業複核
+1248,Common flexor tendon sheath.l,,原圖,待專業複核
+1249,Common flexor tendon sheath.r,,原圖,待專業複核
+1250,Tendon sheath of flexor carpi radialis.l,,原圖,待專業複核
+1251,Tendon sheath of flexor carpi radialis.r,,原圖,待專業複核
+1252,Tendon sheath of flexor pollicis longus.l,,原圖,待專業複核
+1253,Tendon sheath of flexor pollicis longus.r,,原圖,待專業複核
+1254,Intertubercular tendon sheath.l,,原圖,待專業複核
+1255,Intertubercular tendon sheath.r,,原圖,待專業複核
+1256,Cruciform part of fibrous sheath of digit of hand.l,,原圖,待專業複核
+1257,Cruciform part of fibrous sheath of digit of hand.r,,原圖,待專業複核
+1258,Synovial sheaths of digits of hand.l,,原圖,待專業複核
+1259,Synovial sheaths of digits of hand.r,,原圖,待專業複核
+1260,Coccygeus muscle.l,,原圖,待專業複核
+1261,Coccygeus muscle.r,,原圖,待專業複核
+1262,Iliococcygeus muscle.l,,原圖,待專業複核
+1263,Iliococcygeus muscle.r,,原圖,待專業複核
+1264,Pubo-analis muscle.l,,原圖,待專業複核
+1265,Pubo-analis muscle.r,,原圖,待專業複核
+1266,Pubococcygeus muscle.l,,原圖,待專業複核
+1267,Pubococcygeus muscle.r,,原圖,待專業複核
+1268,Tendinous arch of levator ani.l,,原圖,待專業複核
+1269,Tendinous arch of levator ani.r,,原圖,待專業複核
+1270,External anal sphincter.l,,原圖,待專業複核
+1271,External anal sphincter.r,,原圖,待專業複核
+1272,Diaphragm,,原圖,待專業複核
+1273,External intercostal muscles.l,,原圖,待專業複核
+1274,External intercostal muscles.r,,原圖,待專業複核
+1275,Innermost intercostal muscles.l,,原圖,待專業複核
+1276,Innermost intercostal muscles.r,,原圖,待專業複核
+1277,Internal intercostal muscles.l,,原圖,待專業複核
+1278,Internal intercostal muscles.r,,原圖,待專業複核
+1279,Levatores breves costarum.l,,原圖,待專業複核
+1280,Levatores breves costarum.r,,原圖,待專業複核
+1281,Levatores longi costarum.l,,原圖,待專業複核
+1282,Levatores longi costarum.r,,原圖,待專業複核
+1283,(Abdominal part of pectoralis major muscle).l,,原圖,待專業複核
+1284,(Abdominal part of pectoralis major muscle).r,,原圖,待專業複核
+1285,Clavicular head of pectoralis major muscle.l,,原圖,待專業複核
+1286,Clavicular head of pectoralis major muscle.r,,原圖,待專業複核
+1287,Sternocostal head of pectoralis major muscle.l,,原圖,待專業複核
+1288,Sternocostal head of pectoralis major muscle.r,,原圖,待專業複核
+1289,Pectoralis minor muscle.l,,原圖,待專業複核
+1290,Pectoralis minor muscle.r,,原圖,待專業複核
+1291,Serratus anterior muscle.l,,原圖,待專業複核
+1292,Serratus anterior muscle.r,,原圖,待專業複核
+1293,Subclavius muscle.l,,原圖,待專業複核
+1294,Subclavius muscle.r,,原圖,待專業複核
+1295,Transversus thoracis muscle.l,14.20,原圖,待專業複核
+1296,Transversus thoracis muscle.r,14.20,原圖,待專業複核
+1297,Anterior intermuscular septum of leg.l,,原圖,待專業複核
+1298,Anterior intermuscular septum of leg.r,,原圖,待專業複核
+1299,Flexor retinaculum of ankle.l,,原圖,待專業複核
+1300,Flexor retinaculum of ankle.r,,原圖,待專業複核
+1301,Iliopectineal arch.l,,原圖,待專業複核
+1302,Iliopectineal arch.r,,原圖,待專業複核
+1303,Inferior extensor retinaculum of ankle.l,,原圖,待專業複核
+1304,Inferior extensor retinaculum of ankle.r,,原圖,待專業複核
+1305,Inferior fibular retinaculum.l,,原圖,待專業複核
+1306,Inferior fibular retinaculum.r,,原圖,待專業複核
+1307,Lateral femoral intermuscular septum.l,,原圖,待專業複核
+1308,Lateral femoral intermuscular septum.r,,原圖,待專業複核
+1309,Medial femoral intermuscular septum.l,,原圖,待專業複核
+1310,Medial femoral intermuscular septum.r,,原圖,待專業複核
+1311,Plantar aponeurosis.l,,原圖,待專業複核
+1312,Plantar aponeurosis.r,,原圖,待專業複核
+1313,Posterior intermuscular septum of leg.l,,原圖,待專業複核
+1314,Posterior intermuscular septum of leg.r,,原圖,待專業複核
+1315,Superficial transverse metatarsal ligament.l,,原圖,待專業複核
+1316,Superficial transverse metatarsal ligament.r,,原圖,待專業複核
+1317,Superior extensor retinaculum of ankle.l,,原圖,待專業複核
+1318,Superior extensor retinaculum of ankle.r,,原圖,待專業複核
+1319,Superior fibular retinaculum.l,,原圖,待專業複核
+1320,Superior fibular retinaculum.r,,原圖,待專業複核
+1321,Transverse intermuscular septum of leg.l,,原圖,待專業複核
+1322,Transverse intermuscular septum of leg.r,,原圖,待專業複核
+1323,Extensor retinaculum of wrist.l,,原圖,待專業複核
+1324,Extensor retinaculum of wrist.r,,原圖,待專業複核
+1325,Flexor retinaculum of wrist.l,,原圖,待專業複核
+1326,Flexor retinaculum of wrist.r,,原圖,待專業複核
+1327,Lateral intermuscular septum of arm.l,,原圖,待專業複核
+1328,Lateral intermuscular septum of arm.r,,原圖,待專業複核
+1329,Medial intermuscular septum of arm.l,,原圖,待專業複核
+1330,Medial intermuscular septum of arm.r,,原圖,待專業複核
+1331,Palmar aponeurosis.l,,原圖,待專業複核
+1332,Palmar aponeurosis.r,,原圖,待專業複核
+1333,Superficial transverse metacarpal ligament.l,,原圖,待專業複核
+1334,Superficial transverse metacarpal ligament.r,,原圖,待專業複核
+1335,Central canal',,原圖,待專業複核
+1336,Olfactory nerve (I).r,,原圖,待專業複核
+1337,Olfactory nerve (I).l,,原圖,待專業複核
+1338,Optic nerve (II).r,,原圖,待專業複核
+1339,Optic nerve (II).l,,原圖,待專業複核
+1340,Oculomotor nerve (III).r,,原圖,待專業複核
+1341,Oculomotor nerve (III).l,,原圖,待專業複核
+1342,Trigeminal nerve (V).r,,原圖,待專業複核
+1343,Inferior alveolar nerve.r,,原圖,待專業複核
+1344,Mental nerve.r,,原圖,待專業複核
+1345,Nerve to mylohyoid muscle.r,,原圖,待專業複核
+1346,Buccal nerve.r,,原圖,待專業複核
+1347,Posterior division of mandibular nerve.r,,原圖,待專業複核
+1348,Anterior division of mandibular nerve.r,,原圖,待專業複核
+1349,Lingual nerve.r,,原圖,待專業複核
+1350,Maxillary nerve.r,,原圖,待專業複核
+1351,Ophthalmic nerve.r,,原圖,待專業複核
+1352,Meningeal branch of maxillary nerve.r,,原圖,待專業複核
+1353,Trigeminal nerve (V).l,,原圖,待專業複核
+1354,Mental nerve.l,,原圖,待專業複核
+1355,Nerve to mylohyoid muscle.l,,原圖,待專業複核
+1356,Buccal nerve.l,,原圖,待專業複核
+1357,Posterior division of mandibular nerve.l,,原圖,待專業複核
+1358,Anterior division of mandibular nerve.l,,原圖,待專業複核
+1359,Lingual nerve.l,,原圖,待專業複核
+1360,Maxillary nerve.l,,原圖,待專業複核
+1361,Ophthalmic nerve.l,,原圖,待專業複核
+1362,Meningeal branch of maxillary nerve.l,,原圖,待專業複核
+1363,Inferior alveolar nerve.l,,原圖,待專業複核
+1364,Chorda tympani.r,,原圖,待專業複核
+1365,Chorda tympani.l,,原圖,待專業複核
+1366,Facial nerve (VII).r,,原圖,待專業複核
+1367,Facial nerve (VII).l,,原圖,待專業複核
+1368,Vestibular nerve.l,,原圖,待專業複核
+1369,Vestibular nerve.r,,原圖,待專業複核
+1370,Cochlear nerve.l,,原圖,待專業複核
+1371,Vestibulocochlear nerve (VIII).l,,原圖,待專業複核
+1372,Vestibulocochlear nerve (VIII).r,,原圖,待專業複核
+1373,Glossopharyngeal nerve (IX).r,11,原圖,待專業複核
+1374,Glossopharyngeal nerve (IX).l,11,原圖,待專業複核
+1375,Vagus nerve (X).r,"11,14.7,14.8,14.9,14.10,14.12,14.13,14.20",原圖,待專業複核
+1376,Vagus nerve (X).l,"11,14.7,14.8,14.9,14.10,14.11,14.12,14.13,14.20",原圖,待專業複核
+1377,Accessory nerve (XI).r,11,原圖,待專業複核
+1378,Accessory nerve (XI).l,11,原圖,待專業複核
+1379,Hypoglossal nerve (XII).r,,原圖,待專業複核
+1380,Hypoglossal nerve (XII).l,,原圖,待專業複核
+1381,Abducens nerve (VI).r,,原圖,待專業複核
+1382,Trochlear nerve (IV).r,,原圖,待專業複核
+1383,Abducens nerve (VI).l,,原圖,待專業複核
+1384,Trochlear nerve (IV).l,,原圖,待專業複核
+1385,Superior trunk of brachial plexus.r,"7,8",原圖,待專業複核
+1386,Posterior division of superior trunk of brachial plexus.r,"7,8",原圖,待專業複核
+1387,Superior trunk of brachial plexus.l,"7,8",原圖,待專業複核
+1388,Posterior division of superior trunk of brachial plexus.l,"7,8",原圖,待專業複核
+1389,Anterior division of superior trunk of brachial plexus.l,,原圖,待專業複核
+1390,Middle trunk of brachial plexus.r,"7,8",原圖,待專業複核
+1391,Anterior division of middle trunk of brachial plexus.r,"7,8",原圖,待專業複核
+1392,Posterior division of middle trunk of brachial plexus.r,,原圖,待專業複核
+1393,Middle trunk of brachial plexus.l,"7,8",原圖,待專業複核
+1394,Anterior division of middle trunk of brachial plexus.l,"7,8",原圖,待專業複核
+1395,Posterior division of middle trunk of brachial plexus.l,,原圖,待專業複核
+1396,Inferior trunk of brachial plexus.r,"7,8",原圖,待專業複核
+1397,Inferior trunk of brachial plexus.l,"7,8",原圖,待專業複核
+1398,Anterior division of inferior trunk of brachial plexus.l,,原圖,待專業複核
+1399,Posterior division of inferior trunk of brachial plexus.l,"7,8,12",原圖,待專業複核
+1400,Roots of brachial plexus.r,"7,8,11,14.3",原圖,待專業複核
+1401,Roots of brachial plexus.l,"7,8,11,14.3",原圖,待專業複核
+1402,Dorsal scapular nerve.r,,原圖,待專業複核
+1403,Long thoracic nerve.r,"7,8",原圖,待專業複核
+1404,Suprascapular nerve.r,"7,8,11",原圖,待專業複核
+1405,Subclavian nerve.r,"7,8",原圖,待專業複核
+1406,Dorsal scapular nerve.l,,原圖,待專業複核
+1407,Long thoracic nerve.l,"7,8",原圖,待專業複核
+1408,Suprascapular nerve.l,"7,8,11",原圖,待專業複核
+1409,Subclavian nerve.l,"7,8",原圖,待專業複核
+1410,Axillary nerve.r,12,原圖,待專業複核
+1411,Posterior cord of brachial plexus.r,12,原圖,待專業複核
+1412,Axillary nerve.l,12,原圖,待專業複核
+1413,Posterior cord of brachial plexus.l,12,原圖,待專業複核
+1414,Lateral pectoral nerve.r,,原圖,待專業複核
+1415,Lateral pectoral nerve.l,,原圖,待專業複核
+1416,Musculocutaneous nerve.r,,原圖,待專業複核
+1417,Lateral antebrachial cutaneous nerve.r,,原圖,待專業複核
+1418,Musculocutaneous nerve.l,,原圖,待專業複核
+1419,Lateral antebrachial cutaneous nerve.l,,原圖,待專業複核
+1420,Deep branch of radial nerve.r,,原圖,待專業複核
+1421,Posterior interosseous nerve of forearm.r,,原圖,待專業複核
+1422,Deep branch of radial nerve.l,,原圖,待專業複核
+1423,Posterior interosseous nerve of forearm.l,,原圖,待專業複核
+1424,Superficial branch of radial nerve.r,,原圖,待專業複核
+1425,Dorsal digital branches of radial nerve.r,,原圖,待專業複核
+1426,Superficial branch of radial nerve.l,,原圖,待專業複核
+1427,Dorsal digital branches of radial nerve.l,,原圖,待專業複核
+1428,Posterior antebrachial cutaneous nerve.r,,原圖,待專業複核
+1429,Radial nerve.r,11,原圖,待專業複核
+1430,Inferior lateral brachial cutaneous nerve.r,,原圖,待專業複核
+1431,Muscular branches of radial nerve.r,,原圖,待專業複核
+1432,Posterior antebrachial cutaneous nerve.l,,原圖,待專業複核
+1433,Radial nerve.l,11,原圖,待專業複核
+1434,Inferior lateral brachial cutaneous nerve.l,,原圖,待專業複核
+1435,Muscular branches of radial nerve.l,,原圖,待專業複核
+1436,Superior lateral brachial cutaneous nerve.r,,原圖,待專業複核
+1437,Muscular branches of axillary nerve.r,,原圖,待專業複核
+1438,Superior lateral brachial cutaneous nerve.l,,原圖,待專業複核
+1439,Muscular branches of axillary nerve.l,,原圖,待專業複核
+1440,Anterior branch of medial antebrachial cutaneous nerve.r,,原圖,待專業複核
+1441,Posterior branch of medial antebrachial cutaneous nerve.r,,原圖,待專業複核
+1442,Medial antebrachial cutaneous nerve.r,,原圖,待專業複核
+1443,Anterior branch of medial antebrachial cutaneous nerve.l,,原圖,待專業複核
+1444,Posterior branch of medial antebrachial cutaneous nerve.l,,原圖,待專業複核
+1445,Medial antebrachial cutaneous nerve.l,,原圖,待專業複核
+1446,Dorsal digital branches of ulnar nerve.r,,原圖,待專業複核
+1447,Dorsal branch of ulnar nerve.r,,原圖,待專業複核
+1448,Dorsal digital branches of ulnar nerve.l,,原圖,待專業複核
+1449,Dorsal branch of ulnar nerve.l,,原圖,待專業複核
+1450,Proper palmar digital branches of ulnar nerve.r,,原圖,待專業複核
+1451,Proper palmar digital branches of ulnar nerve.l,,原圖,待專業複核
+1452,Common palmar digital branches of ulnar nerve.r,,原圖,待專業複核
+1453,Superficial branch of ulnar nerve.r,"14.7,14.8,14.9,14.10,14.11,14.12,14.13",原圖,待專業複核
+1454,Common palmar digital branches of ulnar nerve.l,,原圖,待專業複核
+1455,Superficial branch of ulnar nerve.l,"14.7,14.8,14.9,14.10,14.11,14.12,14.13",原圖,待專業複核
+1456,Palmar branch of ulnar nerve.r,,原圖,待專業複核
+1457,Deep branch of ulnar nerve.r,,原圖,待專業複核
+1458,Muscular branches of ulnar nerve.r,,原圖,待專業複核
+1459,Ulnar nerve.r,11,原圖,待專業複核
+1460,Palmar branch of ulnar nerve.l,,原圖,待專業複核
+1461,Deep branch of ulnar nerve.l,,原圖,待專業複核
+1462,Muscular branches of ulnar nerve.l,,原圖,待專業複核
+1463,Ulnar nerve.l,11,原圖,待專業複核
+1464,Medial brachial cutaneous nerve.r,,原圖,待專業複核
+1465,Medial brachial cutaneous nerve.l,,原圖,待專業複核
+1466,Proper palmar digital branches of median nerve.r,,原圖,待專業複核
+1467,Proper palmar digital branches of median nerve.l,,原圖,待專業複核
+1468,Common palmar digital branches of median nerve.r,,原圖,待專業複核
+1469,(Communicating branch of median nerve with ulnar nerve).r,"14.7,14.8,14.9,14.13",原圖,待專業複核
+1470,Median nerve.r,11,原圖,待專業複核
+1471,Anterior interosseous nerve of forearm.r,,原圖,待專業複核
+1472,Palmar branch of median nerve.r,,原圖,待專業複核
+1473,Muscular branches of median nerve.r,,原圖,待專業複核
+1474,Common palmar digital branches of median nerve.l,,原圖,待專業複核
+1475,(Communicating branch of median nerve with ulnar nerve).l,"14.7,14.8,14.9,14.13",原圖,待專業複核
+1476,Median nerve.l,11,原圖,待專業複核
+1477,Anterior interosseous nerve of forearm.l,,原圖,待專業複核
+1478,Palmar branch of median nerve.l,,原圖,待專業複核
+1479,Muscular branches of median nerve.l,,原圖,待專業複核
+1480,Intercostal nerves.r,"14.9,14.10,14.11,14.12,14.13",原圖,待專業複核
+1481,Intercostal nerves.l,"14.9,14.10,14.11,14.12,14.13",原圖,待專業複核
+1482,Iliohypogastric nerve.r,,原圖,待專業複核
+1483,Iliohypogastric nerve.l,,原圖,待專業複核
+1484,Ilio-inguinal nerve.r,,原圖,待專業複核
+1485,Ilio-inguinal nerve.l,,原圖,待專業複核
+1486,Infrapatellar branch of saphenous nerve.r,,原圖,待專業複核
+1487,Saphenous nerve.r,"14.7,14.8,14.9",原圖,待專業複核
+1488,Medial crural cutaneous branches of saphenous nerve.r,"14.7,14.9",原圖,待專業複核
+1489,Sural nerve.r,,原圖,待專業複核
+1490,Sural communicating branch of common fibular nerve.r,,原圖,待專業複核
+1491,Medial sural cutaneous nerve.r,,原圖,待專業複核
+1492,Infrapatellar branch of saphenous nerve.l,,原圖,待專業複核
+1493,Saphenous nerve.l,"14.7,14.8,14.9",原圖,待專業複核
+1494,Medial crural cutaneous branches of saphenous nerve.l,"14.7,14.9",原圖,待專業複核
+1495,Sural nerve.l,,原圖,待專業複核
+1496,Sural communicating branch of common fibular nerve.l,,原圖,待專業複核
+1497,Medial sural cutaneous nerve.l,,原圖,待專業複核
+1498,Anterior cutaneous branches of femoral nerve.r,"14.7,14.9",原圖,待專業複核
+1499,Anterior cutaneous branches of femoral nerve.l,"14.7,14.9",原圖,待專業複核
+1500,Femoral nerve.r,"11,14.7,14.9,14.10,14.12,14.13",原圖,待專業複核
+1501,Lateral femoral cutaneous nerve.r,,原圖,待專業複核
+1502,Femoral nerve.l,"11,14.7,14.9,14.10,14.12,14.13",原圖,待專業複核
+1503,Lateral femoral cutaneous nerve.l,,原圖,待專業複核
+1504,Obturator nerve.r,11,原圖,待專業複核
+1505,Posterior branch of obturator nerve.r,,原圖,待專業複核
+1506,Anterior branch of obturator nerve.r,,原圖,待專業複核
+1507,Obturator nerve.l,11,原圖,待專業複核
+1508,Posterior branch of obturator nerve.l,,原圖,待專業複核
+1509,Anterior branch of obturator nerve.l,,原圖,待專業複核
+1510,Genitofemoral nerve.r,,原圖,待專業複核
+1511,Femoral branch of genitofemoral nerve.r,,原圖,待專業複核
+1512,Genital branch of genitofemoral nerve.r,,原圖,待專業複核
+1513,Genitofemoral nerve.l,,原圖,待專業複核
+1514,Femoral branch of genitofemoral nerve.l,,原圖,待專業複核
+1515,Genital branch of genitofemoral nerve.l,,原圖,待專業複核
+1516,Dorsal digital branches of superficial fibular nerve.r,,原圖,待專業複核
+1517,Superficial fibular nerve.r,14.10,累積幾何初篩,待專業複核
+1518,Medial dorsal cutaneous nerve of foot.r,,原圖,待專業複核
+1519,Intermediate dorsal cutaneous nerve of foot.r,,原圖,待專業複核
+1520,Dorsal digital branches of superficial fibular nerve.l,,原圖,待專業複核
+1521,Superficial fibular nerve.l,14.10,累積幾何初篩,待專業複核
+1522,Medial dorsal cutaneous nerve of foot.l,,原圖,待專業複核
+1523,Intermediate dorsal cutaneous nerve of foot.l,,原圖,待專業複核
+1524,Dorsal digital branches of deep fibular nerve.r,,原圖,待專業複核
+1525,Muscular branches of deep fibular nerve.r,,原圖,待專業複核
+1526,Deep fibular nerve.r,,原圖,待專業複核
+1527,Dorsal digital branches of deep fibular nerve.l,,原圖,待專業複核
+1528,Muscular branches of deep fibular nerve.l,,原圖,待專業複核
+1529,Deep fibular nerve.l,,原圖,待專業複核
+1530,Sciatic nerve.r,12,原圖,待專業複核
+1531,Tibial nerve.r,"11,12,14.9",原圖,待專業複核
+1532,Proper plantar digital branches of medial plantar nerve.r,,原圖,待專業複核
+1533,Common plantar digital branches of lateral plantar nerve.r,,原圖,待專業複核
+1534,Lateral plantar nerve.r,"11,14.9",原圖,待專業複核
+1535,Medial plantar nerve.r,"11,14.9",原圖,待專業複核
+1536,Common fibular nerve.r,"11,12",原圖,待專業複核
+1537,Sciatic nerve.l,12,原圖,待專業複核
+1538,Tibial nerve.l,"11,12,14.9",原圖,待專業複核
+1539,Proper plantar digital branches of medial plantar nerve.l,,原圖,待專業複核
+1540,Common plantar digital branches of lateral plantar nerve.l,,原圖,待專業複核
+1541,Lateral plantar nerve.l,"11,14.9",原圖,待專業複核
+1542,Medial plantar nerve.l,"11,14.9",原圖,待專業複核
+1543,Common fibular nerve.l,"11,12",原圖,待專業複核
+1544,Proper plantar digital branches of lateral plantar nerve.r,,原圖,待專業複核
+1545,Proper plantar digital branches of lateral plantar nerve.l,,原圖,待專業複核
+1546,Common plantar digital branches of medial plantar nerve,,原圖,待專業複核
+1547,Common plantar digital branches of medial plantar nerve.l,,原圖,待專業複核
+1548,Sympathetic nerves.r,,原圖,待專業複核
+1549,Sympathetic trunk.r,,原圖,待專業複核
+1550,Sympathetic nerves.l,,原圖,待專業複核
+1551,Sympathetic trunk.l,,原圖,待專業複核
+1552,Cauda equina,,原圖,待專業複核
+1553,Posterior root of spinal nerve.r,,原圖,待專業複核
+1554,Anterior root of spinal nerve.r,,原圖,待專業複核
+1555,Anterior division of superior trunk of brachial plexus.r,,原圖,待專業複核
+1556,Anterior division of inferior trunk of brachial plexus.r,,原圖,待專業複核
+1557,Posterior division of inferior trunk of brachial plexus.r,"7,8,12",原圖,待專業複核
+1558,Medial pectoral nerve.r,,原圖,待專業複核
+1559,Medial pectoral nerve.l,,原圖,待專業複核
+1560,Superior subscapular nerve.r,,原圖,待專業複核
+1561,Inferior subscapular nerve.r,,原圖,待專業複核
+1562,Thoracodorsal nerve.r,,原圖,待專業複核
+1563,Thoracodorsal nerve.l,,原圖,待專業複核
+1564,Superior gluteal nerve.l,,原圖,待專業複核
+1565,Superior gluteal nerve.r,,原圖,待專業複核
+1566,Nerve to piriformis muscle.r,,原圖,待專業複核
+1567,Nerve to piriformis muscle.l,,原圖,待專業複核
+1568,Nerve to quadratus femoris muscle.r,,原圖,待專業複核
+1569,Nerve to quadratus femoris muscle.l,,原圖,待專業複核
+1570,Posterior femoral cutaneous nerve.r,,原圖,待專業複核
+1571,Anterior root of posterior femoral cutaneous nerve.r,,原圖,待專業複核
+1572,Posterior root of posterior femoral cutaneous nerve.r,,原圖,待專業複核
+1573,Posterior root of posterior femoral cutaneous nerve.l,,原圖,待專業複核
+1574,Pudendal nerve.l,11,原圖,待專業複核
+1575,Pudendal nerve.r,11,原圖,待專業複核
+1576,Posterior root of spinal nerve.l,,原圖,待專業複核
+1577,Anterior root of spinal nerve.l,,原圖,待專業複核
+1578,Posterior femoral cutaneous nerve.l,,原圖,待專業複核
+1579,Anterior root of posterior femoral cutaneous nerve.l,,原圖,待專業複核
+1580,Superior subscapular nerve.l,,原圖,待專業複核
+1581,Inferior subscapular nerve.l,,原圖,待專業複核
+1582,Fourth ventricle,,原圖,待專業複核
+1583,Medulla oblongata.l,,原圖,待專業複核
+1584,Olive.l,,原圖,待專業複核
+1585,Pyramid of medulla oblongata.l,,原圖,待專業複核
+1586,Medulla oblongata.r,,原圖,待專業複核
+1587,Olive.r,,原圖,待專業複核
+1588,Pyramid of medulla oblongata.r,,原圖,待專業複核
+1589,Anterior cochlear nucleus.l,,原圖,待專業複核
+1590,Anterior cochlear nucleus.r,,原圖,待專業複核
+1591,Inferior salivatory nucleus.l,,原圖,待專業複核
+1592,Inferior salivatory nucleus.r,,原圖,待專業複核
+1593,Nucleus ambiguus.l,,原圖,待專業複核
+1594,Nucleus ambiguus.r,,原圖,待專業複核
+1595,Nucleus of hypoglossal nerve.l,,原圖,待專業複核
+1596,Nucleus of hypoglossal nerve.r,,原圖,待專業複核
+1597,Nucleus of solitary tract.l,,原圖,待專業複核
+1598,Nucleus of solitary tract.r,,原圖,待專業複核
+1599,Posterior cochlear nucleus.l,,原圖,待專業複核
+1600,Posterior cochlear nucleus.r,,原圖,待專業複核
+1601,Posterior nucleus of vagus nerve.l,,原圖,待專業複核
+1602,Posterior nucleus of vagus nerve.r,,原圖,待專業複核
+1603,Aqueduct of midbrain,,原圖,待專業複核
+1604,Base of peduncle.l,,原圖,待專業複核
+1605,Base of peduncle.r,,原圖,待專業複核
+1606,Nucleus of trochlear nerve.l,,原圖,待專業複核
+1607,Nucleus of trochlear nerve.r,,原圖,待專業複核
+1608,Accessory nucleus of oculomotor nerve.l,,原圖,待專業複核
+1609,Accessory nucleus of oculomotor nerve.r,,原圖,待專業複核
+1610,Nucleus of oculomotor nerve.l,,原圖,待專業複核
+1611,Nucleus of oculomotor nerve.r,,原圖,待專業複核
+1612,Red nucleus.l,,原圖,待專業複核
+1613,Red nucleus.r,,原圖,待專業複核
+1614,Interpeduncular fossa.l,,原圖,待專業複核
+1615,Interpeduncular fossa.r,,原圖,待專業複核
+1616,Midbrain.l,,原圖,待專業複核
+1617,Midbrain.r,,原圖,待專業複核
+1618,Inferior colliculus.l,,原圖,待專業複核
+1619,Inferior colliculus.r,,原圖,待專業複核
+1620,Superior colliculus.l,,原圖,待專業複核
+1621,Superior colliculus.r,,原圖,待專業複核
+1622,Pons.l,,原圖,待專業複核
+1623,Pons.r,,原圖,待專業複核
+1624,Motor nucleus of facial nerve.l,,原圖,待專業複核
+1625,Motor nucleus of facial nerve.r,,原圖,待專業複核
+1626,Nucleus of abducens nerve.l,,原圖,待專業複核
+1627,Nucleus of abducens nerve.r,,原圖,待專業複核
+1628,Superior salivatory nucleus.l,,原圖,待專業複核
+1629,Superior salivatory nucleus.r,,原圖,待專業複核
+1630,Vestibular nuclei.l,,原圖,待專業複核
+1631,Vestibular nuclei.r,,原圖,待專業複核
+1632,Anterior quadrangular lobule.l,,原圖,待專業複核
+1633,Anterior quadrangular lobule.r,,原圖,待專業複核
+1634,Biventral lobule.l,,原圖,待專業複核
+1635,Biventral lobule.r,,原圖,待專業複核
+1636,Central lobule,,原圖,待專業複核
+1637,Culmen,,原圖,待專業複核
+1638,Declive,,原圖,待專業複核
+1639,Flocculus.l,,原圖,待專業複核
+1640,Flocculus.r,,原圖,待專業複核
+1641,Folium of vermis,,原圖,待專業複核
+1642,Gracile lobule.l,,原圖,待專業複核
+1643,Gracile lobule.r,,原圖,待專業複核
+1644,Inferior semilunar lobule.l,,原圖,待專業複核
+1645,Inferior semilunar lobule.r,,原圖,待專業複核
+1646,Lingula of cerebellum,,原圖,待專業複核
+1647,Nodule of vermis,,原圖,待專業複核
+1648,Peduncle of flocculus.l,,原圖,待專業複核
+1649,Peduncle of flocculus.r,,原圖,待專業複核
+1650,Posterior quadrangular lobule.l,,原圖,待專業複核
+1651,Posterior quadrangular lobule.r,,原圖,待專業複核
+1652,Pyramis of vermis,,原圖,待專業複核
+1653,Superior cerebellar peduncle.l,,原圖,待專業複核
+1654,Superior cerebellar peduncle.r,,原圖,待專業複核
+1655,Superior semilunar lobule.l,,原圖,待專業複核
+1656,Superior semilunar lobule.r,,原圖,待專業複核
+1657,Tonsil of cerebellum.l,,原圖,待專業複核
+1658,Tonsil of cerebellum.r,,原圖,待專業複核
+1659,Tuber of vermis,,原圖,待專業複核
+1660,Uvula of vermis,,原圖,待專業複核
+1661,Wing of central lobule.l,,原圖,待專業複核
+1662,Wing of central lobule.r,,原圖,待專業複核
+1663,Habenula,,原圖,待專業複核
+1664,Hypothalamus,,原圖,待專業複核
+1665,Lateral geniculate body.l,,原圖,待專業複核
+1666,Lateral geniculate body.r,,原圖,待專業複核
+1667,Mamillary body.l,,原圖,待專業複核
+1668,Mamillary body.r,,原圖,待專業複核
+1669,Medial geniculate body.l,,原圖,待專業複核
+1670,Medial geniculate body.r,,原圖,待專業複核
+1671,Optic chiasm.l,,原圖,待專業複核
+1672,Optic chiasm.r,,原圖,待專業複核
+1673,Optic tract.l,,原圖,待專業複核
+1674,Optic tract.r,,原圖,待專業複核
+1675,Thalamus.l,,原圖,待專業複核
+1676,Thalamus.r,,原圖,待專業複核
+1677,Third ventricle,,原圖,待專業複核
+1678,Posterior commissure,,原圖,待專業複核
+1679,Stria medullaris thalami.l,,原圖,待專業複核
+1680,Stria medullaris thalami.r,,原圖,待專業複核
+1681,Amygdaloid body.l,,原圖,待專業複核
+1682,Amygdaloid body.r,,原圖,待專業複核
+1683,Septal nuclei,,原圖,待專業複核
+1684,Caudate nucleus.l,,原圖,待專業複核
+1685,Caudate nucleus.r,,原圖,待專業複核
+1686,Putamen.l,,原圖,待專業複核
+1687,Putamen.r,,原圖,待專業複核
+1688,Globus pallidus.l,,原圖,待專業複核
+1689,Globus pallidus.r,,原圖,待專業複核
+1690,Lentiform nucleus.l,,原圖,待專業複核
+1691,Lentiform nucleus.r,,原圖,待專業複核
+1692,Lat_Fis-ant-Horizont.l,,原圖,待專業複核
+1693,Lat_Fis-ant-Horizont.r,,原圖,待專業複核
+1694,Lat_Fis-ant-Vertical.l,,原圖,待專業複核
+1695,Lat_Fis-ant-Vertical.r,,原圖,待專業複核
+1696,Middle frontal gyrus.l,,原圖,待專業複核
+1697,Middle frontal gyrus.r,,原圖,待專業複核
+1698,Orbital gyri (Frontomarginal gyrus and sulcus*).l,,原圖,待專業複核
+1699,Orbital gyri (Frontomarginal gyrus and sulcus*).r,,原圖,待專業複核
+1700,Orbital gyri.l,,原圖,待專業複核
+1701,Orbital gyri.r,,原圖,待專業複核
+1702,Orbital part of  inferior frontal gyrus.l,,原圖,待專業複核
+1703,Orbital sulci (H-shaped orbital sulci*).l,,原圖,待專業複核
+1704,Orbital sulci (H-shaped orbital sulci*).r,,原圖,待專業複核
+1705,Orbital sulci (Lateral Orbital sulcus*).l,,原圖,待專業複核
+1706,Orbital sulci (Lateral Orbital sulcus*).r,,原圖,待專業複核
+1707,Paracentral gyrus and sulcus*.l,,原圖,待專業複核
+1708,Paracentral gyrus and sulcus*.r,,原圖,待專業複核
+1709,Precentral gyrus.l,,原圖,待專業複核
+1710,Precentral gyrus.r,,原圖,待專業複核
+1711,Inferior frontal sulcus.l,,原圖,待專業複核
+1712,Inferior frontal sulcus.r,,原圖,待專業複核
+1713,Orbital part of  inferior frontal gyrus.r,,原圖,待專業複核
+1714,Olfactory sulcus.l,,原圖,待專業複核
+1715,Olfactory sulcus.r,,原圖,待專業複核
+1716,Opercular part of inferior frontal gyrus.l,,原圖,待專業複核
+1717,Opercular part of inferior frontal gyrus.r,,原圖,待專業複核
+1718,Paracentral sulcus.l,,原圖,待專業複核
+1719,Paracentral sulcus.r,,原圖,待專業複核
+1720,Precentral sulcus (inferior part)*.l,,原圖,待專業複核
+1721,Precentral sulcus (inferior part)*.r,,原圖,待專業複核
+1722,Precentral sulcus (Superior part)*.l,,原圖,待專業複核
+1723,Precentral sulcus (Superior part)*.r,,原圖,待專業複核
+1724,Straight gyrus (Gyrus rectus).l,,原圖,待專業複核
+1725,Straight gyrus (Gyrus rectus).r,,原圖,待專業複核
+1726,Superior frontal gyrus.l,,原圖,待專業複核
+1727,Superior frontal gyrus.r,,原圖,待專業複核
+1728,Superior frontal sulcus.l,,原圖,待專業複核
+1729,Superior frontal sulcus.r,,原圖,待專業複核
+1730,Transverse frontopolar gyrus and sulcus*.l,,原圖,待專業複核
+1731,Transverse frontopolar gyrus and sulcus*.r,,原圖,待專業複核
+1732,Triangular part of inferior frontal gyrus.l,,原圖,待專業複核
+1733,Triangular part of inferior frontal gyrus.r,,原圖,待專業複核
+1734,Insula (Subcentral gyrus and ant. and post. sulci*).l,,原圖,待專業複核
+1735,Insula (Subcentral gyrus and ant. and post. sulci*).r,,原圖,待專業複核
+1736,Posterior transverse collateral sulcus.l,,原圖,待專業複核
+1737,Posterior transverse collateral sulcus.r,,原圖,待專業複核
+1738,Anterior occipital sulcus*.l,,原圖,待專業複核
+1739,Anterior occipital sulcus*.r,,原圖,待專業複核
+1740,Central sulcus.l,,原圖,待專業複核
+1741,Central sulcus.r,,原圖,待專業複核
+1742,Circular sulcus of insula.l,,原圖,待專業複核
+1743,Circular sulcus of insula.r,,原圖,待專業複核
+1744,Collateral sulcus.l,,原圖,待專業複核
+1745,Collateral sulcus.r,,原圖,待專業複核
+1746,Lat_Fis-post.l,,原圖,待專業複核
+1747,Lat_Fis-post.r,,原圖,待專業複核
+1748,Parieto-occipital sulcus.l,,原圖,待專業複核
+1749,Parieto-occipital sulcus.r,,原圖,待專業複核
+1750,Subparietal sulcus.l,,原圖,待專業複核
+1751,Subparietal sulcus.r,,原圖,待專業複核
+1752,Sulcus interm_prim-Jensen.l,,原圖,待專業複核
+1753,Sulcus interm_prim-Jensen.r,,原圖,待專業複核
+1754,Lateral ventricle.l,,原圖,待專業複核
+1755,Lateral ventricle.r,,原圖,待專業複核
+1756,Cingulate gyrus (Posteroventral part*).l,,原圖,待專業複核
+1757,Cingulate gyrus (Posteroventral part*).r,,原圖,待專業複核
+1758,Cingulate gyrus and sulcus (Middle anterior part).l,,原圖,待專業複核
+1759,Cingulate gyrus and sulcus (Middle anterior part).r,,原圖,待專業複核
+1760,Cingulate gyrus and sulcus (Middle posterior part).l,,原圖,待專業複核
+1761,Cingulate gyrus and sulcus (Middle posterior part).r,,原圖,待專業複核
+1762,Cingulate gyrus and sulcus (Posterior dorsal part).l,,原圖,待專業複核
+1763,Cingulate gyrus and sulcus (Posterior dorsal part).r,,原圖,待專業複核
+1764,Cingulate sulcus (Marginal part*).l,,原圖,待專業複核
+1765,Cingulate sulcus (Marginal part*).r,,原圖,待專業複核
+1766,Hippocampus.l,,原圖,待專業複核
+1767,Hippocampus.r,,原圖,待專業複核
+1768,Calcarine sulcus.l,,原圖,待專業複核
+1769,Calcarine sulcus.r,,原圖,待專業複核
+1770,Cuneus.l,,原圖,待專業複核
+1771,Cuneus.r,,原圖,待專業複核
+1772,Inferior occipital gyrus and sulcus*.l,,原圖,待專業複核
+1773,Inferior occipital gyrus and sulcus*.r,,原圖,待專業複核
+1774,Lateral occipital gyrus (Middle occipital gyrus*).l,,原圖,待專業複核
+1775,Lateral occipital gyrus (Middle occipital gyrus*).r,,原圖,待專業複核
+1776,Lingual gyrus.l,,原圖,待專業複核
+1777,Lingual gyrus.r,,原圖,待專業複核
+1778,Lunate sulcus.l,,原圖,待專業複核
+1779,Lunate sulcus.r,,原圖,待專業複核
+1780,Occipital pole.l,,原圖,待專業複核
+1781,Occipital pole.r,,原圖,待專業複核
+1782,Superior occipital gyri.l,,原圖,待專業複核
+1783,Superior occipital gyri.r,,原圖,待專業複核
+1784,Transverse occipital sulcus.l,,原圖,待專業複核
+1785,Transverse occipital sulcus.r,,原圖,待專業複核
+1786,Angular gyrus.l,,原圖,待專業複核
+1787,Angular gyrus.r,,原圖,待專業複核
+1788,Postcentral gyrus.l,,原圖,待專業複核
+1789,Postcentral gyrus.r,,原圖,待專業複核
+1790,Precuneus.l,,原圖,待專業複核
+1791,Precuneus.r,,原圖,待專業複核
+1792,Intraparietal sulcus.l,,原圖,待專業複核
+1793,Intraparietal sulcus.r,,原圖,待專業複核
+1794,Postcentral sulcus.l,,原圖,待專業複核
+1795,Postcentral sulcus.r,,原圖,待專業複核
+1796,Superior parietal lobule.l,,原圖,待專業複核
+1797,Superior parietal lobule.r,,原圖,待專業複核
+1798,Supramarginal gyrus.l,,原圖,待專業複核
+1799,Supramarginal gyrus.r,,原圖,待專業複核
+1800,Inferior temporal gyrus.l,,原圖,待專業複核
+1801,Inferior temporal gyrus.r,,原圖,待專業複核
+1802,Lateral occipitotemporal gyrus.l,,原圖,待專業複核
+1803,Lateral occipitotemporal gyrus.r,,原圖,待專業複核
+1804,Medial occipitotemporal gyrus (Parahippocampal*).l,,原圖,待專業複核
+1805,Medial occipitotemporal gyrus (Parahippocampal*).r,,原圖,待專業複核
+1806,Middle temporal gyrus.l,,原圖,待專業複核
+1807,Middle temporal gyrus.r,,原圖,待專業複核
+1808,Occipitotemporal sulcus (Lateral part*).l,,原圖,待專業複核
+1809,Occipitotemporal sulcus (Lateral part*).r,,原圖,待專業複核
+1810,Inferior temporal sulcus.l,,原圖,待專業複核
+1811,Inferior temporal sulcus.r,,原圖,待專業複核
+1812,Superior temporal gyrus (Lateral part).l,,原圖,待專業複核
+1813,Superior temporal gyrus (Lateral part).r,,原圖,待專業複核
+1814,Superior temporal sulcus.l,,原圖,待專業複核
+1815,Superior temporal sulcus.r,,原圖,待專業複核
+1816,Temporal plane.l,,原圖,待專業複核
+1817,Temporal plane.r,,原圖,待專業複核
+1818,Temporal pole.l,,原圖,待專業複核
+1819,Temporal pole.r,,原圖,待專業複核
+1820,Transverse temporal gyri.l,,原圖,待專業複核
+1821,Transverse temporal gyri.r,,原圖,待專業複核
+1822,Septum pellucidum,,原圖,待專業複核
+1823,White matter of telencephalon.l,,原圖,待專業複核
+1824,Stria terminalis.l,,原圖,待專業複核
+1825,Stria terminalis.r,,原圖,待專業複核
+1826,Anterior commissure,,原圖,待專業複核
+1827,Corpus callosum,,原圖,待專業複核
+1828,Hippocampal commissure,,原圖,待專業複核
+1829,Fornix.l,,原圖,待專業複核
+1830,Fornix.r,,原圖,待專業複核
+1831,White matter of telencephalon.r,,原圖,待專業複核
+1832,Falx cerebri,,原圖,待專業複核
+1833,Tentorium cerebelli.l,,原圖,待專業複核
+1834,Tentorium cerebelli.r,,原圖,待專業複核
+1835,Spinal dura,,原圖,待專業複核
+1836,Choroid plexus.l,,原圖,待專業複核
+1837,Choroid plexus.r,,原圖,待專業複核
+1838,Central canal,,原圖,待專業複核
+1839,Anterior horn of spinal cord,,原圖,待專業複核
+1840,Nucleus of accessory nerve.l,,原圖,待專業複核
+1841,Nucleus of accessory nerve.r,,原圖,待專業複核
+1842,Intermediolateral nucleus,,原圖,待專業複核
+1843,Intermediomedial nucleus,,原圖,待專業複核
+1844,Lateral intermediate substance,,原圖,待專業複核
+1845,Nucleus proprius,,原圖,待專業複核
+1846,Posterior horn of spinal cord,,原圖,待專業複核
+1847,Spinal reticular process,,原圖,待專業複核
+1848,Anterior corticospinal tract,,原圖,待專業複核
+1849,Anterior fasciculus proprius,,原圖,待專業複核
+1850,Lateral vestibulospinal tract,,原圖,待專業複核
+1851,Medial reticulospinal tract,,原圖,待專業複核
+1852,Medial vestibulospinal tract,,原圖,待專業複核
+1853,Tectospinal tract,,原圖,待專業複核
+1854,Anterior spinothalamic tract,,原圖,待專業複核
+1855,Lateral spinothalamic tract,,原圖,待專業複核
+1856,Spinotectal tract,,原圖,待專業複核
+1857,Anterior spinocerebellar tract,,原圖,待專業複核
+1858,Lateral corticospinal tract,,原圖,待專業複核
+1859,Lateral fasciculus proprius,,原圖,待專業複核
+1860,Lateral reticulospinal tract,,原圖,待專業複核
+1861,Posterior spinocerebellar tract,,原圖,待專業複核
+1862,Rubrospinal tract,,原圖,待專業複核
+1863,Cuneate fasciculus,,原圖,待專業複核
+1864,Gracile fasciculus,,原圖,待專業複核
+1865,Posterior fasciculus proprius,,原圖,待專業複核
+1866,Posterolateral tract,,原圖,待專業複核
+1867,White matter of spinal cord,,原圖,待專業複核
+1868,Ganglia of sympathetic trunk.l,,原圖,待專業複核
+1869,Ganglia of sympathetic trunk.r,,原圖,待專業複核
+1870,Motor root of trigeminal nerve.l,,原圖,待專業複核
+1871,Sensory root of trigeminal nerve.l,,原圖,待專業複核
+1872,Motor root of trigeminal nerve.r,,原圖,待專業複核
+1873,Sensory root of trigeminal nerve.r,,原圖,待專業複核
+1874,Cochlear nerve,,原圖,待專業複核
+1875,Spinal ganglion.l,,原圖,待專業複核
+1876,Spinal ganglion.r,,原圖,待專業複核
+1877,Auditory tube.l,,原圖,待專業複核
+1878,Auditory tube.r,,原圖,待專業複核
+1879,Lacrimal canaliculus.l,,原圖,待專業複核
+1880,Ampulla of lacrimal canaliculus.l,,原圖,待專業複核
+1881,Lacrimal canaliculus.r,,原圖,待專業複核
+1882,Ampulla of lacrimal canaliculus.r,,原圖,待專業複核
+1883,Lacrimal gland.l,,原圖,待專業複核
+1884,Lacrimal gland.r,,原圖,待專業複核
+1885,Lacrimal sac.l,,原圖,待專業複核
+1886,Lacrimal sac.r,,原圖,待專業複核
+1887,Nasolacrimal duct.l,,原圖,待專業複核
+1888,Nasolacrimal duct.r,,原圖,待專業複核
+1889,Suspensory ligament of eyeball.l,,原圖,待專業複核
+1890,Suspensory ligament of eyeball.r,,原圖,待專業複核
+1891,Anterior segment of eyeball.l,,原圖,待專業複核
+1892,Anterior chamber of eyeball.l,,原圖,待專業複核
+1893,Zonular fibres.l,,原圖,待專業複核
+1894,Anterior segment of eyeball.r,,原圖,待專業複核
+1895,Anterior chamber of eyeball.r,,原圖,待專業複核
+1896,Zonular fibres.r,,原圖,待專業複核
+1897,Cornea.l,,原圖,待專業複核
+1898,Cornea.r,,原圖,待專業複核
+1899,Iris.l,,原圖,待專業複核
+1900,Iris.r,,原圖,待專業複核
+1901,Lens.l,,原圖,待專業複核
+1902,Lens.r,,原圖,待專業複核
+1903,Posterior segment of eyeball.l,,原圖,待專業複核
+1904,Vitreous body.l,,原圖,待專業複核
+1905,Posterior segment of eyeball.r,,原圖,待專業複核
+1906,Vitreous body.r,,原圖,待專業複核
+1907,Retina.l,,原圖,待專業複核
+1908,Retina.r,,原圖,待專業複核
+1909,Sclera.l,,原圖,待專業複核
+1910,Sclera.r,,原圖,待專業複核
+1911,Bifurcation of pulmonary trunk,,原圖,待專業複核
+1912,Superior lobar artery of right lung,,原圖,待專業複核
+1913,Apical segmental artery of right lung,,原圖,待專業複核
+1914,Anterior segmental artery of right lung,,原圖,待專業複核
+1915,Posterior segmental artery of right lung,,原圖,待專業複核
+1916,Middle lobar artery of right lung,,原圖,待專業複核
+1917,Posterior basal segmental artery of right lung,,原圖,待專業複核
+1918,Inferior lobar artery of right lung,,原圖,待專業複核
+1919,Lateral basal segmental artery of right lung,,原圖,待專業複核
+1920,Anterior basal segmental artery of right lung,,原圖,待專業複核
+1921,Medial basal segmental artery of right lung,,原圖,待專業複核
+1922,Medial segmental artery of right lung,,原圖,待專業複核
+1923,Lateral segmental artery of right lung,,原圖,待專業複核
+1924,Superior segmental artery of right lung,,原圖,待專業複核
+1925,Superior lingular artery of left lung,,原圖,待專業複核
+1926,Inferior lingular artery of left lung,,原圖,待專業複核
+1927,Apical segmental artery of left lung,,原圖,待專業複核
+1928,Posterior segmental artery of left lung,,原圖,待專業複核
+1929,Anterior segmental artery of left lung,,原圖,待專業複核
+1930,Superior segmental artery of left lung,,原圖,待專業複核
+1931,Lateral basal segmental artery of left lung,,原圖,待專業複核
+1932,Posterior basal segmental artery of left lung,,原圖,待專業複核
+1933,Medial basal segmental artery of left lung,,原圖,待專業複核
+1934,Anterior basal segmental artery of left lung,,原圖,待專業複核
+1935,Left pulmonary artery,,原圖,待專業複核
+1936,Right superior pulmonary vein,,原圖,待專業複核
+1937,Medial vein of right lung,,原圖,待專業複核
+1938,Apical vein of right lung,,原圖,待專業複核
+1939,Posterior vein of right lung,,原圖,待專業複核
+1940,Anterior vein of right lung,,原圖,待專業複核
+1941,Lateral vein of right lung,,原圖,待專業複核
+1942,Inferior basal vein of right lung,,原圖,待專業複核
+1943,Superior vein of right lung,,原圖,待專業複核
+1944,Superior basal vein of right lung,,原圖,待專業複核
+1945,Anterior vein of left lung,,原圖,待專業複核
+1946,Apicoposterior vein of left lung,,原圖,待專業複核
+1947,Inferior lingular vein of left lung,,原圖,待專業複核
+1948,Superior lingular vein of left lung,,原圖,待專業複核
+1949,Superior basal vein of left lung,,原圖,待專業複核
+1950,Superior vein of left lung,,原圖,待專業複核
+1951,Inferior basal vein of left lung,,原圖,待專業複核
+1952,Right coronary artery,,原圖,待專業複核
+1953,Circumflex artery of heart,,原圖,待專業複核
+1954,Anterior interventricular artery,,原圖,待專業複核
+1955,Left coronary artery,,原圖,待專業複核
+1956,Right inferolateral branch of right coronary artery,,原圖,待專業複核
+1957,Septal branches of anterior interventricular artery,,原圖,待專業複核
+1958,Great cardiac vein,,原圖,待專業複核
+1959,Middle cardiac vein,,原圖,待專業複核
+1960,Inferior vein of left ventricle (//Posterior ''),,原圖,待專業複核
+1961,Coronary sinus,,原圖,待專業複核
+1962,Inferior vein of left ventricle,,原圖,待專業複核
+1963,Brachiocephalic trunk,,原圖,待專業複核
+1964,Right common carotid artery,12,原圖,待專業複核
+1965,Right subclavian artery,"7,8",原圖,待專業複核
+1966,Aortic arch,,原圖,待專業複核
+1967,Left common carotid artery,12,原圖,待專業複核
+1968,Left subclavian artery,"7,8",原圖,待專業複核
+1969,Posterior intercostal arteries.l,"14.9,14.13",原圖,待專業複核
+1970,Posterior intercostal arteries.r,"14.9,14.12",原圖,待專業複核
+1971,Subcostal artery.l,,原圖,待專業複核
+1972,Subcostal artery.r,,原圖,待專業複核
+1973,Superior phrenic arteries,,原圖,待專業複核
+1974,Thoracic aorta,,原圖,待專業複核
+1975,Inferior suprarenal artery.l,,原圖,待專業複核
+1976,Inferior suprarenal artery.r,,原圖,待專業複核
+1977,Inferior phrenic artery,,原圖,待專業複核
+1978,Lumbar arteries.l,,原圖,待專業複核
+1979,Lumbar arteries.r,,原圖,待專業複核
+1980,Splenic artery,,原圖,待專業複核
+1981,Anterior inferior pancreaticoduodenal artery,,原圖,待專業複核
+1982,Colic branch of ileocolic artery,,原圖,待專業複核
+1983,Ileocolic artery,,原圖,待專業複核
+1984,Ileal branch of ileocolic artery,,原圖,待專業複核
+1985,Appendicular artery,,原圖,待專業複核
+1986,Superior mesenteric artery,,原圖,待專業複核
+1987,Marginal artery,,原圖,待專業複核
+1988,Right colic artery,,原圖,待專業複核
+1989,Proper hepatic artery,,原圖,待專業複核
+1990,Coeliac trunk,,原圖,待專業複核
+1991,Left gastric artery,,原圖,待專業複核
+1992,Common hepatic artery,,原圖,待專業複核
+1993,Gastroduodenal artery,,原圖,待專業複核
+1994,Anterior branch of renal artery.r,,原圖,待專業複核
+1995,Anterior branch of renal artery.l,,原圖,待專業複核
+1996,Posterior branch of renal artery.r,,原圖,待專業複核
+1997,Posterior branch of renal artery.l,,原圖,待專業複核
+1998,Intrarenal arteries of left kidney,,原圖,待專業複核
+1999,Intrarenal arteries of right kidney,,原圖,待專業複核
+2000,Right renal artery,,原圖,待專業複核
+2001,Left renal artery,,原圖,待專業複核
+2002,Right testicular artery.r,,原圖,待專業複核
+2003,Descending branch of left colic artery,,原圖,待專業複核
+2004,Left colic artery,,原圖,待專業複核
+2005,Ascending branch of left colic artery,,原圖,待專業複核
+2006,Inferior mesenteric artery,,原圖,待專業複核
+2007,Sigmoid arteries,,原圖,待專業複核
+2008,Abdominal aorta,,原圖,待專業複核
+2009,Median sacral artery,,原圖,待專業複核
+2010,Iliacus branch of iliolumbar artery.r,,原圖,待專業複核
+2011,Iliacus branch of iliolumbar artery.l,,原圖,待專業複核
+2012,Superior gluteal artery.r,,原圖,待專業複核
+2013,Superior gluteal artery.l,,原圖,待專業複核
+2014,Posterior division of internal iliac artery.r,,原圖,待專業複核
+2015,Posterior division of internal iliac artery.l,,原圖,待專業複核
+2016,Deep artery of penis.l,,原圖,待專業複核
+2017,Dorsal artery of penis.r,,原圖,待專業複核
+2018,Dorsal artery of penis.l,,原圖,待專業複核
+2019,Inferior gluteal artery.r,,原圖,待專業複核
+2020,Inferior gluteal artery.l,,原圖,待專業複核
+2021,Anterior division of internal iliac artery.r,,原圖,待專業複核
+2022,Anterior division of internal iliac artery.l,,原圖,待專業複核
+2023,Internal iliac artery.r,,原圖,待專業複核
+2024,Internal iliac artery.l,,原圖,待專業複核
+2025,Inferior epigastric artery.r,,原圖,待專業複核
+2026,Inferior epigastric artery.l,,原圖,待專業複核
+2027,External iliac artery.r,,原圖,待專業複核
+2028,External iliac artery.l,,原圖,待專業複核
+2029,Common iliac artery.r,,原圖,待專業複核
+2030,Common iliac artery.l,,原圖,待專業複核
+2031,Ascending aorta,,原圖,待專業複核
+2032,Ascending pharyngeal artery.r,,原圖,待專業複核
+2033,Ascending pharyngeal artery.l,,原圖,待專業複核
+2034,Superior labial artery.r,,原圖,待專業複核
+2035,Superior labial artery.l,,原圖,待專業複核
+2036,Facial artery.r,,原圖,待專業複核
+2037,Angular artery.r,,原圖,待專業複核
+2038,Inferior labial artery.r,,原圖,待專業複核
+2039,Submental artery.r,,原圖,待專業複核
+2040,Facial artery.l,,原圖,待專業複核
+2041,Angular artery.l,,原圖,待專業複核
+2042,Inferior labial artery.l,,原圖,待專業複核
+2043,Submental artery.l,,原圖,待專業複核
+2044,Occipital artery.r,,原圖,待專業複核
+2045,Occipital artery.l,,原圖,待專業複核
+2046,Superficial temporal artery.r,,原圖,待專業複核
+2047,Frontal branch of superficial temporal artery.r,,原圖,待專業複核
+2048,Superficial temporal artery.l,,原圖,待專業複核
+2049,Transverse facial artery.l,,原圖,待專業複核
+2050,Frontal branch of superficial temporal artery.l,,原圖,待專業複核
+2051,Mental branch of inferior alveolar artery.l,,原圖,待專業複核
+2052,Inferior alveolar artery.r,,原圖,待專業複核
+2053,Mylohyoid branch of inferior alveolar artery.r,,原圖,待專業複核
+2054,Mental branch of inferior alveolar artery.r,,原圖,待專業複核
+2055,Inferior alveolar artery.l,,原圖,待專業複核
+2056,Mylohyoid branch of inferior alveolar artery.l,,原圖,待專業複核
+2057,Middle meningeal artery.r,,原圖,待專業複核
+2058,Accessory branch of middle meningeal artery.r,,原圖,待專業複核
+2059,Middle meningeal artery.l,,原圖,待專業複核
+2060,Accessory branch of middle meningeal artery.l,,原圖,待專業複核
+2061,Posterior deep temporal artery.r,,原圖,待專業複核
+2062,Posterior deep temporal artery.l,,原圖,待專業複核
+2063,Posterior superior alveolar artery.r,,原圖,待專業複核
+2064,Posterior superior alveolar artery.l,,原圖,待專業複核
+2065,Artery of pterygoid canal.r,,原圖,待專業複核
+2066,Artery of pterygoid canal.l,,原圖,待專業複核
+2067,Posterior lateral nasal branches of sphenopalatine artery..r,,原圖,待專業複核
+2068,Posterior lateral nasal branches of sphenopalatine artery..l,,原圖,待專業複核
+2069,Maxillary artery.r,,原圖,待專業複核
+2070,Anterior deep temporal artery.r,,原圖,待專業複核
+2071,Maxillary artery.l,,原圖,待專業複核
+2072,Anterior deep temporal artery.l,,原圖,待專業複核
+2073,External carotid artery.r,12,原圖,待專業複核
+2074,External carotid artery.l,12,原圖,待專業複核
+2075,Central retinal artery.r,,原圖,待專業複核
+2076,Central retinal artery.l,,原圖,待專業複核
+2077,Short posterior ciliary arteries.r,,原圖,待專業複核
+2078,Short posterior ciliary arteries.l,,原圖,待專業複核
+2079,Long posterior ciliary arteries.r,,原圖,待專業複核
+2080,Long posterior ciliary arteries.l,,原圖,待專業複核
+2081,Anterior ethmoidal artery.r,,原圖,待專業複核
+2082,Anterior septal branches of anterior ethmoidal artery.l,,原圖,待專業複核
+2083,Anterior ethmoidal artery.l,,原圖,待專業複核
+2084,Anterior septal branches of anterior ethmoidal artery.r,,原圖,待專業複核
+2085,Septal branches of posterior ethmoidal artery.r,,原圖,待專業複核
+2086,Posterior ethmoidal artery.r,,原圖,待專業複核
+2087,Septal branches of posterior ethmoidal artery.l,,原圖,待專業複核
+2088,Posterior ethmoidal artery.l,,原圖,待專業複核
+2089,Ophthalmic artery.r,,原圖,待專業複核
+2090,Lacrimal artery.r,,原圖,待專業複核
+2091,Supra-orbital artery.r,,原圖,待專業複核
+2092,Supratrochlear artery.r,,原圖,待專業複核
+2093,Ophthalmic artery.l,,原圖,待專業複核
+2094,Lacrimal artery.l,,原圖,待專業複核
+2095,Supra-orbital artery.l,,原圖,待專業複核
+2096,Supratrochlear artery.l,,原圖,待專業複核
+2097,Callosomarginal artery.r,,原圖,待專業複核
+2098,Frontal branches of callosomarginal artery.r,,原圖,待專業複核
+2099,Callosomarginal artery.l,,原圖,待專業複核
+2100,Frontal branches of callosomarginal artery.l,,原圖,待專業複核
+2101,Pericallosal artery.r,14.10,原圖,待專業複核
+2102,Pericallosal artery.l,14.10,原圖,待專業複核
+2103,Orbitofrontal branches of anterior cerebral artery.r,,原圖,待專業複核
+2104,Orbitofrontal branches of anterior cerebral artery.l,,原圖,待專業複核
+2105,Proximal lateral striate branches.r,,原圖,待專業複核
+2106,Distal lateral striate branches.r,,原圖,待專業複核
+2107,Proximal lateral striate branches.l,,原圖,待專業複核
+2108,Distal lateral striate branches.l,,原圖,待專業複核
+2109,Insular branches of middle cerebral artery (M2).r,,原圖,待專業複核
+2110,Insular branches of middle cerebral artery (M2-segment).l,,原圖,待專業複核
+2111,Anterior temporal branch.r,,原圖,待專業複核
+2112,Temporal branches of middle cerebral artery.r,,原圖,待專業複核
+2113,Posterior temporal branch.r,,原圖,待專業複核
+2114,Branch to angular gyrus.r,,原圖,待專業複核
+2115,Temporo-occipital branch.r,,原圖,待專業複核
+2116,Anterior temporal branch.l,,原圖,待專業複核
+2117,Temporal branches of middle cerebral artery.l,,原圖,待專業複核
+2118,Posterior temporal branch.l,,原圖,待專業複核
+2119,Branch to angular gyrus.l,,原圖,待專業複核
+2120,Temporo-occipital branch.l,,原圖,待專業複核
+2121,Prefrontal artery.r,"14.10,14.12,14.14,14.20",原圖,待專業複核
+2122,Lateral frontobasal artery.r,14.20,原圖,待專業複核
+2123,Posterior parietal artery.r,,原圖,待專業複核
+2124,Artery of central sulcus.r,,原圖,待專業複核
+2125,Artery of precentral sulcus.r,,原圖,待專業複核
+2126,Postcentral arterial branch.r,,原圖,待專業複核
+2127,Parietal branches of middle cerebral artery.r,,原圖,待專業複核
+2128,Prefrontal artery.l,"14.12,14.14,14.20",原圖,待專業複核
+2129,Lateral frontobasal artery.l,"14.12,14.13,14.14,14.20",原圖,待專業複核
+2130,Posterior parietal artery.l,,原圖,待專業複核
+2131,Artery of central sulcus.l,,原圖,待專業複核
+2132,Artery of precentral sulcus.l,,原圖,待專業複核
+2133,Postcentral arterial branch.l,,原圖,待專業複核
+2134,Parietal branches of middle cerebral artery.l,,原圖,待專業複核
+2135,Middle cerebral artery (M3-segment).r,,原圖,待專業複核
+2136,Middle cerebral artery (M1-segment).r,,原圖,待專業複核
+2137,Middle cerebral artery (M3 segment).l,,原圖,待專業複核
+2138,Middle cerebral artery (M1-segment).l,,原圖,待專業複核
+2139,Internal carotid artery.r,12,原圖,待專業複核
+2140,Internal carotid artery.l,12,原圖,待專業複核
+2141,Posterior communicating artery.r,,原圖,待專業複核
+2142,Posterior communicating artery.l,,原圖,待專業複核
+2143,Anterior spinal artery.r,,原圖,待專業複核
+2144,Anterior spinal artery.l,,原圖,待專業複核
+2145,Anterior inferior cerebellar artery.r,,原圖,待專業複核
+2146,Anterior inferior cerebellar artery.l,,原圖,待專業複核
+2147,Lateral pontine branches of basilar artery.r,,原圖,待專業複核
+2148,Medial pontine branches of basilar artery.r,,原圖,待專業複核
+2149,Lateral pontine branches of basilar artery.l,,原圖,待專業複核
+2150,Medial pontine branches of basilar artery.l,,原圖,待專業複核
+2151,Lateral occipital artery.r,,原圖,待專業複核
+2152,Lateral occipital artery.l,,原圖,待專業複核
+2153,Medial occipital artery.r,,原圖,待專業複核
+2154,Medial occipital artery.l,,原圖,待專業複核
+2155,Posterior cerebral artery.r,,原圖,待專業複核
+2156,Parieto-occipital artery.r,,原圖,待專業複核
+2157,Posterior cerebral artery.l,,原圖,待專業複核
+2158,Parieto-occipital artery.l,,原圖,待專業複核
+2159,Basilar artery,,原圖,待專業複核
+2160,Superior cerebellar artery.r,,原圖,待專業複核
+2161,Superior cerebellar artery.l,,原圖,待專業複核
+2162,Vertebral artery.r,,原圖,待專業複核
+2163,Posterior inferior cerebellar artery.r,,原圖,待專業複核
+2164,Vertebral artery.l,,原圖,待專業複核
+2165,Posterior inferior cerebellar artery.l,,原圖,待專業複核
+2166,Internal thoracic artery.l,,原圖,待專業複核
+2167,Musculophrenic artery.l,,原圖,待專業複核
+2168,Superior epigastric artery.l,,原圖,待專業複核
+2169,Internal thoracic artery.r,,原圖,待專業複核
+2170,Superior epigastric artery.r,,原圖,待專業複核
+2171,Musculophrenic artery.r,,原圖,待專業複核
+2172,Inferior thyroid artery.r,,原圖,待專業複核
+2173,Inferior thyroid artery.l,,原圖,待專業複核
+2174,Suprascapular artery.r,,原圖,待專業複核
+2175,Suprascapular artery.l,,原圖,待專業複核
+2176,(Deep branch of transverse cervical artery).r,"8,11",原圖,待專業複核
+2177,Transverse cervical artery.r,8,原圖,待專業複核
+2178,(Deep branch of transverse cervical artery).l,"8,11",原圖,待專業複核
+2179,Transverse cervical artery.l,8,原圖,待專業複核
+2180,(Superficial branch of transverse cervical artery).l,,原圖,待專業複核
+2181,Thyrocervical trunk.r,,原圖,待專業複核
+2182,Thyrocervical trunk.l,,原圖,待專業複核
+2183,First posterior intercostal artery.l,,原圖,待專業複核
+2184,First posterior intercostal artery.r,,原圖,待專業複核
+2185,Second posterior intercostal artery.l,,原圖,待專業複核
+2186,Second posterior intercostal artery.r,14.13,原圖,待專業複核
+2187,Costocervical trunk.l,,原圖,待專業複核
+2188,Costocervical trunk.r,,原圖,待專業複核
+2189,Deep cervical artery.r,,原圖,待專業複核
+2190,Deep cervical artery.l,,原圖,待專業複核
+2191,Thoraco-acromial artery.l,,原圖,待專業複核
+2192,Pectoral branches of thoraco-acromial artery.r,,原圖,待專業複核
+2193,Pectoral branches of thoraco-acromial artery.l,,原圖,待專業複核
+2194,Thoraco-acromial artery.r,,原圖,待專業複核
+2195,Lateral thoracic artery.r,14.13,原圖,待專業複核
+2196,Lateral thoracic artery.l,14.13,原圖,待專業複核
+2197,Thoracodorsal artery.r,,原圖,待專業複核
+2198,Deep brachial artery.r,,原圖,待專業複核
+2199,Radial collateral artery.r,,原圖,待專業複核
+2200,Middle collateral artery.r,,原圖,待專業複核
+2201,Deep brachial artery.l,,原圖,待專業複核
+2202,Radial collateral artery.l,,原圖,待專業複核
+2203,Middle collateral artery.l,,原圖,待專業複核
+2204,Dorsal metacarpal arteries.r,,原圖,待專業複核
+2205,Dorsal digital arteries of hand.r,,原圖,待專業複核
+2206,Dorsal metacarpal arteries.l,,原圖,待專業複核
+2207,Dorsal digital arteries of hand.l,,原圖,待專業複核
+2208,Dorsal carpal anastomosis.r,,原圖,待專業複核
+2209,Dorsal carpal anastomosis.l,,原圖,待專業複核
+2210,Palmar metacarpal arteries.r,,原圖,待專業複核
+2211,Palmar metacarpal arteries.l,,原圖,待專業複核
+2212,Deep palmar arch.r,"14.13,14.14",原圖,待專業複核
+2213,Deep palmar arch.l,14.13,原圖,待專業複核
+2214,Radial artery.r,,原圖,待專業複核
+2215,Palmar carpal branch of radial artery.r,,原圖,待專業複核
+2216,Radial artery.l,,原圖,待專業複核
+2217,Palmar carpal branch of radial artery.l,,原圖,待專業複核
+2218,(Ulnar recurrent artery).r,,原圖,待專業複核
+2219,(Ulnar recurrent artery).l,,原圖,待專業複核
+2220,Recurrent interosseous artery.r,,原圖,待專業複核
+2221,Posterior interosseous artery.r,,原圖,待專業複核
+2222,Recurrent interosseous artery.l,,原圖,待專業複核
+2223,Posterior interosseous artery.l,,原圖,待專業複核
+2224,Common palmar digital arteries.r,,原圖,待專業複核
+2225,Proper palmar digital arteries.r,,原圖,待專業複核
+2226,Common palmar digital arteries.l,,原圖,待專業複核
+2227,Proper palmar digital arteries.l,,原圖,待專業複核
+2228,Ulnar artery.r,12,原圖,待專業複核
+2229,Superficial palmar arch.r,"12,14.13,14.14,14.20",原圖,待專業複核
+2230,Dorsal carpal branch of ulnar artery.r,,原圖,待專業複核
+2231,Ulnar artery.l,12,原圖,待專業複核
+2232,Superficial palmar arch.l,"12,14.13,14.14,14.20",原圖,待專業複核
+2233,Dorsal carpal branch of ulnar artery.l,,原圖,待專業複核
+2234,Brachial artery.r,,原圖,待專業複核
+2235,Superior ulnar collateral artery.r,,原圖,待專業複核
+2236,Inferior ulnar collateral artery.r,,原圖,待專業複核
+2237,Brachial artery.l,,原圖,待專業複核
+2238,Superior ulnar collateral artery.l,,原圖,待專業複核
+2239,Inferior ulnar collateral artery.l,,原圖,待專業複核
+2240,Axillary artery.l,"7,8,11",原圖,待專業複核
+2241,Anterior circumflex humeral artery.r,,原圖,待專業複核
+2242,Posterior circumflex humeral artery.r,14.6,累積幾何初篩,待專業複核
+2243,Axillary artery.r,"7,8,11",原圖,待專業複核
+2244,Anterior circumflex humeral artery.l,,原圖,待專業複核
+2245,Posterior circumflex humeral artery.l,14.6,累積幾何初篩,待專業複核
+2246,Medial circumflex femoral artery.r,,原圖,待專業複核
+2247,Medial circumflex femoral artery.l,,原圖,待專業複核
+2248,Lateral circumflex femoral artery.r,,原圖,待專業複核
+2249,Descending branch of lateral circumflex femoral artery,,原圖,待專業複核
+2250,Lateral circumflex femoral artery.l,,原圖,待專業複核
+2251,Descending branch of lateral circumflex femoral artery.l,,原圖,待專業複核
+2252,Perforating femoral arteries.r,,原圖,待專業複核
+2253,Deep femoral artery.r,,原圖,待專業複核
+2254,Deep femoral artery.l,,原圖,待專業複核
+2255,Dorsal digital arteries of foot.r,,原圖,待專業複核
+2256,Dorsal digital arteries of foot.l,,原圖,待專業複核
+2257,Arcuate artery.r,,原圖,待專業複核
+2258,Arcuate artery.l,,原圖,待專業複核
+2259,Dorsalis pedis artery.r,12,原圖,待專業複核
+2260,Deep plantar artery.r,,原圖,待專業複核
+2261,Lateral tarsal artery.r,,原圖,待專業複核
+2262,Dorsalis pedis artery.l,12,原圖,待專業複核
+2263,Deep plantar artery.l,,原圖,待專業複核
+2264,Lateral tarsal artery.l,,原圖,待專業複核
+2265,Anterior tibial artery.r,12,原圖,待專業複核
+2266,Anterior tibial artery.l,12,原圖,待專業複核
+2267,Calcaneal branches of fibular artery.r,,原圖,待專業複核
+2268,Calcaneal branches of fibular artery.l,,原圖,待專業複核
+2269,Fibular artery.r,,原圖,待專業複核
+2270,Fibular artery.l,,原圖,待專業複核
+2271,Superficial branch of medial plantar artery.r,,原圖,待專業複核
+2272,Medial plantar artery.r,,原圖,待專業複核
+2273,Superficial branch of medial plantar artery.l,,原圖,待專業複核
+2274,Medial plantar artery.l,,原圖,待專業複核
+2275,Common plantar digital arteries.r,,原圖,待專業複核
+2276,Proper plantar digital arteries.r,,原圖,待專業複核
+2277,Common plantar digital arteries.l,,原圖,待專業複核
+2278,Proper plantar digital arteries.l,,原圖,待專業複核
+2279,Plantar metatarsal arteries.r,,原圖,待專業複核
+2280,Perforating branches of plantar metatarsal arteries.r,,原圖,待專業複核
+2281,Plantar metatarsal arteries.l,,原圖,待專業複核
+2282,Perforating branches of plantar metatarsal arteries.l,,原圖,待專業複核
+2283,Plantar arch.r,,原圖,待專業複核
+2284,Plantar arch.l,,原圖,待專業複核
+2285,Lateral plantar artery.r,,原圖,待專業複核
+2286,Lateral plantar artery.l,,原圖,待專業複核
+2287,Posterior tibial artery.r,14.9,15 踝部微調,待專業複核
+2288,Calcaneal branches of posterior tibial artery.r,,原圖,待專業複核
+2289,Posterior tibial artery.l,14.9,15 踝部微調,待專業複核
+2290,Calcaneal branches of posterior tibial artery.l,,原圖,待專業複核
+2291,Popliteal artery.r,,原圖,待專業複核
+2292,Superior medial genicular artery.r,,原圖,待專業複核
+2293,Inferior medial genicular artery.r,,原圖,待專業複核
+2294,Inferior lateral genicular artery.r,,原圖,待專業複核
+2295,Middle genicular artery.r,,原圖,待專業複核
+2296,Superior lateral genicular artery.r,,原圖,待專業複核
+2297,Patellar anastomosis.r,,原圖,待專業複核
+2298,Popliteal artery.l,,原圖,待專業複核
+2299,Superior medial genicular artery.l,,原圖,待專業複核
+2300,Inferior medial genicular artery.l,,原圖,待專業複核
+2301,Inferior lateral genicular artery.l,,原圖,待專業複核
+2302,Middle genicular artery.l,,原圖,待專業複核
+2303,Superior lateral genicular artery.l,,原圖,待專業複核
+2304,Patellar anastomosis.l,,原圖,待專業複核
+2305,Femoral artery.r,,原圖,待專業複核
+2306,Superficial epigastric artery.r,,原圖,待專業複核
+2307,Femoral artery.l,,原圖,待專業複核
+2308,Superficial epigastric artery.l,,原圖,待專業複核
+2309,Accessory hemi-azygos vein,,原圖,待專業複核
+2310,Left ascending lumbar vein,,原圖,待專業複核
+2311,Hemi-azygos vein,,原圖,待專業複核
+2312,Left subcostal vein,,原圖,待專業複核
+2313,Azygos vein,,原圖,待專業複核
+2314,Right ascending lumbar vein,,原圖,待專業複核
+2315,Right superior phrenic vein,,原圖,待專業複核
+2316,Right subcostal vein,,原圖,待專業複核
+2317,Vertebral vein.r,,原圖,待專業複核
+2318,Vertebral vein.l,,原圖,待專業複核
+2319,Internal thoracic veins.l,"14.10,14.11",原圖,待專業複核
+2320,Musculophrenic veins.l,,原圖,待專業複核
+2321,Internal thoracic veins.r,,原圖,待專業複核
+2322,Superior epigastric veins.r,,原圖,待專業複核
+2323,Musculophrenic veins.r,,原圖,待專業複核
+2324,Superior epigastric veins.l,,原圖,待專業複核
+2325,Right brachiocephalic vein,,原圖,待專業複核
+2326,Left superior intercostal vein,"14.9,14.11,14.12",原圖,待專業複核
+2327,Right superior intercostal vein,"14.9,14.11,14.12,14.13",原圖,待專業複核
+2328,Left brachiocephalic vein,,原圖,待專業複核
+2329,Superior vena cava,,原圖,待專業複核
+2330,Posterior division of retromandibular vein.r,,原圖,待專業複核
+2331,Angular vein.r,,原圖,待專業複核
+2332,Submental vein.r,,原圖,待專業複核
+2333,Inferior labial veins.r,,原圖,待專業複核
+2334,Superior labial vein.r,,原圖,待專業複核
+2335,Facial vein.r,,原圖,待專業複核
+2336,Inferior ophthalmic vein.r,,原圖,待專業複核
+2337,Superior thyroid vein.r,,原圖,待專業複核
+2338,Occipital vein.r,,原圖,待專業複核
+2339,Superficial temporal veins.r,,原圖,待專業複核
+2340,Posterior auricular vein.r,,原圖,待專業複核
+2341,Maxillary veins.r,,原圖,待專業複核
+2342,Lingual vein.r,,原圖,待專業複核
+2343,Posterior division of retromandibular vein.l,,原圖,待專業複核
+2344,Angular vein.l,,原圖,待專業複核
+2345,Submental vein.l,,原圖,待專業複核
+2346,Inferior labial veins.l,,原圖,待專業複核
+2347,Superior labial vein.l,,原圖,待專業複核
+2348,Facial vein.l,,原圖,待專業複核
+2349,Inferior ophthalmic vein.l,,原圖,待專業複核
+2350,Superior thyroid vein.l,,原圖,待專業複核
+2351,Occipital vein.l,,原圖,待專業複核
+2352,Superficial temporal veins.l,,原圖,待專業複核
+2353,Posterior auricular vein.l,,原圖,待專業複核
+2354,Maxillary veins.l,,原圖,待專業複核
+2355,Lingual vein.l,,原圖,待專業複核
+2356,Common facial vein.r,,原圖,待專業複核
+2357,Common facial vein.l,,原圖,待專業複核
+2358,Internal jugular vein.r,,原圖,待專業複核
+2359,Internal jugular vein.l,,原圖,待專業複核
+2360,Straight sinus,,原圖,待專業複核
+2361,Inferior sagittal sinus,,原圖,待專業複核
+2362,Superior sagittal sinus,,原圖,待專業複核
+2363,Occipital sinus,,原圖,待專業複核
+2364,Superior petrosal sinus.r,,原圖,待專業複核
+2365,Transverse sinus.r,,原圖,待專業複核
+2366,Superior petrosal sinus.l,,原圖,待專業複核
+2367,Transverse sinus.l,,原圖,待專業複核
+2368,Sigmoid sinus.r,,原圖,待專業複核
+2369,Sigmoid sinus.l,,原圖,待專業複核
+2370,Anterior jugular vein.l,,原圖,待專業複核
+2371,Anterior jugular vein.r,,原圖,待專業複核
+2372,Suprascapular vein.r,,原圖,待專業複核
+2373,External jugular vein.r,8,原圖,待專業複核
+2374,Suprascapular vein.l,,原圖,待專業複核
+2375,External jugular vein.l,8,原圖,待專業複核
+2376,Anterior division of retromandibular vein.l,,原圖,待專業複核
+2377,Dorsal digital veins of hand.r,,原圖,待專業複核
+2378,Dorsal digital veins of hand.l,,原圖,待專業複核
+2379,Dorsal venous network of hand.r,,原圖,待專業複核
+2380,Dorsal venous network of hand.l,,原圖,待專業複核
+2381,Cephalic vein.r,,原圖,待專業複核
+2382,Cephalic vein.l,,原圖,待專業複核
+2383,Thoracodorsal vein.r,,原圖,待專業複核
+2384,Circumflex scapular vein.r,,原圖,待專業複核
+2385,Thoracodorsal vein.l,,原圖,待專業複核
+2386,Circumflex scapular vein.l,,原圖,待專業複核
+2387,Median cubital vein.r,,原圖,待專業複核
+2388,Median antebrachial vein.r,,原圖,待專業複核
+2389,Median cubital vein.l,,原圖,待專業複核
+2390,Median antebrachial vein.l,,原圖,待專業複核
+2391,Basilic vein.r,,原圖,待專業複核
+2392,Basilic vein.l,,原圖,待專業複核
+2393,Superficial venous palmar arch.r,"14.10,14.12",原圖,待專業複核
+2394,Palmar digital veins.r,,原圖,待專業複核
+2395,Superficial venous palmar arch.l,"14.10,14.12,14.14",原圖,待專業複核
+2396,Palmar digital veins.l,,原圖,待專業複核
+2397,Ulnar veins.r,,原圖,待專業複核
+2398,Ulnar veins.l,,原圖,待專業複核
+2399,Deep venous palmar arch.r,14.14,原圖,待專業複核
+2400,Deep venous palmar arch.l,14.14,原圖,待專業複核
+2401,Radial veins.r,,原圖,待專業複核
+2402,Radial veins.l,,原圖,待專業複核
+2403,Brachial veins.r,,原圖,待專業複核
+2404,Brachial veins.l,,原圖,待專業複核
+2405,Anterior circumflex humeral vein.r,,原圖,待專業複核
+2406,Posterior circumflex humeral vein.r,14.6,累積幾何初篩,待專業複核
+2407,Lateral thoracic vein.r,,原圖,待專業複核
+2408,Axillary vein.r,"7,8",原圖,待專業複核
+2409,Anterior circumflex humeral vein.l,,原圖,待專業複核
+2410,Posterior circumflex humeral vein.l,14.6,累積幾何初篩,待專業複核
+2411,Lateral thoracic vein.l,,原圖,待專業複核
+2412,Axillary vein.l,"7,8,11",原圖,待專業複核
+2413,Left subclavian vein,"7,8",原圖,待專業複核
+2414,Right subclavian vein,"7,8",原圖,待專業複核
+2415,Hepatic veins,,原圖,待專業複核
+2416,Intrarenal veins of right kidney,,原圖,待專業複核
+2417,Right renal vein,,原圖,待專業複核
+2418,Intrarenal veins of left kidney,,原圖,待專業複核
+2419,Left renal vein,,原圖,待專業複核
+2420,Right testicular vein,,原圖,待專業複核
+2421,Lateral sacral veins.r,,原圖,待專業複核
+2422,Lateral sacral veins.l,,原圖,待專業複核
+2423,Internal pudendal vein.r,,原圖,待專業複核
+2424,Internal pudendal vein.l,,原圖,待專業複核
+2425,Deep dorsal vein of penis,,原圖,待專業複核
+2426,Inferior gluteal veins.r,,原圖,待專業複核
+2427,Internal iliac vein.r,,原圖,待專業複核
+2428,Superior gluteal veins.r,,原圖,待專業複核
+2429,Inferior gluteal veins.l,,原圖,待專業複核
+2430,Internal iliac vein.l,,原圖,待專業複核
+2431,Superior gluteal veins.l,,原圖,待專業複核
+2432,Inferior epigastric vein.r,,原圖,待專業複核
+2433,Inferior epigastric vein.l,,原圖,待專業複核
+2434,External iliac vein.r,,原圖,待專業複核
+2435,External iliac vein.l,,原圖,待專業複核
+2436,Common iliac vein.l,,原圖,待專業複核
+2437,Common iliac vein.r,,原圖,待專業複核
+2438,Iliolumbar vein.r,,原圖,待專業複核
+2439,Iliolumbar vein.l,,原圖,待專業複核
+2440,Inferior vena cava (thoracic part),,原圖,待專業複核
+2441,Inferior vena cava (abdominal part),,原圖,待專業複核
+2442,Lumbar veins.l,,原圖,待專業複核
+2443,Lumbar veins.r,,原圖,待專業複核
+2444,Superficial dorsal veins of penis,,原圖,待專業複核
+2445,Great saphenous vein.r,,原圖,待專業複核
+2446,Superficial epigastric vein.r,,原圖,待專業複核
+2447,Great saphenous vein.l,,原圖,待專業複核
+2448,Superficial epigastric vein.l,,原圖,待專業複核
+2449,Deep femoral vein.r,,原圖,待專業複核
+2450,Perforating veins.r,,原圖,待專業複核
+2451,Deep femoral vein.l,,原圖,待專業複核
+2452,Anterior tibial veins.r,,原圖,待專業複核
+2453,Anterior tibial veins.l,,原圖,待專業複核
+2454,Plantar digital veins.r,,原圖,待專業複核
+2455,Plantar metatarsal veins.r,,原圖,待專業複核
+2456,Plantar digital veins.l,,原圖,待專業複核
+2457,Plantar metatarsal veins.l,,原圖,待專業複核
+2458,Plantar venous arch.r,,原圖,待專業複核
+2459,Plantar venous arch.l,,原圖,待專業複核
+2460,Lateral plantar veins.r,,原圖,待專業複核
+2461,Lateral plantar veins.l,,原圖,待專業複核
+2462,Posterior tibial veins.r,,原圖,待專業複核
+2463,Fibular veins.r,,原圖,待專業複核
+2464,Medial plantar veins.r,,原圖,待專業複核
+2465,Posterior tibial veins.l,,原圖,待專業複核
+2466,Fibular veins.l,,原圖,待專業複核
+2467,Medial plantar veins.l,,原圖,待專業複核
+2468,Dorsal venous arch of foot.r,,原圖,待專業複核
+2469,Intercapitular veins of foot.r,14.10,累積幾何初篩,待專業複核
+2470,Dorsal venous arch of foot.l,,原圖,待專業複核
+2471,Intercapitular veins of foot.l,14.10,累積幾何初篩,待專業複核
+2472,Small saphenous vein.r,,原圖,待專業複核
+2473,Small saphenous vein.l,,原圖,待專業複核
+2474,Popliteal vein.r,,原圖,待專業複核
+2475,Genicular veins.r,,原圖,待專業複核
+2476,Popliteal vein.l,,原圖,待專業複核
+2477,Genicular veins.l,,原圖,待專業複核
+2478,Femoral vein.r,,原圖,待專業複核
+2479,Lateral circumflex femoral veins.r,,原圖,待專業複核
+2480,Medial circumflex femoral veins.r,,原圖,待專業複核
+2481,Femoral vein.l,,原圖,待專業複核
+2482,Lateral circumflex femoral veins.l,,原圖,待專業複核
+2483,Medial circumflex femoral veins.l,,原圖,待專業複核
+2484,Superior mesenteric vein,,原圖,待專業複核
+2485,Middle colic vein,,原圖,待專業複核
+2486,Right colic vein,,原圖,待專業複核
+2487,Right gastro-omental vein,,原圖,待專業複核
+2488,Left gastro-omental vein,,原圖,待專業複核
+2489,Sigmoid veins,,原圖,待專業複核
+2490,Splenic vein,,原圖,待專業複核
+2491,Inferior mesenteric vein,,原圖,待專業複核
+2492,Perforating femoral arteries.l,,原圖,待專業複核
+2493,Perforating veins.l,,原圖,待專業複核
+2494,Dorsal metatarsal arteries.r,,原圖,待專業複核
+2495,Internal pudendal artery.r,,原圖,待專業複核
+2496,Internal pudendal artery.l,,原圖,待專業複核
+2497,Dorsal metatarsal arteries.l,,原圖,待專業複核
+2498,Dorsal metatarsal veins.r,,原圖,待專業複核
+2499,Dorsal digital veins of foot.r,,原圖,待專業複核
+2500,Dorsal metatarsal veins.l,,原圖,待專業複核
+2501,Dorsal digital veins of foot.l,,原圖,待專業複核
+2502,Deep artery of penis.r,,原圖,待專業複核
+2503,Common interosseous artery.l,,原圖,待專業複核
+2504,Common interosseous artery.r,,原圖,待專業複核
+2505,Left testicular artery,,原圖,待專業複核
+2506,Left testicular vein,,原圖,待專業複核
+2507,Supreme intercostal artery.r,,原圖,待專業複核
+2508,Supreme intercostal artery.l,,原圖,待專業複核
+2509,Subscapular artery.r,,原圖,待專業複核
+2510,Subscapular artery.l,,原圖,待專業複核
+2511,Thoracodorsal artery.l,,原圖,待專業複核
+2512,Circumflex scapular artery.l,,原圖,待專業複核
+2513,Circumflex scapular artery.r,,原圖,待專業複核
+2514,Iliolumbar artery.r,,原圖,待專業複核
+2515,Iliolumbar artery.l,,原圖,待專業複核
+2516,Spinal branch of iliolumbar artery.r,,原圖,待專業複核
+2517,Lumbar branch of iliolumbar artery.r,,原圖,待專業複核
+2518,Spinal branch of iliolumbar artery.l,,原圖,待專業複核
+2519,Lumbar branch of iliolumbar artery.l,,原圖,待專業複核
+2520,Inferior pancreaticoduodenal artery,,原圖,待專業複核
+2521,Hepatic portal vein,,原圖,待專業複核
+2522,External pudendal veins.r,,原圖,待專業複核
+2523,External pudendal veins.l,,原圖,待專業複核
+2524,Superficial external pudendal artery.r,,原圖,待專業複核
+2525,Deep external pudendal artery.r,,原圖,待專業複核
+2526,Superficial external pudendal artery.l,,原圖,待專業複核
+2527,Deep external pudendal artery.l,,原圖,待專業複核
+2528,Subscapular vein.r,,原圖,待專業複核
+2529,Subscapular vein.l,,原圖,待專業複核
+2530,Retromandibular vein.l,,原圖,待專業複核
+2531,Anterior division of retromandibular vein.r,,原圖,待專業複核
+2532,Retromandibular vein.r,,原圖,待專業複核
+2533,Inferior petrosal sinus.r,,原圖,待專業複核
+2534,Inferior petrosal sinus.l,,原圖,待專業複核
+2535,Posterior intercavernous sinus,,原圖,待專業複核
+2536,Anterior intercavernous sinus,,原圖,待專業複核
+2537,Superior ophthalmic vein.l,,原圖,待專業複核
+2538,Anterior cerebral artery.r,,原圖,待專業複核
+2539,Right pulmonary artery,,原圖,待專業複核
+2540,Anterior cerebral artery.l,,原圖,待專業複核
+2541,Right inferior pulmonary vein,,原圖,待專業複核
+2542,Left inferior pulmonary vein,,原圖,待專業複核
+2543,Left superior pulmonary vein,,原圖,待專業複核
+2544,Lingular vein of left lung,,原圖,待專業複核
+2545,Buccal artery.r,,原圖,待專業複核
+2546,Buccal artery.l,,原圖,待專業複核
+2547,Descending palatine artery.r,,原圖,待專業複核
+2548,Posterior septal branches of sphenopalatine artery.r,,原圖,待專業複核
+2549,Infra-orbital artery.r,,原圖,待專業複核
+2550,Infra-orbital artery.l,,原圖,待專業複核
+2551,Posterior septal branches of sphenopalatine artery.l,,原圖,待專業複核
+2552,Greater palatine artery.l,,原圖,待專業複核
+2553,Greater palatine artery.r,,原圖,待專業複核
+2554,Middle colic artery,,原圖,待專業複核
+2555,Superior anorectal artery,,原圖,待專業複核
+2556,Obturator artery.r,,原圖,待專業複核
+2557,Obturator artery.l,,原圖,待專業複核
+2558,Transverse facial artery.r,,原圖,待專業複核
+2559,Descending palatine artery.l,,原圖,待專業複核
+2560,Superior ophthalmic vein.r,,原圖,待專業複核
+2561,(Superficial branch of transverse cervical artery).r,,原圖,待專業複核
+2562,Left atrium,,原圖,待專業複核
+2563,Left ventricle,,原圖,待專業複核
+2564,Inferior papillary muscle of left ventricle,,原圖,待專業複核
+2565,Right atrium,,原圖,待專業複核
+2566,Right ventricle,,原圖,待專業複核
+2567,Anterior papillary muscle of right ventricle,,原圖,待專業複核
+2568,Inferior papillary muscle of right ventricle,,原圖,待專業複核
+2569,Septal papillary muscle of right ventricle,,原圖,待專業複核
+2570,Inferior leaflet of right atrioventricular valve,,原圖,待專業複核
+2571,Posterior leaflet of left atrioventricular valve,,原圖,待專業複核
+2572,Septal leaflet of right atrioventricular valve,,原圖,待專業複核
+2573,Left coronary leaflet,,原圖,待專業複核
+2574,Non-coronary leaflet,,原圖,待專業複核
+2575,Right coronary leaflet,,原圖,待專業複核
+2576,Anterior semilunar leaflet of pulmonary valve,,原圖,待專業複核
+2577,Left semilunar leaflet of pulmonary valve,,原圖,待專業複核
+2578,Right semilunar leaflet of pulmonary valve,,原圖,待專業複核
+2579,Pulmonary trunk,,原圖,待專業複核
+2580,Anterior communicating artery,,原圖,待專業複核
+2581,Basilar venous plexus,,原圖,待專業複核
+2582,Cavernous sinus.l,,原圖,待專業複核
+2583,Cavernous sinus.r,,原圖,待專業複核
+2584,Left lobe of thymus,,原圖,待專業複核
+2585,Right lobe of thymus,,原圖,待專業複核
+2586,Inferior diaphragmatic nodes,,原圖,待專業複核
+2587,Inferior epigastric nodes.l,,原圖,待專業複核
+2588,Inferior epigastric nodes.r,,原圖,待專業複核
+2589,Lateral aortic nodes,,原圖,待專業複核
+2590,Pre-aortic nodes,,原圖,待專業複核
+2591,Retro-aortic nodes,,原圖,待專業複核
+2592,Lateral caval nodes,,原圖,待專業複核
+2593,Precaval nodes,,原圖,待專業複核
+2594,Retrocaval nodes,,原圖,待專業複核
+2595,Coeliac nodes,,原圖,待專業複核
+2596,Cystic node,,原圖,待專業複核
+2597,Left colic nodes,,原圖,待專業複核
+2598,Sigmoid nodes,,原圖,待專業複核
+2599,Intermediate lumbar nodes,,原圖,待專業複核
+2600,Inferior pancreatic nodes,,原圖,待專業複核
+2601,Superior pancreatic nodes,,原圖,待專業複核
+2602,Superior pancreaticoduodenal nodes,,原圖,待專業複核
+2603,(Retropyloric nodes),,原圖,待專業複核
+2604,(Subpyloric nodes),,原圖,待專業複核
+2605,(Suprapyloric node),,原圖,待專業複核
+2606,Right gastric nodes,,原圖,待專業複核
+2607,Right gastro-omental nodes,,原圖,待專業複核
+2608,Splenic nodes,,原圖,待專業複核
+2609,Appendicular nodes,,原圖,待專業複核
+2610,Central superior mesenteric nodes,,原圖,待專業複核
+2611,Ileocolic nodes,,原圖,待專業複核
+2612,Juxta-intestinal mesenteric nodes,,原圖,待專業複核
+2613,Middle colic nodes,,原圖,待專業複核
+2614,Paracolic superior mesenteric nodes,,原圖,待專業複核
+2615,Precaecal nodes,,原圖,待專業複核
+2616,Retrocaecal nodes,,原圖,待專業複核
+2617,Right colic nodes,,原圖,待專業複核
+2618,Infra-auricular nodes.l,,原圖,待專業複核
+2619,Infra-auricular nodes.r,,原圖,待專業複核
+2620,Intraglandular parotid nodes.l,,原圖,待專業複核
+2621,Intraglandular parotid nodes.r,,原圖,待專業複核
+2622,Pre-auricular nodes.l,,原圖,待專業複核
+2623,Pre-auricular nodes.r,,原圖,待專業複核
+2624,Bucinator node.l,,原圖,待專業複核
+2625,Bucinator node.r,,原圖,待專業複核
+2626,Mandibular node.l,,原圖,待專業複核
+2627,Mandibular node.r,,原圖,待專業複核
+2628,Nasolabial node.l,,原圖,待專業複核
+2629,Nasolabial node.r,,原圖,待專業複核
+2630,Mastoid nodes.l,,原圖,待專業複核
+2631,Mastoid nodes.r,,原圖,待專業複核
+2632,Occipital nodes.l,,原圖,待專業複核
+2633,Occipital nodes.r,,原圖,待專業複核
+2634,Superficial parotid nodes.l,,原圖,待專業複核
+2635,Superficial parotid nodes.r,,原圖,待專業複核
+2636,(Anterior tibial node).l,,原圖,待專業複核
+2637,(Anterior tibial node).r,,原圖,待專業複核
+2638,(Fibular node).l,,原圖,待專業複核
+2639,(Fibular node).r,,原圖,待專業複核
+2640,(Posterior tibial node).l,,原圖,待專業複核
+2641,(Posterior tibial node).r,,原圖,待專業複核
+2642,(Intermediate deep inguinal node).l,,原圖,待專業複核
+2643,(Intermediate deep inguinal node).r,,原圖,待專業複核
+2644,(Proximal deep inguinal node).l,,原圖,待專業複核
+2645,(Proximal deep inguinal node).r,,原圖,待專業複核
+2646,Inferior superficial inguinal nodes.l,,原圖,待專業複核
+2647,Inferior superficial inguinal nodes.r,,原圖,待專業複核
+2648,Superolateral superficial inguinal nodes.l,,原圖,待專業複核
+2649,Superolateral superficial inguinal nodes.r,,原圖,待專業複核
+2650,Superomedial superficial inguinal nodes.l,,原圖,待專業複核
+2651,Superomedial superficial inguinal nodes.r,,原圖,待專業複核
+2652,Deep popliteal nodes.l,,原圖,待專業複核
+2653,Deep popliteal nodes.r,,原圖,待專業複核
+2654,Superficial popliteal nodes.l,,原圖,待專業複核
+2655,Superficial popliteal nodes.r,,原圖,待專業複核
+2656,Paratracheal cervical nodes,,原圖,待專業複核
+2657,Pretracheal nodes.l,,原圖,待專業複核
+2658,Pretracheal nodes.r,,原圖,待專業複核
+2659,Thyroid nodes.l,,原圖,待專業複核
+2660,Thyroid nodes.r,,原圖,待專業複核
+2661,Superficial anterior cervical nodes,,原圖,待專業複核
+2662,Inferior deep lateral cervical nodes.l,,原圖,待專業複核
+2663,Anterior inferior jugular nodes.l,,原圖,待專業複核
+2664,Inferior deep lateral cervical nodes.r,,原圖,待專業複核
+2665,Anterior inferior jugular nodes.r,,原圖,待專業複核
+2666,Superficial lateral cervical nodes.l,,原圖,待專業複核
+2667,Superficial lateral cervical nodes.r,,原圖,待專業複核
+2668,Jugulodigastric node.l,,原圖,待專業複核
+2669,Jugulodigastric node.r,,原圖,待專業複核
+2670,Lateral superior jugular node.l,,原圖,待專業複核
+2671,Lateral superior jugular node.r,,原圖,待專業複核
+2672,Retropharyngeal nodes.l,,原圖,待專業複核
+2673,Retropharyngeal nodes.r,,原圖,待專業複核
+2674,Submandibular nodes.l,,原圖,待專業複核
+2675,Submandibular nodes.r,,原圖,待專業複核
+2676,Submental nodes.l,,原圖,待專業複核
+2677,Submental nodes.r,,原圖,待專業複核
+2678,Supraclavicular nodes.l,,原圖,待專業複核
+2679,Supraclavicular nodes.r,,原圖,待專業複核
+2680,Anterior axillary nodes.l,,原圖,待專業複核
+2681,Anterior axillary nodes.r,,原圖,待專業複核
+2682,Apical axillary nodes.l,,原圖,待專業複核
+2683,Apical axillary nodes.r,,原圖,待專業複核
+2684,Central axillary nodes.l,,原圖,待專業複核
+2685,Central axillary nodes.r,,原圖,待專業複核
+2686,Lateral axillary nodes.l,,原圖,待專業複核
+2687,Lateral axillary nodes.r,,原圖,待專業複核
+2688,Posterior axillary nodes.l,,原圖,待專業複核
+2689,Posterior axillary nodes.r,,原圖,待專業複核
+2690,Brachial nodes.l,,原圖,待專業複核
+2691,Brachial nodes.r,,原圖,待專業複核
+2692,Cubital nodes.l,,原圖,待專業複核
+2693,Supratrochlear nodes.l,,原圖,待專業複核
+2694,Cubital nodes.r,,原圖,待專業複核
+2695,Supratrochlear nodes.r,,原圖,待專業複核
+2696,Infraclavicular nodes.l,,原圖,待專業複核
+2697,Infraclavicular nodes.r,,原圖,待專業複核
+2698,Interpectoral nodes.l,,原圖,待專業複核
+2699,Interpectoral nodes.r,,原圖,待專業複核
+2700,Intermediate common iliac nodes,,原圖,待專業複核
+2701,Lateral common iliac nodes,,原圖,待專業複核
+2702,Medial common iliac nodes,,原圖,待專業複核
+2703,Median sacral nodes,,原圖,待專業複核
+2704,Subaortic nodes,,原圖,待專業複核
+2705,(Intermediate lacunar node).l,,原圖,待專業複核
+2706,(Intermediate lacunar node).r,,原圖,待專業複核
+2707,(Lateral lacunar node).l,,原圖,待專業複核
+2708,(Lateral lacunar node).r,,原圖,待專業複核
+2709,(Medial lacunar node).l,,原圖,待專業複核
+2710,(Medial lacunar node).r,,原圖,待專業複核
+2711,Intermediate external iliac nodes.l,,原圖,待專業複核
+2712,Intermediate external iliac nodes.r,,原圖,待專業複核
+2713,Medial external iliac nodes.l,,原圖,待專業複核
+2714,Medial external iliac nodes.r,,原圖,待專業複核
+2715,Obturator nodes.l,,原圖,待專業複核
+2716,Obturator nodes.r,,原圖,待專業複核
+2717,Inferior gluteal nodes.l,,原圖,待專業複核
+2718,Inferior gluteal nodes.r,,原圖,待專業複核
+2719,Superior gluteal nodes.l,,原圖,待專業複核
+2720,Superior gluteal nodes.r,,原圖,待專業複核
+2721,Lateral sacral nodes.l,,原圖,待專業複核
+2722,Lateral sacral nodes.r,,原圖,待專業複核
+2723,Pararectal nodes,,原圖,待專業複核
+2724,Lateral vesical nodes.l,,原圖,待專業複核
+2725,Lateral vesical nodes.r,,原圖,待專業複核
+2726,Postvesical nodes,,原圖,待專業複核
+2727,Prevesical nodes,,原圖,待專業複核
+2728,Brachiocephalic nodes,,原圖,待專業複核
+2729,Inferior tracheobronchial nodes,,原圖,待專業複核
+2730,Juxta-oesophageal nodes,,原圖,待專業複核
+2731,Lateral pericardial nodes,,原圖,待專業複核
+2732,Node of arch of azygos vein,,原圖,待專業複核
+2733,Node of ligamentum arteriosum,,原圖,待專業複核
+2734,Paratracheal thoracic nodes,,原圖,待專業複核
+2735,Prepericardial nodes,,原圖,待專業複核
+2736,Superior tracheobronchial nodes,,原圖,待專業複核
+2737,Intercostal nodes.l,,原圖,待專業複核
+2738,Intercostal nodes.r,,原圖,待專業複核
+2739,Parasternal nodes.l,,原圖,待專業複核
+2740,Parasternal nodes.r,,原圖,待專業複核
+2741,Prevertebral nodes,,原圖,待專業複核
+2742,Superior diaphragmatic nodes,,原圖,待專業複核
+2743,Intrapulmonary nodes,,原圖,待專業複核
+2744,Palatine tonsil.l,,原圖,待專業複核
+2745,Palatine tonsil.r,,原圖,待專業複核
+2746,Spleen,,原圖,待專業複核
+2747,Parotid duct.l,,原圖,待專業複核
+2748,Parotid duct.r,,原圖,待專業複核
+2749,Submandibular duct.l,,原圖,待專業複核
+2750,Submandibular duct.r,,原圖,待專業複核
+2751,Oesophagus,,原圖,待專業複核
+2752,Jejunum,,原圖,待專業複核
+2753,Bile duct,,原圖,待專業複核
+2754,Pancreatic duct,,原圖,待專業複核
+2755,Accessory pancreatic duct,,原圖,待專業複核
+2756,Greater omentum,,原圖,待專業複核
+2757,Lesser omentum,,原圖,待專業複核
+2758,Mesocolon,,原圖,待專業複核
+2759,Meso-appendix,,原圖,待專業複核
+2760,Ascending colon,,原圖,待專業複核
+2761,Descending colon,,原圖,待專業複核
+2762,Sigmoid colon,,原圖,待專業複核
+2763,Free taenia,,原圖,待專業複核
+2764,Mesocolic taenia,,原圖,待專業複核
+2765,Omental taenia,,原圖,待專業複核
+2766,Transverse colon,,原圖,待專業複核
+2767,Vermiform appendix,,原圖,待專業複核
+2768,Duodenum,,原圖,待專業複核
+2769,Stomach,,原圖,待專業複核
+2770,Mucosa of stomach,,原圖,待專業複核
+2771,Liver,,原圖,待專業複核
+2772,Anterior lateral segment of liver (VI),,原圖,待專業複核
+2773,Anterior medial segment of liver (V),,原圖,待專業複核
+2774,Left anterior lateral segment of liver (III),,原圖,待專業複核
+2775,Left medial segment of liver (IV),,原圖,待專業複核
+2776,Left posterior lateral segment of liver (II),,原圖,待專業複核
+2777,Posterior lateral segment of liver (VII),,原圖,待專業複核
+2778,Posterior medial segment of liver (VIII),,原圖,待專業複核
+2779,Posterior segment of liver (I),,原圖,待專業複核
+2780,Gingiva,,原圖,待專業複核
+2781,(Accessory parotid gland).l,,原圖,待專業複核
+2782,(Accessory parotid gland).r,,原圖,待專業複核
+2783,Parotid gland.l,,原圖,待專業複核
+2784,Parotid gland.r,,原圖,待專業複核
+2785,Sublingual gland.l,,原圖,待專業複核
+2786,Sublingual gland.r,,原圖,待專業複核
+2787,Submandibular gland.l,,原圖,待專業複核
+2788,Submandibular gland.r,,原圖,待專業複核
+2789,Soft palate,,原圖,待專業複核
+2790,Tongue,,原圖,待專業複核
+2791,Uvula of palate,,原圖,待專業複核
+2792,Pancreas,,原圖,待專業複核
+2793,Superior segmental bronchus of right lung (BVI),,原圖,待專業複核
+2794,Lateral segmental bronchus of right lung (BIV),,原圖,待專業複核
+2795,Right inferior lobar bronchus,,原圖,待專業複核
+2796,Posterior basal segmental bronchus of right lung (BX),,原圖,待專業複核
+2797,Medial basal segmental bronchus of right lung (BVII),,原圖,待專業複核
+2798,Lateral basal segmental bronchus of right lung (BIX),,原圖,待專業複核
+2799,Anterior basal segmental bronchus of right lung (BVIII),,原圖,待專業複核
+2800,Left superior lobar bronchus,,原圖,待專業複核
+2801,Apicoposterior segmental bronchus of left lung (BI+BII),,原圖,待專業複核
+2802,Anterior segmental bronchus of left lung (BIII),,原圖,待專業複核
+2803,Superior lingular segmental bronchus of left lung (BIV),,原圖,待專業複核
+2804,Inferior lingular segmental bronchus of left lung (BV),,原圖,待專業複核
+2805,Superior segmental bronchus of left lung (BVI),,原圖,待專業複核
+2806,Medial basal segmental bronchus of left lung (BVII),,原圖,待專業複核
+2807,Anterior basal segmental bronchus of left lung (BVIII),,原圖,待專業複核
+2808,Left inferior lobar bronchus,,原圖,待專業複核
+2809,Lateral basal segmental bronchus of left lung (BIX),,原圖,待專業複核
+2810,Left main bronchus,,原圖,待專業複核
+2811,Anterior segmental bronchus of right lung (BIII),,原圖,待專業複核
+2812,Apical segmental bronchus of right lung (BI),,原圖,待專業複核
+2813,Posterior segmental bronchus of right lung (BII),,原圖,待專業複核
+2814,Right superior lobar bronchus,,原圖,待專業複核
+2815,Right main bronchus,,原圖,待專業複核
+2816,Middle lobar bronchus.r,,原圖,待專業複核
+2817,Intermediate bronchus.r,,原圖,待專業複核
+2818,Medial segmental bronchus of right lung (BV),,原圖,待專業複核
+2819,Posterior basal segmental bronchus of left lung (BX),,原圖,待專業複核
+2820,(Anteromedial basal segmental bronchus of left lung),,原圖,待專業複核
+2821,Laryngopharynx,,原圖,待專業複核
+2822,Nasopharynx,,原圖,待專業複核
+2823,Oropharynx,,原圖,待專業複核
+2824,Epiglottis,,原圖,待專業複核
+2825,Inferior lobe of left lung,,原圖,待專業複核
+2826,Superior lobe of left lung,,原圖,待專業複核
+2827,Inferior lobe of right lung,,原圖,待專業複核
+2828,Middle lobe of right lung,,原圖,待專業複核
+2829,Superior lobe of right lung,,原圖,待專業複核
+2830,Mucosa of nasal cavity,,原圖,待專業複核
+2831,Trachea,,原圖,待專業複核
+2832,Urethra,,原圖,待專業複核
+2833,Ureter.l,,原圖,待專業複核
+2834,Ureter.r,,原圖,待專業複核
+2835,Ductus deferens.l,,原圖,待專業複核
+2836,Ductus deferens.r,,原圖,待專業複核
+2837,Ejaculatory duct.l,,原圖,待專業複核
+2838,Ejaculatory duct.r,,原圖,待專業複核
+2839,Gallbladder,,原圖,待專業複核
+2840,Adenohypophysis,,原圖,待專業複核
+2841,Neurohypophysis,,原圖,待專業複核
+2842,Inferior parathyroid gland.l,,原圖,待專業複核
+2843,Inferior parathyroid gland.r,,原圖,待專業複核
+2844,Superior parathyroid gland.l,,原圖,待專業複核
+2845,Superior parathyroid gland.r,,原圖,待專業複核
+2846,Pineal gland,,原圖,待專業複核
+2847,Suprarenal gland.l,,原圖,待專業複核
+2848,Suprarenal gland.r,,原圖,待專業複核
+2849,Thyroid gland,,原圖,待專業複核
+2850,Corpus cavernosum of penis,,原圖,待專業複核
+2851,Corpus spongiosum of penis,,原圖,待專業複核
+2852,Glans penis,,原圖,待專業複核
+2853,Epididymis.l,,原圖,待專業複核
+2854,Epididymis.r,,原圖,待專業複核
+2855,Prostate,,原圖,待專業複核
+2856,Seminal gland.l,,原圖,待專業複核
+2857,Seminal gland.r,,原圖,待專業複核
+2858,Testis.l,,原圖,待專業複核
+2859,Testis.r,,原圖,待專業複核
+2860,Urinary bladder,,原圖,待專業複核
+2861,Left kidney,,原圖,待專業複核
+2862,Right kidney,,原圖,待專業複核
+2863,Human skin,,原圖,待專業複核
+2864,Superficial investing cervical fascia.l,,原圖,待專業複核
+2865,Superficial investing cervical fascia.r,,原圖,待專業複核
+2866,Diaphragmatic fascia,,原圖,待專業複核
+2867,Iliopsoas fascia.l,,原圖,待專業複核
+2868,Iliopsoas fascia.r,,原圖,待專業複核
+2869,Transversalis fascia,,原圖,待專業複核
+2870,Investing abdominal fascia.l,,原圖,待專業複核
+2871,Investing abdominal fascia.r,,原圖,待專業複核
+2872,Masseteric fascia.l,,原圖,待專業複核
+2873,Masseteric fascia.r,,原圖,待專業複核
+2874,Superficial layer of temporal fascia.l,,原圖,待專業複核
+2875,Superficial layer of temporal fascia.r,,原圖,待專業複核
+2876,Crural fascia.l,,原圖,待專業複核
+2877,Crural fascia.r,,原圖,待專業複核
+2878,Fascia lata.l,,原圖,待專業複核
+2879,Fascia lata.r,,原圖,待專業複核
+2880,Piriformis fascia.l,,原圖,待專業複核
+2881,Piriformis fascia.r,,原圖,待專業複核
+2882,Popliteal fascia.l,,原圖,待專業複核
+2883,Popliteal fascia.r,,原圖,待專業複核
+2884,Clavipectoral fascia.l,,原圖,待專業複核
+2885,Clavipectoral fascia.r,,原圖,待專業複核
+2886,Pectoral fascia.l,,原圖,待專業複核
+2887,Pectoral fascia.r,,原圖,待專業複核
+2888,Antebrachial fascia.l,,原圖,待專業複核
+2889,Antebrachial fascia.r,,原圖,待專業複核
+2890,Brachial fascia.l,,原圖,待專業複核
+2891,Brachial fascia.r,,原圖,待專業複核
+2892,Deltoid fascia.l,,原圖,待專業複核
+2893,Deltoid fascia.r,,原圖,待專業複核
+2894,Dorsal fascia of hand.l,,原圖,待專業複核
+2895,Dorsal fascia of hand.r,,原圖,待專業複核
+2896,Anterior layer of thoracolumbar fascia.l,,原圖,待專業複核
+2897,Anterior layer of thoracolumbar fascia.r,,原圖,待專業複核
+2898,Middle layer of thoracolumbar fascia.l,,原圖,待專業複核
+2899,Middle layer of thoracolumbar fascia.r,,原圖,待專業複核
+2900,Posterior layer of thoracolumbar fascia.l,,原圖,待專業複核
+2901,Posterior layer of thoracolumbar fascia.r,,原圖,待專業複核
+2902,右舌咽神經,12.2,驗收限定推估,待專業複核
+2903,右下幹後股,12.2,驗收限定推估,待專業複核
+2904,右尺神經,12.2,驗收限定推估,待專業複核
+2905,右腓腸神經,12.2,驗收限定推估,待專業複核
+2906,右頸動脈竇支,12.2,驗收限定推估,待專業複核
+2907,右外側束,12.2,驗收限定推估,待專業複核
+2908,右內側束,12.2,驗收限定推估,待專業複核
+2909,右外側根,12.2,驗收限定推估,待專業複核
+2910,右內側根,12.2,驗收限定推估,待專業複核
+2911,右正中神經近段,12.2,驗收限定推估,待專業複核
+2912,右正中神經遠段,12.2,驗收限定推估,待專業複核
+2913,左舌咽神經,12.2,驗收限定推估,待專業複核
+2914,左下幹後股,12.2,驗收限定推估,待專業複核
+2915,左尺神經,12.2,驗收限定推估,待專業複核
+2916,左腓腸神經,12.2,驗收限定推估,待專業複核
+2917,左頸動脈竇支,12.2,驗收限定推估,待專業複核
+2918,左外側束,12.2,驗收限定推估,待專業複核
+2919,左內側束,12.2,驗收限定推估,待專業複核
+2920,左外側根,12.2,驗收限定推估,待專業複核
+2921,左內側根,12.2,驗收限定推估,待專業複核
+2922,左正中神經近段,12.2,驗收限定推估,待專業複核
+2923,左正中神經遠段,12.2,驗收限定推估,待專業複核
+2924,膈神經,,缺失待核,待專業複核
+2925,枕大神經,,缺失待核,待專業複核
+2926,枕小神經,,缺失待核,待專業複核
+2927,頸動脈鞘,,缺失待核,待專業複核
+2928,陰部神經管,,缺失待核,待專業複核
+2929,Frohse 弓,,缺失待核,待專業複核
+2930,胸骨肌與胸骨筋膜,,缺失待核,待專業複核
+2931,腹直肌鞘外側,,缺失待核,待專業複核
+2932,縱膈與心包膜,,缺失待核,待專業複核

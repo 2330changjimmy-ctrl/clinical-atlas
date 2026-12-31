@@ -1,0 +1,109 @@
+﻿A,名稱,B,名稱,原相交面數（受網格密度影響）,共用相交面數,狀態
+6,Fifth metatarsal bone.l,2471,Intercapitular veins of foot.l,49,0,解除
+7,Fifth metatarsal bone.r,2469,Intercapitular veins of foot.r,49,0,解除
+10,Fourth metatarsal bone.l,2471,Intercapitular veins of foot.l,17,17,仍相交
+11,Fourth metatarsal bone.r,2469,Intercapitular veins of foot.r,17,17,仍相交
+14,Third metatarsal bone.l,2471,Intercapitular veins of foot.l,59,59,仍相交
+15,Third metatarsal bone.r,2469,Intercapitular veins of foot.r,59,59,仍相交
+58,Talus.l,2289,Posterior tibial artery.l,32,0,解除
+59,Talus.r,2287,Posterior tibial artery.r,32,0,解除
+62,Fibula.l,1521,Superficial fibular nerve.l,42,0,解除
+63,Fibula.r,1517,Superficial fibular nerve.r,42,0,解除
+66,Tibia.l,2289,Posterior tibial artery.l,34,0,解除
+67,Tibia.r,2287,Posterior tibial artery.r,34,0,解除
+90,Humerus.l,2245,Posterior circumflex humeral artery.l,18,0,解除
+90,Humerus.l,2410,Posterior circumflex humeral vein.l,24,0,解除
+91,Humerus.r,2242,Posterior circumflex humeral artery.r,18,0,解除
+91,Humerus.r,2406,Posterior circumflex humeral vein.r,24,0,解除
+283,Transverse tibiofibular ligament.l,2289,Posterior tibial artery.l,18,0,解除
+284,Transverse tibiofibular ligament.r,2287,Posterior tibial artery.r,18,0,解除
+489,Articular capsule of glenohumeral joint.l,2245,Posterior circumflex humeral artery.l,21,102,仍相交
+489,Articular capsule of glenohumeral joint.l,2410,Posterior circumflex humeral vein.l,24,66,仍相交
+490,Articular capsule of glenohumeral joint.r,2242,Posterior circumflex humeral artery.r,21,104,仍相交
+490,Articular capsule of glenohumeral joint.r,2406,Posterior circumflex humeral vein.r,24,66,仍相交
+978,Extensor digitorum longus.l,1521,Superficial fibular nerve.l,98,100,仍相交
+979,Tendon of extensor digitorum longus.l,2471,Intercapitular veins of foot.l,65,65,仍相交
+980,Extensor digitorum longus.r,1517,Superficial fibular nerve.r,98,100,仍相交
+981,Tendon of extensor digitorum longus.r,2469,Intercapitular veins of foot.r,65,65,仍相交
+1016,Fibularis brevis muscle.l,1521,Superficial fibular nerve.l,59,58,仍相交
+1017,Fibularis brevis muscle.r,1517,Superficial fibular nerve.r,59,58,仍相交
+1018,Fibularis longus muscle.l,1521,Superficial fibular nerve.l,59,59,仍相交
+1019,Fibularis longus muscle.r,1517,Superficial fibular nerve.r,59,59,仍相交
+1040,Oblique head of adductor hallucis.l,2471,Intercapitular veins of foot.l,92,92,仍相交
+1041,Oblique head of adductor hallucis.r,2469,Intercapitular veins of foot.r,92,92,仍相交
+1044,Dorsal interossei muscles of foot.l,2471,Intercapitular veins of foot.l,204,200,仍相交
+1045,Dorsal interossei muscles of foot.r,2469,Intercapitular veins of foot.r,204,200,仍相交
+1052,Flexor digitorum brevis.l,2471,Intercapitular veins of foot.l,8,8,仍相交
+1053,Flexor digitorum brevis.r,2469,Intercapitular veins of foot.r,8,8,仍相交
+1060,Plantar interossei muscles.l,2471,Intercapitular veins of foot.l,143,185,仍相交
+1061,Plantar interossei muscles.r,2469,Intercapitular veins of foot.r,143,185,仍相交
+1062,Quadratus plantae muscle.l,2471,Intercapitular veins of foot.l,11,13,仍相交
+1063,Quadratus plantae muscle.r,2469,Intercapitular veins of foot.r,11,13,仍相交
+1064,Flexor digitorum longus.l,2289,Posterior tibial artery.l,97,105,仍相交
+1065,Flexor digitorum longus.r,2287,Posterior tibial artery.r,97,107,仍相交
+1070,Tibialis posterior muscle.l,2289,Posterior tibial artery.l,47,35,仍相交
+1071,Tibialis posterior muscle.r,2287,Posterior tibial artery.r,47,35,仍相交
+1080,Soleus muscle.l,2289,Posterior tibial artery.l,55,55,仍相交
+1081,Soleus muscle.r,2287,Posterior tibial artery.r,55,55,仍相交
+1110,Tendon sheath of flexor digitorum longus.l,2289,Posterior tibial artery.l,41,43,仍相交
+1111,Tendon sheath of flexor digitorum longus.r,2287,Posterior tibial artery.r,41,43,仍相交
+1140,Coracobrachialis muscle.l,2410,Posterior circumflex humeral vein.l,47,73,仍相交
+1141,Coracobrachialis muscle.r,2406,Posterior circumflex humeral vein.r,47,71,仍相交
+1228,Subscapularis muscle.l,2245,Posterior circumflex humeral artery.l,20,27,仍相交
+1229,Subscapularis muscle.r,2242,Posterior circumflex humeral artery.r,20,27,仍相交
+1297,Anterior intermuscular septum of leg.l,1521,Superficial fibular nerve.l,157,142,仍相交
+1298,Anterior intermuscular septum of leg.r,1517,Superficial fibular nerve.r,157,142,仍相交
+1317,Superior extensor retinaculum of ankle.l,1521,Superficial fibular nerve.l,31,31,仍相交
+1318,Superior extensor retinaculum of ankle.r,1517,Superficial fibular nerve.r,31,31,仍相交
+1321,Transverse intermuscular septum of leg.l,2289,Posterior tibial artery.l,94,104,仍相交
+1322,Transverse intermuscular septum of leg.r,2287,Posterior tibial artery.r,94,104,仍相交
+1470,Median nerve.r,2406,Posterior circumflex humeral vein.r,21,24,仍相交
+1476,Median nerve.l,2410,Posterior circumflex humeral vein.l,21,24,仍相交
+1516,Dorsal digital branches of superficial fibular nerve.r,2469,Intercapitular veins of foot.r,9,9,仍相交
+1517,Superficial fibular nerve.r,1518,Medial dorsal cutaneous nerve of foot.r,8,8,仍相交
+1517,Superficial fibular nerve.r,1519,Intermediate dorsal cutaneous nerve of foot.r,2,2,仍相交
+1517,Superficial fibular nerve.r,1526,Deep fibular nerve.r,11,11,仍相交
+1517,Superficial fibular nerve.r,1536,Common fibular nerve.r,6,6,仍相交
+1517,Superficial fibular nerve.r,2863,Human skin,18,18,仍相交
+1520,Dorsal digital branches of superficial fibular nerve.l,2471,Intercapitular veins of foot.l,9,9,仍相交
+1521,Superficial fibular nerve.l,1522,Medial dorsal cutaneous nerve of foot.l,8,8,仍相交
+1521,Superficial fibular nerve.l,1523,Intermediate dorsal cutaneous nerve of foot.l,2,2,仍相交
+1521,Superficial fibular nerve.l,1529,Deep fibular nerve.l,11,11,仍相交
+1521,Superficial fibular nerve.l,1543,Common fibular nerve.l,6,6,仍相交
+1521,Superficial fibular nerve.l,2863,Human skin,61,66,仍相交
+1531,Tibial nerve.r,2287,Posterior tibial artery.r,15,0,解除
+1538,Tibial nerve.l,2289,Posterior tibial artery.l,15,0,解除
+2234,Brachial artery.r,2242,Posterior circumflex humeral artery.r,10,13,仍相交
+2237,Brachial artery.l,2245,Posterior circumflex humeral artery.l,10,14,仍相交
+2240,Axillary artery.l,2245,Posterior circumflex humeral artery.l,9,11,仍相交
+2242,Posterior circumflex humeral artery.r,2243,Axillary artery.r,9,12,仍相交
+2242,Posterior circumflex humeral artery.r,2406,Posterior circumflex humeral vein.r,11,0,解除
+2245,Posterior circumflex humeral artery.l,2410,Posterior circumflex humeral vein.l,11,0,解除
+2269,Fibular artery.r,2287,Posterior tibial artery.r,20,20,仍相交
+2270,Fibular artery.l,2289,Posterior tibial artery.l,20,20,仍相交
+2272,Medial plantar artery.r,2287,Posterior tibial artery.r,4,4,仍相交
+2274,Medial plantar artery.l,2289,Posterior tibial artery.l,4,4,仍相交
+2279,Plantar metatarsal arteries.r,2469,Intercapitular veins of foot.r,99,104,仍相交
+2280,Perforating branches of plantar metatarsal arteries.r,2469,Intercapitular veins of foot.r,43,8,仍相交
+2281,Plantar metatarsal arteries.l,2471,Intercapitular veins of foot.l,99,104,仍相交
+2282,Perforating branches of plantar metatarsal arteries.l,2471,Intercapitular veins of foot.l,43,8,仍相交
+2285,Lateral plantar artery.r,2287,Posterior tibial artery.r,4,4,仍相交
+2286,Lateral plantar artery.l,2289,Posterior tibial artery.l,4,4,仍相交
+2287,Posterior tibial artery.r,2288,Calcaneal branches of posterior tibial artery.r,7,7,仍相交
+2287,Posterior tibial artery.r,2291,Popliteal artery.r,4,4,仍相交
+2287,Posterior tibial artery.r,2462,Posterior tibial veins.r,6,7,仍相交
+2287,Posterior tibial artery.r,2463,Fibular veins.r,19,19,仍相交
+2289,Posterior tibial artery.l,2290,Calcaneal branches of posterior tibial artery.l,7,7,仍相交
+2289,Posterior tibial artery.l,2298,Popliteal artery.l,4,4,仍相交
+2289,Posterior tibial artery.l,2465,Posterior tibial veins.l,6,7,仍相交
+2289,Posterior tibial artery.l,2466,Fibular veins.l,19,19,仍相交
+2406,Posterior circumflex humeral vein.r,2408,Axillary vein.r,23,35,仍相交
+2406,Posterior circumflex humeral vein.r,2885,Clavipectoral fascia.r,1,1,仍相交
+2410,Posterior circumflex humeral vein.l,2412,Axillary vein.l,23,36,仍相交
+2410,Posterior circumflex humeral vein.l,2884,Clavipectoral fascia.l,1,1,仍相交
+2455,Plantar metatarsal veins.r,2469,Intercapitular veins of foot.r,113,100,仍相交
+2457,Plantar metatarsal veins.l,2471,Intercapitular veins of foot.l,113,100,仍相交
+2469,Intercapitular veins of foot.r,2494,Dorsal metatarsal arteries.r,82,76,仍相交
+2469,Intercapitular veins of foot.r,2498,Dorsal metatarsal veins.r,168,168,仍相交
+2471,Intercapitular veins of foot.l,2497,Dorsal metatarsal arteries.l,82,76,仍相交
+2471,Intercapitular veins of foot.l,2500,Dorsal metatarsal veins.l,168,168,仍相交

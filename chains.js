@@ -1,15 +1,7 @@
 import routes from './routes.json'
 import {mapping,regions} from './muscles.json'
-import fascia from './fascia.json'
-import {BufferGeometry,BufferAttribute} from 'three'
-
+import {extra} from './layers'
 const $=s=>document.querySelector(s)
-const extra=Object.entries(fascia).map(([name,[p,t]])=>{
- const v=Float32Array.from(p,x=>x/1000),f=Uint32Array.from(t)
- const g=new BufferGeometry()
- g.setAttribute('position',new BufferAttribute(v,3));g.setIndex(new BufferAttribute(f,1));g.computeVertexNormals()
- return {name,v,f,n:g.attributes.normal.array,count:v.length/3,id:2,rgb:[237,219,185]}
-})
 const list=routes.map(([id,name,group,color,info,text,angle,path,note])=>({id,name,group,color,info,parts:text.split(' '),angle,path,note,tab:group==='功能吊帶'?1:2}))
 Object.entries(regions).forEach(([name,parts],i)=>list.push({id:['TR','HN','LLM','UL'][i],name,parts,tab:0,group:'解剖分區',color:['#67e3dc','#ff9771','#99bbff','#e4a0f8'][i],angle:0,info:'按圖譜部位分組，其他結構包含肌腱、滑囊與筋膜等。'}))
 for(const [id,name,parts,color] of [

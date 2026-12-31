@@ -38,9 +38,45 @@ function decode(data){
  if(serial!==structures.length)throw Error("Atlas version mismatch")
  return layers
 }
-export async function loadLayers(fine=false){
- const response=await fetch(fine?'./detail.bin?v=4':'./anatomy.bin?v=3')
+async function fetchLayers(){
+ const response=await fetch('./detail.bin?v=4')
  if(!response.ok)throw Error(response.status)
  const stream=response.body.pipeThrough(new DecompressionStream('gzip'))
  return decode(await new Response(stream).arrayBuffer())
 }
+import fascia from './fascia.json'
+import {BufferGeometry,BufferAttribute} from 'three'
+
+export const extra=Object.entries(fascia).map(([name,[p,t]],index)=>{
+ const v=Float32Array.from(p,x=>x/1000),f=Uint32Array.from(t)
+ const g=new BufferGeometry()
+ g.setAttribute('position',new BufferAttribute(v,3));g.setIndex(new BufferAttribute(f,1));g.computeVertexNormals()
+ return {name,serial:structures.length+index,v,f,n:g.attributes.normal.array,count:v.length/3,id:2,rgb:[237,219,185]}
+})
+
+import release from './shared15.json'
+export {release}
+export let originalMode=false
+export const setSource15=v=>{originalMode=v==='raw'}
+export const sourceLabel=()=>originalMode?'原圖':'V15 共用版'
+export function label15(i){
+ if(i>=structures.length+extra.length)return release.history[i]?'推估片段 · 限驗收對照':'缺失待核'
+ if(!originalMode&&i in release.meshes)return '已通過指定骨面初篩 · 待專業複核'
+ return i in release.history?'沿用原圖 · 有歷史試調待核':'沿用原圖 · 未逐項複核'
+}
+let pending
+export function loadLayers(){
+ return pending??=fetchLayers().catch(e=>{pending=null;throw e})
+}
+const cache=new WeakMap()
+export function sharedLayers(raw){
+ if(!cache.has(raw))cache.set(raw,raw.map(layer=>layer.map(m=>{
+  const patch=release.meshes[m.serial]
+  if(!patch)return m
+  const v=new Float32Array(patch[0]),f=new Uint32Array(patch[1]),g=new BufferGeometry()
+  g.setAttribute('position',new BufferAttribute(v,3));g.setIndex(new BufferAttribute(f,1));g.computeVertexNormals()
+  return {...m,v,f,count:v.length/3,n:g.attributes.normal.array}
+ })))
+ return cache.get(raw)
+}
+export const currentLayers=raw=>!raw||originalMode?raw:sharedLayers(raw)
