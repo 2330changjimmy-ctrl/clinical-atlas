@@ -1,0 +1,101 @@
+﻿A,名稱,B,名稱,共用,試調
+58,Talus.l,1538,Tibial nerve.l,1,0
+59,Talus.r,1531,Tibial nerve.r,1,0
+216,First rib.l,1401,Roots of brachial plexus.l,1,1
+217,First rib.r,1400,Roots of brachial plexus.r,1,1
+254,Vertebra C4,1400,Roots of brachial plexus.r,1,1
+254,Vertebra C4,1401,Roots of brachial plexus.l,1,1
+369,Posterior talocalcaneal ligament.l,1538,Tibial nerve.l,1,1
+370,Posterior talocalcaneal ligament.r,1531,Tibial nerve.r,1,1
+742,Scalenus medius muscle.l,1401,Roots of brachial plexus.l,1,1
+743,Scalenus medius muscle.r,1400,Roots of brachial plexus.r,1,1
+744,Scalenus posterior muscle.l,1401,Roots of brachial plexus.l,1,1
+745,Scalenus posterior muscle.r,1400,Roots of brachial plexus.r,1,1
+746,Platysma.l,1401,Roots of brachial plexus.l,1,1
+747,Platysma.r,1400,Roots of brachial plexus.r,1,1
+900,Levator scapulae.l,1401,Roots of brachial plexus.l,1,1
+901,Levator scapulae.r,1400,Roots of brachial plexus.r,1,1
+1064,Flexor digitorum longus.l,2289,Posterior tibial artery.l,1,1
+1065,Flexor digitorum longus.r,2287,Posterior tibial artery.r,1,1
+1068,Popliteus muscle.l,1538,Tibial nerve.l,1,1
+1069,Popliteus muscle.r,1531,Tibial nerve.r,1,1
+1070,Tibialis posterior muscle.l,1538,Tibial nerve.l,1,1
+1070,Tibialis posterior muscle.l,2289,Posterior tibial artery.l,1,1
+1071,Tibialis posterior muscle.r,1531,Tibial nerve.r,1,1
+1071,Tibialis posterior muscle.r,2287,Posterior tibial artery.r,1,1
+1078,Plantaris muscle.l,1538,Tibial nerve.l,1,1
+1079,Plantaris muscle.r,1531,Tibial nerve.r,1,1
+1080,Soleus muscle.l,1538,Tibial nerve.l,1,1
+1080,Soleus muscle.l,2289,Posterior tibial artery.l,1,1
+1081,Soleus muscle.r,1531,Tibial nerve.r,1,1
+1081,Soleus muscle.r,2287,Posterior tibial artery.r,1,1
+1110,Tendon sheath of flexor digitorum longus.l,1538,Tibial nerve.l,1,1
+1110,Tendon sheath of flexor digitorum longus.l,2289,Posterior tibial artery.l,1,1
+1111,Tendon sheath of flexor digitorum longus.r,1531,Tibial nerve.r,1,1
+1111,Tendon sheath of flexor digitorum longus.r,2287,Posterior tibial artery.r,1,1
+1321,Transverse intermuscular septum of leg.l,1538,Tibial nerve.l,1,1
+1321,Transverse intermuscular septum of leg.l,2289,Posterior tibial artery.l,1,1
+1322,Transverse intermuscular septum of leg.r,1531,Tibial nerve.r,1,1
+1322,Transverse intermuscular septum of leg.r,2287,Posterior tibial artery.r,1,1
+1373,Glossopharyngeal nerve (IX).r,1400,Roots of brachial plexus.r,1,0
+1374,Glossopharyngeal nerve (IX).l,1401,Roots of brachial plexus.l,1,0
+1385,Superior trunk of brachial plexus.r,1400,Roots of brachial plexus.r,1,1
+1387,Superior trunk of brachial plexus.l,1401,Roots of brachial plexus.l,1,1
+1390,Middle trunk of brachial plexus.r,1400,Roots of brachial plexus.r,1,1
+1393,Middle trunk of brachial plexus.l,1401,Roots of brachial plexus.l,1,1
+1396,Inferior trunk of brachial plexus.r,1400,Roots of brachial plexus.r,1,1
+1397,Inferior trunk of brachial plexus.l,1401,Roots of brachial plexus.l,1,1
+1400,Roots of brachial plexus.r,1402,Dorsal scapular nerve.r,1,1
+1400,Roots of brachial plexus.r,1403,Long thoracic nerve.r,1,1
+1400,Roots of brachial plexus.r,1480,Intercostal nerves.r,1,1
+1400,Roots of brachial plexus.r,1553,Posterior root of spinal nerve.r,1,1
+1400,Roots of brachial plexus.r,1554,Anterior root of spinal nerve.r,1,1
+1400,Roots of brachial plexus.r,1876,Spinal ganglion.r,1,1
+1400,Roots of brachial plexus.r,2162,Vertebral artery.r,1,1
+1400,Roots of brachial plexus.r,2189,Deep cervical artery.r,1,1
+1400,Roots of brachial plexus.r,2317,Vertebral vein.r,1,1
+1400,Roots of brachial plexus.r,2865,Superficial investing cervical fascia.r,1,1
+1401,Roots of brachial plexus.l,1406,Dorsal scapular nerve.l,1,1
+1401,Roots of brachial plexus.l,1407,Long thoracic nerve.l,1,1
+1401,Roots of brachial plexus.l,1481,Intercostal nerves.l,1,1
+1401,Roots of brachial plexus.l,1576,Posterior root of spinal nerve.l,1,1
+1401,Roots of brachial plexus.l,1577,Anterior root of spinal nerve.l,1,1
+1401,Roots of brachial plexus.l,1875,Spinal ganglion.l,1,1
+1401,Roots of brachial plexus.l,2164,Vertebral artery.l,1,1
+1401,Roots of brachial plexus.l,2190,Deep cervical artery.l,1,1
+1401,Roots of brachial plexus.l,2318,Vertebral vein.l,1,1
+1401,Roots of brachial plexus.l,2864,Superficial investing cervical fascia.l,1,1
+1491,Medial sural cutaneous nerve.r,1531,Tibial nerve.r,1,1
+1497,Medial sural cutaneous nerve.l,1538,Tibial nerve.l,1,1
+1530,Sciatic nerve.r,1531,Tibial nerve.r,1,1
+1531,Tibial nerve.r,1534,Lateral plantar nerve.r,1,1
+1531,Tibial nerve.r,1535,Medial plantar nerve.r,1,1
+1531,Tibial nerve.r,1536,Common fibular nerve.r,1,1
+1531,Tibial nerve.r,2294,Inferior lateral genicular artery.r,1,1
+1531,Tibial nerve.r,2462,Posterior tibial veins.r,1,0
+1531,Tibial nerve.r,2463,Fibular veins.r,1,1
+1531,Tibial nerve.r,2474,Popliteal vein.r,1,1
+1531,Tibial nerve.r,2475,Genicular veins.r,1,1
+1537,Sciatic nerve.l,1538,Tibial nerve.l,1,1
+1538,Tibial nerve.l,1541,Lateral plantar nerve.l,1,1
+1538,Tibial nerve.l,1542,Medial plantar nerve.l,1,1
+1538,Tibial nerve.l,1543,Common fibular nerve.l,1,1
+1538,Tibial nerve.l,2301,Inferior lateral genicular artery.l,1,1
+1538,Tibial nerve.l,2465,Posterior tibial veins.l,1,0
+1538,Tibial nerve.l,2466,Fibular veins.l,1,1
+1538,Tibial nerve.l,2476,Popliteal vein.l,1,1
+1538,Tibial nerve.l,2477,Genicular veins.l,1,1
+2269,Fibular artery.r,2287,Posterior tibial artery.r,1,1
+2270,Fibular artery.l,2289,Posterior tibial artery.l,1,1
+2272,Medial plantar artery.r,2287,Posterior tibial artery.r,1,1
+2274,Medial plantar artery.l,2289,Posterior tibial artery.l,1,1
+2285,Lateral plantar artery.r,2287,Posterior tibial artery.r,1,1
+2286,Lateral plantar artery.l,2289,Posterior tibial artery.l,1,1
+2287,Posterior tibial artery.r,2288,Calcaneal branches of posterior tibial artery.r,1,1
+2287,Posterior tibial artery.r,2291,Popliteal artery.r,1,1
+2287,Posterior tibial artery.r,2462,Posterior tibial veins.r,1,1
+2287,Posterior tibial artery.r,2463,Fibular veins.r,1,1
+2289,Posterior tibial artery.l,2290,Calcaneal branches of posterior tibial artery.l,1,1
+2289,Posterior tibial artery.l,2298,Popliteal artery.l,1,1
+2289,Posterior tibial artery.l,2465,Posterior tibial veins.l,1,1
+2289,Posterior tibial artery.l,2466,Fibular veins.l,1,1

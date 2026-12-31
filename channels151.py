@@ -93,34 +93,35 @@ def review(key,ids,changed,sign,trial):
     if not len(c):continue
     z=ray((0,0,v[:,[2,1,0]],f),mid(c)[2],y)*sign
     add(name+'在支持帶深面',[i,1299],1,y,min(c[:,0]*sign)>max(z) if len(z) else None)
-for group in groups:
- for s in [1,-1]:
-  for trial in [0,1]:review(*group,s,trial)
-from collections import Counter
-def save(filename,header,body):
- with open(filename+'.csv','w',encoding='utf-8-sig',newline='') as fp:csv.writer(fp).writerows([header,*body])
-save('sections151',['主題','側別','0共用 1局部候選','檢查','ID','軸','圖譜座標','方向初篩','片段'],rows)
-save('branches151',['主題','側別','0共用 1局部候選','配對或片段','相交紀錄'],changes)
-out={}
-summary=[]
-for key,ids,changed in groups:
- for s,side in [(1,'左'),(-1,'右')]:
-  for title in dict.fromkeys(r[3] for r in rows if r[:2]==[key,side]):
-   row=[key,side,title]
-   for mode in (0,1):
-    matching=[r for r in rows if r[:4]==[key,side,mode,title]]
-    stat=Counter(r[7] for r in matching);counts=[stat[k] for k in ('符合','待查','缺界')];row.extend(counts)
-    if not mode and matching:
-     subset=next(a for k in ['待查','符合','缺界'] if (a:=[r for r in matching if r[7]==k]))
-     _,_,_,_,focus,axis,p,state,n=subset[len(subset)//2]
-     out.setdefault(key+'_'+str(s),[]).append([title,list(map(int,focus.split())),'XYZ'.index(axis),p,state,n,counts])
-   summary.append(row)
-save('summary151',['主題','側別','方向初篩','共用符合','共用待查','共用缺界','候選符合','候選待查','候選缺界'],summary)
-json.dump(out,open('channels151.json','w'),ensure_ascii=False)
-impact=[]
-for key,ids,changed in groups:
- ix=[j for i in changed for j in (i,mirror[i])]
- old,new=check(ix)
- for a,b in sorted(old.keys()|new.keys()):
-  impact.append([key,a,raw[a][0],b,raw[b][0],old.get((a,b),[0])[0],new.get((a,b),[0])[0],'新增' if (a,b) not in old else '解除' if (a,b) not in new else '保留'])
-save('impact151',['區域','A','名稱','B','名稱','共用相交面數','候選相交面數','配對變化'],impact)
+if __name__=='__main__':
+ for group in groups:
+  for s in [1,-1]:
+   for trial in [0,1]:review(*group,s,trial)
+ from collections import Counter
+ def save(filename,header,body):
+  with open(filename+'.csv','w',encoding='utf-8-sig',newline='') as fp:csv.writer(fp).writerows([header,*body])
+ save('sections151',['主題','側別','0共用 1局部候選','檢查','ID','軸','圖譜座標','方向初篩','片段'],rows)
+ save('branches151',['主題','側別','0共用 1局部候選','配對或片段','相交紀錄'],changes)
+ out={}
+ summary=[]
+ for key,ids,changed in groups:
+  for s,side in [(1,'左'),(-1,'右')]:
+   for title in dict.fromkeys(r[3] for r in rows if r[:2]==[key,side]):
+    row=[key,side,title]
+    for mode in (0,1):
+     matching=[r for r in rows if r[:4]==[key,side,mode,title]]
+     stat=Counter(r[7] for r in matching);counts=[stat[k] for k in ('符合','待查','缺界')];row.extend(counts)
+     if not mode and matching:
+      subset=next(a for k in ['待查','符合','缺界'] if (a:=[r for r in matching if r[7]==k]))
+      _,_,_,_,focus,axis,p,state,n=subset[len(subset)//2]
+      out.setdefault(key+'_'+str(s),[]).append([title,list(map(int,focus.split())),'XYZ'.index(axis),p,state,n,counts])
+    summary.append(row)
+ save('summary151',['主題','側別','方向初篩','共用符合','共用待查','共用缺界','候選符合','候選待查','候選缺界'],summary)
+ json.dump(out,open('channels151.json','w'),ensure_ascii=False)
+ impact=[]
+ for key,ids,changed in groups:
+  ix=[j for i in changed for j in (i,mirror[i])]
+  old,new=check(ix)
+  for a,b in sorted(old.keys()|new.keys()):
+   impact.append([key,a,raw[a][0],b,raw[b][0],old.get((a,b),[0])[0],new.get((a,b),[0])[0],'新增' if (a,b) not in old else '解除' if (a,b) not in new else '保留'])
+ save('impact151',['區域','A','名稱','B','名稱','共用相交面數','候選相交面數','配對變化'],impact)
